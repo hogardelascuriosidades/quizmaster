@@ -1382,6 +1382,801 @@
    ],
    "correct": 1,
    "explanation": "The LIGO observatory detected them in September 2015, coming from the collision of two black holes."
+  },
+  {
+   "id": "cie-093",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which gas do we breathe out?",
+   "answers": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Helium",
+    "Hydrogen"
+   ],
+   "correct": 0,
+   "explanation": "We breathe in oxygen and breathe out carbon dioxide, which our cells produce when they get energy."
+  },
+  {
+   "id": "cie-094",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What are the three states of matter taught at school?",
+   "answers": [
+    "Cold, warm and hot",
+    "Solid, liquid and gas",
+    "Hard, soft and elastic",
+    "Water, air and earth"
+   ],
+   "correct": 1,
+   "explanation": "Water can be ice (solid), water (liquid) or steam (gas). There is a fourth state, plasma, as in the stars."
+  },
+  {
+   "id": "cie-095",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which of these animals is a reptile?",
+   "answers": [
+    "The tortoise",
+    "The frog",
+    "The dolphin",
+    "The penguin"
+   ],
+   "correct": 0,
+   "explanation": "Reptiles, such as tortoises, lizards and snakes, have scales and lay shelled eggs. The frog is an amphibian."
+  },
+  {
+   "id": "cie-096",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which planet is famous for its Great Red Spot, a giant storm?",
+   "answers": [
+    "Mars",
+    "Saturn",
+    "Venus",
+    "Jupiter"
+   ],
+   "correct": 3,
+   "explanation": "Jupiter's Great Red Spot is a storm bigger than Earth that has been observed for centuries."
+  },
+  {
+   "id": "cie-097",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which organ of the body do we use to think?",
+   "answers": [
+    "The brain",
+    "The heart",
+    "The stomach",
+    "The liver"
+   ],
+   "correct": 0,
+   "explanation": "The brain, protected by the skull, controls movement, the senses, memory and thought."
+  },
+  {
+   "id": "cie-098",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the largest bird in the world?",
+   "answers": [
+    "The golden eagle",
+    "The condor",
+    "The ostrich",
+    "The emperor penguin"
+   ],
+   "correct": 2,
+   "explanation": "The ostrich can be over 2.5 metres tall and weigh over 100 kg. It cannot fly, but it runs at more than 60 km/h."
+  },
+  {
+   "id": "cie-099",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which part of a plant does most photosynthesis take place?",
+   "answers": [
+    "In the roots",
+    "In the leaves",
+    "In the flowers",
+    "In the seeds"
+   ],
+   "correct": 1,
+   "explanation": "Leaves contain chlorophyll, the green pigment that captures sunlight to make food."
+  },
+  {
+   "id": "cie-100",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What happens if you bring the north poles of two magnets together?",
+   "answers": [
+    "They attract",
+    "They repel",
+    "They heat up",
+    "They stick forever"
+   ],
+   "correct": 1,
+   "explanation": "Like poles repel each other and opposite poles (north and south) attract."
+  },
+  {
+   "id": "cie-101",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many senses do humans have according to the traditional division?",
+   "answers": [
+    "4",
+    "6",
+    "7",
+    "5"
+   ],
+   "correct": 3,
+   "explanation": "Traditionally five are counted: sight, hearing, smell, taste and touch. Today we know there are others too, such as balance."
+  },
+  {
+   "id": "cie-102",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which animals have bodies covered in feathers?",
+   "answers": [
+    "Reptiles",
+    "Birds",
+    "Fish",
+    "Amphibians"
+   ],
+   "correct": 1,
+   "explanation": "Feathers are unique to birds and help them fly, stay warm and show off."
+  },
+  {
+   "id": "cie-103",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which blood cells carry oxygen?",
+   "answers": [
+    "Red blood cells",
+    "White blood cells",
+    "Platelets",
+    "Neurons"
+   ],
+   "correct": 0,
+   "explanation": "Red blood cells contain haemoglobin, an iron-rich protein that binds oxygen and gives blood its colour."
+  },
+  {
+   "id": "cie-104",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the journey of water that evaporates, forms clouds and falls again as rain called?",
+   "answers": [
+    "Photosynthesis",
+    "Erosion",
+    "The tide",
+    "The water cycle"
+   ],
+   "correct": 3,
+   "explanation": "In the water cycle, the sun evaporates water, the vapour condenses into clouds and returns to the ground as rain or snow."
+  },
+  {
+   "id": "cie-105",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which planet in the solar system is farthest from the Sun?",
+   "answers": [
+    "Uranus",
+    "Saturn",
+    "Pluto",
+    "Neptune"
+   ],
+   "correct": 3,
+   "explanation": "Neptune is the eighth and last planet. Pluto, farther away, has been considered a dwarf planet since 2006."
+  },
+  {
+   "id": "cie-106",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the largest land animal in the world?",
+   "answers": [
+    "The white rhino",
+    "The hippopotamus",
+    "The giraffe",
+    "The African elephant"
+   ],
+   "correct": 3,
+   "explanation": "A male African elephant can weigh more than 6 tonnes. The giraffe is the tallest, but not the heaviest."
+  },
+  {
+   "id": "cie-107",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which bone protects the brain?",
+   "answers": [
+    "The spine",
+    "The breastbone",
+    "The pelvis",
+    "The skull"
+   ],
+   "correct": 3,
+   "explanation": "The skull is made of several joined bones that form a strong case around the brain."
+  },
+  {
+   "id": "cie-108",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What do bees do as they go from flower to flower, besides collecting nectar?",
+   "answers": [
+    "They make seeds",
+    "They pollinate plants",
+    "They water the flowers",
+    "They eat leaves"
+   ],
+   "correct": 1,
+   "explanation": "As they move between flowers they carry pollen, which lets many plants produce fruit and seeds."
+  },
+  {
+   "id": "cie-109",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is our galaxy called?",
+   "answers": [
+    "Andromeda",
+    "The Milky Way",
+    "The Magellanic Cloud",
+    "Orion's Belt"
+   ],
+   "correct": 1,
+   "explanation": "The solar system lies in one of the arms of the Milky Way, a spiral galaxy with hundreds of billions of stars."
+  },
+  {
+   "id": "cie-110",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What kind of energy is obtained from the wind?",
+   "answers": [
+    "Wind power",
+    "Solar power",
+    "Hydropower",
+    "Nuclear power"
+   ],
+   "correct": 0,
+   "explanation": "Wind turbines turn the force of the wind into electricity."
+  },
+  {
+   "id": "cie-111",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many chambers does the human heart have?",
+   "answers": [
+    "2",
+    "3",
+    "6",
+    "4"
+   ],
+   "correct": 3,
+   "explanation": "The heart has two atria at the top and two ventricles below, split into right and left sides."
+  },
+  {
+   "id": "cie-112",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which gas released by human activity is the main cause of global warming?",
+   "answers": [
+    "Oxygen",
+    "Nitrogen",
+    "Helium",
+    "Carbon dioxide"
+   ],
+   "correct": 3,
+   "explanation": "Burning coal, oil and gas releases carbon dioxide, which traps heat in the atmosphere."
+  },
+  {
+   "id": "cie-113",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which scientist discovered natural radioactivity in 1896?",
+   "answers": [
+    "Henri Becquerel",
+    "Pierre Curie",
+    "Wilhelm Röntgen",
+    "Ernest Rutherford"
+   ],
+   "correct": 0,
+   "explanation": "Becquerel saw that uranium salts fogged photographic plates without light. He shared the 1903 Nobel Prize with the Curies."
+  },
+  {
+   "id": "cie-114",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the chemical symbol for sodium?",
+   "answers": [
+    "So",
+    "S",
+    "Na",
+    "Sd"
+   ],
+   "correct": 2,
+   "explanation": "Na comes from the Latin \"natrium\". S is sulphur."
+  },
+  {
+   "id": "cie-115",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the chemical symbol for potassium?",
+   "answers": [
+    "K",
+    "P",
+    "Po",
+    "Pt"
+   ],
+   "correct": 0,
+   "explanation": "K comes from \"kalium\". P is phosphorus, Po polonium and Pt platinum."
+  },
+  {
+   "id": "cie-116",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Roughly how many Earth days does a year on Mars last?",
+   "answers": [
+    "365",
+    "225",
+    "1,200",
+    "687"
+   ],
+   "correct": 3,
+   "explanation": "Mars is farther from the Sun and takes about 687 days to complete its orbit, almost two Earth years."
+  },
+  {
+   "id": "cie-117",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "On which planet does a day last longer than a year?",
+   "answers": [
+    "Mercury",
+    "Venus",
+    "Mars",
+    "Neptune"
+   ],
+   "correct": 1,
+   "explanation": "Venus takes about 243 Earth days to spin once on its axis and only about 225 to go round the Sun."
+  },
+  {
+   "id": "cie-118",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the nearest large galaxy to the Milky Way?",
+   "answers": [
+    "The Sombrero",
+    "The Whirlpool",
+    "The Triangulum Galaxy",
+    "Andromeda"
+   ],
+   "correct": 3,
+   "explanation": "Andromeda is about 2.5 million light years away and can be seen with the naked eye on very dark nights."
+  },
+  {
+   "id": "cie-119",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which energy uses the heat inside the Earth?",
+   "answers": [
+    "Tidal",
+    "Geothermal",
+    "Wind",
+    "Photovoltaic"
+   ],
+   "correct": 1,
+   "explanation": "Iceland gets much of its heating and electricity from geothermal energy."
+  },
+  {
+   "id": "cie-120",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which organs filter the blood and produce urine?",
+   "answers": [
+    "The lungs",
+    "The stomach",
+    "The kidneys",
+    "The heart"
+   ],
+   "correct": 2,
+   "explanation": "The two kidneys filter about 180 litres of blood a day and get rid of waste in urine."
+  },
+  {
+   "id": "cie-121",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which scale, created in 1935, became famous for measuring the magnitude of earthquakes?",
+   "answers": [
+    "Beaufort",
+    "Mohs",
+    "Celsius",
+    "Richter"
+   ],
+   "correct": 3,
+   "explanation": "Charles Richter created it in California. The Beaufort scale measures wind and the Mohs scale, mineral hardness."
+  },
+  {
+   "id": "cie-122",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the hardest mineral on the Mohs scale?",
+   "answers": [
+    "Diamond",
+    "Quartz",
+    "Talc",
+    "Topaz"
+   ],
+   "correct": 0,
+   "explanation": "Diamond has the maximum hardness, 10. Talc is the softest, at 1."
+  },
+  {
+   "id": "cie-123",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the outer layer of the Earth, on which we live, called?",
+   "answers": [
+    "The mantle",
+    "The crust",
+    "The core",
+    "The atmosphere"
+   ],
+   "correct": 1,
+   "explanation": "The crust is a thin layer of rock: about 7 km thick under the oceans and about 35 km under the continents."
+  },
+  {
+   "id": "cie-124",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which part of the Earth is made mainly of iron and nickel?",
+   "answers": [
+    "The crust",
+    "The core",
+    "The mantle",
+    "The hydrosphere"
+   ],
+   "correct": 1,
+   "explanation": "The outer core is liquid and its movement creates Earth's magnetic field; the inner core is solid."
+  },
+  {
+   "id": "cie-125",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which unit is energy measured in the International System?",
+   "answers": [
+    "Joule",
+    "Volt",
+    "Kelvin",
+    "Metre"
+   ],
+   "correct": 0,
+   "explanation": "The joule is named after James Prescott Joule. One calorie equals about 4.18 joules."
+  },
+  {
+   "id": "cie-126",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Greek sage shouted \"Eureka!\" on discovering the principle of buoyancy?",
+   "answers": [
+    "Pythagoras",
+    "Archimedes",
+    "Euclid",
+    "Aristotle"
+   ],
+   "correct": 1,
+   "explanation": "Legend says Archimedes discovered it in the bath when he saw the water rise as he got in."
+  },
+  {
+   "id": "cie-127",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who developed the first vaccine, against smallpox, in 1796?",
+   "answers": [
+    "Louis Pasteur",
+    "Edward Jenner",
+    "Alexander Fleming",
+    "Robert Koch"
+   ],
+   "correct": 1,
+   "explanation": "Jenner used material from cowpox; the word \"vaccine\" comes from the Latin for cow, \"vacca\"."
+  },
+  {
+   "id": "cie-128",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which French scientist gave his name to the process of heating milk to kill microbes?",
+   "answers": [
+    "Louis Pasteur",
+    "Antoine Lavoisier",
+    "Marie Curie",
+    "Blaise Pascal"
+   ],
+   "correct": 0,
+   "explanation": "Pasteur showed that microbes cause fermentation and many diseases. He also created the rabies vaccine."
+  },
+  {
+   "id": "cie-129",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which blood vessels carry blood from the heart to the rest of the body?",
+   "answers": [
+    "Arteries",
+    "Veins",
+    "Lymph capillaries",
+    "Nerves"
+   ],
+   "correct": 0,
+   "explanation": "Arteries carry blood leaving the heart; veins bring it back. Capillaries connect the two."
+  },
+  {
+   "id": "cie-130",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many pairs of ribs does a person normally have?",
+   "answers": [
+    "10",
+    "14",
+    "12",
+    "24"
+   ],
+   "correct": 2,
+   "explanation": "We have 12 pairs, 24 ribs in total, which protect the heart and lungs."
+  },
+  {
+   "id": "cie-131",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which chemical element is represented by the letter O?",
+   "answers": [
+    "Gold",
+    "Osmium",
+    "Ozone",
+    "Oxygen"
+   ],
+   "correct": 3,
+   "explanation": "Oxygen is element 8. Gold is Au, osmium is Os, and ozone is not an element but a molecule of three oxygen atoms."
+  },
+  {
+   "id": "cie-132",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What does a light year measure?",
+   "answers": [
+    "A time",
+    "A speed",
+    "A brightness",
+    "A distance"
+   ],
+   "correct": 3,
+   "explanation": "It is the distance light travels in a year: about 9.46 trillion kilometres."
+  },
+  {
+   "id": "cie-133",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the atomic number of oxygen?",
+   "answers": [
+    "8",
+    "6",
+    "16",
+    "12"
+   ],
+   "correct": 0,
+   "explanation": "Oxygen has 8 protons. Its most common isotope has a mass of 16."
+  },
+  {
+   "id": "cie-134",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Polish astronomer proposed in 1543 that the Earth goes round the Sun?",
+   "answers": [
+    "Tycho Brahe",
+    "Galileo Galilei",
+    "Nicolaus Copernicus",
+    "Claudius Ptolemy"
+   ],
+   "correct": 2,
+   "explanation": "Copernicus published his heliocentric model the year he died. Ptolemy held that the Earth was the centre."
+  },
+  {
+   "id": "cie-135",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which New Zealand-born scientist discovered the atomic nucleus in 1911?",
+   "answers": [
+    "Niels Bohr",
+    "Max Planck",
+    "Enrico Fermi",
+    "Ernest Rutherford"
+   ],
+   "correct": 3,
+   "explanation": "Rutherford fired alpha particles at gold foil and saw some bounce back: the atom had a small, dense nucleus."
+  },
+  {
+   "id": "cie-136",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which American scientist discovered \"jumping genes\" and won the Nobel Prize in 1983?",
+   "answers": [
+    "Rosalind Franklin",
+    "Rachel Carson",
+    "Barbara McClintock",
+    "Jennifer Doudna"
+   ],
+   "correct": 2,
+   "explanation": "Working with maize, McClintock found that some pieces of DNA move around in the genome."
+  },
+  {
+   "id": "cie-137",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What type of bond joins the hydrogen and oxygen atoms within a water molecule?",
+   "answers": [
+    "Covalent",
+    "Ionic",
+    "Metallic",
+    "Magnetic"
+   ],
+   "correct": 0,
+   "explanation": "In a covalent bond atoms share electrons. Between separate water molecules, hydrogen bonds act."
+  },
+  {
+   "id": "cie-138",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which part of a plant cell carries out photosynthesis?",
+   "answers": [
+    "The chloroplast",
+    "The mitochondrion",
+    "The nucleus",
+    "The vacuole"
+   ],
+   "correct": 0,
+   "explanation": "Chloroplasts contain chlorophyll. Animal cells do not have them."
+  },
+  {
+   "id": "cie-139",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which molecule stores and carries energy inside cells?",
+   "answers": [
+    "DNA",
+    "ATP",
+    "RNA",
+    "Glycogen"
+   ],
+   "correct": 1,
+   "explanation": "ATP (adenosine triphosphate) releases energy when one of its phosphate bonds breaks. It is mostly made by mitochondria."
+  },
+  {
+   "id": "cie-140",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Where is the deepest known point in the oceans?",
+   "answers": [
+    "In the Puerto Rico Trench",
+    "In the Dead Sea",
+    "In the Gulf of Mexico",
+    "In the Mariana Trench"
+   ],
+   "correct": 3,
+   "explanation": "Challenger Deep, in the Mariana Trench (Pacific), is more than 10,900 metres deep."
+  },
+  {
+   "id": "cie-141",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which dwarf planet lies in the asteroid belt, between Mars and Jupiter?",
+   "answers": [
+    "Pluto",
+    "Eris",
+    "Ceres",
+    "Makemake"
+   ],
+   "correct": 2,
+   "explanation": "Ceres is the largest object in the asteroid belt. The Dawn probe visited it in 2015."
+  },
+  {
+   "id": "cie-142",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Roughly what is the temperature of the Sun's surface?",
+   "answers": [
+    "550 °C",
+    "5,500 °C",
+    "55,000 °C",
+    "1,500,000 °C"
+   ],
+   "correct": 1,
+   "explanation": "The Sun's visible surface is about 5,500 °C, while its core reaches about 15 million degrees."
+  },
+  {
+   "id": "cie-143",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which radioactive gas, colourless and odourless, can build up in basements in granite areas?",
+   "answers": [
+    "Argon",
+    "Radon",
+    "Neon",
+    "Chlorine"
+   ],
+   "correct": 1,
+   "explanation": "Radon comes from the decay of uranium in some rocks. Ventilating homes reduces its concentration."
+  },
+  {
+   "id": "cie-144",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which law states that, at constant temperature, the volume of a gas decreases as pressure increases?",
+   "answers": [
+    "Ohm's law",
+    "Hooke's law",
+    "Boyle's law",
+    "Snell's law"
+   ],
+   "correct": 2,
+   "explanation": "Robert Boyle published it in 1662: if the pressure on a gas doubles, its volume halves."
+  },
+  {
+   "id": "cie-145",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which season begins in the Northern Hemisphere with the June solstice?",
+   "answers": [
+    "Spring",
+    "Autumn",
+    "Summer",
+    "Winter"
+   ],
+   "correct": 2,
+   "explanation": "Around 21 June the Sun reaches its highest point in the Northern Hemisphere: it is the longest day of the year there."
   }
  ]
 }

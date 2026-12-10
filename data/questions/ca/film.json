@@ -1337,6 +1337,801 @@
    ],
    "correct": 3,
    "explanation": "La pel·lícula de Juan José Campanella va ser el segon Oscar per a l'Argentina, després de «La historia oficial» (1986)."
+  },
+  {
+   "id": "cin-090",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el petit ésser verd de «The Mandalorian», conegut com a «Baby Yoda»?",
+   "answers": [
+    "Yoda",
+    "Ewok",
+    "Gizmo",
+    "Grogu"
+   ],
+   "correct": 3,
+   "explanation": "A la segona temporada es revela que el petit es diu Grogu."
+  },
+  {
+   "id": "cin-091",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el petit mestre jedi de pell verda d'«Star Wars»?",
+   "answers": [
+    "Obi-Wan Kenobi",
+    "Chewbacca",
+    "Yoda",
+    "Jabba"
+   ],
+   "correct": 2,
+   "explanation": "Yoda entrena Luke Skywalker al planeta pantanós de Dagobah."
+  },
+  {
+   "id": "cin-092",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin actor va interpretar Iron Man a l'univers cinematogràfic de Marvel?",
+   "answers": [
+    "Robert Downey Jr.",
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Mark Ruffalo"
+   ],
+   "correct": 0,
+   "explanation": "Robert Downey Jr. va ser Tony Stark des d'«Iron Man» (2008) fins a «Avengers: Endgame» (2019)."
+  },
+  {
+   "id": "cin-093",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el martell de Thor?",
+   "answers": [
+    "Excalibur",
+    "Gungnir",
+    "Mjölnir",
+    "Stormbreaker"
+   ],
+   "correct": 2,
+   "explanation": "Segons la mitologia nòrdica i els còmics, només qui en sigui digne pot aixecar Mjölnir."
+  },
+  {
+   "id": "cin-094",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la identitat secreta de Spider-Man?",
+   "answers": [
+    "Clark Kent",
+    "Tony Stark",
+    "Peter Parker",
+    "Bruce Banner"
+   ],
+   "correct": 2,
+   "explanation": "Peter Parker obté els poders després de la picada d'una aranya modificada."
+  },
+  {
+   "id": "cin-095",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin planeta prové Superman?",
+   "answers": [
+    "Mart",
+    "Krypton",
+    "Asgard",
+    "Vulcà"
+   ],
+   "correct": 1,
+   "explanation": "Superman va néixer a Krypton i el van enviar a la Terra de nadó abans que el seu planeta esclatés."
+  },
+  {
+   "id": "cin-096",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin dolent busca les Gemmes de l'Infinit a «Avengers»?",
+   "answers": [
+    "Loki",
+    "Ultró",
+    "Thanos",
+    "Crani Vermell"
+   ],
+   "correct": 2,
+   "explanation": "Amb les sis gemmes al guantellet, Thanos fa desaparèixer la meitat dels éssers vius."
+  },
+  {
+   "id": "cin-097",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el país africà fictici de «Black Panther»?",
+   "answers": [
+    "Zamunda",
+    "Genovia",
+    "Wakanda",
+    "Latvèria"
+   ],
+   "correct": 2,
+   "explanation": "Wakanda és un regne amagat i molt avançat gràcies al metall anomenat vibrani."
+  },
+  {
+   "id": "cin-098",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Amb què aixeca l'avi Carl la seva casa a la pel·lícula de Pixar «Up»?",
+   "answers": [
+    "Amb un coet",
+    "Amb un dirigible",
+    "Amb milers de globus",
+    "Amb hèlices"
+   ],
+   "correct": 2,
+   "explanation": "Carl lliga milers de globus a la casa per viatjar fins a Sud-amèrica."
+  },
+  {
+   "id": "cin-099",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina ciutat passa la pel·lícula de Pixar «Ratatouille»?",
+   "answers": [
+    "Roma",
+    "Lió",
+    "París",
+    "Nova York"
+   ],
+   "correct": 2,
+   "explanation": "Remy, una rata amb talent per a la cuina, somia triomfar en un restaurant de París."
+  },
+  {
+   "id": "cin-100",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el monstre verd d'un sol ull de «Monstres, S.A.»?",
+   "answers": [
+    "Sulley",
+    "Randall",
+    "Mike Wazowski",
+    "Boo"
+   ],
+   "correct": 2,
+   "explanation": "Mike Wazowski és l'amic inseparable de Sulley; Boo és la nena humana."
+  },
+  {
+   "id": "cin-101",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el cotxe de curses protagonista de «Cars»?",
+   "answers": [
+    "Mate",
+    "Doc Hudson",
+    "Llamp McQueen",
+    "Sally"
+   ],
+   "correct": 2,
+   "explanation": "Llamp McQueen porta el número 95 i aprèn a anar més a poc a poc a Radiator Springs."
+  },
+  {
+   "id": "cin-102",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el guardià espacial amic de Woody a «Toy Story»?",
+   "answers": [
+    "Buzz Lightyear",
+    "Rex",
+    "Jessie",
+    "Zurg"
+   ],
+   "correct": 0,
+   "explanation": "Al principi en Buzz Lightyear es pensa que és un autèntic guardià espacial i no una joguina."
+  },
+  {
+   "id": "cin-103",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin actor va posar la veu original al Geni a «Aladdin» (1992)?",
+   "answers": [
+    "Robin Williams",
+    "Eddie Murphy",
+    "Jim Carrey",
+    "Will Smith"
+   ],
+   "correct": 0,
+   "explanation": "Robin Williams va improvisar moltes frases; Will Smith va ser el Geni a la versió del 2019."
+  },
+  {
+   "id": "cin-104",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el semidéu que acompanya la Vaiana (Moana) en el seu viatge?",
+   "answers": [
+    "Tamatoa",
+    "Hei Hei",
+    "Maui",
+    "Te Kā"
+   ],
+   "correct": 2,
+   "explanation": "Maui, amb el seu ham màgic, ajuda la Vaiana a retornar el cor de Te Fiti."
+  },
+  {
+   "id": "cin-105",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin país s'inspira la pel·lícula de Disney «Encanto»?",
+   "answers": [
+    "Mèxic",
+    "Perú",
+    "Cuba",
+    "Colòmbia"
+   ],
+   "correct": 3,
+   "explanation": "La família Madrigal viu en una casa màgica a les muntanyes de Colòmbia."
+  },
+  {
+   "id": "cin-106",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu l'oncle dolent d'en Simba a «El rei lleó»?",
+   "answers": [
+    "Mufasa",
+    "Rafiki",
+    "Scar",
+    "Zazú"
+   ],
+   "correct": 2,
+   "explanation": "Scar provoca la mort de Mufasa per quedar-se el tron."
+  },
+  {
+   "id": "cin-107",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu la tetera que parla a «La Bella i la Bèstia»?",
+   "answers": [
+    "Lumière",
+    "Din Don",
+    "Senyora Potts",
+    "Chip"
+   ],
+   "correct": 2,
+   "explanation": "La Senyora Potts és la mare d'en Chip, la tasseta; Lumière és el canelobre."
+  },
+  {
+   "id": "cin-108",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quin personatge de «Shrek» posa veu Antonio Banderas?",
+   "answers": [
+    "Ase",
+    "Lord Farquaad",
+    "El Príncep Encantador",
+    "El Gat amb Botes"
+   ],
+   "correct": 3,
+   "explanation": "El Gat amb Botes va aparèixer a «Shrek 2» i després va tenir les seves pròpies pel·lícules."
+  },
+  {
+   "id": "cin-109",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin actor va interpretar Indiana Jones i Han Solo?",
+   "answers": [
+    "Mark Hamill",
+    "Kevin Costner",
+    "Harrison Ford",
+    "Mel Gibson"
+   ],
+   "correct": 2,
+   "explanation": "Harrison Ford va ser Han Solo a «Star Wars» (1977) i l'arqueòleg Indiana Jones des del 1981."
+  },
+  {
+   "id": "cin-110",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin actor va protagonitzar «Terminator» (1984)?",
+   "answers": [
+    "Sylvester Stallone",
+    "Bruce Willis",
+    "Arnold Schwarzenegger",
+    "Jean-Claude Van Damme"
+   ],
+   "correct": 2,
+   "explanation": "Schwarzenegger va interpretar el ciborg enviat des del futur i va pronunciar el famós «Tornaré»."
+  },
+  {
+   "id": "cin-111",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Com es diu el poble costaner amenaçat pel tauró a «Tauró» (1975)?",
+   "answers": [
+    "Hill Valley",
+    "Castle Rock",
+    "Twin Peaks",
+    "Amity"
+   ],
+   "correct": 3,
+   "explanation": "El cap de policia Brody intenta tancar les platges d'Amity, però l'alcalde s'hi nega."
+  },
+  {
+   "id": "cin-112",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina actriu va interpretar la tinent Ripley a «Alien» (1979)?",
+   "answers": [
+    "Jamie Lee Curtis",
+    "Linda Hamilton",
+    "Meryl Streep",
+    "Sigourney Weaver"
+   ],
+   "correct": 3,
+   "explanation": "Sigourney Weaver va interpretar Ellen Ripley a les quatre primeres pel·lícules de la saga."
+  },
+  {
+   "id": "cin-113",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin actor va protagonitzar «Gladiator» (2000)?",
+   "answers": [
+    "Russell Crowe",
+    "Mel Gibson",
+    "Brad Pitt",
+    "Joaquin Phoenix"
+   ],
+   "correct": 0,
+   "explanation": "Russell Crowe va guanyar l'Oscar com a Màxim; Joaquin Phoenix va interpretar l'emperador Còmode."
+  },
+  {
+   "id": "cin-114",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va dirigir «El padrí» (1972)?",
+   "answers": [
+    "Martin Scorsese",
+    "Brian De Palma",
+    "Francis Ford Coppola",
+    "Sergio Leone"
+   ],
+   "correct": 2,
+   "explanation": "Coppola va dirigir la trilogia dels Corleone, basada en la novel·la de Mario Puzo."
+  },
+  {
+   "id": "cin-115",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina pel·lícula de Spielberg sobre l'Holocaust es va rodar gairebé tota en blanc i negre?",
+   "answers": [
+    "Salvar el soldat Ryan",
+    "L'imperi del sol",
+    "Munich",
+    "La llista de Schindler"
+   ],
+   "correct": 3,
+   "explanation": "«La llista de Schindler» (1993) va guanyar set Oscars, entre els quals millor pel·lícula i millor director."
+  },
+  {
+   "id": "cin-116",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina pel·lícula va guanyar l'Oscar a la millor pel·lícula a la cerimònia del 2024?",
+   "answers": [
+    "Barbie",
+    "Pobres criatures",
+    "Els que es queden",
+    "Oppenheimer"
+   ],
+   "correct": 3,
+   "explanation": "«Oppenheimer», de Christopher Nolan, va guanyar set Oscars, inclòs el de millor director."
+  },
+  {
+   "id": "cin-117",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va dirigir la pel·lícula «Barbie» (2023)?",
+   "answers": [
+    "Sofia Coppola",
+    "Margot Robbie",
+    "Kathryn Bigelow",
+    "Greta Gerwig"
+   ],
+   "correct": 3,
+   "explanation": "Greta Gerwig va dirigir «Barbie», protagonitzada per Margot Robbie i Ryan Gosling."
+  },
+  {
+   "id": "cin-118",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin actor va protagonitzar «Casablanca» (1942) amb Ingrid Bergman?",
+   "answers": [
+    "Cary Grant",
+    "Humphrey Bogart",
+    "Clark Gable",
+    "James Stewart"
+   ],
+   "correct": 1,
+   "explanation": "Bogart va interpretar Rick Blaine, propietari del Rick's Café al Marroc de la Segona Guerra Mundial."
+  },
+  {
+   "id": "cin-119",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina actriu protagonitza la famosa escena del vestit blanc aixecat per l'aire del metro?",
+   "answers": [
+    "Marilyn Monroe",
+    "Audrey Hepburn",
+    "Grace Kelly",
+    "Elizabeth Taylor"
+   ],
+   "correct": 0,
+   "explanation": "L'escena és de «The Seven Year Itch» (1955), de Billy Wilder."
+  },
+  {
+   "id": "cin-120",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quins premis lliura cada any el cinema espanyol?",
+   "answers": [
+    "Els César",
+    "Els BAFTA",
+    "Els Goya",
+    "Els Gaudí"
+   ],
+   "correct": 2,
+   "explanation": "Els Goya els lliura l'Acadèmia de Cinema des del 1987; els Gaudí són els del cinema català."
+  },
+  {
+   "id": "cin-121",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quins premis lliura l'Acadèmia de Televisió dels Estats Units?",
+   "answers": [
+    "Els Emmy",
+    "Els Grammy",
+    "Els Tony",
+    "Els Globus d'Or"
+   ],
+   "correct": 0,
+   "explanation": "Els Emmy premien la televisió; els Grammy, la música; i els Tony, el teatre."
+  },
+  {
+   "id": "cin-122",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin premi principal lliura el Festival de Cinema de Berlín?",
+   "answers": [
+    "El Lleó d'Or",
+    "La Petxina d'Or",
+    "L'Ós d'Or",
+    "La Palma d'Or"
+   ],
+   "correct": 2,
+   "explanation": "Berlín dona l'Ós d'Or; Venècia, el Lleó d'Or; i Sant Sebastià, la Petxina d'Or."
+  },
+  {
+   "id": "cin-123",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Per quina pel·lícula va guanyar Penélope Cruz l'Oscar a la millor actriu secundària?",
+   "answers": [
+    "Volver",
+    "Vicky Cristina Barcelona",
+    "Todo sobre mi madre",
+    "Dolor y gloria"
+   ],
+   "correct": 1,
+   "explanation": "Penélope Cruz va ser la primera actriu espanyola a guanyar un Oscar, el 2009, per la pel·lícula de Woody Allen."
+  },
+  {
+   "id": "cin-124",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina comèdia del 2014 sobre un sevillà que es fa passar per basc és una de les pel·lícules espanyoles més taquilleres?",
+   "answers": [
+    "Ocho apellidos vascos",
+    "Campeones",
+    "Torrente",
+    "Lo imposible"
+   ],
+   "correct": 0,
+   "explanation": "«Ocho apellidos vascos», amb Dani Rovira i Clara Lago, va superar els 9 milions d'espectadors a Espanya."
+  },
+  {
+   "id": "cin-125",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és la sèrie «El joc del calamar»?",
+   "answers": [
+    "Japó",
+    "Xina",
+    "Tailàndia",
+    "Corea del Sud"
+   ],
+   "correct": 3,
+   "explanation": "La sèrie sud-coreana del 2021 es va convertir en la més vista de la història de Netflix."
+  },
+  {
+   "id": "cin-126",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Sobre quina monarca tracta la sèrie «The Crown»?",
+   "answers": [
+    "Elisabet II",
+    "Victòria",
+    "Jordi VI",
+    "Carles III"
+   ],
+   "correct": 0,
+   "explanation": "«The Crown» repassa el regnat d'Elisabet II del Regne Unit des del casament el 1947."
+  },
+  {
+   "id": "cin-127",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A què es dedica l'empresa Dunder Mifflin de la sèrie «The Office»?",
+   "answers": [
+    "A fabricar cotxes",
+    "A vendre paper",
+    "A vendre assegurances",
+    "A la publicitat"
+   ],
+   "correct": 1,
+   "explanation": "L'oficina de Scranton ven paper i la dirigeix l'excèntric Michael Scott."
+  },
+  {
+   "id": "cin-128",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el físic excèntric de «The Big Bang Theory» que té «el seu lloc» al sofà?",
+   "answers": [
+    "Leonard Hofstadter",
+    "Sheldon Cooper",
+    "Howard Wolowitz",
+    "Raj Koothrappali"
+   ],
+   "correct": 1,
+   "explanation": "Sheldon Cooper va tenir després la seva pròpia sèrie sobre la infància, «Young Sheldon»."
+  },
+  {
+   "id": "cin-129",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina ciutat viuen els Simpson?",
+   "answers": [
+    "Shelbyville",
+    "Quahog",
+    "Springfield",
+    "South Park"
+   ],
+   "correct": 2,
+   "explanation": "Es va triar Springfield perquè hi ha ciutats amb aquest nom a molts estats dels EUA."
+  },
+  {
+   "id": "cin-130",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu la cafeteria on es reuneixen els protagonistes de «Friends»?",
+   "answers": [
+    "Central Perk",
+    "Monk's Café",
+    "MacLaren's",
+    "Luke's Diner"
+   ],
+   "correct": 0,
+   "explanation": "Al sofà taronja del Central Perk passen moltes escenes de la sèrie."
+  },
+  {
+   "id": "cin-131",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina assignatura ensenya el professor protagonista de la sèrie catalana «Merlí»?",
+   "answers": [
+    "Filosofia",
+    "Història",
+    "Literatura",
+    "Matemàtiques"
+   ],
+   "correct": 0,
+   "explanation": "Merlí Bergeron ensenya filosofia als alumnes amb mètodes poc convencionals."
+  },
+  {
+   "id": "cin-132",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin cognom té la família protagonista de «Cuéntame cómo pasó»?",
+   "answers": [
+    "Alcántara",
+    "Martínez",
+    "Serrano",
+    "Cuesta"
+   ],
+   "correct": 0,
+   "explanation": "Els Alcántara van recórrer la història d'Espanya des del 1968 durant més de vint anys en antena."
+  },
+  {
+   "id": "cin-133",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el protagonista de «Bola de Drac»?",
+   "answers": [
+    "Vegeta",
+    "Naruto",
+    "Luffy",
+    "Son Goku"
+   ],
+   "correct": 3,
+   "explanation": "Son Goku és un guerrer saiyan que busca les set boles de drac; el va crear Akira Toriyama."
+  },
+  {
+   "id": "cin-134",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin Pokémon acompanya sempre l'Ash a la sèrie d'animació?",
+   "answers": [
+    "Charmander",
+    "Bulbasaur",
+    "Meowth",
+    "Pikachu"
+   ],
+   "correct": 3,
+   "explanation": "Pikachu, de tipus elèctric, es nega a entrar a la Poké Ball."
+  },
+  {
+   "id": "cin-135",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin director va cofundar Studio Ghibli i va dirigir «El meu veí Totoro»?",
+   "answers": [
+    "Hayao Miyazaki",
+    "Isao Takahata",
+    "Makoto Shinkai",
+    "Mamoru Hosoda"
+   ],
+   "correct": 0,
+   "explanation": "Miyazaki va fundar Ghibli el 1985 juntament amb Isao Takahata i el productor Toshio Suzuki."
+  },
+  {
+   "id": "cin-136",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin actor va interpretar Harry Potter al cinema?",
+   "answers": [
+    "Daniel Radcliffe",
+    "Rupert Grint",
+    "Tom Felton",
+    "Elijah Wood"
+   ],
+   "correct": 0,
+   "explanation": "Daniel Radcliffe tenia onze anys quan va rodar la primera pel·lícula, estrenada el 2001."
+  },
+  {
+   "id": "cin-137",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin país es va rodar la trilogia d'«El senyor dels anells»?",
+   "answers": [
+    "Irlanda",
+    "Escòcia",
+    "Nova Zelanda",
+    "Canadà"
+   ],
+   "correct": 2,
+   "explanation": "Peter Jackson va rodar a Nova Zelanda, el seu país, i allà es conserva el poble hòbbit de Hobbiton."
+  },
+  {
+   "id": "cin-138",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina actriu va interpretar Mary Poppins a la pel·lícula del 1964?",
+   "answers": [
+    "Julie Andrews",
+    "Audrey Hepburn",
+    "Debbie Reynolds",
+    "Judy Garland"
+   ],
+   "correct": 0,
+   "explanation": "Julie Andrews va guanyar l'Oscar amb la seva primera pel·lícula i l'any següent va protagonitzar «Somriures i llàgrimes»."
+  },
+  {
+   "id": "cin-139",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "A quina illa fictícia hi ha el parc de «Parc Juràssic»?",
+   "answers": [
+    "Isla Nublar",
+    "Illa de la Calavera",
+    "Isla Sorna",
+    "Illa Tortuga"
+   ],
+   "correct": 0,
+   "explanation": "Isla Nublar és davant de Costa Rica; a les seqüeles apareix també Isla Sorna."
+  },
+  {
+   "id": "cin-140",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin actor va protagonitzar «Top Gun» (1986) com el pilot Maverick?",
+   "answers": [
+    "Val Kilmer",
+    "Kevin Bacon",
+    "Patrick Swayze",
+    "Tom Cruise"
+   ],
+   "correct": 3,
+   "explanation": "Tom Cruise va tornar a ser Maverick a «Top Gun: Maverick» (2022)."
+  },
+  {
+   "id": "cin-141",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Les cançons de quin grup formen el musical «Mamma Mia!»?",
+   "answers": [
+    "ABBA",
+    "Queen",
+    "Bee Gees",
+    "The Beatles"
+   ],
+   "correct": 0,
+   "explanation": "«Mamma Mia!» es va estrenar al teatre el 1999 i al cinema el 2008, amb Meryl Streep."
+  },
+  {
+   "id": "cin-142",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin director va dirigir diversos episodis de la sèrie «Dimecres» (2022)?",
+   "answers": [
+    "Tim Burton",
+    "Guillermo del Toro",
+    "Steven Spielberg",
+    "J. J. Abrams"
+   ],
+   "correct": 0,
+   "explanation": "Tim Burton va dirigir la meitat dels episodis de la primera temporada, protagonitzada per Jenna Ortega."
   }
  ]
 }

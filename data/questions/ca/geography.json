@@ -2185,6 +2185,846 @@
    ],
    "correct": 1,
    "explanation": "Toronto és la ciutat més poblada del Canadà. La capital, Ottawa, és força més petita."
+  },
+  {
+   "id": "geo-143",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la muntanya més alta d'Amèrica?",
+   "answers": [
+    "Chimborazo",
+    "Aconcagua",
+    "Denali",
+    "Huascarán"
+   ],
+   "correct": 1,
+   "explanation": "L'Aconcagua, als Andes argentins, fa uns 6.961 metres i és el sostre d'Amèrica."
+  },
+  {
+   "id": "geo-144",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin llac comparteixen el Perú i Bolívia?",
+   "answers": [
+    "Maracaibo",
+    "Nicaragua",
+    "Titicaca",
+    "Poopó"
+   ],
+   "correct": 2,
+   "explanation": "El Titicaca és a uns 3.800 metres d'altitud i és el llac navegable més alt del món."
+  },
+  {
+   "id": "geo-145",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin país hi ha el salt Ángel, la cascada més alta del món?",
+   "answers": [
+    "Brasil",
+    "Colòmbia",
+    "Veneçuela",
+    "Guyana"
+   ],
+   "correct": 2,
+   "explanation": "El salt Ángel té una caiguda d'uns 979 metres i és al parc nacional de Canaima."
+  },
+  {
+   "id": "geo-146",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Entre quins dos països hi ha les cascades Victòria?",
+   "answers": [
+    "Kenya i Tanzània",
+    "Zàmbia i Zimbàbue",
+    "Angola i Namíbia",
+    "Uganda i Ruanda"
+   ],
+   "correct": 1,
+   "explanation": "Les cascades Victòria les forma el riu Zambeze a la frontera entre Zàmbia i Zimbàbue."
+  },
+  {
+   "id": "geo-147",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital de Colòmbia?",
+   "answers": [
+    "Medellín",
+    "Cali",
+    "Cartagena",
+    "Bogotà"
+   ],
+   "correct": 3,
+   "explanation": "Bogotà és a uns 2.600 metres d'altitud a la serralada Oriental dels Andes."
+  },
+  {
+   "id": "geo-148",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital de Xile?",
+   "answers": [
+    "Valparaíso",
+    "Santiago",
+    "Concepción",
+    "Antofagasta"
+   ],
+   "correct": 1,
+   "explanation": "Santiago de Xile es va fundar el 1541 i és en una vall entre els Andes i la serralada de la Costa."
+  },
+  {
+   "id": "geo-149",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital de l'Uruguai?",
+   "answers": [
+    "Punta del Este",
+    "Montevideo",
+    "Salto",
+    "Colonia del Sacramento"
+   ],
+   "correct": 1,
+   "explanation": "Montevideo és a la vora del Riu de la Plata i concentra gairebé la meitat de la població del país."
+  },
+  {
+   "id": "geo-150",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital del Paraguai?",
+   "answers": [
+    "Asunción",
+    "Ciudad del Este",
+    "Encarnación",
+    "Concepción"
+   ],
+   "correct": 0,
+   "explanation": "Asunción, a la vora del riu Paraguai, és una de les ciutats més antigues d'Amèrica del Sud."
+  },
+  {
+   "id": "geo-151",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital de Corea del Sud?",
+   "answers": [
+    "Seül",
+    "Busan",
+    "Pyongyang",
+    "Incheon"
+   ],
+   "correct": 0,
+   "explanation": "Seül la travessa el riu Han; Pyongyang és la capital de Corea del Nord."
+  },
+  {
+   "id": "geo-152",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital de Tailàndia?",
+   "answers": [
+    "Bangkok",
+    "Phuket",
+    "Chiang Mai",
+    "Pattaya"
+   ],
+   "correct": 0,
+   "explanation": "Bangkok és a tocar del riu Chao Phraya i és famosa pels temples i els mercats flotants."
+  },
+  {
+   "id": "geo-153",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital del Pakistan?",
+   "answers": [
+    "Karachi",
+    "Lahore",
+    "Islamabad",
+    "Peshawar"
+   ],
+   "correct": 2,
+   "explanation": "Islamabad es va construir com a capital als anys seixanta; Karachi és la ciutat més poblada."
+  },
+  {
+   "id": "geo-154",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital de l'Aràbia Saudita?",
+   "answers": [
+    "Jiddah",
+    "la Meca",
+    "Medina",
+    "Riad"
+   ],
+   "correct": 3,
+   "explanation": "Riad és al centre de la península aràbiga; Jiddah és el gran port de la mar Roja."
+  },
+  {
+   "id": "geo-155",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital d'Hongria?",
+   "answers": [
+    "Budapest",
+    "Debrecen",
+    "Viena",
+    "Bratislava"
+   ],
+   "correct": 0,
+   "explanation": "Budapest va néixer de la unió de Buda i Pest, a banda i banda del Danubi, el 1873."
+  },
+  {
+   "id": "geo-156",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin riu travessa la ciutat de París?",
+   "answers": [
+    "Loira",
+    "Roine",
+    "Garona",
+    "Sena"
+   ],
+   "correct": 3,
+   "explanation": "El Sena creua París d'est a oest i desemboca al canal de la Mànega."
+  },
+  {
+   "id": "geo-157",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin riu passa per Roma?",
+   "answers": [
+    "Po",
+    "Arno",
+    "Tíber",
+    "Adige"
+   ],
+   "correct": 2,
+   "explanation": "Segons la llegenda, Ròmul i Rem van ser abandonats en una cistella al riu Tíber."
+  },
+  {
+   "id": "geo-158",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin riu travessa la ciutat de Praga?",
+   "answers": [
+    "Elba",
+    "Moldava",
+    "Oder",
+    "Danubi"
+   ],
+   "correct": 1,
+   "explanation": "El Moldava (Vltava) passa sota el famós pont de Carles abans d'unir-se a l'Elba."
+  },
+  {
+   "id": "geo-159",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el riu més llarg que passa íntegrament per Espanya?",
+   "answers": [
+    "Guadalquivir",
+    "Ebre",
+    "Duero",
+    "Xúquer"
+   ],
+   "correct": 1,
+   "explanation": "L'Ebre recorre uns 910 km; el Tajo és més llarg, però una part és a Portugal."
+  },
+  {
+   "id": "geo-160",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la muntanya més alta de la península ibèrica?",
+   "answers": [
+    "Aneto",
+    "Veleta",
+    "Almanzor",
+    "Mulhacén"
+   ],
+   "correct": 3,
+   "explanation": "El Mulhacén, a Sierra Nevada (Granada), fa 3.479 metres; el Teide és més alt però és a les Canàries."
+  },
+  {
+   "id": "geo-161",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el cim més alt dels Pirineus?",
+   "answers": [
+    "Mont Perdut",
+    "Posets",
+    "Pica d'Estats",
+    "Aneto"
+   ],
+   "correct": 3,
+   "explanation": "L'Aneto, a Osca, arriba a 3.404 metres i té una de les glaceres més grans dels Pirineus."
+  },
+  {
+   "id": "geo-162",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és l'illa més gran de les Balears?",
+   "answers": [
+    "Mallorca",
+    "Menorca",
+    "Eivissa",
+    "Formentera"
+   ],
+   "correct": 0,
+   "explanation": "Mallorca té uns 3.600 km² i la seva capital, Palma, ho és també de tota la comunitat."
+  },
+  {
+   "id": "geo-163",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quantes comunitats autònomes té Espanya?",
+   "answers": [
+    "15",
+    "19",
+    "17",
+    "21"
+   ],
+   "correct": 2,
+   "explanation": "Espanya té 17 comunitats autònomes i, a més, les ciutats autònomes de Ceuta i Melilla."
+  },
+  {
+   "id": "geo-164",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital de Galícia?",
+   "answers": [
+    "Santiago de Compostel·la",
+    "la Corunya",
+    "Vigo",
+    "Lugo"
+   ],
+   "correct": 0,
+   "explanation": "Santiago de Compostel·la és la seu del Govern gallec i la meta del Camí de Sant Jaume."
+  },
+  {
+   "id": "geo-165",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és el país més extens d'Àfrica?",
+   "answers": [
+    "Egipte",
+    "Algèria",
+    "Sud-àfrica",
+    "Nigèria"
+   ],
+   "correct": 1,
+   "explanation": "Algèria ocupa uns 2,38 milions de km², bona part al desert del Sàhara."
+  },
+  {
+   "id": "geo-166",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el país més poblat d'Àfrica?",
+   "answers": [
+    "Egipte",
+    "Etiòpia",
+    "Nigèria",
+    "Sud-àfrica"
+   ],
+   "correct": 2,
+   "explanation": "Nigèria supera els 200 milions d'habitants i Lagos és una de les ciutats més grans del continent."
+  },
+  {
+   "id": "geo-167",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin canal uneix la mar Mediterrània amb la mar Roja?",
+   "answers": [
+    "Canal de Suez",
+    "Canal de Panamà",
+    "Canal de Corint",
+    "Canal de Kiel"
+   ],
+   "correct": 0,
+   "explanation": "El canal de Suez, a Egipte, es va inaugurar el 1869 i evita haver de vorejar tota l'Àfrica."
+  },
+  {
+   "id": "geo-168",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és l'illa més gran de la Mediterrània?",
+   "answers": [
+    "Sardenya",
+    "Xipre",
+    "Còrsega",
+    "Sicília"
+   ],
+   "correct": 3,
+   "explanation": "Sicília té uns 25.700 km² i s'hi alça el volcà Etna."
+  },
+  {
+   "id": "geo-169",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quin país pertany l'illa de Còrsega?",
+   "answers": [
+    "França",
+    "Itàlia",
+    "Espanya",
+    "Grècia"
+   ],
+   "correct": 0,
+   "explanation": "Còrsega és francesa des del 1768 i allà va néixer Napoleó Bonaparte, a Ajaccio."
+  },
+  {
+   "id": "geo-170",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital de Malta?",
+   "answers": [
+    "Mdina",
+    "Sliema",
+    "Gozo",
+    "la Valletta"
+   ],
+   "correct": 3,
+   "explanation": "La Valletta, construïda pels cavallers de Sant Joan, és una de les capitals més petites de la Unió Europea."
+  },
+  {
+   "id": "geo-171",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin estret separa Sicília de la península itàlica?",
+   "answers": [
+    "Estret d'Otranto",
+    "Estret de Messina",
+    "Estret de Bonifacio",
+    "Estret dels Dardanels"
+   ],
+   "correct": 1,
+   "explanation": "L'estret de Messina fa uns 3 km en el punt més estret."
+  },
+  {
+   "id": "geo-172",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina mar separa Itàlia dels Balcans?",
+   "answers": [
+    "Mar Adriàtica",
+    "Mar Egea",
+    "Mar Tirrena",
+    "Mar Jònica"
+   ],
+   "correct": 0,
+   "explanation": "L'Adriàtica banya Venècia i la costa de Croàcia, entre d'altres."
+  },
+  {
+   "id": "geo-173",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és el llac més gran del món?",
+   "answers": [
+    "Mar Càspia",
+    "Llac Superior",
+    "Llac Victòria",
+    "Llac Baikal"
+   ],
+   "correct": 0,
+   "explanation": "La mar Càspia, entre Europa i Àsia, té uns 371.000 km² i és d'aigua salabrosa."
+  },
+  {
+   "id": "geo-174",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin és el llac més gran d'Europa (sense comptar la Càspia)?",
+   "answers": [
+    "Ladoga",
+    "Onega",
+    "Vänern",
+    "Balaton"
+   ],
+   "correct": 0,
+   "explanation": "El llac Ladoga, a prop de Sant Petersburg, té uns 17.700 km²."
+  },
+  {
+   "id": "geo-175",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el punt més baix de la superfície terrestre emergida?",
+   "answers": [
+    "La vall de la Mort",
+    "La vora de la mar Morta",
+    "La depressió de Qattara",
+    "El llac Assal"
+   ],
+   "correct": 1,
+   "explanation": "La vora de la mar Morta és a més de 430 metres per sota del nivell del mar."
+  },
+  {
+   "id": "geo-176",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té la major part de la selva amazònica?",
+   "answers": [
+    "Perú",
+    "Colòmbia",
+    "Veneçuela",
+    "Brasil"
+   ],
+   "correct": 3,
+   "explanation": "Al voltant del 60 % de l'Amazònia és al Brasil."
+  },
+  {
+   "id": "geo-177",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quin país pertany l'illa de Pasqua?",
+   "answers": [
+    "Perú",
+    "Equador",
+    "Xile",
+    "Nova Zelanda"
+   ],
+   "correct": 2,
+   "explanation": "L'illa de Pasqua, famosa per les estàtues moai, és al Pacífic a més de 3.500 km del Xile continental."
+  },
+  {
+   "id": "geo-178",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quin país pertanyen les illes Galápagos?",
+   "answers": [
+    "Equador",
+    "Perú",
+    "Colòmbia",
+    "Xile"
+   ],
+   "correct": 0,
+   "explanation": "A les Galápagos Darwin va observar els pinsans que el van ajudar a desenvolupar la teoria de l'evolució."
+  },
+  {
+   "id": "geo-179",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin cap, a l'extrem sud de Xile, temien els navegants per les tempestes?",
+   "answers": [
+    "Cap de Bona Esperança",
+    "Cap d'Horn",
+    "Cap Verd",
+    "Cap Nord"
+   ],
+   "correct": 1,
+   "explanation": "El cap d'Horn és on es troben l'Atlàntic i el Pacífic, amb vents i onades molt forts."
+  },
+  {
+   "id": "geo-180",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin país hi ha el cap de Bona Esperança?",
+   "answers": [
+    "Namíbia",
+    "Sud-àfrica",
+    "Moçambic",
+    "Madagascar"
+   ],
+   "correct": 1,
+   "explanation": "Bartolomeu Dias el va doblar el 1488 i va obrir la ruta marítima cap a l'Índia."
+  },
+  {
+   "id": "geo-181",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin país hi ha la gran roca vermella d'Uluru?",
+   "answers": [
+    "Estats Units",
+    "Austràlia",
+    "Sud-àfrica",
+    "Argentina"
+   ],
+   "correct": 1,
+   "explanation": "Uluru, també anomenat Ayers Rock, és un lloc sagrat per als aborígens australians."
+  },
+  {
+   "id": "geo-182",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin riu va excavar el Gran Canyó?",
+   "answers": [
+    "Mississipí",
+    "Colorado",
+    "Missouri",
+    "Río Grande"
+   ],
+   "correct": 1,
+   "explanation": "El riu Colorado va trigar milions d'anys a excavar el Gran Canyó, a Arizona."
+  },
+  {
+   "id": "geo-183",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és l'estat més gran dels Estats Units?",
+   "answers": [
+    "Texas",
+    "Alaska",
+    "Califòrnia",
+    "Montana"
+   ],
+   "correct": 1,
+   "explanation": "Alaska té més d'1,7 milions de km², més del doble que Texas."
+  },
+  {
+   "id": "geo-184",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quina província del Canadà el francès és l'única llengua oficial?",
+   "answers": [
+    "Ontàrio",
+    "Nou Brunsvic",
+    "Manitoba",
+    "Quebec"
+   ],
+   "correct": 3,
+   "explanation": "Al Quebec el francès és l'única llengua oficial; Nou Brunsvic és oficialment bilingüe."
+  },
+  {
+   "id": "geo-185",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país és conegut com «el país dels mil llacs»?",
+   "answers": [
+    "Finlàndia",
+    "Suècia",
+    "Canadà",
+    "Escòcia"
+   ],
+   "correct": 0,
+   "explanation": "Finlàndia té en realitat uns 188.000 llacs repartits pel seu territori."
+  },
+  {
+   "id": "geo-186",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital de Letònia?",
+   "answers": [
+    "Vílnius",
+    "Tallinn",
+    "Kaunas",
+    "Riga"
+   ],
+   "correct": 3,
+   "explanation": "Riga, a la vora del Bàltic, té un dels conjunts d'edificis modernistes més grans d'Europa."
+  },
+  {
+   "id": "geo-187",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital de Liechtenstein?",
+   "answers": [
+    "Schaan",
+    "Mònaco",
+    "Vaduz",
+    "San Marino"
+   ],
+   "correct": 2,
+   "explanation": "Vaduz és la capital d'aquest petit principat situat entre Suïssa i Àustria."
+  },
+  {
+   "id": "geo-188",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin era l'antic nom de Sri Lanka?",
+   "answers": [
+    "Siam",
+    "Birmània",
+    "Formosa",
+    "Ceilan"
+   ],
+   "correct": 3,
+   "explanation": "Sri Lanka va adoptar el nom actual el 1972; abans es deia Ceilan, famós pel te."
+  },
+  {
+   "id": "geo-189",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país s'anomenava antigament Siam?",
+   "answers": [
+    "Cambodja",
+    "Laos",
+    "Tailàndia",
+    "Vietnam"
+   ],
+   "correct": 2,
+   "explanation": "Siam va passar a dir-se oficialment Tailàndia el 1939."
+  },
+  {
+   "id": "geo-190",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin país hi ha el temple d'Angkor Wat?",
+   "answers": [
+    "Cambodja",
+    "Tailàndia",
+    "Vietnam",
+    "Indonèsia"
+   ],
+   "correct": 0,
+   "explanation": "Angkor Wat és el monument religiós més gran del món i apareix a la bandera de Cambodja."
+  },
+  {
+   "id": "geo-191",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin meridià es pren com a referència de longitud 0°?",
+   "answers": [
+    "El de Greenwich",
+    "El de París",
+    "El de Madrid",
+    "El de Roma"
+   ],
+   "correct": 0,
+   "explanation": "El meridià de Greenwich, a Londres, es va adoptar com a meridià zero el 1884."
+  },
+  {
+   "id": "geo-192",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és el continent més gran?",
+   "answers": [
+    "Àfrica",
+    "Àsia",
+    "Amèrica",
+    "Antàrtida"
+   ],
+   "correct": 1,
+   "explanation": "Àsia ocupa gairebé un terç de les terres emergides i té més de la meitat de la població mundial."
+  },
+  {
+   "id": "geo-193",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "A quina ciutat té la seu el Govern de Sud-àfrica?",
+   "answers": [
+    "Ciutat del Cap",
+    "Johannesburg",
+    "Durban",
+    "Pretòria"
+   ],
+   "correct": 3,
+   "explanation": "Sud-àfrica reparteix els poders: el Govern a Pretòria, el Parlament a Ciutat del Cap i el Suprem a Bloemfontein."
+  },
+  {
+   "id": "geo-194",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin desert s'estén per Mongòlia i el nord de la Xina?",
+   "answers": [
+    "Kalahari",
+    "Taklamakan",
+    "Gobi",
+    "Thar"
+   ],
+   "correct": 2,
+   "explanation": "El Gobi és un desert fred on s'han trobat molts fòssils i ous de dinosaure."
+  },
+  {
+   "id": "geo-195",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin estret separa la Patagònia continental de la Terra del Foc?",
+   "answers": [
+    "Estret de Magallanes",
+    "Pas de Drake",
+    "Estret de Bering",
+    "Canal de Beagle"
+   ],
+   "correct": 0,
+   "explanation": "Magallanes el va travessar el 1520 durant la primera volta al món."
+  },
+  {
+   "id": "geo-196",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina ciutat hi ha l'estàtua del Crist Redemptor del Corcovado?",
+   "answers": [
+    "São Paulo",
+    "Buenos Aires",
+    "Rio de Janeiro",
+    "Lima"
+   ],
+   "correct": 2,
+   "explanation": "L'estàtua fa uns 30 metres (més el pedestal) i domina Rio de Janeiro des del 1931."
+  },
+  {
+   "id": "geo-197",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la muntanya més alta dels Alps?",
+   "answers": [
+    "Cerví",
+    "Monte Rosa",
+    "Eiger",
+    "Mont Blanc"
+   ],
+   "correct": 3,
+   "explanation": "El Mont Blanc, entre França i Itàlia, supera els 4.800 metres."
+  },
+  {
+   "id": "geo-198",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin país hi ha la regió de Capadòcia, famosa pels globus aerostàtics?",
+   "answers": [
+    "Turquia",
+    "Grècia",
+    "Marroc",
+    "Jordània"
+   ],
+   "correct": 0,
+   "explanation": "Capadòcia, al centre de Turquia, té xemeneies de fades i ciutats excavades a la roca."
   }
  ]
 }

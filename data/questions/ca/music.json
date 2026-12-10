@@ -1352,6 +1352,756 @@
    ],
    "correct": 2,
    "explanation": "«Abbey Road» (1969) pren el nom del carrer de Londres on hi havia els estudis de gravació."
+  },
+  {
+   "id": "mus-091",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "D'on és el cantant Bad Bunny?",
+   "answers": [
+    "Puerto Rico",
+    "Colòmbia",
+    "Cuba",
+    "República Dominicana"
+   ],
+   "correct": 0,
+   "explanation": "Benito Antonio Martínez, Bad Bunny, va néixer a Puerto Rico el 1994 i és un dels artistes més escoltats del món."
+  },
+  {
+   "id": "mus-092",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin àlbum de Rosalía, del 2018, s'inspira en una novel·la occitana medieval?",
+   "answers": [
+    "Motomami",
+    "Los Ángeles",
+    "Lux",
+    "El mal querer"
+   ],
+   "correct": 3,
+   "explanation": "«El mal querer» pren la història de «Flamenca», una novel·la anònima del segle XIII."
+  },
+  {
+   "id": "mus-093",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin grup cantava Beyoncé abans de la seva carrera en solitari?",
+   "answers": [
+    "TLC",
+    "The Pussycat Dolls",
+    "Destiny's Child",
+    "Spice Girls"
+   ],
+   "correct": 2,
+   "explanation": "Destiny's Child va triomfar amb temes com «Survivor» abans que Beyoncé s'enlairés en solitari."
+  },
+  {
+   "id": "mus-094",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quantes integrants tenien les Spice Girls?",
+   "answers": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "correct": 2,
+   "explanation": "Eren Victoria, Geri, Emma, Mel B i Mel C, cadascuna amb el seu sobrenom «Spice»."
+  },
+  {
+   "id": "mus-095",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui era el cantant de Nirvana?",
+   "answers": [
+    "Eddie Vedder",
+    "Kurt Cobain",
+    "Dave Grohl",
+    "Chris Cornell"
+   ],
+   "correct": 1,
+   "explanation": "Kurt Cobain va liderar Nirvana i el grunge amb «Smells Like Teen Spirit»; Dave Grohl n'era el bateria."
+  },
+  {
+   "id": "mus-096",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és el grup de rock AC/DC?",
+   "answers": [
+    "Regne Unit",
+    "Austràlia",
+    "Estats Units",
+    "Canadà"
+   ],
+   "correct": 1,
+   "explanation": "AC/DC es va formar a Sydney el 1973, fundat pels germans Malcolm i Angus Young."
+  },
+  {
+   "id": "mus-097",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país era el duo de música electrònica Daft Punk?",
+   "answers": [
+    "França",
+    "Alemanya",
+    "Regne Unit",
+    "Suècia"
+   ],
+   "correct": 0,
+   "explanation": "Daft Punk, sempre amb cascos de robot, es va formar a París i es va separar el 2021."
+  },
+  {
+   "id": "mus-098",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin cantant britànic pèl-roig va publicar «Shape of You»?",
+   "answers": [
+    "Harry Styles",
+    "Sam Smith",
+    "Ed Sheeran",
+    "Lewis Capaldi"
+   ],
+   "correct": 2,
+   "explanation": "«Shape of You» (2017) va ser durant anys la cançó més reproduïda de Spotify."
+  },
+  {
+   "id": "mus-099",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui és el cantant de Coldplay?",
+   "answers": [
+    "Bono",
+    "Thom Yorke",
+    "Chris Martin",
+    "Brandon Flowers"
+   ],
+   "correct": 2,
+   "explanation": "Chris Martin va fundar Coldplay a Londres el 1996 amb companys d'universitat."
+  },
+  {
+   "id": "mus-100",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin grup va publicar «Bohemian Rhapsody» el 1975?",
+   "answers": [
+    "Queen",
+    "The Who",
+    "Genesis",
+    "Deep Purple"
+   ],
+   "correct": 0,
+   "explanation": "«Bohemian Rhapsody» dura gairebé sis minuts i barreja balada, òpera i rock dur."
+  },
+  {
+   "id": "mus-101",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Amb quina cançó va guanyar Massiel Eurovisió el 1968?",
+   "answers": [
+    "«Vivo cantando»",
+    "«La, la, la»",
+    "«Eres tú»",
+    "«Bailemos un vals»"
+   ],
+   "correct": 1,
+   "explanation": "Va ser la primera victòria d'Espanya a Eurovisió; el 1969 Salomé va guanyar amb «Vivo cantando»."
+  },
+  {
+   "id": "mus-102",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país va guanyar Eurovisió 2024 amb Nemo i «The Code»?",
+   "answers": [
+    "Croàcia",
+    "Ucraïna",
+    "Suïssa",
+    "França"
+   ],
+   "correct": 2,
+   "explanation": "Nemo va donar a Suïssa la tercera victòria, i Basilea va organitzar el festival del 2025."
+  },
+  {
+   "id": "mus-103",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin grup espanyol cantava «La flaca»?",
+   "answers": [
+    "Estopa",
+    "Fito & Fitipaldis",
+    "Jarabe de Palo",
+    "Los Rodríguez"
+   ],
+   "correct": 2,
+   "explanation": "«La flaca» (1996), de Pau Donés i Jarabe de Palo, va ser un dels grans èxits dels noranta."
+  },
+  {
+   "id": "mus-104",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin cantant madrileny va triomfar amb «Corazón partío»?",
+   "answers": [
+    "David Bisbal",
+    "Pablo Alborán",
+    "Melendi",
+    "Alejandro Sanz"
+   ],
+   "correct": 3,
+   "explanation": "«Corazón partío» (1997) és de l'àlbum «Más», un dels més venuts de la història d'Espanya."
+  },
+  {
+   "id": "mus-105",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin cantant porto-riqueny va interpretar «Despacito» amb Daddy Yankee?",
+   "answers": [
+    "Luis Fonsi",
+    "Ricky Martin",
+    "Marc Anthony",
+    "Chayanne"
+   ],
+   "correct": 0,
+   "explanation": "«Despacito» (2017) va ser durant anys el vídeo més vist de YouTube."
+  },
+  {
+   "id": "mus-106",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quina posició va jugar Julio Iglesias a les categories inferiors del Reial Madrid?",
+   "answers": [
+    "Davanter",
+    "Defensa",
+    "Migcampista",
+    "Porter"
+   ],
+   "correct": 3,
+   "explanation": "Un accident de cotxe va truncar la seva carrera de porter; durant la recuperació va començar a tocar la guitarra."
+  },
+  {
+   "id": "mus-107",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin cantaor de San Fernando va enregistrar el disc «La leyenda del tiempo» (1979)?",
+   "answers": [
+    "Camarón de la Isla",
+    "Enrique Morente",
+    "Antonio Mairena",
+    "Diego el Cigala"
+   ],
+   "correct": 0,
+   "explanation": "Camarón va revolucionar el flamenc barrejant-lo amb rock i jazz en aquest disc."
+  },
+  {
+   "id": "mus-108",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin instrument de percussió es toca amb els dits i acompanya sovint les sevillanes?",
+   "answers": [
+    "El triangle",
+    "La pandereta",
+    "Les castanyoles",
+    "El calaix"
+   ],
+   "correct": 2,
+   "explanation": "Les castanyoles són dues peces còncaves de fusta que es fan xocar amb els dits."
+  },
+  {
+   "id": "mus-109",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin instrument dona el «la» perquè afini tota l'orquestra?",
+   "answers": [
+    "El violí",
+    "La flauta",
+    "L'oboè",
+    "El clarinet"
+   ],
+   "correct": 2,
+   "explanation": "Pel seu so estable i penetrant, l'oboè dona la nota d'afinació a la resta de l'orquestra."
+  },
+  {
+   "id": "mus-110",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és l'instrument de corda fregada més greu de l'orquestra?",
+   "answers": [
+    "El contrabaix",
+    "El violoncel",
+    "La viola",
+    "El fagot"
+   ],
+   "correct": 0,
+   "explanation": "El contrabaix sona una octava per sota del que indica la partitura."
+  },
+  {
+   "id": "mus-111",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és originari el didjeridu?",
+   "answers": [
+    "Nova Zelanda",
+    "Indonèsia",
+    "Kenya",
+    "Austràlia"
+   ],
+   "correct": 3,
+   "explanation": "Els aborígens australians toquen aquest llarg tub de fusta des de fa segles."
+  },
+  {
+   "id": "mus-112",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin instrument de corda indi va popularitzar Ravi Shankar a Occident?",
+   "answers": [
+    "L'ukelele",
+    "El llaüt",
+    "El sitar",
+    "La cítara alpina"
+   ],
+   "correct": 2,
+   "explanation": "Ravi Shankar va ensenyar sitar a George Harrison, dels Beatles."
+  },
+  {
+   "id": "mus-113",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Amb quin lloc s'associa l'ukelele, tot i que derivi d'un instrument portuguès?",
+   "answers": [
+    "Brasil",
+    "Hawaii",
+    "Mèxic",
+    "Filipines"
+   ],
+   "correct": 1,
+   "explanation": "Els immigrants de Madeira el van portar a Hawaii a finals del segle XIX."
+  },
+  {
+   "id": "mus-114",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin símbol es col·loca al principi del pentagrama per fixar el nom de les notes?",
+   "answers": [
+    "El compàs",
+    "El bemoll",
+    "La clau",
+    "La lligadura"
+   ],
+   "correct": 2,
+   "explanation": "Les claus més habituals són la de sol i la de fa."
+  },
+  {
+   "id": "mus-115",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina alteració abaixa una nota mig to?",
+   "answers": [
+    "El sostingut",
+    "El becaire",
+    "El bemoll",
+    "El punt"
+   ],
+   "correct": 2,
+   "explanation": "El sostingut puja mig to, el bemoll l'abaixa i el becaire anul·la l'alteració."
+  },
+  {
+   "id": "mus-116",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què indica la paraula «crescendo» en una partitura?",
+   "answers": [
+    "Tocar més a poc a poc",
+    "Repetir des del principi",
+    "Augmentar a poc a poc la intensitat",
+    "Tocar les notes separades"
+   ],
+   "correct": 2,
+   "explanation": "El contrari és «diminuendo» o «decrescendo», que demana abaixar a poc a poc el volum."
+  },
+  {
+   "id": "mus-117",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va compondre la famosa peça per a piano «Per a Elisa»?",
+   "answers": [
+    "Wolfgang Amadeus Mozart",
+    "Ludwig van Beethoven",
+    "Frédéric Chopin",
+    "Franz Schubert"
+   ],
+   "correct": 1,
+   "explanation": "Beethoven la va escriure cap al 1810, però no es va publicar fins al 1867, quaranta anys després de la seva mort."
+  },
+  {
+   "id": "mus-118",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin compositor va escriure l'oratori «El Messies», amb el seu famós «Al·leluia»?",
+   "answers": [
+    "Georg Friedrich Händel",
+    "Johann Sebastian Bach",
+    "Antonio Vivaldi",
+    "Joseph Haydn"
+   ],
+   "correct": 0,
+   "explanation": "Händel el va compondre en unes tres setmanes i es va estrenar a Dublín el 1742."
+  },
+  {
+   "id": "mus-119",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin compositor va deixar inacabat el seu «Rèquiem» en morir el 1791?",
+   "answers": [
+    "Wolfgang Amadeus Mozart",
+    "Ludwig van Beethoven",
+    "Joseph Haydn",
+    "Antonio Salieri"
+   ],
+   "correct": 0,
+   "explanation": "El seu alumne Franz Xaver Süssmayr va completar el «Rèquiem» després de la mort de Mozart."
+  },
+  {
+   "id": "mus-120",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va compondre l'òpera «El barber de Sevilla» (1816)?",
+   "answers": [
+    "Giuseppe Verdi",
+    "Giacomo Puccini",
+    "Gaetano Donizetti",
+    "Gioachino Rossini"
+   ],
+   "correct": 3,
+   "explanation": "Rossini la va escriure amb només 24 anys; l'ària «Largo al factotum» és famosíssima."
+  },
+  {
+   "id": "mus-121",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin compositor alemany va escriure «Carmina Burana», amb el cèlebre «O Fortuna»?",
+   "answers": [
+    "Carl Orff",
+    "Richard Strauss",
+    "Johannes Brahms",
+    "Robert Schumann"
+   ],
+   "correct": 0,
+   "explanation": "Orff es va basar en poemes medievals en llatí i alemany; es va estrenar el 1937."
+  },
+  {
+   "id": "mus-122",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin compositor nord-americà va escriure «Rhapsody in Blue» (1924)?",
+   "answers": [
+    "Leonard Bernstein",
+    "Aaron Copland",
+    "Duke Ellington",
+    "George Gershwin"
+   ],
+   "correct": 3,
+   "explanation": "Gershwin va barrejar la música clàssica amb el jazz en aquesta obra per a piano i orquestra."
+  },
+  {
+   "id": "mus-123",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin tenor italià, cèlebre per «Nessun dorma», va formar part dels Tres Tenors?",
+   "answers": [
+    "Luciano Pavarotti",
+    "Andrea Bocelli",
+    "Enrico Caruso",
+    "Plácido Domingo"
+   ],
+   "correct": 0,
+   "explanation": "Els Tres Tenors eren Pavarotti, Plácido Domingo i Josep Carreras; van debutar junts a Roma el 1990."
+  },
+  {
+   "id": "mus-124",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina cantant és coneguda com «la Reina del Pop»?",
+   "answers": [
+    "Whitney Houston",
+    "Cher",
+    "Kylie Minogue",
+    "Madonna"
+   ],
+   "correct": 3,
+   "explanation": "Madonna va triomfar als vuitanta amb «Like a Virgin» i «Like a Prayer»."
+  },
+  {
+   "id": "mus-125",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina cantant va interpretar «I Will Always Love You» a la pel·lícula «El guardaespatlles»?",
+   "answers": [
+    "Mariah Carey",
+    "Céline Dion",
+    "Tina Turner",
+    "Whitney Houston"
+   ],
+   "correct": 3,
+   "explanation": "La cançó la va escriure Dolly Parton el 1973; la versió de Whitney Houston (1992) és una de les més venudes."
+  },
+  {
+   "id": "mus-126",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és el grup de K-pop BTS?",
+   "answers": [
+    "Japó",
+    "Xina",
+    "Tailàndia",
+    "Corea del Sud"
+   ],
+   "correct": 3,
+   "explanation": "BTS es va formar a Seül el 2013 i va ser el primer grup sud-coreà a liderar el Billboard Hot 100."
+  },
+  {
+   "id": "mus-127",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina cantant britànica va enregistrar «Rehab» i l'àlbum «Back to Black»?",
+   "answers": [
+    "Adele",
+    "Amy Winehouse",
+    "Duffy",
+    "Lily Allen"
+   ],
+   "correct": 1,
+   "explanation": "Amy Winehouse va guanyar cinc Grammy el 2008 gràcies a «Back to Black»."
+  },
+  {
+   "id": "mus-128",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Amb quin familiar compon i produeix les seves cançons Billie Eilish?",
+   "answers": [
+    "Amb la seva mare",
+    "Amb el seu pare",
+    "Amb la seva cosina",
+    "Amb el seu germà Finneas"
+   ],
+   "correct": 3,
+   "explanation": "Billie Eilish i el seu germà Finneas O'Connell van començar enregistrant cançons en un dormitori de casa seva."
+  },
+  {
+   "id": "mus-129",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin productor argentí és famós per les seves «sessions» amb artistes com Shakira o Quevedo?",
+   "answers": [
+    "Bizarrap",
+    "Tainy",
+    "Ovy on the Drums",
+    "Skrillex"
+   ],
+   "correct": 0,
+   "explanation": "Bizarrap enregistra les sessions amb una gorra i ulleres de sol, gairebé sense mostrar la cara."
+  },
+  {
+   "id": "mus-130",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin músic irlandès va organitzar els concerts benèfics Live Aid el 1985?",
+   "answers": [
+    "Bono",
+    "Sinéad O'Connor",
+    "Bob Geldof",
+    "Van Morrison"
+   ],
+   "correct": 2,
+   "explanation": "Live Aid es va celebrar alhora a Londres i Filadèlfia per recaptar fons contra la fam a Etiòpia."
+  },
+  {
+   "id": "mus-131",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quina ciutat és el grup La Oreja de Van Gogh?",
+   "answers": [
+    "Sant Sebastià",
+    "Bilbao",
+    "Madrid",
+    "Pamplona"
+   ],
+   "correct": 0,
+   "explanation": "La Oreja de Van Gogh es va formar a Sant Sebastià el 1996 i va triomfar amb «Rosas»."
+  },
+  {
+   "id": "mus-132",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin duo de germans de Cornellà cantava «La raja de tu falda»?",
+   "answers": [
+    "Andy y Lucas",
+    "Estopa",
+    "Café Quijano",
+    "Los Delinqüentes"
+   ],
+   "correct": 1,
+   "explanation": "Els germans José i David Muñoz van debutar amb un disc que va vendre més d'un milió de còpies."
+  },
+  {
+   "id": "mus-133",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin duo sevillà cantava la «Macarena»?",
+   "answers": [
+    "Las Ketchup",
+    "Azúcar Moreno",
+    "Los del Río",
+    "Camela"
+   ],
+   "correct": 2,
+   "explanation": "La «Macarena» (1993) es va convertir en un fenomen mundial amb el seu ball després d'un remix del 1995."
+  },
+  {
+   "id": "mus-134",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quina obra prové l'himne de la Unió Europea?",
+   "answers": [
+    "Del «Bolero» de Ravel",
+    "De la Novena simfonia de Beethoven",
+    "De «La flauta màgica» de Mozart",
+    "Del «Messies» de Händel"
+   ],
+   "correct": 1,
+   "explanation": "És l'«Himne a l'alegria», amb text original del poeta Friedrich Schiller."
+  },
+  {
+   "id": "mus-135",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quantes cordes té un baix elèctric estàndard?",
+   "answers": [
+    "5",
+    "4",
+    "6",
+    "8"
+   ],
+   "correct": 1,
+   "explanation": "El baix elèctric estàndard s'afina com les quatre cordes greus de la guitarra, una octava més avall."
+  },
+  {
+   "id": "mus-136",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin instrument tocava Ringo Starr als Beatles?",
+   "answers": [
+    "El baix",
+    "La bateria",
+    "La guitarra",
+    "El teclat"
+   ],
+   "correct": 1,
+   "explanation": "Ringo Starr va substituir Pete Best a la bateria el 1962."
+  },
+  {
+   "id": "mus-137",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina cantant de Barbados va triomfar amb «Umbrella»?",
+   "answers": [
+    "Rihanna",
+    "Beyoncé",
+    "Nicki Minaj",
+    "Alicia Keys"
+   ],
+   "correct": 0,
+   "explanation": "«Umbrella» (2007) va estar deu setmanes al capdamunt de les llistes britàniques."
+  },
+  {
+   "id": "mus-138",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és el cantant PSY, autor de «Gangnam Style»?",
+   "answers": [
+    "Japó",
+    "Corea del Sud",
+    "Xina",
+    "Filipines"
+   ],
+   "correct": 1,
+   "explanation": "«Gangnam Style» (2012) va ser el primer vídeo de YouTube a superar els mil milions de visualitzacions."
+  },
+  {
+   "id": "mus-139",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin músic nord-americà va publicar l'àlbum i la pel·lícula «Purple Rain» el 1984?",
+   "answers": [
+    "Stevie Wonder",
+    "Lionel Richie",
+    "Michael Jackson",
+    "Prince"
+   ],
+   "correct": 3,
+   "explanation": "Prince va guanyar un Oscar a la millor banda sonora original per «Purple Rain»."
+  },
+  {
+   "id": "mus-140",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin cantant va popularitzar «Mi gran noche» el 1967?",
+   "answers": [
+    "Raphael",
+    "Camilo Sesto",
+    "Nino Bravo",
+    "Julio Iglesias"
+   ],
+   "correct": 0,
+   "explanation": "Raphael, nascut a Linares, la va cantar el 1967 i encara és un dels seus grans èxits."
   }
  ]
 }

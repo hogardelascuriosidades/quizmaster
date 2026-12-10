@@ -1337,6 +1337,801 @@
    ],
    "correct": 3,
    "explanation": "Juan José Campanella's film was Argentina's second Oscar, after \"The Official Story\" (1986)."
+  },
+  {
+   "id": "cin-090",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the little green creature in \"The Mandalorian\", known as \"Baby Yoda\"?",
+   "answers": [
+    "Yoda",
+    "Ewok",
+    "Gizmo",
+    "Grogu"
+   ],
+   "correct": 3,
+   "explanation": "The second season reveals that the little one's name is Grogu."
+  },
+  {
+   "id": "cin-091",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the small green-skinned Jedi master in \"Star Wars\"?",
+   "answers": [
+    "Obi-Wan Kenobi",
+    "Chewbacca",
+    "Yoda",
+    "Jabba"
+   ],
+   "correct": 2,
+   "explanation": "Yoda trains Luke Skywalker on the swamp planet Dagobah."
+  },
+  {
+   "id": "cin-092",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which actor played Iron Man in the Marvel Cinematic Universe?",
+   "answers": [
+    "Robert Downey Jr.",
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Mark Ruffalo"
+   ],
+   "correct": 0,
+   "explanation": "Robert Downey Jr. was Tony Stark from \"Iron Man\" (2008) to \"Avengers: Endgame\" (2019)."
+  },
+  {
+   "id": "cin-093",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of Thor's hammer?",
+   "answers": [
+    "Excalibur",
+    "Gungnir",
+    "Mjölnir",
+    "Stormbreaker"
+   ],
+   "correct": 2,
+   "explanation": "In Norse myth and the comics, only someone worthy can lift Mjölnir."
+  },
+  {
+   "id": "cin-094",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is Spider-Man's secret identity?",
+   "answers": [
+    "Clark Kent",
+    "Tony Stark",
+    "Peter Parker",
+    "Bruce Banner"
+   ],
+   "correct": 2,
+   "explanation": "Peter Parker gets his powers after being bitten by a modified spider."
+  },
+  {
+   "id": "cin-095",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which planet does Superman come from?",
+   "answers": [
+    "Mars",
+    "Krypton",
+    "Asgard",
+    "Vulcan"
+   ],
+   "correct": 1,
+   "explanation": "Superman was born on Krypton and sent to Earth as a baby before his planet exploded."
+  },
+  {
+   "id": "cin-096",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which villain seeks the Infinity Stones in \"Avengers\"?",
+   "answers": [
+    "Loki",
+    "Ultron",
+    "Thanos",
+    "Red Skull"
+   ],
+   "correct": 2,
+   "explanation": "With all six stones in his gauntlet, Thanos wipes out half of all living beings."
+  },
+  {
+   "id": "cin-097",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the fictional African country in \"Black Panther\" called?",
+   "answers": [
+    "Zamunda",
+    "Genovia",
+    "Wakanda",
+    "Latveria"
+   ],
+   "correct": 2,
+   "explanation": "Wakanda is a hidden, highly advanced kingdom thanks to a metal called vibranium."
+  },
+  {
+   "id": "cin-098",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What does old Carl use to lift his house in Pixar's \"Up\"?",
+   "answers": [
+    "A rocket",
+    "An airship",
+    "Thousands of balloons",
+    "Propellers"
+   ],
+   "correct": 2,
+   "explanation": "Carl ties thousands of balloons to his house to travel to South America."
+  },
+  {
+   "id": "cin-099",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which city is Pixar's \"Ratatouille\" set?",
+   "answers": [
+    "Rome",
+    "Lyon",
+    "Paris",
+    "New York"
+   ],
+   "correct": 2,
+   "explanation": "Remy, a rat with a gift for cooking, dreams of success in a Paris restaurant."
+  },
+  {
+   "id": "cin-100",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the green one-eyed monster in \"Monsters, Inc.\"?",
+   "answers": [
+    "Sulley",
+    "Randall",
+    "Mike Wazowski",
+    "Boo"
+   ],
+   "correct": 2,
+   "explanation": "Mike Wazowski is Sulley's inseparable friend; Boo is the human girl."
+  },
+  {
+   "id": "cin-101",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the racing car star of \"Cars\"?",
+   "answers": [
+    "Mater",
+    "Doc Hudson",
+    "Lightning McQueen",
+    "Sally"
+   ],
+   "correct": 2,
+   "explanation": "Lightning McQueen wears number 95 and learns to slow down in Radiator Springs."
+  },
+  {
+   "id": "cin-102",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of Woody's space ranger friend in \"Toy Story\"?",
+   "answers": [
+    "Buzz Lightyear",
+    "Rex",
+    "Jessie",
+    "Zurg"
+   ],
+   "correct": 0,
+   "explanation": "At first Buzz Lightyear believes he is a real space ranger, not a toy."
+  },
+  {
+   "id": "cin-103",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which actor voiced the Genie in \"Aladdin\" (1992)?",
+   "answers": [
+    "Robin Williams",
+    "Eddie Murphy",
+    "Jim Carrey",
+    "Will Smith"
+   ],
+   "correct": 0,
+   "explanation": "Robin Williams improvised many lines; Will Smith played the Genie in the 2019 version."
+  },
+  {
+   "id": "cin-104",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the demigod who travels with Moana?",
+   "answers": [
+    "Tamatoa",
+    "Hei Hei",
+    "Maui",
+    "Te Kā"
+   ],
+   "correct": 2,
+   "explanation": "Maui, with his magic fish hook, helps Moana return the heart of Te Fiti."
+  },
+  {
+   "id": "cin-105",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country inspired Disney's \"Encanto\"?",
+   "answers": [
+    "Mexico",
+    "Peru",
+    "Cuba",
+    "Colombia"
+   ],
+   "correct": 3,
+   "explanation": "The Madrigal family lives in a magical house in the mountains of Colombia."
+  },
+  {
+   "id": "cin-106",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of Simba's evil uncle in \"The Lion King\"?",
+   "answers": [
+    "Mufasa",
+    "Rafiki",
+    "Scar",
+    "Zazu"
+   ],
+   "correct": 2,
+   "explanation": "Scar causes Mufasa's death so he can take the throne."
+  },
+  {
+   "id": "cin-107",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of the talking teapot in \"Beauty and the Beast\"?",
+   "answers": [
+    "Lumière",
+    "Cogsworth",
+    "Mrs Potts",
+    "Chip"
+   ],
+   "correct": 2,
+   "explanation": "Mrs Potts is the mother of Chip, the little cup; Lumière is the candelabra."
+  },
+  {
+   "id": "cin-108",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which \"Shrek\" character does Antonio Banderas voice?",
+   "answers": [
+    "Donkey",
+    "Lord Farquaad",
+    "Prince Charming",
+    "Puss in Boots"
+   ],
+   "correct": 3,
+   "explanation": "Puss in Boots appeared in \"Shrek 2\" and later got his own films."
+  },
+  {
+   "id": "cin-109",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which actor played both Indiana Jones and Han Solo?",
+   "answers": [
+    "Mark Hamill",
+    "Kevin Costner",
+    "Harrison Ford",
+    "Mel Gibson"
+   ],
+   "correct": 2,
+   "explanation": "Harrison Ford was Han Solo in \"Star Wars\" (1977) and archaeologist Indiana Jones from 1981."
+  },
+  {
+   "id": "cin-110",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which actor starred in \"The Terminator\" (1984)?",
+   "answers": [
+    "Sylvester Stallone",
+    "Bruce Willis",
+    "Arnold Schwarzenegger",
+    "Jean-Claude Van Damme"
+   ],
+   "correct": 2,
+   "explanation": "Schwarzenegger played the cyborg sent from the future and said the famous \"I'll be back\"."
+  },
+  {
+   "id": "cin-111",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the name of the seaside town threatened by the shark in \"Jaws\" (1975)?",
+   "answers": [
+    "Hill Valley",
+    "Castle Rock",
+    "Twin Peaks",
+    "Amity"
+   ],
+   "correct": 3,
+   "explanation": "Police chief Brody tries to close Amity's beaches, but the mayor refuses."
+  },
+  {
+   "id": "cin-112",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which actress played Ripley in \"Alien\" (1979)?",
+   "answers": [
+    "Jamie Lee Curtis",
+    "Linda Hamilton",
+    "Meryl Streep",
+    "Sigourney Weaver"
+   ],
+   "correct": 3,
+   "explanation": "Sigourney Weaver played Ellen Ripley in the first four films of the saga."
+  },
+  {
+   "id": "cin-113",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which actor starred in \"Gladiator\" (2000)?",
+   "answers": [
+    "Russell Crowe",
+    "Mel Gibson",
+    "Brad Pitt",
+    "Joaquin Phoenix"
+   ],
+   "correct": 0,
+   "explanation": "Russell Crowe won the Oscar as Maximus; Joaquin Phoenix played Emperor Commodus."
+  },
+  {
+   "id": "cin-114",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who directed \"The Godfather\" (1972)?",
+   "answers": [
+    "Martin Scorsese",
+    "Brian De Palma",
+    "Francis Ford Coppola",
+    "Sergio Leone"
+   ],
+   "correct": 2,
+   "explanation": "Coppola directed the Corleone trilogy, based on Mario Puzo's novel."
+  },
+  {
+   "id": "cin-115",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Spielberg film about the Holocaust was shot almost entirely in black and white?",
+   "answers": [
+    "Saving Private Ryan",
+    "Empire of the Sun",
+    "Munich",
+    "Schindler's List"
+   ],
+   "correct": 3,
+   "explanation": "\"Schindler's List\" (1993) won seven Oscars, including Best Picture and Best Director."
+  },
+  {
+   "id": "cin-116",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which film won Best Picture at the 2024 Oscars?",
+   "answers": [
+    "Barbie",
+    "Poor Things",
+    "The Holdovers",
+    "Oppenheimer"
+   ],
+   "correct": 3,
+   "explanation": "Christopher Nolan's \"Oppenheimer\" won seven Oscars, including Best Director."
+  },
+  {
+   "id": "cin-117",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who directed the film \"Barbie\" (2023)?",
+   "answers": [
+    "Sofia Coppola",
+    "Margot Robbie",
+    "Kathryn Bigelow",
+    "Greta Gerwig"
+   ],
+   "correct": 3,
+   "explanation": "Greta Gerwig directed \"Barbie\", starring Margot Robbie and Ryan Gosling."
+  },
+  {
+   "id": "cin-118",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which actor starred in \"Casablanca\" (1942) alongside Ingrid Bergman?",
+   "answers": [
+    "Cary Grant",
+    "Humphrey Bogart",
+    "Clark Gable",
+    "James Stewart"
+   ],
+   "correct": 1,
+   "explanation": "Bogart played Rick Blaine, owner of Rick's Café in Second World War Morocco."
+  },
+  {
+   "id": "cin-119",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which actress stars in the famous scene of the white dress blown up by air from the subway?",
+   "answers": [
+    "Marilyn Monroe",
+    "Audrey Hepburn",
+    "Grace Kelly",
+    "Elizabeth Taylor"
+   ],
+   "correct": 0,
+   "explanation": "The scene is from \"The Seven Year Itch\" (1955), by Billy Wilder."
+  },
+  {
+   "id": "cin-120",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What awards does Spanish cinema hand out every year?",
+   "answers": [
+    "The Césars",
+    "The BAFTAs",
+    "The Goyas",
+    "The Gaudís"
+   ],
+   "correct": 2,
+   "explanation": "The Goyas have been awarded by the Spanish Film Academy since 1987; the Gaudís are for Catalan cinema."
+  },
+  {
+   "id": "cin-121",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What awards does the US Television Academy present?",
+   "answers": [
+    "The Emmys",
+    "The Grammys",
+    "The Tonys",
+    "The Golden Globes"
+   ],
+   "correct": 0,
+   "explanation": "The Emmys honour television; the Grammys, music; and the Tonys, theatre."
+  },
+  {
+   "id": "cin-122",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the top prize at the Berlin Film Festival?",
+   "answers": [
+    "The Golden Lion",
+    "The Golden Shell",
+    "The Golden Bear",
+    "The Palme d'Or"
+   ],
+   "correct": 2,
+   "explanation": "Berlin awards the Golden Bear; Venice, the Golden Lion; and San Sebastián, the Golden Shell."
+  },
+  {
+   "id": "cin-123",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "For which film did Penélope Cruz win the Oscar for Best Supporting Actress?",
+   "answers": [
+    "Volver",
+    "Vicky Cristina Barcelona",
+    "All About My Mother",
+    "Pain and Glory"
+   ],
+   "correct": 1,
+   "explanation": "Penélope Cruz became the first Spanish actress to win an Oscar, in 2009, for the Woody Allen film."
+  },
+  {
+   "id": "cin-124",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which 2014 comedy about a man from Seville posing as Basque is one of Spain's highest-grossing films?",
+   "answers": [
+    "Ocho apellidos vascos (Spanish Affair)",
+    "Campeones",
+    "Torrente",
+    "The Impossible"
+   ],
+   "correct": 0,
+   "explanation": "\"Ocho apellidos vascos\", with Dani Rovira and Clara Lago, drew more than 9 million viewers in Spain."
+  },
+  {
+   "id": "cin-125",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country is the series \"Squid Game\" from?",
+   "answers": [
+    "Japan",
+    "China",
+    "Thailand",
+    "South Korea"
+   ],
+   "correct": 3,
+   "explanation": "The 2021 South Korean series became the most-watched in Netflix history."
+  },
+  {
+   "id": "cin-126",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which monarch is the series \"The Crown\" about?",
+   "answers": [
+    "Elizabeth II",
+    "Victoria",
+    "George VI",
+    "Charles III"
+   ],
+   "correct": 0,
+   "explanation": "\"The Crown\" covers the reign of Elizabeth II of the United Kingdom from her 1947 wedding."
+  },
+  {
+   "id": "cin-127",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What does the Dunder Mifflin company in \"The Office\" do?",
+   "answers": [
+    "Makes cars",
+    "Sells paper",
+    "Sells insurance",
+    "Advertising"
+   ],
+   "correct": 1,
+   "explanation": "The Scranton branch sells paper and is run by the eccentric Michael Scott."
+  },
+  {
+   "id": "cin-128",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the eccentric physicist in \"The Big Bang Theory\" who has \"his spot\" on the sofa?",
+   "answers": [
+    "Leonard Hofstadter",
+    "Sheldon Cooper",
+    "Howard Wolowitz",
+    "Raj Koothrappali"
+   ],
+   "correct": 1,
+   "explanation": "Sheldon Cooper later got his own series about his childhood, \"Young Sheldon\"."
+  },
+  {
+   "id": "cin-129",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which town do the Simpsons live in?",
+   "answers": [
+    "Shelbyville",
+    "Quahog",
+    "Springfield",
+    "South Park"
+   ],
+   "correct": 2,
+   "explanation": "Springfield was chosen because there are towns with that name in many US states."
+  },
+  {
+   "id": "cin-130",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the café where the \"Friends\" characters meet?",
+   "answers": [
+    "Central Perk",
+    "Monk's Café",
+    "MacLaren's",
+    "Luke's Diner"
+   ],
+   "correct": 0,
+   "explanation": "Many scenes in the show take place on the orange sofa at Central Perk."
+  },
+  {
+   "id": "cin-131",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which subject does the teacher in the Catalan series \"Merlí\" teach?",
+   "answers": [
+    "Philosophy",
+    "History",
+    "Literature",
+    "Maths"
+   ],
+   "correct": 0,
+   "explanation": "Merlí Bergeron teaches philosophy to his students with unconventional methods."
+  },
+  {
+   "id": "cin-132",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the surname of the family in the Spanish series \"Cuéntame cómo pasó\"?",
+   "answers": [
+    "Alcántara",
+    "Martínez",
+    "Serrano",
+    "Cuesta"
+   ],
+   "correct": 0,
+   "explanation": "The Alcántaras followed Spain's history from 1968 for more than twenty years on air."
+  },
+  {
+   "id": "cin-133",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the main character in \"Dragon Ball\"?",
+   "answers": [
+    "Vegeta",
+    "Naruto",
+    "Luffy",
+    "Son Goku"
+   ],
+   "correct": 3,
+   "explanation": "Son Goku is a Saiyan warrior who searches for the seven dragon balls; Akira Toriyama created him."
+  },
+  {
+   "id": "cin-134",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Pokémon always travels with Ash in the animated series?",
+   "answers": [
+    "Charmander",
+    "Bulbasaur",
+    "Meowth",
+    "Pikachu"
+   ],
+   "correct": 3,
+   "explanation": "Pikachu, an Electric type, refuses to go into its Poké Ball."
+  },
+  {
+   "id": "cin-135",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which director co-founded Studio Ghibli and directed \"My Neighbor Totoro\"?",
+   "answers": [
+    "Hayao Miyazaki",
+    "Isao Takahata",
+    "Makoto Shinkai",
+    "Mamoru Hosoda"
+   ],
+   "correct": 0,
+   "explanation": "Miyazaki founded Ghibli in 1985 with Isao Takahata and producer Toshio Suzuki."
+  },
+  {
+   "id": "cin-136",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which actor played Harry Potter in the films?",
+   "answers": [
+    "Daniel Radcliffe",
+    "Rupert Grint",
+    "Tom Felton",
+    "Elijah Wood"
+   ],
+   "correct": 0,
+   "explanation": "Daniel Radcliffe was eleven when he shot the first film, released in 2001."
+  },
+  {
+   "id": "cin-137",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which country was \"The Lord of the Rings\" trilogy filmed?",
+   "answers": [
+    "Ireland",
+    "Scotland",
+    "New Zealand",
+    "Canada"
+   ],
+   "correct": 2,
+   "explanation": "Peter Jackson filmed in his home country of New Zealand, where the Hobbiton village still stands."
+  },
+  {
+   "id": "cin-138",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which actress played Mary Poppins in the 1964 film?",
+   "answers": [
+    "Julie Andrews",
+    "Audrey Hepburn",
+    "Debbie Reynolds",
+    "Judy Garland"
+   ],
+   "correct": 0,
+   "explanation": "Julie Andrews won the Oscar for her first film and starred in \"The Sound of Music\" the following year."
+  },
+  {
+   "id": "cin-139",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "On which fictional island is the \"Jurassic Park\" theme park?",
+   "answers": [
+    "Isla Nublar",
+    "Skull Island",
+    "Isla Sorna",
+    "Tortuga"
+   ],
+   "correct": 0,
+   "explanation": "Isla Nublar lies off Costa Rica; Isla Sorna also appears in the sequels."
+  },
+  {
+   "id": "cin-140",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which actor played the pilot Maverick in \"Top Gun\" (1986)?",
+   "answers": [
+    "Val Kilmer",
+    "Kevin Bacon",
+    "Patrick Swayze",
+    "Tom Cruise"
+   ],
+   "correct": 3,
+   "explanation": "Tom Cruise returned as Maverick in \"Top Gun: Maverick\" (2022)."
+  },
+  {
+   "id": "cin-141",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Whose songs make up the musical \"Mamma Mia!\"?",
+   "answers": [
+    "ABBA",
+    "Queen",
+    "Bee Gees",
+    "The Beatles"
+   ],
+   "correct": 0,
+   "explanation": "\"Mamma Mia!\" opened on stage in 1999 and on screen in 2008, starring Meryl Streep."
+  },
+  {
+   "id": "cin-142",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which director directed several episodes of the series \"Wednesday\" (2022)?",
+   "answers": [
+    "Tim Burton",
+    "Guillermo del Toro",
+    "Steven Spielberg",
+    "J. J. Abrams"
+   ],
+   "correct": 0,
+   "explanation": "Tim Burton directed half of the first season's episodes, starring Jenna Ortega."
   }
  ]
 }

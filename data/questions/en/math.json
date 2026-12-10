@@ -1519,6 +1519,756 @@
    ],
    "correct": 3,
    "explanation": "In decimals: 3/5 = 0.6; 4/7 ≈ 0.571; 5/9 ≈ 0.556; 1/2 = 0.5."
+  },
+  {
+   "id": "mat-101",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is 9 × 7?",
+   "answers": [
+    "63",
+    "56",
+    "72",
+    "81"
+   ],
+   "correct": 0,
+   "explanation": "9 × 7 = 63; a trick: 9 × 7 = 70 − 7."
+  },
+  {
+   "id": "mat-102",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is 72 divided by 8?",
+   "answers": [
+    "8",
+    "7",
+    "12",
+    "9"
+   ],
+   "correct": 3,
+   "explanation": "8 × 9 = 72, so 72 ÷ 8 = 9."
+  },
+  {
+   "id": "mat-104",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many hours are there in three days?",
+   "answers": [
+    "72",
+    "48",
+    "60",
+    "96"
+   ],
+   "correct": 0,
+   "explanation": "Each day has 24 hours: 24 × 3 = 72."
+  },
+  {
+   "id": "mat-105",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many sides does a pentagon have?",
+   "answers": [
+    "6",
+    "4",
+    "7",
+    "5"
+   ],
+   "correct": 3,
+   "explanation": "\"Penta\" means five in Greek; the Pentagon building in the US has that shape."
+  },
+  {
+   "id": "mat-106",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many millimetres are there in a centimetre?",
+   "answers": [
+    "100",
+    "1,000",
+    "5",
+    "10"
+   ],
+   "correct": 3,
+   "explanation": "A centimetre is 10 millimetres, and a metre is 1,000 millimetres."
+  },
+  {
+   "id": "mat-107",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is 25% of 80?",
+   "answers": [
+    "25",
+    "16",
+    "20",
+    "40"
+   ],
+   "correct": 2,
+   "explanation": "25% is a quarter: 80 ÷ 4 = 20."
+  },
+  {
+   "id": "mat-108",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which number does the letter C stand for in Roman numerals?",
+   "answers": [
+    "50",
+    "100",
+    "500",
+    "1,000"
+   ],
+   "correct": 1,
+   "explanation": "C comes from the Latin \"centum\", a hundred; L is 50, D is 500 and M is 1,000."
+  },
+  {
+   "id": "mat-109",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is 1/2 + 1/4?",
+   "answers": [
+    "2/6",
+    "1/6",
+    "2/4",
+    "3/4"
+   ],
+   "correct": 3,
+   "explanation": "1/2 is the same as 2/4, and 2/4 + 1/4 = 3/4."
+  },
+  {
+   "id": "mat-110",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "If you buy 3 notebooks at €2.50 each, how much do you pay?",
+   "answers": [
+    "€7",
+    "€8",
+    "€7.50",
+    "€6.50"
+   ],
+   "correct": 2,
+   "explanation": "2.50 × 3 = €7.50."
+  },
+  {
+   "id": "mat-111",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which of these numbers is odd?",
+   "answers": [
+    "14",
+    "21",
+    "18",
+    "30"
+   ],
+   "correct": 1,
+   "explanation": "A number is odd if dividing it by 2 leaves 1; 21 = 2 × 10 + 1."
+  },
+  {
+   "id": "mat-112",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many metres are there in 5 kilometres?",
+   "answers": [
+    "500",
+    "5,000",
+    "50,000",
+    "50"
+   ],
+   "correct": 1,
+   "explanation": "A kilometre is 1,000 metres: 5 × 1,000 = 5,000."
+  },
+  {
+   "id": "mat-113",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is 13 × 13?",
+   "answers": [
+    "156",
+    "169",
+    "179",
+    "139"
+   ],
+   "correct": 1,
+   "explanation": "13 × 13 = 130 + 39 = 169."
+  },
+  {
+   "id": "mat-114",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the cube root of 27?",
+   "answers": [
+    "3",
+    "9",
+    "6",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "3 × 3 × 3 = 27."
+  },
+  {
+   "id": "mat-115",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many degrees is each angle of an equilateral triangle?",
+   "answers": [
+    "90°",
+    "45°",
+    "60°",
+    "120°"
+   ],
+   "correct": 2,
+   "explanation": "The three angles are equal and add up to 180°: 180 ÷ 3 = 60°."
+  },
+  {
+   "id": "mat-116",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many sides does a dodecagon have?",
+   "answers": [
+    "10",
+    "20",
+    "12",
+    "11"
+   ],
+   "correct": 2,
+   "explanation": "\"Dodeca\" means twelve in Greek."
+  },
+  {
+   "id": "mat-117",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many faces does a tetrahedron have?",
+   "answers": [
+    "3",
+    "6",
+    "8",
+    "4"
+   ],
+   "correct": 3,
+   "explanation": "A regular tetrahedron has 4 triangular faces, 4 vertices and 6 edges."
+  },
+  {
+   "id": "mat-118",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many vertices does a cube have?",
+   "answers": [
+    "6",
+    "8",
+    "12",
+    "4"
+   ],
+   "correct": 1,
+   "explanation": "A cube has 8 vertices, 6 faces and 12 edges."
+  },
+  {
+   "id": "mat-119",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "A car uses 6 litres every 100 km. How many litres does it use in 350 km?",
+   "answers": [
+    "18",
+    "24",
+    "21",
+    "35"
+   ],
+   "correct": 2,
+   "explanation": "350 km is 3.5 times 100 km: 6 × 3.5 = 21 litres."
+  },
+  {
+   "id": "mat-120",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is 20% of 450?",
+   "answers": [
+    "45",
+    "90",
+    "80",
+    "100"
+   ],
+   "correct": 1,
+   "explanation": "20% is a fifth: 450 ÷ 5 = 90."
+  },
+  {
+   "id": "mat-121",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "If 2x − 4 = 10, what is x?",
+   "answers": [
+    "7",
+    "3",
+    "5",
+    "6"
+   ],
+   "correct": 0,
+   "explanation": "2x = 10 + 4 = 14, so x = 14 ÷ 2 = 7."
+  },
+  {
+   "id": "mat-122",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the mean of 4, 8 and 12?",
+   "answers": [
+    "6",
+    "12",
+    "8",
+    "24"
+   ],
+   "correct": 2,
+   "explanation": "The mean is the sum divided by how many: (4 + 8 + 12) ÷ 3 = 24 ÷ 3 = 8."
+  },
+  {
+   "id": "mat-123",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What comes next in the series 1, 3, 6, 10, 15…?",
+   "answers": [
+    "20",
+    "18",
+    "21",
+    "25"
+   ],
+   "correct": 2,
+   "explanation": "Each step adds one more: +2, +3, +4, +5 and now +6. These are the triangular numbers."
+  },
+  {
+   "id": "mat-124",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What comes next in the series 100, 95, 85, 70…?",
+   "answers": [
+    "50",
+    "55",
+    "60",
+    "45"
+   ],
+   "correct": 0,
+   "explanation": "Each time you subtract 5 more: −5, −10, −15 and now −20."
+  },
+  {
+   "id": "mat-125",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which number is XLIV in Roman numerals?",
+   "answers": [
+    "46",
+    "64",
+    "54",
+    "44"
+   ],
+   "correct": 3,
+   "explanation": "XL is 40 (50 − 10) and IV is 4 (5 − 1): 40 + 4 = 44."
+  },
+  {
+   "id": "mat-126",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the area of a triangle with a 10 cm base and a 6 cm height?",
+   "answers": [
+    "60 cm²",
+    "16 cm²",
+    "36 cm²",
+    "30 cm²"
+   ],
+   "correct": 3,
+   "explanation": "A triangle's area is base times height divided by two: 10 × 6 ÷ 2 = 30 cm²."
+  },
+  {
+   "id": "mat-127",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the perimeter of a rectangle measuring 8 cm by 3 cm?",
+   "answers": [
+    "24 cm",
+    "11 cm",
+    "22 cm",
+    "16 cm"
+   ],
+   "correct": 2,
+   "explanation": "The perimeter is the sum of the four sides: 8 + 3 + 8 + 3 = 22 cm."
+  },
+  {
+   "id": "mat-128",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is 2/3 of 90?",
+   "answers": [
+    "60",
+    "30",
+    "45",
+    "70"
+   ],
+   "correct": 0,
+   "explanation": "A third of 90 is 30, and two thirds is 30 × 2 = 60."
+  },
+  {
+   "id": "mat-129",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "If today is Wednesday, what day will it be in 10 days?",
+   "answers": [
+    "Saturday",
+    "Friday",
+    "Sunday",
+    "Wednesday"
+   ],
+   "correct": 0,
+   "explanation": "In 7 days it is Wednesday again, and 3 days later it is Saturday."
+  },
+  {
+   "id": "mat-130",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many zeros does a thousand million (a billion) have?",
+   "answers": [
+    "6",
+    "9",
+    "12",
+    "10"
+   ],
+   "correct": 1,
+   "explanation": "A billion is 1,000,000,000: nine zeros. In Spanish, though, a \"billón\" has twelve."
+  },
+  {
+   "id": "mat-131",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the probability of rolling a 6 with a normal die?",
+   "answers": [
+    "1/6",
+    "1/2",
+    "1/3",
+    "1/5"
+   ],
+   "correct": 0,
+   "explanation": "A die has 6 equally likely faces and only one of them is a 6."
+  },
+  {
+   "id": "mat-133",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is 1% of a million?",
+   "answers": [
+    "1,000",
+    "100,000",
+    "10,000",
+    "100"
+   ],
+   "correct": 2,
+   "explanation": "A million divided by 100: 1,000,000 ÷ 100 = 10,000."
+  },
+  {
+   "id": "mat-134",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many litres fit in a cubic metre?",
+   "answers": [
+    "100",
+    "10",
+    "10,000",
+    "1,000"
+   ],
+   "correct": 3,
+   "explanation": "A litre is a cubic decimetre, and a cubic metre holds 10 × 10 × 10 = 1,000 cubic decimetres."
+  },
+  {
+   "id": "mat-135",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is 0.5 × 0.5?",
+   "answers": [
+    "1",
+    "2.5",
+    "0.05",
+    "0.25"
+   ],
+   "correct": 3,
+   "explanation": "Multiplying by 0.5 means taking half: half of 0.5 is 0.25."
+  },
+  {
+   "id": "mat-136",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which of these numbers is prime?",
+   "answers": [
+    "21",
+    "27",
+    "33",
+    "29"
+   ],
+   "correct": 3,
+   "explanation": "29 can only be divided by 1 and itself; 21 = 3 × 7, 27 = 3 × 9 and 33 = 3 × 11."
+  },
+  {
+   "id": "mat-137",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many hours are there in a week?",
+   "answers": [
+    "144",
+    "172",
+    "168",
+    "160"
+   ],
+   "correct": 2,
+   "explanation": "24 hours × 7 days = 168 hours."
+  },
+  {
+   "id": "mat-138",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many seconds are there in a day?",
+   "answers": [
+    "36,000",
+    "72,000",
+    "100,000",
+    "86,400"
+   ],
+   "correct": 3,
+   "explanation": "24 hours × 60 minutes × 60 seconds = 86,400 seconds."
+  },
+  {
+   "id": "mat-139",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is 11³ (eleven cubed)?",
+   "answers": [
+    "121",
+    "1,331",
+    "1,111",
+    "1,221"
+   ],
+   "correct": 1,
+   "explanation": "11 × 11 = 121, and 121 × 11 = 1,331."
+  },
+  {
+   "id": "mat-140",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the probability of drawing an ace from a standard 52-card deck?",
+   "answers": [
+    "1/4",
+    "1/52",
+    "1/10",
+    "1/13"
+   ],
+   "correct": 3,
+   "explanation": "There are 4 aces among 52 cards: 4/52 = 1/13."
+  },
+  {
+   "id": "mat-141",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "If 6 people each shake hands once with everyone else, how many handshakes are there?",
+   "answers": [
+    "30",
+    "15",
+    "36",
+    "12"
+   ],
+   "correct": 1,
+   "explanation": "Each person greets 5: 6 × 5 = 30, but every handshake is counted twice: 30 ÷ 2 = 15."
+  },
+  {
+   "id": "mat-142",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many diagonals does a hexagon have?",
+   "answers": [
+    "9",
+    "6",
+    "12",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "The formula is n × (n − 3) ÷ 2: 6 × 3 ÷ 2 = 9."
+  },
+  {
+   "id": "mat-143",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "A train leaves at 10:45 and the journey takes 2 h 50 min. What time does it arrive?",
+   "answers": [
+    "13:25",
+    "12:35",
+    "13:45",
+    "13:35"
+   ],
+   "correct": 3,
+   "explanation": "10:45 + 2 h = 12:45; 12:45 + 50 min = 13:35."
+  },
+  {
+   "id": "mat-144",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "A price rises by 10% and then falls by 10%. How does it compare with the original?",
+   "answers": [
+    "The same as before",
+    "1% more expensive",
+    "1% cheaper",
+    "2% cheaper"
+   ],
+   "correct": 2,
+   "explanation": "100 rises to 110, and 10% of 110 is 11: 110 − 11 = 99, which is 1% less."
+  },
+  {
+   "id": "mat-145",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Anna is twice as old as Louis. In 5 years their ages will add up to 40. How old is Anna?",
+   "answers": [
+    "10",
+    "15",
+    "20",
+    "25"
+   ],
+   "correct": 2,
+   "explanation": "If Louis is L, Anna is 2L: (L + 5) + (2L + 5) = 40, so 3L = 30, L = 10 and Anna is 20."
+  },
+  {
+   "id": "mat-146",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "A brick weighs 1 kg plus half a brick. How much does a brick weigh?",
+   "answers": [
+    "1.5 kg",
+    "1 kg",
+    "3 kg",
+    "2 kg"
+   ],
+   "correct": 3,
+   "explanation": "If half a brick weighs 1 kg (the brick minus its half), the whole brick weighs 2 kg."
+  },
+  {
+   "id": "mat-147",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the smallest number divisible by 2, 3, 4, 5 and 6?",
+   "answers": [
+    "30",
+    "120",
+    "60",
+    "90"
+   ],
+   "correct": 2,
+   "explanation": "It is the least common multiple: 4 × 3 × 5 = 60, which is also divisible by 2 and 6."
+  },
+  {
+   "id": "mat-148",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many square centimetres are there in a square metre?",
+   "answers": [
+    "10,000",
+    "100",
+    "1,000",
+    "100,000"
+   ],
+   "correct": 0,
+   "explanation": "A square metre is 100 cm × 100 cm = 10,000 cm²."
+  },
+  {
+   "id": "mat-149",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "A bacterium splits in two every minute. If there is one at 12:00, how many will there be at 12:05?",
+   "answers": [
+    "10",
+    "32",
+    "16",
+    "25"
+   ],
+   "correct": 1,
+   "explanation": "It doubles five times: 1 → 2 → 4 → 8 → 16 → 32."
+  },
+  {
+   "id": "mat-150",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is 5! (five factorial)?",
+   "answers": [
+    "25",
+    "60",
+    "120",
+    "720"
+   ],
+   "correct": 2,
+   "explanation": "The factorial multiplies all numbers up to 5: 5 × 4 × 3 × 2 × 1 = 120."
+  },
+  {
+   "id": "mat-151",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "If all cats are mammals and some mammals swim, is it certain that some cat swims?",
+   "answers": [
+    "Yes, always",
+    "Yes, half of them",
+    "No, you can't tell",
+    "No, no cat swims"
+   ],
+   "correct": 2,
+   "explanation": "Some mammals swimming says nothing about which mammals they are; they might not be cats."
+  },
+  {
+   "id": "mat-152",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is 20 − 4 × 3?",
+   "answers": [
+    "48",
+    "8",
+    "12",
+    "6"
+   ],
+   "correct": 1,
+   "explanation": "Multiply first: 4 × 3 = 12; then 20 − 12 = 8."
   }
  ]
 }

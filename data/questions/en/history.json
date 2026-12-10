@@ -1367,6 +1367,771 @@
    ],
    "correct": 1,
    "explanation": "Marie Curie was born in Warsaw in 1867 as Maria Skłodowska and moved to Paris to study at the Sorbonne."
+  },
+  {
+   "id": "his-092",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which people built aqueducts like the one in Segovia?",
+   "answers": [
+    "The Arabs",
+    "The Romans",
+    "The Visigoths",
+    "The Greeks"
+   ],
+   "correct": 1,
+   "explanation": "The Segovia aqueduct was built around the 1st or 2nd century from granite blocks fitted together without mortar."
+  },
+  {
+   "id": "his-093",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who was the first human to travel into space, in 1961?",
+   "answers": [
+    "Neil Armstrong",
+    "Yuri Gagarin",
+    "John Glenn",
+    "Alexei Leonov"
+   ],
+   "correct": 1,
+   "explanation": "The Soviet Yuri Gagarin orbited the Earth aboard Vostok 1 on 12 April 1961."
+  },
+  {
+   "id": "his-094",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who was the first woman to travel into space, in 1963?",
+   "answers": [
+    "Sally Ride",
+    "Svetlana Savitskaya",
+    "Valentina Tereshkova",
+    "Mae Jemison"
+   ],
+   "correct": 2,
+   "explanation": "The Soviet Valentina Tereshkova spent almost three days in orbit aboard Vostok 6."
+  },
+  {
+   "id": "his-095",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which ship carried the English Pilgrims to North America in 1620?",
+   "answers": [
+    "The Endeavour",
+    "The Mayflower",
+    "The Santa María",
+    "The Beagle"
+   ],
+   "correct": 1,
+   "explanation": "The Mayflower Pilgrims founded Plymouth Colony, in present-day Massachusetts."
+  },
+  {
+   "id": "his-096",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which American inventor developed a practical electric light bulb in 1879?",
+   "answers": [
+    "Thomas Edison",
+    "Nikola Tesla",
+    "Alexander Graham Bell",
+    "Henry Ford"
+   ],
+   "correct": 0,
+   "explanation": "Edison found a filament that lasted many hours and also built the first commercial power station."
+  },
+  {
+   "id": "his-097",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which brothers made the first powered aeroplane flight in 1903?",
+   "answers": [
+    "The Lumière brothers",
+    "The Wright brothers",
+    "The Montgolfier brothers",
+    "The Marx Brothers"
+   ],
+   "correct": 1,
+   "explanation": "Orville and Wilbur Wright flew for 12 seconds at Kitty Hawk (North Carolina). The Montgolfiers had invented the hot-air balloon."
+  },
+  {
+   "id": "his-098",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who was crowned Emperor of the French in 1804?",
+   "answers": [
+    "Louis XVIII",
+    "Charlemagne",
+    "Napoleon Bonaparte",
+    "Louis Philippe I"
+   ],
+   "correct": 2,
+   "explanation": "Napoleon crowned himself in Notre-Dame Cathedral in Paris, in the presence of Pope Pius VII."
+  },
+  {
+   "id": "his-099",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which civilisation created the Olympic Games in ancient times?",
+   "answers": [
+    "The Greeks",
+    "The Romans",
+    "The Egyptians",
+    "The Persians"
+   ],
+   "correct": 0,
+   "explanation": "The first Games were held at Olympia in 776 BC in honour of Zeus."
+  },
+  {
+   "id": "his-100",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which lighthouse was one of the Seven Wonders of the Ancient World?",
+   "answers": [
+    "The Lighthouse of Alexandria",
+    "The Tower of Hercules",
+    "The Lighthouse of Rhodes",
+    "The Lighthouse of Carthage"
+   ],
+   "correct": 0,
+   "explanation": "The Lighthouse of Alexandria, on the island of Pharos, was over 100 metres tall. Earthquakes destroyed it in the Middle Ages."
+  },
+  {
+   "id": "his-101",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which is the only one of the Seven Wonders of the Ancient World still standing?",
+   "answers": [
+    "The Colossus of Rhodes",
+    "The Hanging Gardens of Babylon",
+    "The Temple of Artemis",
+    "The Great Pyramid of Giza"
+   ],
+   "correct": 3,
+   "explanation": "The Great Pyramid, tomb of the pharaoh Khufu, is about 4,500 years old and also the oldest of the wonders."
+  },
+  {
+   "id": "his-102",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which politician was British prime minister for most of the Second World War?",
+   "answers": [
+    "Neville Chamberlain",
+    "Clement Attlee",
+    "Winston Churchill",
+    "Margaret Thatcher"
+   ],
+   "correct": 2,
+   "explanation": "Churchill governed from May 1940 to July 1945 and is famous for his wartime speeches."
+  },
+  {
+   "id": "his-103",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which US president launched the \"New Deal\" against the Great Depression?",
+   "answers": [
+    "Franklin D. Roosevelt",
+    "Herbert Hoover",
+    "Harry S. Truman",
+    "Theodore Roosevelt"
+   ],
+   "correct": 0,
+   "explanation": "Franklin D. Roosevelt was elected four times, more than any other president, between 1932 and 1944."
+  },
+  {
+   "id": "his-104",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Spanish king sent the Spanish Armada against England in 1588?",
+   "answers": [
+    "Charles I",
+    "Philip III",
+    "Philip II",
+    "Philip IV"
+   ],
+   "correct": 2,
+   "explanation": "The fleet failed because of English resistance and storms. Elizabeth I was then on the English throne."
+  },
+  {
+   "id": "his-105",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which city did Anne Frank hide with her family during the Second World War?",
+   "answers": [
+    "Berlin",
+    "Frankfurt",
+    "Brussels",
+    "Amsterdam"
+   ],
+   "correct": 3,
+   "explanation": "The Frank family lived hidden in a secret annex in Amsterdam from 1942 to 1944. Today it is the Anne Frank House."
+  },
+  {
+   "id": "his-106",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Roman emperor had a wall built in northern Britain?",
+   "answers": [
+    "Trajan",
+    "Nero",
+    "Augustus",
+    "Hadrian"
+   ],
+   "correct": 3,
+   "explanation": "Hadrian's Wall, about 117 km long, was begun in the year 122 and long stretches still survive."
+  },
+  {
+   "id": "his-107",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Chinese emperor was buried with an army of terracotta warriors?",
+   "answers": [
+    "Kublai Khan",
+    "Puyi",
+    "Hongwu",
+    "Qin Shi Huang"
+   ],
+   "correct": 3,
+   "explanation": "Qin Shi Huang unified China in 221 BC. His army of more than 7,000 figures was discovered in 1974 near Xi'an."
+  },
+  {
+   "id": "his-108",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which people carved the city of Petra out of rock, in present-day Jordan?",
+   "answers": [
+    "The Nabataeans",
+    "The Phoenicians",
+    "The Hittites",
+    "The Assyrians"
+   ],
+   "correct": 0,
+   "explanation": "The Nabataeans controlled caravan routes and carved buildings such as the famous Treasury into the pink rock."
+  },
+  {
+   "id": "his-109",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country attacked the US base at Pearl Harbor in December 1941?",
+   "answers": [
+    "Japan",
+    "Germany",
+    "Italy",
+    "The Soviet Union"
+   ],
+   "correct": 0,
+   "explanation": "The attack on 7 December 1941 brought the United States into the Second World War."
+  },
+  {
+   "id": "his-110",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "On which two Japanese cities were atomic bombs dropped in 1945?",
+   "answers": [
+    "Tokyo and Osaka",
+    "Hiroshima and Nagasaki",
+    "Kyoto and Kobe",
+    "Yokohama and Nagoya"
+   ],
+   "correct": 1,
+   "explanation": "The bombs fell on 6 and 9 August 1945. Japan announced its surrender a few days later."
+  },
+  {
+   "id": "his-111",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the picture writing of the ancient Egyptians called?",
+   "answers": [
+    "Cuneiform",
+    "Runes",
+    "Hieroglyphs",
+    "Latin alphabet"
+   ],
+   "correct": 2,
+   "explanation": "Hieroglyphs combined signs representing sounds and ideas. They were carved on temples and tombs."
+  },
+  {
+   "id": "his-112",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which stone, found in 1799, made it possible to decipher Egyptian hieroglyphs?",
+   "answers": [
+    "The Palermo Stone",
+    "The Sun Stone",
+    "The Hammurabi stele",
+    "The Rosetta Stone"
+   ],
+   "correct": 3,
+   "explanation": "It has the same text in hieroglyphs, Demotic and Greek. Today it is in the British Museum in London."
+  },
+  {
+   "id": "his-113",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which French scholar deciphered Egyptian hieroglyphs in 1822?",
+   "answers": [
+    "Howard Carter",
+    "Auguste Mariette",
+    "Napoleon Bonaparte",
+    "Jean-François Champollion"
+   ],
+   "correct": 3,
+   "explanation": "Champollion compared the names of kings in Greek and in hieroglyphs on the Rosetta Stone."
+  },
+  {
+   "id": "his-114",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which cultural movement was born in 15th-century Italy, with artists like Leonardo and Michelangelo?",
+   "answers": [
+    "The Baroque",
+    "Romanticism",
+    "The Gothic",
+    "The Renaissance"
+   ],
+   "correct": 3,
+   "explanation": "The Renaissance revived the art and thought of classical antiquity and put human beings at the centre."
+  },
+  {
+   "id": "his-115",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which German monk started the Protestant Reformation in 1517?",
+   "answers": [
+    "John Calvin",
+    "Erasmus of Rotterdam",
+    "Huldrych Zwingli",
+    "Martin Luther"
+   ],
+   "correct": 3,
+   "explanation": "According to tradition, Luther nailed his 95 theses to the door of a church in Wittenberg."
+  },
+  {
+   "id": "his-116",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which queen supported Christopher Columbus's voyage in 1492?",
+   "answers": [
+    "Isabella the Catholic",
+    "Joanna the Mad",
+    "Elizabeth I of England",
+    "Mary Tudor"
+   ],
+   "correct": 0,
+   "explanation": "Isabella of Castile signed the Capitulations of Santa Fe with Columbus in April 1492."
+  },
+  {
+   "id": "his-117",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What were the three ships on Columbus's first voyage called?",
+   "answers": [
+    "The Victoria, the Trinidad and the Concepción",
+    "The Nao, the Caravel and the Galleon",
+    "The Hope, the Faith and the Charity",
+    "The Pinta, the Niña and the Santa María"
+   ],
+   "correct": 3,
+   "explanation": "The Santa María was the flagship and ran aground on Hispaniola in December 1492."
+  },
+  {
+   "id": "his-118",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which people founded the city of Carthage, in North Africa?",
+   "answers": [
+    "The Romans",
+    "The Phoenicians",
+    "The Greeks",
+    "The Egyptians"
+   ],
+   "correct": 1,
+   "explanation": "According to tradition, Phoenician settlers from Tyre founded Carthage around 814 BC. Rome destroyed it in 146 BC."
+  },
+  {
+   "id": "his-119",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Persepolis was one of the capitals of which empire?",
+   "answers": [
+    "The Achaemenid Persian Empire",
+    "The Ottoman Empire",
+    "The Byzantine Empire",
+    "The Mongol Empire"
+   ],
+   "correct": 0,
+   "explanation": "Darius I began building it around 518 BC. Alexander the Great burned it in 330 BC."
+  },
+  {
+   "id": "his-120",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which king of Macedon conquered the Persian Empire in the 4th century BC?",
+   "answers": [
+    "Philip II",
+    "Leonidas",
+    "Pericles",
+    "Alexander the Great"
+   ],
+   "correct": 3,
+   "explanation": "Alexander reached India and founded many cities called Alexandria. He died in Babylon aged 32."
+  },
+  {
+   "id": "his-121",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which year did the Western Roman Empire fall?",
+   "answers": [
+    "410",
+    "1453",
+    "476",
+    "395"
+   ],
+   "correct": 2,
+   "explanation": "In 476 the Germanic leader Odoacer deposed the last emperor, Romulus Augustulus. It is the date usually used to mark the start of the Middle Ages."
+  },
+  {
+   "id": "his-122",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which English document of 1215 limited the king's power for the first time?",
+   "answers": [
+    "The Bill of Rights",
+    "The Domesday Book",
+    "Magna Carta",
+    "The Act of Union"
+   ],
+   "correct": 2,
+   "explanation": "King John had to seal it before his barons. It is a forerunner of modern rights and freedoms."
+  },
+  {
+   "id": "his-123",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What was the great plague epidemic that devastated Europe around 1347-1351 called?",
+   "answers": [
+    "The Spanish flu",
+    "The Plague of Athens",
+    "The Black Death",
+    "The Plague of Justinian"
+   ],
+   "correct": 2,
+   "explanation": "The Black Death killed between a third and a half of Europe's population. It was spread by rat fleas."
+  },
+  {
+   "id": "his-124",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which leader headed the Cuban revolution that triumphed in 1959?",
+   "answers": [
+    "Fidel Castro",
+    "Che Guevara",
+    "Fulgencio Batista",
+    "Hugo Chávez"
+   ],
+   "correct": 0,
+   "explanation": "Fidel Castro overthrew the dictator Batista and ruled Cuba until 2008. Che Guevara was one of his commanders."
+  },
+  {
+   "id": "his-125",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which South American liberator gave his name to Bolivia?",
+   "answers": [
+    "Simón Bolívar",
+    "José de San Martín",
+    "Antonio José de Sucre",
+    "Bernardo O'Higgins"
+   ],
+   "correct": 0,
+   "explanation": "Bolívar led the independence of Venezuela, Colombia, Ecuador, Peru and Bolivia. Bolivia's constitutional capital is called Sucre."
+  },
+  {
+   "id": "his-126",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Argentine general crossed the Andes to free Chile and Peru?",
+   "answers": [
+    "Simón Bolívar",
+    "Manuel Belgrano",
+    "Juan Manuel de Rosas",
+    "José de San Martín"
+   ],
+   "correct": 3,
+   "explanation": "San Martín crossed the mountains in 1817 with the Army of the Andes and proclaimed Peru's independence in 1821."
+  },
+  {
+   "id": "his-127",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which priest began Mexico's fight for independence with the \"Cry of Dolores\" in 1810?",
+   "answers": [
+    "José María Morelos",
+    "Agustín de Iturbide",
+    "Miguel Hidalgo",
+    "Benito Juárez"
+   ],
+   "correct": 2,
+   "explanation": "16 September, the date of the Cry, is now Mexico's national day. Independence was achieved in 1821."
+  },
+  {
+   "id": "his-128",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which treaty, signed in 1992, created the European Union?",
+   "answers": [
+    "The Treaty of Rome",
+    "The Treaty of Lisbon",
+    "The Treaty of Nice",
+    "The Maastricht Treaty"
+   ],
+   "correct": 3,
+   "explanation": "The Maastricht Treaty created the EU and paved the way for the single currency. The Treaty of Rome (1957) had created the European Economic Community."
+  },
+  {
+   "id": "his-129",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which year did Spain join the European Economic Community?",
+   "answers": [
+    "1986",
+    "1978",
+    "1992",
+    "2002"
+   ],
+   "correct": 0,
+   "explanation": "Spain and Portugal joined on 1 January 1986. The euro would arrive in 2002."
+  },
+  {
+   "id": "his-130",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who was the first Spanish prime minister elected at the polls after the dictatorship, in 1977?",
+   "answers": [
+    "Felipe González",
+    "Leopoldo Calvo-Sotelo",
+    "Carlos Arias Navarro",
+    "Adolfo Suárez"
+   ],
+   "correct": 3,
+   "explanation": "Adolfo Suárez won the first democratic elections, on 15 June 1977, with the UCD."
+  },
+  {
+   "id": "his-131",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which officer burst into the Spanish parliament, pistol in hand, during the 23-F coup attempt of 1981?",
+   "answers": [
+    "Jaime Milans del Bosch",
+    "Alfonso Armada",
+    "Antonio Tejero",
+    "Gutiérrez Mellado"
+   ],
+   "correct": 2,
+   "explanation": "Lieutenant Colonel Tejero entered with Civil Guards during the vote to invest Calvo-Sotelo. The coup failed that same night."
+  },
+  {
+   "id": "his-132",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which aviator was the first woman to fly solo across the Atlantic, in 1932?",
+   "answers": [
+    "Bessie Coleman",
+    "Amelia Earhart",
+    "Amy Johnson",
+    "Jacqueline Cochran"
+   ],
+   "correct": 1,
+   "explanation": "Amelia Earhart disappeared over the Pacific in 1937 while trying to fly around the world."
+  },
+  {
+   "id": "his-133",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which US president resigned in 1974 because of the Watergate scandal?",
+   "answers": [
+    "Gerald Ford",
+    "Lyndon B. Johnson",
+    "Jimmy Carter",
+    "Richard Nixon"
+   ],
+   "correct": 3,
+   "explanation": "Nixon is the only US president ever to resign. He was replaced by his vice-president, Gerald Ford."
+  },
+  {
+   "id": "his-134",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Soviet leader launched \"perestroika\" in the 1980s?",
+   "answers": [
+    "Boris Yeltsin",
+    "Mikhail Gorbachev",
+    "Leonid Brezhnev",
+    "Nikita Khrushchev"
+   ],
+   "correct": 1,
+   "explanation": "Gorbachev's reforms, perestroika and glasnost, paved the way for the end of the USSR in 1991."
+  },
+  {
+   "id": "his-135",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Portuguese navigator reached India by sea in 1498?",
+   "answers": [
+    "Vasco da Gama",
+    "Ferdinand Magellan",
+    "Pedro Álvares Cabral",
+    "Henry the Navigator"
+   ],
+   "correct": 0,
+   "explanation": "Vasco da Gama sailed round Africa and reached Calicut, opening the sea route for spices."
+  },
+  {
+   "id": "his-136",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Portuguese navigator was the first to round the Cape of Good Hope, in 1488?",
+   "answers": [
+    "Vasco da Gama",
+    "Pedro Álvares Cabral",
+    "Bartolomeu Dias",
+    "Diogo Cão"
+   ],
+   "correct": 2,
+   "explanation": "Dias called it the \"Cape of Storms\"; King John II renamed it with a more hopeful name."
+  },
+  {
+   "id": "his-137",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Chinese dynasty built the Forbidden City in Beijing?",
+   "answers": [
+    "The Ming dynasty",
+    "The Han dynasty",
+    "The Tang dynasty",
+    "The Song dynasty"
+   ],
+   "correct": 0,
+   "explanation": "It was built between 1406 and 1420 under the Yongle Emperor and was the imperial palace for almost 500 years."
+  },
+  {
+   "id": "his-138",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Roman emperor was ruling when the great fire of Rome broke out in the year 64?",
+   "answers": [
+    "Caligula",
+    "Tiberius",
+    "Nero",
+    "Vespasian"
+   ],
+   "correct": 2,
+   "explanation": "Legend says Nero sang while Rome burned. Afterwards he blamed the Christians for the fire."
+  },
+  {
+   "id": "his-139",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which Italian city did the powerful Medici family rule?",
+   "answers": [
+    "Venice",
+    "Florence",
+    "Milan",
+    "Genoa"
+   ],
+   "correct": 1,
+   "explanation": "The Medici, a banking family, were great patrons of the Renaissance and supported artists like Botticelli and Michelangelo."
+  },
+  {
+   "id": "his-140",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which period of prehistory were the bison of the Altamira cave painted?",
+   "answers": [
+    "The Palaeolithic",
+    "The Neolithic",
+    "The Bronze Age",
+    "The Iron Age"
+   ],
+   "correct": 0,
+   "explanation": "The Altamira paintings (Cantabria, Spain) are between about 36,000 and 13,000 years old and were discovered in 1879."
+  },
+  {
+   "id": "his-141",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What invention did Alexander Graham Bell patent in 1876?",
+   "answers": [
+    "The radio",
+    "The telegraph",
+    "The television",
+    "The telephone"
+   ],
+   "correct": 3,
+   "explanation": "Bell patented the telephone in the United States. Today the earlier work of the Italian Antonio Meucci is also recognised."
+  },
+  {
+   "id": "his-142",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which woman refused in 1955 to give up her bus seat to a white passenger in Alabama?",
+   "answers": [
+    "Harriet Tubman",
+    "Angela Davis",
+    "Coretta Scott King",
+    "Rosa Parks"
+   ],
+   "correct": 3,
+   "explanation": "Her arrest in Montgomery sparked a bus boycott lasting over a year, a key moment in the civil rights movement."
   }
  ]
 }

@@ -1352,6 +1352,786 @@
    ],
    "correct": 2,
    "explanation": "Bécquer es el gran poeta del posromanticismo español. Sus «Rimas» se publicaron tras su muerte, en 1871."
+  },
+  {
+   "id": "cul-091",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la moneda del Reino Unido?",
+   "answers": [
+    "El euro",
+    "El dólar",
+    "La libra esterlina",
+    "La corona"
+   ],
+   "correct": 2,
+   "explanation": "La libra esterlina es una de las monedas más antiguas del mundo que siguen en uso."
+  },
+  {
+   "id": "cul-092",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la moneda de Suiza?",
+   "answers": [
+    "El euro",
+    "El franco suizo",
+    "La corona suiza",
+    "El marco"
+   ],
+   "correct": 1,
+   "explanation": "Suiza no forma parte de la Unión Europea y mantiene su propia moneda, el franco."
+  },
+  {
+   "id": "cul-093",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la moneda de la India?",
+   "answers": [
+    "El yuan",
+    "El baht",
+    "El dinar",
+    "La rupia"
+   ],
+   "correct": 3,
+   "explanation": "La rupia india se divide en 100 paisas."
+  },
+  {
+   "id": "cul-094",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama la cría del caballo?",
+   "answers": [
+    "Ternero",
+    "Cordero",
+    "Cabrito",
+    "Potro"
+   ],
+   "correct": 3,
+   "explanation": "El potro es el caballo joven; la cría de la vaca es el ternero y la de la oveja, el cordero."
+  },
+  {
+   "id": "cul-095",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué fruta es la base del guacamole?",
+   "answers": [
+    "El limón",
+    "El tomate",
+    "El mango",
+    "El aguacate"
+   ],
+   "correct": 3,
+   "explanation": "El guacamole es una salsa mexicana de aguacate machacado con lima, cebolla y cilantro."
+  },
+  {
+   "id": "cul-096",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es originaria la pizza?",
+   "answers": [
+    "Grecia",
+    "Estados Unidos",
+    "Francia",
+    "Italia"
+   ],
+   "correct": 3,
+   "explanation": "La pizza moderna nació en Nápoles; la margarita lleva los colores de la bandera italiana."
+  },
+  {
+   "id": "cul-097",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué comunidad es típica la paella?",
+   "answers": [
+    "Andalucía",
+    "Comunidad Valenciana",
+    "Cataluña",
+    "Galicia"
+   ],
+   "correct": 1,
+   "explanation": "La paella nació en los campos de arroz de la Albufera de Valencia."
+  },
+  {
+   "id": "cul-098",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el ingrediente principal del hummus?",
+   "answers": [
+    "Las lentejas",
+    "Las alubias",
+    "La berenjena",
+    "Los garbanzos"
+   ],
+   "correct": 3,
+   "explanation": "El hummus es una crema de garbanzos con tahini, limón, ajo y aceite de oliva."
+  },
+  {
+   "id": "cul-099",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es el queso Roquefort?",
+   "answers": [
+    "Italia",
+    "Suiza",
+    "Francia",
+    "España"
+   ],
+   "correct": 2,
+   "explanation": "El Roquefort es un queso azul de leche de oveja que madura en cuevas del sur de Francia."
+  },
+  {
+   "id": "cul-100",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué fruto se obtiene el chocolate?",
+   "answers": [
+    "Del café",
+    "De la vainilla",
+    "De la algarroba",
+    "Del cacao"
+   ],
+   "correct": 3,
+   "explanation": "Las semillas del cacao se fermentan, se tuestan y se muelen para hacer chocolate."
+  },
+  {
+   "id": "cul-101",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué es un sumiller?",
+   "answers": [
+    "Un cocinero de postres",
+    "Un experto en vinos",
+    "Un camarero de barra",
+    "Un catador de quesos"
+   ],
+   "correct": 1,
+   "explanation": "El sumiller recomienda y sirve los vinos en un restaurante."
+  },
+  {
+   "id": "cul-102",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién pintó «La noche estrellada»?",
+   "answers": [
+    "Vincent van Gogh",
+    "Claude Monet",
+    "Paul Gauguin",
+    "Pablo Picasso"
+   ],
+   "correct": 0,
+   "explanation": "Van Gogh la pintó en 1889 desde la ventana de un sanatorio en Saint-Rémy-de-Provence."
+  },
+  {
+   "id": "cul-103",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién pintó «El grito»?",
+   "answers": [
+    "Gustav Klimt",
+    "Egon Schiele",
+    "Edvard Munch",
+    "Vasili Kandinski"
+   ],
+   "correct": 2,
+   "explanation": "El noruego Edvard Munch hizo varias versiones de «El grito» a partir de 1893."
+  },
+  {
+   "id": "cul-104",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién pintó los frescos de la bóveda de la Capilla Sixtina?",
+   "answers": [
+    "Rafael",
+    "Leonardo da Vinci",
+    "Miguel Ángel",
+    "Tiziano"
+   ],
+   "correct": 2,
+   "explanation": "Miguel Ángel los pintó entre 1508 y 1512; incluyen la famosa «Creación de Adán»."
+  },
+  {
+   "id": "cul-105",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué movimiento artístico crearon Pablo Picasso y Georges Braque?",
+   "answers": [
+    "El surrealismo",
+    "El cubismo",
+    "El impresionismo",
+    "El fauvismo"
+   ],
+   "correct": 1,
+   "explanation": "El cubismo representa los objetos con formas geométricas y varios puntos de vista a la vez."
+  },
+  {
+   "id": "cul-106",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué pintor dio nombre al impresionismo con su cuadro «Impresión, sol naciente»?",
+   "answers": [
+    "Édouard Manet",
+    "Edgar Degas",
+    "Claude Monet",
+    "Auguste Renoir"
+   ],
+   "correct": 2,
+   "explanation": "Un crítico se burló del título del cuadro de Monet (1872) y el nombre acabó quedándose."
+  },
+  {
+   "id": "cul-107",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué ciudad se expone «La ronda de noche», de Rembrandt?",
+   "answers": [
+    "Ámsterdam",
+    "La Haya",
+    "Bruselas",
+    "Londres"
+   ],
+   "correct": 0,
+   "explanation": "«La ronda de noche» (1642) es la obra estrella del Rijksmuseum de Ámsterdam."
+  },
+  {
+   "id": "cul-108",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué ciudad se encuentra la Alhambra?",
+   "answers": [
+    "Córdoba",
+    "Sevilla",
+    "Toledo",
+    "Granada"
+   ],
+   "correct": 3,
+   "explanation": "La Alhambra fue palacio y fortaleza de la dinastía nazarí, el último reino musulmán de la península."
+  },
+  {
+   "id": "cul-109",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién es el dios griego del mar?",
+   "answers": [
+    "Zeus",
+    "Hades",
+    "Poseidón",
+    "Apolo"
+   ],
+   "correct": 2,
+   "explanation": "Poseidón lleva un tridente; los romanos lo llamaban Neptuno."
+  },
+  {
+   "id": "cul-110",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién era el dios romano de la guerra?",
+   "answers": [
+    "Júpiter",
+    "Mercurio",
+    "Marte",
+    "Vulcano"
+   ],
+   "correct": 2,
+   "explanation": "Marte equivale al Ares griego y dio nombre al planeta rojo y al mes de marzo."
+  },
+  {
+   "id": "cul-111",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué héroe griego solo era vulnerable en el talón?",
+   "answers": [
+    "Hércules",
+    "Aquiles",
+    "Ulises",
+    "Perseo"
+   ],
+   "correct": 1,
+   "explanation": "Su madre lo bañó en la laguna Estigia sujetándolo por el talón; de ahí la expresión «talón de Aquiles»."
+  },
+  {
+   "id": "cul-112",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué criatura mitológica tiene cabeza de toro y cuerpo de hombre?",
+   "answers": [
+    "El centauro",
+    "La esfinge",
+    "El grifo",
+    "El Minotauro"
+   ],
+   "correct": 3,
+   "explanation": "El Minotauro vivía en el laberinto de Creta hasta que Teseo lo derrotó."
+  },
+  {
+   "id": "cul-113",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién es el padre de los dioses en la mitología nórdica?",
+   "answers": [
+    "Odín",
+    "Thor",
+    "Loki",
+    "Freyr"
+   ],
+   "correct": 0,
+   "explanation": "Odín sacrificó un ojo a cambio de sabiduría; el miércoles en inglés, «Wednesday», viene de su nombre."
+  },
+  {
+   "id": "cul-114",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué ave mitológica renace de sus propias cenizas?",
+   "answers": [
+    "El grifo",
+    "El fénix",
+    "La arpía",
+    "El pegaso"
+   ],
+   "correct": 1,
+   "explanation": "El fénix es símbolo de renacimiento; al morir arde y vuelve a nacer de sus cenizas."
+  },
+  {
+   "id": "cul-115",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué país nació la empresa de muebles IKEA?",
+   "answers": [
+    "Dinamarca",
+    "Noruega",
+    "Suecia",
+    "Finlandia"
+   ],
+   "correct": 2,
+   "explanation": "Ingvar Kamprad fundó IKEA en 1943; el nombre une sus iniciales con las de su granja y su pueblo."
+  },
+  {
+   "id": "cul-116",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país son las piezas de construcción LEGO?",
+   "answers": [
+    "Suecia",
+    "Alemania",
+    "Dinamarca",
+    "Países Bajos"
+   ],
+   "correct": 2,
+   "explanation": "LEGO viene del danés «leg godt», que significa «juega bien»."
+  },
+  {
+   "id": "cul-117",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué significan las letras «www» de las direcciones web?",
+   "answers": [
+    "Web World Wireless",
+    "Wide Web Works",
+    "World Web Window",
+    "World Wide Web"
+   ],
+   "correct": 3,
+   "explanation": "Tim Berners-Lee creó la World Wide Web en el CERN en 1989."
+  },
+  {
+   "id": "cul-118",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos países forman la Unión Europea?",
+   "answers": [
+    "25",
+    "28",
+    "27",
+    "30"
+   ],
+   "correct": 2,
+   "explanation": "La UE tiene 27 miembros desde que el Reino Unido la abandonó en 2020."
+  },
+  {
+   "id": "cul-119",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántas estrellas tiene la bandera de la Unión Europea?",
+   "answers": [
+    "27",
+    "15",
+    "10",
+    "12"
+   ],
+   "correct": 3,
+   "explanation": "Las 12 estrellas simbolizan la unidad y la perfección; no dependen del número de países."
+  },
+  {
+   "id": "cul-120",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué ave se come tradicionalmente en Acción de Gracias en Estados Unidos?",
+   "answers": [
+    "El pollo",
+    "El pato",
+    "El pavo",
+    "La codorniz"
+   ],
+   "correct": 2,
+   "explanation": "Acción de Gracias se celebra el cuarto jueves de noviembre con una gran cena de pavo."
+  },
+  {
+   "id": "cul-121",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué fiesta valenciana termina quemando grandes monumentos en la «cremà»?",
+   "answers": [
+    "La Tomatina",
+    "Las Hogueras de San Juan",
+    "Las Fallas",
+    "Moros y Cristianos"
+   ],
+   "correct": 2,
+   "explanation": "Las Fallas se celebran en marzo y acaban la noche del 19, día de San José."
+  },
+  {
+   "id": "cul-122",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué ciudad se celebran los Sanfermines?",
+   "answers": [
+    "Bilbao",
+    "Logroño",
+    "Pamplona",
+    "Burgos"
+   ],
+   "correct": 2,
+   "explanation": "Los Sanfermines empiezan el 6 de julio con el chupinazo y son famosos por los encierros."
+  },
+  {
+   "id": "cul-123",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué consiste la Tomatina de Buñol?",
+   "answers": [
+    "En cocinar gazpacho",
+    "En lanzarse tomates",
+    "En pisar uva",
+    "En una carrera de toros"
+   ],
+   "correct": 1,
+   "explanation": "Cada último miércoles de agosto miles de personas se lanzan toneladas de tomates maduros."
+  },
+  {
+   "id": "cul-124",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llaman las torres humanas tradicionales de Cataluña?",
+   "answers": [
+    "Castells",
+    "Sardanas",
+    "Correfocs",
+    "Gegants"
+   ],
+   "correct": 0,
+   "explanation": "Los castells son Patrimonio Cultural Inmaterial de la Humanidad desde 2010; en lo alto sube un niño, el «enxaneta»."
+  },
+  {
+   "id": "cul-125",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué idioma se habla en los Países Bajos?",
+   "answers": [
+    "Alemán",
+    "Danés",
+    "Flamenco",
+    "Neerlandés"
+   ],
+   "correct": 3,
+   "explanation": "El neerlandés (holandés) se habla también en Flandes, en Bélgica, y en Surinam."
+  },
+  {
+   "id": "cul-126",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántas lenguas nacionales tiene Suiza?",
+   "answers": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct": 2,
+   "explanation": "Suiza tiene cuatro lenguas nacionales: alemán, francés, italiano y romanche."
+  },
+  {
+   "id": "cul-127",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos signos tiene el zodiaco occidental?",
+   "answers": [
+    "10",
+    "12",
+    "13",
+    "7"
+   ],
+   "correct": 1,
+   "explanation": "Van de Aries a Piscis, uno por cada mes aproximadamente."
+  },
+  {
+   "id": "cul-128",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué pieza de ajedrez se mueve en forma de «L»?",
+   "answers": [
+    "El alfil",
+    "El caballo",
+    "La torre",
+    "La dama"
+   ],
+   "correct": 1,
+   "explanation": "El caballo es la única pieza que puede saltar por encima de las demás."
+  },
+  {
+   "id": "cul-129",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántas casillas tiene un tablero de ajedrez?",
+   "answers": [
+    "36",
+    "81",
+    "64",
+    "100"
+   ],
+   "correct": 2,
+   "explanation": "El tablero tiene 8 filas y 8 columnas: 8 × 8 = 64 casillas, alternando blancas y negras."
+  },
+  {
+   "id": "cul-130",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué ciudad es conocida como «la Gran Manzana»?",
+   "answers": [
+    "Chicago",
+    "Los Ángeles",
+    "Nueva York",
+    "Boston"
+   ],
+   "correct": 2,
+   "explanation": "El apodo se popularizó en los años veinte y una campaña turística lo relanzó en los setenta."
+  },
+  {
+   "id": "cul-131",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué ciudad es conocida como «la Ciudad Eterna»?",
+   "answers": [
+    "Atenas",
+    "Jerusalén",
+    "Estambul",
+    "Roma"
+   ],
+   "correct": 3,
+   "explanation": "Los poetas romanos ya la llamaban así porque creían que el imperio duraría para siempre."
+  },
+  {
+   "id": "cul-132",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué empresa creó el iPhone?",
+   "answers": [
+    "Apple",
+    "Samsung",
+    "Google",
+    "Nokia"
+   ],
+   "correct": 0,
+   "explanation": "Steve Jobs presentó el primer iPhone en enero de 2007."
+  },
+  {
+   "id": "cul-133",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién fundó Microsoft junto a Paul Allen en 1975?",
+   "answers": [
+    "Steve Jobs",
+    "Mark Zuckerberg",
+    "Bill Gates",
+    "Larry Page"
+   ],
+   "correct": 2,
+   "explanation": "Bill Gates y Paul Allen eran amigos de la infancia; Windows llegó en 1985."
+  },
+  {
+   "id": "cul-134",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué red social tuvo un pájaro azul como logotipo hasta 2023?",
+   "answers": [
+    "Twitter",
+    "Facebook",
+    "Instagram",
+    "Telegram"
+   ],
+   "correct": 0,
+   "explanation": "En 2023 Twitter pasó a llamarse X y cambió el pájaro por una letra X."
+  },
+  {
+   "id": "cul-135",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué significa la expresión latina «in situ»?",
+   "answers": [
+    "Por escrito",
+    "De memoria",
+    "En el lugar",
+    "Para siempre"
+   ],
+   "correct": 2,
+   "explanation": "«In situ» se usa para decir que algo se hace o se estudia en su sitio original."
+  },
+  {
+   "id": "cul-136",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué es un ornitólogo?",
+   "answers": [
+    "Un experto en aves",
+    "Un experto en reptiles",
+    "Un médico de los oídos",
+    "Un experto en minerales"
+   ],
+   "correct": 0,
+   "explanation": "«Ornito» viene del griego «órnis», que significa pájaro."
+  },
+  {
+   "id": "cul-137",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué museo de Florencia se expone «El nacimiento de Venus», de Botticelli?",
+   "answers": [
+    "Galería Uffizi",
+    "Museos Vaticanos",
+    "Galería Borghese",
+    "Museo del Louvre"
+   ],
+   "correct": 0,
+   "explanation": "La Galería Uffizi guarda una de las mejores colecciones del Renacimiento italiano."
+  },
+  {
+   "id": "cul-138",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué celebra el Día Internacional de la Mujer, el 8 de marzo?",
+   "answers": [
+    "El Día de la Madre",
+    "El inicio de la primavera",
+    "La fundación de la ONU",
+    "La lucha por la igualdad de las mujeres"
+   ],
+   "correct": 3,
+   "explanation": "La ONU lo celebra oficialmente desde 1975 para reivindicar los derechos de las mujeres."
+  },
+  {
+   "id": "cul-139",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué tipo de animal es una orca?",
+   "answers": [
+    "Un pez",
+    "Un reptil",
+    "Un mamífero",
+    "Un tiburón"
+   ],
+   "correct": 2,
+   "explanation": "La orca es el mayor miembro de la familia de los delfines y respira aire con pulmones."
+  },
+  {
+   "id": "cul-140",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué animal es el símbolo nacional de Australia junto al emú en su escudo?",
+   "answers": [
+    "El canguro",
+    "El koala",
+    "El ornitorrinco",
+    "El dingo"
+   ],
+   "correct": 0,
+   "explanation": "El canguro y el emú aparecen en el escudo porque, según se dice, no suelen caminar hacia atrás."
+  },
+  {
+   "id": "cul-141",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué fiesta se celebra la noche del 31 de octubre con disfraces y calabazas?",
+   "answers": [
+    "Carnaval",
+    "Navidad",
+    "Halloween",
+    "San Juan"
+   ],
+   "correct": 2,
+   "explanation": "Halloween viene de «All Hallows' Eve», la víspera de Todos los Santos."
+  },
+  {
+   "id": "cul-142",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama la fiesta catalana de castañas y panellets que se celebra por Todos los Santos?",
+   "answers": [
+    "Calçotada",
+    "Diada",
+    "Revetlla",
+    "Castanyada"
+   ],
+   "correct": 3,
+   "explanation": "La noche del 31 de octubre se comen castañas asadas, boniatos y panellets."
   }
  ]
 }

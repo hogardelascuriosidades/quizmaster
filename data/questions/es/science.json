@@ -1382,6 +1382,801 @@
    ],
    "correct": 1,
    "explanation": "El observatorio LIGO las detectó en septiembre de 2015, procedentes del choque de dos agujeros negros."
+  },
+  {
+   "id": "cie-093",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué gas expulsamos al espirar?",
+   "answers": [
+    "Dióxido de carbono",
+    "Oxígeno",
+    "Helio",
+    "Hidrógeno"
+   ],
+   "correct": 0,
+   "explanation": "Al respirar tomamos oxígeno y expulsamos dióxido de carbono, que producen nuestras células al obtener energía."
+  },
+  {
+   "id": "cie-094",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuáles son los tres estados de la materia que se estudian en la escuela?",
+   "answers": [
+    "Frío, templado y caliente",
+    "Sólido, líquido y gaseoso",
+    "Duro, blando y elástico",
+    "Agua, aire y tierra"
+   ],
+   "correct": 1,
+   "explanation": "El agua puede ser hielo (sólido), agua (líquido) o vapor (gas). Existe un cuarto estado, el plasma, como en las estrellas."
+  },
+  {
+   "id": "cie-095",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál de estos animales es un reptil?",
+   "answers": [
+    "La tortuga",
+    "La rana",
+    "El delfín",
+    "El pingüino"
+   ],
+   "correct": 0,
+   "explanation": "Los reptiles, como tortugas, lagartos y serpientes, tienen escamas y ponen huevos con cáscara. La rana es un anfibio."
+  },
+  {
+   "id": "cie-096",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué planeta es famoso por su Gran Mancha Roja, una tormenta gigante?",
+   "answers": [
+    "Marte",
+    "Saturno",
+    "Venus",
+    "Júpiter"
+   ],
+   "correct": 3,
+   "explanation": "La Gran Mancha Roja de Júpiter es una tormenta más grande que la Tierra que se observa desde hace siglos."
+  },
+  {
+   "id": "cie-097",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué órgano del cuerpo usamos para pensar?",
+   "answers": [
+    "El cerebro",
+    "El corazón",
+    "El estómago",
+    "El hígado"
+   ],
+   "correct": 0,
+   "explanation": "El cerebro, protegido por el cráneo, controla los movimientos, los sentidos, la memoria y el pensamiento."
+  },
+  {
+   "id": "cie-098",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el ave más grande del mundo?",
+   "answers": [
+    "El águila real",
+    "El cóndor",
+    "El avestruz",
+    "El pingüino emperador"
+   ],
+   "correct": 2,
+   "explanation": "El avestruz puede superar los 2,5 metros de altura y los 100 kg. No vuela, pero corre a más de 60 km/h."
+  },
+  {
+   "id": "cie-099",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué parte de la planta se hace sobre todo la fotosíntesis?",
+   "answers": [
+    "En las raíces",
+    "En las hojas",
+    "En las flores",
+    "En las semillas"
+   ],
+   "correct": 1,
+   "explanation": "Las hojas tienen clorofila, el pigmento verde que captura la luz del sol para fabricar alimento."
+  },
+  {
+   "id": "cie-100",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué pasa si acercas los polos norte de dos imanes?",
+   "answers": [
+    "Se atraen",
+    "Se repelen",
+    "Se calientan",
+    "Se pegan para siempre"
+   ],
+   "correct": 1,
+   "explanation": "Los polos iguales se repelen y los polos opuestos (norte y sur) se atraen."
+  },
+  {
+   "id": "cie-101",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos sentidos tiene el ser humano según la división tradicional?",
+   "answers": [
+    "4",
+    "6",
+    "7",
+    "5"
+   ],
+   "correct": 3,
+   "explanation": "Tradicionalmente se cuentan cinco: vista, oído, olfato, gusto y tacto. Hoy se sabe que también existen otros, como el equilibrio."
+  },
+  {
+   "id": "cie-102",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué animales tienen el cuerpo cubierto de plumas?",
+   "answers": [
+    "Los reptiles",
+    "Las aves",
+    "Los peces",
+    "Los anfibios"
+   ],
+   "correct": 1,
+   "explanation": "Las plumas son exclusivas de las aves y les sirven para volar, mantener el calor y lucirse."
+  },
+  {
+   "id": "cie-103",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué células de la sangre transportan el oxígeno?",
+   "answers": [
+    "Los glóbulos rojos",
+    "Los glóbulos blancos",
+    "Las plaquetas",
+    "Las neuronas"
+   ],
+   "correct": 0,
+   "explanation": "Los glóbulos rojos contienen hemoglobina, una proteína con hierro que se une al oxígeno y le da a la sangre su color."
+  },
+  {
+   "id": "cie-104",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el recorrido del agua que se evapora, forma nubes y vuelve a caer como lluvia?",
+   "answers": [
+    "La fotosíntesis",
+    "La erosión",
+    "La marea",
+    "El ciclo del agua"
+   ],
+   "correct": 3,
+   "explanation": "En el ciclo del agua, el sol evapora el agua, el vapor se condensa en nubes y vuelve a la tierra como lluvia o nieve."
+  },
+  {
+   "id": "cie-105",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué planeta del sistema solar está más lejos del Sol?",
+   "answers": [
+    "Urano",
+    "Saturno",
+    "Plutón",
+    "Neptuno"
+   ],
+   "correct": 3,
+   "explanation": "Neptuno es el octavo y último planeta. Plutón, más lejano, se considera un planeta enano desde 2006."
+  },
+  {
+   "id": "cie-106",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el animal terrestre más grande del mundo?",
+   "answers": [
+    "El rinoceronte blanco",
+    "El hipopótamo",
+    "La jirafa",
+    "El elefante africano"
+   ],
+   "correct": 3,
+   "explanation": "Un elefante africano macho puede pesar más de 6 toneladas. La jirafa es el más alto, pero no el más pesado."
+  },
+  {
+   "id": "cie-107",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué hueso protege el cerebro?",
+   "answers": [
+    "La columna vertebral",
+    "El esternón",
+    "La pelvis",
+    "El cráneo"
+   ],
+   "correct": 3,
+   "explanation": "El cráneo está formado por varios huesos unidos que forman una caja resistente alrededor del cerebro."
+  },
+  {
+   "id": "cie-108",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué hacen las abejas al ir de flor en flor, además de recoger néctar?",
+   "answers": [
+    "Fabrican semillas",
+    "Polinizan las plantas",
+    "Riegan las flores",
+    "Comen hojas"
+   ],
+   "correct": 1,
+   "explanation": "Al moverse entre flores transportan polen, lo que permite que muchas plantas den frutos y semillas."
+  },
+  {
+   "id": "cie-109",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama nuestra galaxia?",
+   "answers": [
+    "Andrómeda",
+    "La Vía Láctea",
+    "La Nube de Magallanes",
+    "El Cinturón de Orión"
+   ],
+   "correct": 1,
+   "explanation": "El sistema solar está en uno de los brazos de la Vía Láctea, una galaxia espiral con cientos de miles de millones de estrellas."
+  },
+  {
+   "id": "cie-110",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué tipo de energía se obtiene del viento?",
+   "answers": [
+    "Eólica",
+    "Solar",
+    "Hidráulica",
+    "Nuclear"
+   ],
+   "correct": 0,
+   "explanation": "Los aerogeneradores transforman la fuerza del viento en electricidad. El nombre viene de Eolo, dios griego de los vientos."
+  },
+  {
+   "id": "cie-111",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántas cavidades (cámaras) tiene el corazón humano?",
+   "answers": [
+    "2",
+    "3",
+    "6",
+    "4"
+   ],
+   "correct": 3,
+   "explanation": "El corazón tiene dos aurículas arriba y dos ventrículos abajo, separados en lado derecho e izquierdo."
+  },
+  {
+   "id": "cie-112",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué gas emitido por las actividades humanas es el principal causante del calentamiento global?",
+   "answers": [
+    "Oxígeno",
+    "Nitrógeno",
+    "Helio",
+    "Dióxido de carbono"
+   ],
+   "correct": 3,
+   "explanation": "Quemar carbón, petróleo y gas libera dióxido de carbono, que retiene calor en la atmósfera."
+  },
+  {
+   "id": "cie-113",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué científico descubrió la radiactividad natural en 1896?",
+   "answers": [
+    "Henri Becquerel",
+    "Pierre Curie",
+    "Wilhelm Röntgen",
+    "Ernest Rutherford"
+   ],
+   "correct": 0,
+   "explanation": "Becquerel vio que unas sales de uranio velaban placas fotográficas sin luz. Compartió el Nobel de 1903 con los Curie."
+  },
+  {
+   "id": "cie-114",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el símbolo químico del sodio?",
+   "answers": [
+    "So",
+    "S",
+    "Na",
+    "Sd"
+   ],
+   "correct": 2,
+   "explanation": "Na viene del latín «natrium». S es el azufre."
+  },
+  {
+   "id": "cie-115",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el símbolo químico del potasio?",
+   "answers": [
+    "K",
+    "P",
+    "Po",
+    "Pt"
+   ],
+   "correct": 0,
+   "explanation": "K viene de «kalium». P es el fósforo, Po el polonio y Pt el platino."
+  },
+  {
+   "id": "cie-116",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántos días terrestres dura aproximadamente un año en Marte?",
+   "answers": [
+    "365",
+    "225",
+    "1.200",
+    "687"
+   ],
+   "correct": 3,
+   "explanation": "Marte está más lejos del Sol y tarda unos 687 días en completar su órbita, casi dos años terrestres."
+  },
+  {
+   "id": "cie-117",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué planeta un día dura más que un año?",
+   "answers": [
+    "Mercurio",
+    "Venus",
+    "Marte",
+    "Neptuno"
+   ],
+   "correct": 1,
+   "explanation": "Venus tarda unos 243 días terrestres en girar sobre sí mismo y solo unos 225 en dar la vuelta al Sol."
+  },
+  {
+   "id": "cie-118",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la gran galaxia más cercana a la Vía Láctea?",
+   "answers": [
+    "El Sombrero",
+    "El Remolino",
+    "La galaxia del Triángulo",
+    "Andrómeda"
+   ],
+   "correct": 3,
+   "explanation": "Andrómeda está a unos 2,5 millones de años luz y se puede ver a simple vista en noches muy oscuras."
+  },
+  {
+   "id": "cie-119",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué energía aprovecha el calor del interior de la Tierra?",
+   "answers": [
+    "Mareomotriz",
+    "Geotérmica",
+    "Eólica",
+    "Fotovoltaica"
+   ],
+   "correct": 1,
+   "explanation": "Islandia obtiene gran parte de su calefacción y electricidad de la energía geotérmica."
+  },
+  {
+   "id": "cie-120",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué órganos filtran la sangre y producen la orina?",
+   "answers": [
+    "Los pulmones",
+    "El estómago",
+    "Los riñones",
+    "El corazón"
+   ],
+   "correct": 2,
+   "explanation": "Los dos riñones filtran unos 180 litros de sangre al día y eliminan los desechos con la orina."
+  },
+  {
+   "id": "cie-121",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escala, creada en 1935, se hizo famosa para medir la magnitud de los terremotos?",
+   "answers": [
+    "Beaufort",
+    "Mohs",
+    "Celsius",
+    "Richter"
+   ],
+   "correct": 3,
+   "explanation": "Charles Richter la creó en California. La escala de Beaufort mide el viento y la de Mohs, la dureza de los minerales."
+  },
+  {
+   "id": "cie-122",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el mineral más duro de la escala de Mohs?",
+   "answers": [
+    "El diamante",
+    "El cuarzo",
+    "El talco",
+    "El topacio"
+   ],
+   "correct": 0,
+   "explanation": "El diamante tiene la máxima dureza, 10. El talco es el más blando, con 1."
+  },
+  {
+   "id": "cie-123",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama la capa más externa de la Tierra, sobre la que vivimos?",
+   "answers": [
+    "El manto",
+    "La corteza",
+    "El núcleo",
+    "La atmósfera"
+   ],
+   "correct": 1,
+   "explanation": "La corteza es una capa fina de roca: bajo los océanos mide unos 7 km y bajo los continentes, unos 35 km."
+  },
+  {
+   "id": "cie-124",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué parte de la Tierra está formada sobre todo por hierro y níquel?",
+   "answers": [
+    "La corteza",
+    "El núcleo",
+    "El manto",
+    "La hidrosfera"
+   ],
+   "correct": 1,
+   "explanation": "El núcleo externo es líquido y su movimiento genera el campo magnético terrestre; el interno es sólido."
+  },
+  {
+   "id": "cie-125",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué unidad se mide la energía en el Sistema Internacional?",
+   "answers": [
+    "Julio",
+    "Voltio",
+    "Kelvin",
+    "Metro"
+   ],
+   "correct": 0,
+   "explanation": "El julio debe su nombre a James Prescott Joule. Una caloría equivale a unos 4,18 julios."
+  },
+  {
+   "id": "cie-126",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué sabio griego gritó «¡Eureka!» al descubrir el principio de flotación?",
+   "answers": [
+    "Pitágoras",
+    "Arquímedes",
+    "Euclides",
+    "Aristóteles"
+   ],
+   "correct": 1,
+   "explanation": "Según la leyenda, Arquímedes lo descubrió en el baño al ver cómo subía el agua cuando se metía."
+  },
+  {
+   "id": "cie-127",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién desarrolló en 1796 la primera vacuna, contra la viruela?",
+   "answers": [
+    "Louis Pasteur",
+    "Edward Jenner",
+    "Alexander Fleming",
+    "Robert Koch"
+   ],
+   "correct": 1,
+   "explanation": "Jenner usó material de la viruela de las vacas; de ahí viene la palabra «vacuna»."
+  },
+  {
+   "id": "cie-128",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué científico francés dio nombre al proceso de calentar la leche para eliminar microbios?",
+   "answers": [
+    "Louis Pasteur",
+    "Antoine Lavoisier",
+    "Marie Curie",
+    "Blaise Pascal"
+   ],
+   "correct": 0,
+   "explanation": "Pasteur demostró que los microbios causan la fermentación y muchas enfermedades. También creó la vacuna contra la rabia."
+  },
+  {
+   "id": "cie-129",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué vasos sanguíneos llevan la sangre desde el corazón al resto del cuerpo?",
+   "answers": [
+    "Las arterias",
+    "Las venas",
+    "Los capilares linfáticos",
+    "Los nervios"
+   ],
+   "correct": 0,
+   "explanation": "Las arterias llevan la sangre que sale del corazón; las venas la devuelven. Los capilares conectan ambas."
+  },
+  {
+   "id": "cie-130",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos pares de costillas tiene normalmente una persona?",
+   "answers": [
+    "10",
+    "14",
+    "12",
+    "24"
+   ],
+   "correct": 2,
+   "explanation": "Tenemos 12 pares, 24 costillas en total, que protegen el corazón y los pulmones."
+  },
+  {
+   "id": "cie-131",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué elemento químico se representa con la letra O?",
+   "answers": [
+    "Oro",
+    "Osmio",
+    "Ozono",
+    "Oxígeno"
+   ],
+   "correct": 3,
+   "explanation": "El oxígeno es el elemento 8. El oro es Au, el osmio Os, y el ozono no es un elemento sino una molécula de tres átomos de oxígeno."
+  },
+  {
+   "id": "cie-132",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué mide un año luz?",
+   "answers": [
+    "Un tiempo",
+    "Una velocidad",
+    "Un brillo",
+    "Una distancia"
+   ],
+   "correct": 3,
+   "explanation": "Es la distancia que recorre la luz en un año: unos 9,46 billones de kilómetros."
+  },
+  {
+   "id": "cie-133",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es el número atómico del oxígeno?",
+   "answers": [
+    "8",
+    "6",
+    "16",
+    "12"
+   ],
+   "correct": 0,
+   "explanation": "El oxígeno tiene 8 protones. Su isótopo más común tiene una masa de 16."
+  },
+  {
+   "id": "cie-134",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué astrónomo polaco propuso en 1543 que la Tierra gira alrededor del Sol?",
+   "answers": [
+    "Tycho Brahe",
+    "Galileo Galilei",
+    "Nicolás Copérnico",
+    "Claudio Ptolomeo"
+   ],
+   "correct": 2,
+   "explanation": "Copérnico publicó su modelo heliocéntrico el año de su muerte. Ptolomeo defendía que la Tierra era el centro."
+  },
+  {
+   "id": "cie-135",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué científico, nacido en Nueva Zelanda, descubrió el núcleo del átomo en 1911?",
+   "answers": [
+    "Niels Bohr",
+    "Max Planck",
+    "Enrico Fermi",
+    "Ernest Rutherford"
+   ],
+   "correct": 3,
+   "explanation": "Rutherford lanzó partículas alfa contra una lámina de oro y vio que algunas rebotaban: el átomo tenía un núcleo pequeño y denso."
+  },
+  {
+   "id": "cie-136",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué científica estadounidense descubrió los «genes saltarines» y ganó el Nobel en 1983?",
+   "answers": [
+    "Rosalind Franklin",
+    "Rachel Carson",
+    "Barbara McClintock",
+    "Jennifer Doudna"
+   ],
+   "correct": 2,
+   "explanation": "McClintock descubrió en el maíz que algunos fragmentos de ADN cambian de lugar en el genoma."
+  },
+  {
+   "id": "cie-137",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué tipo de enlace une los átomos de hidrógeno y oxígeno dentro de una molécula de agua?",
+   "answers": [
+    "Covalente",
+    "Iónico",
+    "Metálico",
+    "Magnético"
+   ],
+   "correct": 0,
+   "explanation": "En el enlace covalente los átomos comparten electrones. Entre moléculas de agua distintas actúan los puentes de hidrógeno."
+  },
+  {
+   "id": "cie-138",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué parte de la célula vegetal realiza la fotosíntesis?",
+   "answers": [
+    "El cloroplasto",
+    "La mitocondria",
+    "El núcleo",
+    "La vacuola"
+   ],
+   "correct": 0,
+   "explanation": "Los cloroplastos contienen clorofila. Las células animales no los tienen."
+  },
+  {
+   "id": "cie-139",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué molécula almacena y transporta la energía dentro de las células?",
+   "answers": [
+    "ADN",
+    "ATP",
+    "ARN",
+    "Glucógeno"
+   ],
+   "correct": 1,
+   "explanation": "El ATP (adenosín trifosfato) libera energía al romper uno de sus enlaces de fosfato. Lo producen sobre todo las mitocondrias."
+  },
+  {
+   "id": "cie-140",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Dónde está el punto más profundo conocido de los océanos?",
+   "answers": [
+    "En la fosa de Puerto Rico",
+    "En el mar Muerto",
+    "En el golfo de México",
+    "En la fosa de las Marianas"
+   ],
+   "correct": 3,
+   "explanation": "El abismo Challenger, en la fosa de las Marianas (Pacífico), supera los 10.900 metros de profundidad."
+  },
+  {
+   "id": "cie-141",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué planeta enano se encuentra en el cinturón de asteroides, entre Marte y Júpiter?",
+   "answers": [
+    "Plutón",
+    "Eris",
+    "Ceres",
+    "Makemake"
+   ],
+   "correct": 2,
+   "explanation": "Ceres es el objeto más grande del cinturón de asteroides. La sonda Dawn lo visitó en 2015."
+  },
+  {
+   "id": "cie-142",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la temperatura aproximada de la superficie del Sol?",
+   "answers": [
+    "550 °C",
+    "5.500 °C",
+    "55.000 °C",
+    "1.500.000 °C"
+   ],
+   "correct": 1,
+   "explanation": "La superficie visible del Sol ronda los 5.500 °C, mientras que su núcleo alcanza unos 15 millones de grados."
+  },
+  {
+   "id": "cie-143",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué gas radiactivo, incoloro e inodoro, puede acumularse en sótanos de zonas graníticas?",
+   "answers": [
+    "Argón",
+    "Radón",
+    "Neón",
+    "Cloro"
+   ],
+   "correct": 1,
+   "explanation": "El radón procede de la desintegración del uranio de algunas rocas. Ventilar las casas reduce su concentración."
+  },
+  {
+   "id": "cie-144",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué ley dice que, a temperatura constante, el volumen de un gas disminuye al aumentar la presión?",
+   "answers": [
+    "La ley de Ohm",
+    "La ley de Hooke",
+    "La ley de Boyle",
+    "La ley de Snell"
+   ],
+   "correct": 2,
+   "explanation": "Robert Boyle la publicó en 1662: si se duplica la presión de un gas, su volumen se reduce a la mitad."
+  },
+  {
+   "id": "cie-145",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué estación empieza en el hemisferio norte con el solsticio de junio?",
+   "answers": [
+    "La primavera",
+    "El otoño",
+    "El verano",
+    "El invierno"
+   ],
+   "correct": 2,
+   "explanation": "Hacia el 21 de junio el Sol alcanza su punto más alto en el hemisferio norte: es el día más largo del año allí."
   }
  ]
 }

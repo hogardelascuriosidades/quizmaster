@@ -1367,6 +1367,801 @@
    ],
    "correct": 3,
    "explanation": "Michael Schumacher va guanyar set títols (1994, 1995 i del 2000 al 2004), igualat després per Lewis Hamilton."
+  },
+  {
+   "id": "dep-092",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina selecció va guanyar el Mundial de futbol del 2022, disputat a Qatar?",
+   "answers": [
+    "França",
+    "Croàcia",
+    "Marroc",
+    "Argentina"
+   ],
+   "correct": 3,
+   "explanation": "L'Argentina va vèncer França en la tanda de penals després d'un 3-3 en una final històrica."
+  },
+  {
+   "id": "dep-093",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina selecció va guanyar el Mundial femení de futbol del 2023?",
+   "answers": [
+    "Anglaterra",
+    "Suècia",
+    "Estats Units",
+    "Espanya"
+   ],
+   "correct": 3,
+   "explanation": "Espanya va vèncer 1-0 Anglaterra a Sydney amb un gol d'Olga Carmona."
+  },
+  {
+   "id": "dep-094",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va marcar el gol d'Espanya a la final del Mundial del 2010?",
+   "answers": [
+    "David Villa",
+    "Fernando Torres",
+    "Xavi Hernández",
+    "Andrés Iniesta"
+   ],
+   "correct": 3,
+   "explanation": "Iniesta va marcar al minut 116 de la pròrroga contra els Països Baixos a Johannesburg."
+  },
+  {
+   "id": "dep-095",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants Mundials de futbol va guanyar Pelé com a jugador?",
+   "answers": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "correct": 0,
+   "explanation": "Pelé va guanyar amb el Brasil els Mundials del 1958, 1962 i 1970; és l'únic jugador amb tres títols."
+  },
+  {
+   "id": "dep-096",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Contra quina selecció va marcar Maradona el gol de «la mà de Déu» el 1986?",
+   "answers": [
+    "Anglaterra",
+    "Alemanya",
+    "Itàlia",
+    "Bèlgica"
+   ],
+   "correct": 0,
+   "explanation": "Als quarts de final de Mèxic 86 Maradona va marcar amb la mà i, minuts després, el «gol del segle»."
+  },
+  {
+   "id": "dep-097",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quina selecció va vèncer Espanya a la final de l'Eurocopa 2024?",
+   "answers": [
+    "França",
+    "Alemanya",
+    "Itàlia",
+    "Anglaterra"
+   ],
+   "correct": 3,
+   "explanation": "Espanya va guanyar 2-1 a Berlín amb gols de Nico Williams i Mikel Oyarzabal."
+  },
+  {
+   "id": "dep-098",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Contra quin equip va guanyar el Reial Madrid la final de la Lliga de Campions del 2024?",
+   "answers": [
+    "Bayern de Munic",
+    "Liverpool",
+    "Borussia Dortmund",
+    "Inter de Milà"
+   ],
+   "correct": 2,
+   "explanation": "El Reial Madrid va guanyar 2-0 a Wembley i va sumar la quinzena Copa d'Europa."
+  },
+  {
+   "id": "dep-099",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina futbolista espanyola va guanyar la Pilota d'Or femenina el 2023?",
+   "answers": [
+    "Alexia Putellas",
+    "Aitana Bonmatí",
+    "Jenni Hermoso",
+    "Salma Paralluelo"
+   ],
+   "correct": 1,
+   "explanation": "Aitana Bonmatí va recollir la Pilota d'Or del 2023 després de guanyar el Mundial amb Espanya."
+  },
+  {
+   "id": "dep-100",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quina distància de la porteria hi ha el punt de penal en futbol?",
+   "answers": [
+    "9 metres",
+    "12 metres",
+    "11 metres",
+    "16 metres"
+   ],
+   "correct": 2,
+   "explanation": "El punt de penal és a 11 metres (12 iardes) de la línia de gol."
+  },
+  {
+   "id": "dep-101",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena la infracció d'un atacant que és per davant del penúltim defensor quan li passen la pilota?",
+   "answers": [
+    "Fora de joc",
+    "Falta en atac",
+    "Mans",
+    "Servei de banda"
+   ],
+   "correct": 0,
+   "explanation": "El fora de joc es xiula si l'atacant és més avançat que el penúltim defensor en el moment de la passada."
+  },
+  {
+   "id": "dep-102",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Amb quantes faltes personals queda eliminat un jugador de bàsquet amb regles FIBA?",
+   "answers": [
+    "4",
+    "6",
+    "5",
+    "7"
+   ],
+   "correct": 2,
+   "explanation": "Amb regles FIBA un jugador queda fora del partit amb 5 faltes; a l'NBA en calen 6."
+  },
+  {
+   "id": "dep-103",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quin equip de l'NBA va guanyar Michael Jordan els seus sis anells?",
+   "answers": [
+    "Los Angeles Lakers",
+    "Chicago Bulls",
+    "Boston Celtics",
+    "Washington Wizards"
+   ],
+   "correct": 1,
+   "explanation": "Jordan va guanyar dos «triplets» amb els Bulls: 1991-1993 i 1996-1998."
+  },
+  {
+   "id": "dep-104",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin jugador va superar el 2023 Kareem Abdul-Jabbar com a màxim anotador de la història de l'NBA?",
+   "answers": [
+    "Kevin Durant",
+    "LeBron James",
+    "Stephen Curry",
+    "Kobe Bryant"
+   ],
+   "correct": 1,
+   "explanation": "LeBron James va batre el febrer del 2023 un rècord que Abdul-Jabbar tenia des del 1984."
+  },
+  {
+   "id": "dep-105",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina selecció va guanyar l'Eurobasket masculí del 2022?",
+   "answers": [
+    "França",
+    "Sèrbia",
+    "Espanya",
+    "Eslovènia"
+   ],
+   "correct": 2,
+   "explanation": "Espanya va vèncer França a la final de Berlín i va aconseguir el quart títol europeu."
+  },
+  {
+   "id": "dep-106",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina ciutat australiana es juga l'Open d'Austràlia de tennis?",
+   "answers": [
+    "Melbourne",
+    "Sydney",
+    "Brisbane",
+    "Perth"
+   ],
+   "correct": 0,
+   "explanation": "L'Open d'Austràlia obre la temporada de Grand Slam cada gener a Melbourne."
+  },
+  {
+   "id": "dep-107",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Sobre quina superfície es juga l'US Open de tennis?",
+   "answers": [
+    "Herba",
+    "Terra batuda",
+    "Pista dura",
+    "Moqueta"
+   ],
+   "correct": 2,
+   "explanation": "L'US Open es juga en pista dura a Flushing Meadows, Nova York."
+  },
+  {
+   "id": "dep-108",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena en tennis el servei que el rival ni tan sols aconsegueix tocar?",
+   "answers": [
+    "Smash",
+    "Lob",
+    "Ace",
+    "Passing"
+   ],
+   "correct": 2,
+   "explanation": "Un ace és un servei vàlid que el restador no arriba a tocar amb la raqueta."
+  },
+  {
+   "id": "dep-109",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és el tennista Novak Djokovic?",
+   "answers": [
+    "Croàcia",
+    "Sèrbia",
+    "Rússia",
+    "Montenegro"
+   ],
+   "correct": 1,
+   "explanation": "Djokovic va néixer a Belgrad el 1987 i ha guanyat més títols de Grand Slam que cap altre home."
+  },
+  {
+   "id": "dep-110",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin tennista espanyol va guanyar Wimbledon el 2023 després de vèncer Djokovic a la final?",
+   "answers": [
+    "Rafael Nadal",
+    "David Ferrer",
+    "Pablo Carreño",
+    "Carlos Alcaraz"
+   ],
+   "correct": 3,
+   "explanation": "Alcaraz va guanyar la final en cinc sets i va repetir títol el 2024, de nou contra Djokovic."
+  },
+  {
+   "id": "dep-111",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants títols individuals de Grand Slam va guanyar Rafael Nadal?",
+   "answers": [
+    "20",
+    "24",
+    "22",
+    "18"
+   ],
+   "correct": 2,
+   "explanation": "Nadal va guanyar 22 Grand Slams, 14 d'ells a Roland Garros, abans de retirar-se el 2024."
+  },
+  {
+   "id": "dep-112",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Com s'anomena la competició de tennis per equips nacionals femenins, equivalent a la Copa Davis?",
+   "answers": [
+    "Billie Jean King Cup",
+    "Copa Hopman",
+    "Copa Laver",
+    "Copa Wightman"
+   ],
+   "correct": 0,
+   "explanation": "Fins al 2020 es deia Copa Federació (Fed Cup); es va rebatejar en honor de Billie Jean King."
+  },
+  {
+   "id": "dep-113",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina escuderia de Fórmula 1 té com a símbol un cavall rampant?",
+   "answers": [
+    "McLaren",
+    "Ferrari",
+    "Red Bull",
+    "Mercedes"
+   ],
+   "correct": 1,
+   "explanation": "El «cavallino rampante» de Ferrari prové de l'avió de l'aviador italià Francesco Baracca."
+  },
+  {
+   "id": "dep-114",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin país es corre el Gran Premi de F1 pels carrers de Montecarlo?",
+   "answers": [
+    "Mònaco",
+    "França",
+    "Itàlia",
+    "Bèlgica"
+   ],
+   "correct": 0,
+   "explanation": "El Gran Premi de Mònaco es disputa des del 1929 en un estret circuit urbà."
+  },
+  {
+   "id": "dep-115",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin color és el mallot del líder de la Volta a Espanya?",
+   "answers": [
+    "Groc",
+    "Rosa",
+    "Verd",
+    "Vermell"
+   ],
+   "correct": 3,
+   "explanation": "Des del 2010 el líder de la Volta vesteix el mallot vermell; abans va ser groc i or, entre d'altres."
+  },
+  {
+   "id": "dep-116",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin color és la «maglia» del líder del Giro d'Itàlia?",
+   "answers": [
+    "Groc",
+    "Vermell",
+    "Rosa",
+    "Blau"
+   ],
+   "correct": 2,
+   "explanation": "La maglia rosa ve del color del paper de La Gazzetta dello Sport, el diari que va crear la cursa."
+  },
+  {
+   "id": "dep-117",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina ciutat acaba tradicionalment el Tour de França?",
+   "answers": [
+    "París",
+    "Lió",
+    "Niça",
+    "Marsella"
+   ],
+   "correct": 0,
+   "explanation": "Des del 1975 el Tour sol acabar als Camps Elisis de París; el 2024 va acabar a Niça pels Jocs Olímpics."
+  },
+  {
+   "id": "dep-118",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quantes proves formen el decatló?",
+   "answers": [
+    "8",
+    "7",
+    "12",
+    "10"
+   ],
+   "correct": 3,
+   "explanation": "El decatló masculí reuneix 10 proves en dos dies; l'heptatló femení en té 7."
+  },
+  {
+   "id": "dep-119",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Segons la llegenda, quin soldat grec va córrer de Marató a Atenes per anunciar la victòria?",
+   "answers": [
+    "Leònides",
+    "Aquil·les",
+    "Pèricles",
+    "Fidípides"
+   ],
+   "correct": 3,
+   "explanation": "La llegenda diu que Fidípides va morir després de donar la notícia; va inspirar la prova de marató del 1896."
+  },
+  {
+   "id": "dep-120",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin atleta suec ha batut una vegada i una altra el rècord mundial de salt amb perxa?",
+   "answers": [
+    "Renaud Lavillenie",
+    "Armand Duplantis",
+    "Serguei Bubka",
+    "Sam Kendricks"
+   ],
+   "correct": 1,
+   "explanation": "Armand «Mondo» Duplantis ha superat el seu propi rècord mundial més de deu vegades, per sobre dels 6 metres."
+  },
+  {
+   "id": "dep-121",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin lloc de Grècia s'encén la flama olímpica?",
+   "answers": [
+    "Atenes",
+    "Esparta",
+    "Delfos",
+    "Olímpia"
+   ],
+   "correct": 3,
+   "explanation": "La flama s'encén amb els raigs del sol i un mirall parabòlic al santuari d'Olímpia."
+  },
+  {
+   "id": "dep-122",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què significa el lema olímpic «Citius, Altius, Fortius»?",
+   "answers": [
+    "Units per l'esport",
+    "Més ràpid, més alt, més fort",
+    "L'important és participar",
+    "Pau, joc i glòria"
+   ],
+   "correct": 1,
+   "explanation": "El 2021 s'hi va afegir «Communiter», que vol dir «junts»."
+  },
+  {
+   "id": "dep-123",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va impulsar els Jocs Olímpics moderns?",
+   "answers": [
+    "Joan Antoni Samaranch",
+    "Pierre de Coubertin",
+    "Avery Brundage",
+    "Jesse Owens"
+   ],
+   "correct": 1,
+   "explanation": "El francès Pierre de Coubertin va fundar el Comitè Olímpic Internacional el 1894."
+  },
+  {
+   "id": "dep-124",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina ciutat va organitzar els Jocs Olímpics d'estiu del 2024?",
+   "answers": [
+    "Los Angeles",
+    "Tòquio",
+    "Roma",
+    "París"
+   ],
+   "correct": 3,
+   "explanation": "París va acollir els Jocs per tercera vegada, cent anys després dels del 1924."
+  },
+  {
+   "id": "dep-125",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin any es van celebrar realment els Jocs de Tòquio 2020?",
+   "answers": [
+    "2020",
+    "2022",
+    "2019",
+    "2021"
+   ],
+   "correct": 3,
+   "explanation": "Els Jocs es van ajornar un any per la pandèmia de COVID-19, però van mantenir el nom de Tòquio 2020."
+  },
+  {
+   "id": "dep-126",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin estil de natació és l'únic que es neda panxa enlaire?",
+   "answers": [
+    "Papallona",
+    "Esquena",
+    "Braça",
+    "Crol"
+   ],
+   "correct": 1,
+   "explanation": "En esquena el nedador va panxa enlaire; per això les sortides es fan des de l'aigua."
+  },
+  {
+   "id": "dep-127",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Amb quin estil comença la prova de natació d'estils individual?",
+   "answers": [
+    "Esquena",
+    "Braça",
+    "Papallona",
+    "Lliure"
+   ],
+   "correct": 2,
+   "explanation": "L'ordre és papallona, esquena, braça i lliure; en els relleus d'estils es comença per esquena."
+  },
+  {
+   "id": "dep-128",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin esport destaca la nedadora catalana Mireia Belmonte?",
+   "answers": [
+    "Natació",
+    "Atletisme",
+    "Triatló",
+    "Waterpolo"
+   ],
+   "correct": 0,
+   "explanation": "Mireia Belmonte va guanyar l'or olímpic en 200 metres papallona a Rio 2016."
+  },
+  {
+   "id": "dep-129",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin esport va ser campiona olímpica Carolina Marín?",
+   "answers": [
+    "Tennis",
+    "Pàdel",
+    "Esquaix",
+    "Bàdminton"
+   ],
+   "correct": 3,
+   "explanation": "Carolina Marín, de Huelva, va guanyar l'or olímpic de bàdminton a Rio 2016."
+  },
+  {
+   "id": "dep-130",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin esport és una llegenda el català Kilian Jornet?",
+   "answers": [
+    "Ciclisme",
+    "Escalada esportiva",
+    "Curses de muntanya",
+    "Esquí aquàtic"
+   ],
+   "correct": 2,
+   "explanation": "Kilian Jornet ha guanyat les principals curses de muntanya i ha pujat a l'Everest sense oxigen embotellat."
+  },
+  {
+   "id": "dep-131",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quina disciplina s'utilitzen la cinta, el cèrcol, la pilota i les maces?",
+   "answers": [
+    "Gimnàstica artística",
+    "Patinatge artístic",
+    "Gimnàstica rítmica",
+    "Natació artística"
+   ],
+   "correct": 2,
+   "explanation": "La gimnàstica rítmica combina dansa i maneig d'aparells al ritme de la música."
+  },
+  {
+   "id": "dep-132",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina d'aquestes armes no s'utilitza en l'esgrima olímpica?",
+   "answers": [
+    "Simitarra",
+    "Floret",
+    "Espasa",
+    "Sabre"
+   ],
+   "correct": 0,
+   "explanation": "L'esgrima olímpica té tres armes: floret, espasa i sabre."
+  },
+  {
+   "id": "dep-133",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és originari el taekwondo?",
+   "answers": [
+    "Corea",
+    "Japó",
+    "Xina",
+    "Tailàndia"
+   ],
+   "correct": 0,
+   "explanation": "El taekwondo va néixer a Corea i és esport olímpic oficial des de Sydney 2000."
+  },
+  {
+   "id": "dep-134",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és tradicional la lluita de sumo?",
+   "answers": [
+    "Xina",
+    "Mongòlia",
+    "Japó",
+    "Corea del Sud"
+   ],
+   "correct": 2,
+   "explanation": "El sumo té més de mil anys d'història i conserva rituals sintoistes."
+  },
+  {
+   "id": "dep-135",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com s'anomena en golf fer un forat amb un cop menys que el par?",
+   "answers": [
+    "Eagle",
+    "Bogey",
+    "Albatros",
+    "Birdie"
+   ],
+   "correct": 3,
+   "explanation": "Un birdie és un cop sota par; un eagle, dos; i un bogey, un per sobre."
+  },
+  {
+   "id": "dep-136",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina peça rep el guanyador del Masters d'Augusta de golf?",
+   "answers": [
+    "Un jersei vermell",
+    "Una gorra daurada",
+    "Una armilla blava",
+    "Una jaqueta verda"
+   ],
+   "correct": 3,
+   "explanation": "La jaqueta verda s'entrega des del 1949; Seve Ballesteros la va guanyar el 1980 i el 1983."
+  },
+  {
+   "id": "dep-137",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es deia Muhammad Ali abans de canviar de nom?",
+   "answers": [
+    "Joe Frazier",
+    "Cassius Clay",
+    "Sonny Liston",
+    "George Foreman"
+   ],
+   "correct": 1,
+   "explanation": "Cassius Clay va adoptar el nom de Muhammad Ali el 1964, l'any que va guanyar el primer títol mundial."
+  },
+  {
+   "id": "dep-138",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui va guanyar la primera medalla d'or d'Espanya en uns Jocs Olímpics d'hivern?",
+   "answers": [
+    "Blanca Fernández Ochoa",
+    "Francisco Fernández Ochoa",
+    "Javier Fernández",
+    "Queralt Castellet"
+   ],
+   "correct": 1,
+   "explanation": "«Paquito» Fernández Ochoa va guanyar l'eslàlom a Sapporo 1972."
+  },
+  {
+   "id": "dep-139",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina selecció forma part del torneig de rugbi Sis Nacions amb Anglaterra, Escòcia, Gal·les, Irlanda i França?",
+   "answers": [
+    "Espanya",
+    "Argentina",
+    "Geòrgia",
+    "Itàlia"
+   ],
+   "correct": 3,
+   "explanation": "Itàlia hi va entrar l'any 2000 i l'antic Cinc Nacions va passar a dir-se Sis Nacions."
+  },
+  {
+   "id": "dep-140",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena la gran final de la lliga de futbol americà NFL?",
+   "answers": [
+    "World Series",
+    "Super Bowl",
+    "Stanley Cup",
+    "NBA Finals"
+   ],
+   "correct": 1,
+   "explanation": "La Super Bowl es juga cada any al febrer i és un dels esdeveniments més vistos dels Estats Units."
+  },
+  {
+   "id": "dep-141",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quantes entrades (innings) té un partit de beisbol reglamentari?",
+   "answers": [
+    "7",
+    "10",
+    "9",
+    "12"
+   ],
+   "correct": 2,
+   "explanation": "Un partit de beisbol té 9 entrades; si hi ha empat, es juguen entrades extra."
+  },
+  {
+   "id": "dep-142",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants jugadors de cada equip hi ha sobre el gel en hoquei, porter inclòs?",
+   "answers": [
+    "6",
+    "5",
+    "7",
+    "11"
+   ],
+   "correct": 0,
+   "explanation": "A l'hoquei sobre gel juguen cinc jugadors de camp i un porter per equip."
+  },
+  {
+   "id": "dep-143",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin esport es va disputar la Copa Amèrica celebrada a Barcelona el 2024?",
+   "answers": [
+    "Futbol",
+    "Rem",
+    "Waterpolo",
+    "Vela"
+   ],
+   "correct": 3,
+   "explanation": "La Copa Amèrica de vela, nascuda el 1851, és un dels trofeus esportius més antics."
+  },
+  {
+   "id": "dep-144",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina selecció va guanyar la Copa Amèrica de futbol del 2024?",
+   "answers": [
+    "Argentina",
+    "Colòmbia",
+    "Uruguai",
+    "Brasil"
+   ],
+   "correct": 0,
+   "explanation": "L'Argentina va vèncer 1-0 Colòmbia a la pròrroga de la final a Miami."
   }
  ]
 }

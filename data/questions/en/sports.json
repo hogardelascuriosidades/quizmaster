@@ -1367,6 +1367,801 @@
    ],
    "correct": 3,
    "explanation": "Michael Schumacher won seven titles (1994, 1995 and 2000 to 2004), later matched by Lewis Hamilton."
+  },
+  {
+   "id": "dep-092",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which team won the 2022 football World Cup in Qatar?",
+   "answers": [
+    "France",
+    "Croatia",
+    "Morocco",
+    "Argentina"
+   ],
+   "correct": 3,
+   "explanation": "Argentina beat France on penalties after a 3-3 draw in a historic final."
+  },
+  {
+   "id": "dep-093",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which team won the 2023 Women's World Cup?",
+   "answers": [
+    "England",
+    "Sweden",
+    "United States",
+    "Spain"
+   ],
+   "correct": 3,
+   "explanation": "Spain beat England 1-0 in Sydney with a goal from Olga Carmona."
+  },
+  {
+   "id": "dep-094",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who scored Spain's goal in the 2010 World Cup final?",
+   "answers": [
+    "David Villa",
+    "Fernando Torres",
+    "Xavi Hernández",
+    "Andrés Iniesta"
+   ],
+   "correct": 3,
+   "explanation": "Iniesta scored in the 116th minute of extra time against the Netherlands in Johannesburg."
+  },
+  {
+   "id": "dep-095",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many World Cups did Pelé win as a player?",
+   "answers": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "correct": 0,
+   "explanation": "Pelé won the 1958, 1962 and 1970 World Cups with Brazil; he is the only player with three titles."
+  },
+  {
+   "id": "dep-096",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Against which team did Maradona score the \"Hand of God\" goal in 1986?",
+   "answers": [
+    "England",
+    "Germany",
+    "Italy",
+    "Belgium"
+   ],
+   "correct": 0,
+   "explanation": "In the Mexico 86 quarter-final Maradona scored with his hand and, minutes later, the \"goal of the century\"."
+  },
+  {
+   "id": "dep-097",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which team did Spain beat in the Euro 2024 final?",
+   "answers": [
+    "France",
+    "Germany",
+    "Italy",
+    "England"
+   ],
+   "correct": 3,
+   "explanation": "Spain won 2-1 in Berlin with goals from Nico Williams and Mikel Oyarzabal."
+  },
+  {
+   "id": "dep-098",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which team did Real Madrid beat in the 2024 Champions League final?",
+   "answers": [
+    "Bayern Munich",
+    "Liverpool",
+    "Borussia Dortmund",
+    "Inter Milan"
+   ],
+   "correct": 2,
+   "explanation": "Real Madrid won 2-0 at Wembley for their fifteenth European Cup."
+  },
+  {
+   "id": "dep-099",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Spanish footballer won the women's Ballon d'Or in 2023?",
+   "answers": [
+    "Alexia Putellas",
+    "Aitana Bonmatí",
+    "Jenni Hermoso",
+    "Salma Paralluelo"
+   ],
+   "correct": 1,
+   "explanation": "Aitana Bonmatí collected the 2023 Ballon d'Or after winning the World Cup with Spain."
+  },
+  {
+   "id": "dep-100",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How far from the goal is the penalty spot in football?",
+   "answers": [
+    "9 metres",
+    "12 metres",
+    "11 metres",
+    "16 metres"
+   ],
+   "correct": 2,
+   "explanation": "The penalty spot is 11 metres (12 yards) from the goal line."
+  },
+  {
+   "id": "dep-101",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the offence called when an attacker is beyond the second-last defender as the ball is played to them?",
+   "answers": [
+    "Offside",
+    "Attacking foul",
+    "Handball",
+    "Throw-in"
+   ],
+   "correct": 0,
+   "explanation": "Offside is called if the attacker is ahead of the second-last defender at the moment of the pass."
+  },
+  {
+   "id": "dep-102",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many personal fouls does it take to foul out of a basketball game under FIBA rules?",
+   "answers": [
+    "4",
+    "6",
+    "5",
+    "7"
+   ],
+   "correct": 2,
+   "explanation": "Under FIBA rules a player is out of the game after 5 fouls; in the NBA it takes 6."
+  },
+  {
+   "id": "dep-103",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "With which NBA team did Michael Jordan win his six rings?",
+   "answers": [
+    "Los Angeles Lakers",
+    "Chicago Bulls",
+    "Boston Celtics",
+    "Washington Wizards"
+   ],
+   "correct": 1,
+   "explanation": "Jordan won two \"three-peats\" with the Bulls: 1991-1993 and 1996-1998."
+  },
+  {
+   "id": "dep-104",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which player passed Kareem Abdul-Jabbar in 2023 as the NBA's all-time leading scorer?",
+   "answers": [
+    "Kevin Durant",
+    "LeBron James",
+    "Stephen Curry",
+    "Kobe Bryant"
+   ],
+   "correct": 1,
+   "explanation": "LeBron James broke the record in February 2023; Abdul-Jabbar had held it since 1984."
+  },
+  {
+   "id": "dep-105",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which team won the 2022 men's EuroBasket?",
+   "answers": [
+    "France",
+    "Serbia",
+    "Spain",
+    "Slovenia"
+   ],
+   "correct": 2,
+   "explanation": "Spain beat France in the final in Berlin for their fourth European title."
+  },
+  {
+   "id": "dep-106",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which Australian city is the Australian Open tennis tournament played?",
+   "answers": [
+    "Melbourne",
+    "Sydney",
+    "Brisbane",
+    "Perth"
+   ],
+   "correct": 0,
+   "explanation": "The Australian Open starts the Grand Slam season every January in Melbourne."
+  },
+  {
+   "id": "dep-107",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "On what surface is the US Open tennis tournament played?",
+   "answers": [
+    "Grass",
+    "Clay",
+    "Hard court",
+    "Carpet"
+   ],
+   "correct": 2,
+   "explanation": "The US Open is played on hard courts at Flushing Meadows, New York."
+  },
+  {
+   "id": "dep-108",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In tennis, what is a serve the opponent cannot even touch called?",
+   "answers": [
+    "Smash",
+    "Lob",
+    "Ace",
+    "Passing shot"
+   ],
+   "correct": 2,
+   "explanation": "An ace is a legal serve that the receiver fails to touch with their racket."
+  },
+  {
+   "id": "dep-109",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country is tennis player Novak Djokovic from?",
+   "answers": [
+    "Croatia",
+    "Serbia",
+    "Russia",
+    "Montenegro"
+   ],
+   "correct": 1,
+   "explanation": "Djokovic was born in Belgrade in 1987 and has won more Grand Slam titles than any other man."
+  },
+  {
+   "id": "dep-110",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Spanish player won Wimbledon in 2023 by beating Djokovic in the final?",
+   "answers": [
+    "Rafael Nadal",
+    "David Ferrer",
+    "Pablo Carreño",
+    "Carlos Alcaraz"
+   ],
+   "correct": 3,
+   "explanation": "Alcaraz won the final in five sets and repeated the title in 2024, again against Djokovic."
+  },
+  {
+   "id": "dep-111",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many Grand Slam singles titles did Rafael Nadal win?",
+   "answers": [
+    "20",
+    "24",
+    "22",
+    "18"
+   ],
+   "correct": 2,
+   "explanation": "Nadal won 22 Grand Slams, 14 of them at Roland Garros, before retiring in 2024."
+  },
+  {
+   "id": "dep-112",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the women's national team tennis competition, equivalent to the Davis Cup, called?",
+   "answers": [
+    "Billie Jean King Cup",
+    "Hopman Cup",
+    "Laver Cup",
+    "Wightman Cup"
+   ],
+   "correct": 0,
+   "explanation": "Until 2020 it was called the Fed Cup; it was renamed in honour of Billie Jean King."
+  },
+  {
+   "id": "dep-113",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Formula 1 team has a prancing horse as its emblem?",
+   "answers": [
+    "McLaren",
+    "Ferrari",
+    "Red Bull",
+    "Mercedes"
+   ],
+   "correct": 1,
+   "explanation": "Ferrari's \"cavallino rampante\" comes from the plane of Italian airman Francesco Baracca."
+  },
+  {
+   "id": "dep-114",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which country is the F1 Grand Prix raced through the streets of Monte Carlo?",
+   "answers": [
+    "Monaco",
+    "France",
+    "Italy",
+    "Belgium"
+   ],
+   "correct": 0,
+   "explanation": "The Monaco Grand Prix has been held on a narrow street circuit since 1929."
+  },
+  {
+   "id": "dep-115",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What colour is the leader's jersey in the Vuelta a España?",
+   "answers": [
+    "Yellow",
+    "Pink",
+    "Green",
+    "Red"
+   ],
+   "correct": 3,
+   "explanation": "Since 2010 the Vuelta leader has worn the red jersey; it was previously yellow and gold, among others."
+  },
+  {
+   "id": "dep-116",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What colour is the leader's jersey in the Giro d'Italia?",
+   "answers": [
+    "Yellow",
+    "Red",
+    "Pink",
+    "Blue"
+   ],
+   "correct": 2,
+   "explanation": "The maglia rosa comes from the paper colour of La Gazzetta dello Sport, the newspaper that created the race."
+  },
+  {
+   "id": "dep-117",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which city does the Tour de France traditionally finish?",
+   "answers": [
+    "Paris",
+    "Lyon",
+    "Nice",
+    "Marseille"
+   ],
+   "correct": 0,
+   "explanation": "Since 1975 the Tour has usually finished on the Champs-Élysées in Paris; in 2024 it ended in Nice because of the Olympics."
+  },
+  {
+   "id": "dep-118",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many events make up the decathlon?",
+   "answers": [
+    "8",
+    "7",
+    "12",
+    "10"
+   ],
+   "correct": 3,
+   "explanation": "The men's decathlon combines 10 events over two days; the women's heptathlon has 7."
+  },
+  {
+   "id": "dep-119",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "According to legend, which Greek soldier ran from Marathon to Athens to announce the victory?",
+   "answers": [
+    "Leonidas",
+    "Achilles",
+    "Pericles",
+    "Pheidippides"
+   ],
+   "correct": 3,
+   "explanation": "Legend says Pheidippides died after delivering the news; he inspired the marathon race of 1896."
+  },
+  {
+   "id": "dep-120",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Swedish athlete has broken the pole vault world record again and again?",
+   "answers": [
+    "Renaud Lavillenie",
+    "Armand Duplantis",
+    "Sergey Bubka",
+    "Sam Kendricks"
+   ],
+   "correct": 1,
+   "explanation": "Armand \"Mondo\" Duplantis has beaten his own world record more than ten times, above 6 metres."
+  },
+  {
+   "id": "dep-121",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Where in Greece is the Olympic flame lit?",
+   "answers": [
+    "Athens",
+    "Sparta",
+    "Delphi",
+    "Olympia"
+   ],
+   "correct": 3,
+   "explanation": "The flame is lit with sunlight and a parabolic mirror at the sanctuary of Olympia."
+  },
+  {
+   "id": "dep-122",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What does the Olympic motto \"Citius, Altius, Fortius\" mean?",
+   "answers": [
+    "United by sport",
+    "Faster, higher, stronger",
+    "Taking part is what counts",
+    "Peace, play and glory"
+   ],
+   "correct": 1,
+   "explanation": "In 2021 \"Communiter\", meaning \"together\", was added."
+  },
+  {
+   "id": "dep-123",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who launched the modern Olympic Games?",
+   "answers": [
+    "Juan Antonio Samaranch",
+    "Pierre de Coubertin",
+    "Avery Brundage",
+    "Jesse Owens"
+   ],
+   "correct": 1,
+   "explanation": "Frenchman Pierre de Coubertin founded the International Olympic Committee in 1894."
+  },
+  {
+   "id": "dep-124",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which city hosted the 2024 Summer Olympics?",
+   "answers": [
+    "Los Angeles",
+    "Tokyo",
+    "Rome",
+    "Paris"
+   ],
+   "correct": 3,
+   "explanation": "Paris hosted the Games for the third time, a hundred years after 1924."
+  },
+  {
+   "id": "dep-125",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In what year were the Tokyo 2020 Games actually held?",
+   "answers": [
+    "2020",
+    "2022",
+    "2019",
+    "2021"
+   ],
+   "correct": 3,
+   "explanation": "The Games were postponed for a year because of the COVID-19 pandemic but kept the name Tokyo 2020."
+  },
+  {
+   "id": "dep-126",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which swimming stroke is the only one swum on your back?",
+   "answers": [
+    "Butterfly",
+    "Backstroke",
+    "Breaststroke",
+    "Front crawl"
+   ],
+   "correct": 1,
+   "explanation": "In backstroke the swimmer lies face up, which is why races start in the water."
+  },
+  {
+   "id": "dep-127",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which stroke opens the individual medley swimming race?",
+   "answers": [
+    "Backstroke",
+    "Breaststroke",
+    "Butterfly",
+    "Freestyle"
+   ],
+   "correct": 2,
+   "explanation": "The order is butterfly, backstroke, breaststroke and freestyle; medley relays start with backstroke."
+  },
+  {
+   "id": "dep-128",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which sport is Spanish athlete Mireia Belmonte known for?",
+   "answers": [
+    "Swimming",
+    "Athletics",
+    "Triathlon",
+    "Water polo"
+   ],
+   "correct": 0,
+   "explanation": "Mireia Belmonte won Olympic gold in the 200 metres butterfly at Rio 2016."
+  },
+  {
+   "id": "dep-129",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which sport did Carolina Marín become Olympic champion?",
+   "answers": [
+    "Tennis",
+    "Padel",
+    "Squash",
+    "Badminton"
+   ],
+   "correct": 3,
+   "explanation": "Carolina Marín, from Huelva, won Olympic badminton gold at Rio 2016."
+  },
+  {
+   "id": "dep-130",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which sport is Catalan athlete Kilian Jornet a legend in?",
+   "answers": [
+    "Cycling",
+    "Sport climbing",
+    "Mountain running",
+    "Water skiing"
+   ],
+   "correct": 2,
+   "explanation": "Kilian Jornet has won the major mountain races and climbed Everest without bottled oxygen."
+  },
+  {
+   "id": "dep-131",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which discipline are the ribbon, hoop, ball and clubs used?",
+   "answers": [
+    "Artistic gymnastics",
+    "Figure skating",
+    "Rhythmic gymnastics",
+    "Artistic swimming"
+   ],
+   "correct": 2,
+   "explanation": "Rhythmic gymnastics combines dance and handling apparatus in time with music."
+  },
+  {
+   "id": "dep-132",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which of these weapons is not used in Olympic fencing?",
+   "answers": [
+    "Scimitar",
+    "Foil",
+    "Épée",
+    "Sabre"
+   ],
+   "correct": 0,
+   "explanation": "Olympic fencing has three weapons: foil, épée and sabre."
+  },
+  {
+   "id": "dep-133",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does taekwondo come from?",
+   "answers": [
+    "Korea",
+    "Japan",
+    "China",
+    "Thailand"
+   ],
+   "correct": 0,
+   "explanation": "Taekwondo was born in Korea and has been an official Olympic sport since Sydney 2000."
+  },
+  {
+   "id": "dep-134",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country is sumo wrestling traditional in?",
+   "answers": [
+    "China",
+    "Mongolia",
+    "Japan",
+    "South Korea"
+   ],
+   "correct": 2,
+   "explanation": "Sumo has more than a thousand years of history and keeps Shinto rituals."
+  },
+  {
+   "id": "dep-135",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In golf, what is it called to complete a hole in one stroke under par?",
+   "answers": [
+    "Eagle",
+    "Bogey",
+    "Albatross",
+    "Birdie"
+   ],
+   "correct": 3,
+   "explanation": "A birdie is one under par; an eagle is two under; a bogey is one over."
+  },
+  {
+   "id": "dep-136",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What garment does the winner of the Masters at Augusta receive?",
+   "answers": [
+    "A red jumper",
+    "A golden cap",
+    "A blue waistcoat",
+    "A green jacket"
+   ],
+   "correct": 3,
+   "explanation": "The green jacket has been awarded since 1949; Seve Ballesteros won it in 1980 and 1983."
+  },
+  {
+   "id": "dep-137",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What was Muhammad Ali's name before he changed it?",
+   "answers": [
+    "Joe Frazier",
+    "Cassius Clay",
+    "Sonny Liston",
+    "George Foreman"
+   ],
+   "correct": 1,
+   "explanation": "Cassius Clay took the name Muhammad Ali in 1964, the year he won his first world title."
+  },
+  {
+   "id": "dep-138",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who won Spain's first gold medal at a Winter Olympics?",
+   "answers": [
+    "Blanca Fernández Ochoa",
+    "Francisco Fernández Ochoa",
+    "Javier Fernández",
+    "Queralt Castellet"
+   ],
+   "correct": 1,
+   "explanation": "\"Paquito\" Fernández Ochoa won the slalom at Sapporo 1972."
+  },
+  {
+   "id": "dep-139",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which team plays in the Six Nations rugby tournament with England, Scotland, Wales, Ireland and France?",
+   "answers": [
+    "Spain",
+    "Argentina",
+    "Georgia",
+    "Italy"
+   ],
+   "correct": 3,
+   "explanation": "Italy joined in 2000 and the old Five Nations became the Six Nations."
+  },
+  {
+   "id": "dep-140",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the big final of the NFL American football league called?",
+   "answers": [
+    "World Series",
+    "Super Bowl",
+    "Stanley Cup",
+    "NBA Finals"
+   ],
+   "correct": 1,
+   "explanation": "The Super Bowl is played every February and is one of the most-watched events in the United States."
+  },
+  {
+   "id": "dep-141",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many innings does a regulation baseball game have?",
+   "answers": [
+    "7",
+    "10",
+    "9",
+    "12"
+   ],
+   "correct": 2,
+   "explanation": "A baseball game has 9 innings; if tied, extra innings are played."
+  },
+  {
+   "id": "dep-142",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many players per team are on the ice in ice hockey, goalie included?",
+   "answers": [
+    "6",
+    "5",
+    "7",
+    "11"
+   ],
+   "correct": 0,
+   "explanation": "In ice hockey each team has five skaters and a goaltender on the ice."
+  },
+  {
+   "id": "dep-143",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which sport was the America's Cup held in Barcelona in 2024?",
+   "answers": [
+    "Football",
+    "Rowing",
+    "Water polo",
+    "Sailing"
+   ],
+   "correct": 3,
+   "explanation": "The America's Cup in sailing, first raced in 1851, is one of the oldest sporting trophies."
+  },
+  {
+   "id": "dep-144",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which team won the 2024 Copa América football tournament?",
+   "answers": [
+    "Argentina",
+    "Colombia",
+    "Uruguay",
+    "Brazil"
+   ],
+   "correct": 0,
+   "explanation": "Argentina beat Colombia 1-0 in extra time in the final in Miami."
   }
  ]
 }

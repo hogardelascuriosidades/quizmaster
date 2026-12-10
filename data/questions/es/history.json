@@ -1367,6 +1367,771 @@
    ],
    "correct": 1,
    "explanation": "Marie Curie nació en Varsovia en 1867 como Maria Skłodowska y se trasladó a París para estudiar en la Sorbona."
+  },
+  {
+   "id": "his-092",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué pueblo construyó acueductos como el de Segovia?",
+   "answers": [
+    "Los árabes",
+    "Los romanos",
+    "Los visigodos",
+    "Los griegos"
+   ],
+   "correct": 1,
+   "explanation": "El acueducto de Segovia se levantó hacia el siglo I o II con bloques de granito encajados sin argamasa."
+  },
+  {
+   "id": "his-093",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién fue el primer ser humano en viajar al espacio, en 1961?",
+   "answers": [
+    "Neil Armstrong",
+    "Yuri Gagarin",
+    "John Glenn",
+    "Alexéi Leónov"
+   ],
+   "correct": 1,
+   "explanation": "El soviético Yuri Gagarin dio una vuelta a la Tierra a bordo de la nave Vostok 1 el 12 de abril de 1961."
+  },
+  {
+   "id": "his-094",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién fue la primera mujer en viajar al espacio, en 1963?",
+   "answers": [
+    "Sally Ride",
+    "Svetlana Savítskaya",
+    "Valentina Tereshkova",
+    "Mae Jemison"
+   ],
+   "correct": 2,
+   "explanation": "La soviética Valentina Tereshkova pasó casi tres días en órbita a bordo de la Vostok 6."
+  },
+  {
+   "id": "his-095",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué barco llevó a los peregrinos ingleses a Norteamérica en 1620?",
+   "answers": [
+    "El Endeavour",
+    "El Mayflower",
+    "La Santa María",
+    "El Beagle"
+   ],
+   "correct": 1,
+   "explanation": "Los peregrinos del Mayflower fundaron la colonia de Plymouth, en el actual Massachusetts."
+  },
+  {
+   "id": "his-096",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué inventor estadounidense desarrolló una bombilla eléctrica práctica en 1879?",
+   "answers": [
+    "Thomas Edison",
+    "Nikola Tesla",
+    "Alexander Graham Bell",
+    "Henry Ford"
+   ],
+   "correct": 0,
+   "explanation": "Edison logró un filamento que duraba muchas horas y creó también la primera central eléctrica comercial."
+  },
+  {
+   "id": "his-097",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué hermanos hicieron en 1903 el primer vuelo con un avión a motor?",
+   "answers": [
+    "Los hermanos Lumière",
+    "Los hermanos Wright",
+    "Los hermanos Montgolfier",
+    "Los hermanos Marx"
+   ],
+   "correct": 1,
+   "explanation": "Orville y Wilbur Wright volaron 12 segundos en Kitty Hawk (Carolina del Norte). Los Montgolfier habían inventado el globo."
+  },
+  {
+   "id": "his-098",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién fue coronado emperador de los franceses en 1804?",
+   "answers": [
+    "Luis XVIII",
+    "Carlomagno",
+    "Napoleón Bonaparte",
+    "Luis Felipe I"
+   ],
+   "correct": 2,
+   "explanation": "Napoleón se coronó a sí mismo en la catedral de Notre Dame de París, en presencia del papa Pío VII."
+  },
+  {
+   "id": "his-099",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué civilización creó los Juegos Olímpicos en la Antigüedad?",
+   "answers": [
+    "La griega",
+    "La romana",
+    "La egipcia",
+    "La persa"
+   ],
+   "correct": 0,
+   "explanation": "Los primeros Juegos se celebraron en Olimpia en el 776 a. C. en honor a Zeus."
+  },
+  {
+   "id": "his-100",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué faro fue una de las siete maravillas del mundo antiguo?",
+   "answers": [
+    "El faro de Alejandría",
+    "La Torre de Hércules",
+    "El faro de Rodas",
+    "El faro de Cartago"
+   ],
+   "correct": 0,
+   "explanation": "El faro de Alejandría, en la isla de Faros, medía más de 100 metros. Los terremotos lo destruyeron en la Edad Media."
+  },
+  {
+   "id": "his-101",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la única de las siete maravillas del mundo antiguo que sigue en pie?",
+   "answers": [
+    "El Coloso de Rodas",
+    "Los jardines colgantes de Babilonia",
+    "El templo de Artemisa",
+    "La Gran Pirámide de Guiza"
+   ],
+   "correct": 3,
+   "explanation": "La Gran Pirámide, tumba del faraón Keops, tiene unos 4.500 años y es también la maravilla más antigua."
+  },
+  {
+   "id": "his-102",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué político fue primer ministro británico durante casi toda la Segunda Guerra Mundial?",
+   "answers": [
+    "Neville Chamberlain",
+    "Clement Attlee",
+    "Winston Churchill",
+    "Margaret Thatcher"
+   ],
+   "correct": 2,
+   "explanation": "Churchill gobernó desde mayo de 1940 hasta julio de 1945 y es famoso por sus discursos durante la guerra."
+  },
+  {
+   "id": "his-103",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué presidente de Estados Unidos impulsó el «New Deal» contra la Gran Depresión?",
+   "answers": [
+    "Franklin D. Roosevelt",
+    "Herbert Hoover",
+    "Harry S. Truman",
+    "Theodore Roosevelt"
+   ],
+   "correct": 0,
+   "explanation": "Franklin D. Roosevelt fue elegido cuatro veces, más que ningún otro presidente, entre 1932 y 1944."
+  },
+  {
+   "id": "his-104",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué rey español envió la Armada Invencible contra Inglaterra en 1588?",
+   "answers": [
+    "Carlos I",
+    "Felipe III",
+    "Felipe II",
+    "Felipe IV"
+   ],
+   "correct": 2,
+   "explanation": "La flota fracasó por la resistencia inglesa y las tormentas. En Inglaterra reinaba entonces Isabel I."
+  },
+  {
+   "id": "his-105",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué ciudad se escondió Ana Frank con su familia durante la Segunda Guerra Mundial?",
+   "answers": [
+    "Berlín",
+    "Fráncfort",
+    "Bruselas",
+    "Ámsterdam"
+   ],
+   "correct": 3,
+   "explanation": "La familia Frank vivió oculta en un anexo secreto de Ámsterdam entre 1942 y 1944. Hoy es la Casa de Ana Frank."
+  },
+  {
+   "id": "his-106",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué emperador romano mandó levantar un muro en el norte de Britania?",
+   "answers": [
+    "Trajano",
+    "Nerón",
+    "Augusto",
+    "Adriano"
+   ],
+   "correct": 3,
+   "explanation": "El Muro de Adriano, de unos 117 km, se empezó a construir en el año 122 y aún se conservan largos tramos."
+  },
+  {
+   "id": "his-107",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué emperador chino fue enterrado junto a un ejército de guerreros de terracota?",
+   "answers": [
+    "Kublai Kan",
+    "Puyi",
+    "Hongwu",
+    "Qin Shi Huang"
+   ],
+   "correct": 3,
+   "explanation": "Qin Shi Huang unificó China en el 221 a. C. Su ejército de más de 7.000 figuras se descubrió en 1974 cerca de Xi'an."
+  },
+  {
+   "id": "his-108",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué pueblo excavó en la roca la ciudad de Petra, en la actual Jordania?",
+   "answers": [
+    "Los nabateos",
+    "Los fenicios",
+    "Los hititas",
+    "Los asirios"
+   ],
+   "correct": 0,
+   "explanation": "Los nabateos controlaban rutas de caravanas y tallaron en la roca rosada edificios como el famoso Tesoro."
+  },
+  {
+   "id": "his-109",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país atacó la base estadounidense de Pearl Harbor en diciembre de 1941?",
+   "answers": [
+    "Japón",
+    "Alemania",
+    "Italia",
+    "La Unión Soviética"
+   ],
+   "correct": 0,
+   "explanation": "El ataque del 7 de diciembre de 1941 hizo que Estados Unidos entrara en la Segunda Guerra Mundial."
+  },
+  {
+   "id": "his-110",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Sobre qué dos ciudades japonesas se lanzaron bombas atómicas en 1945?",
+   "answers": [
+    "Tokio y Osaka",
+    "Hiroshima y Nagasaki",
+    "Kioto y Kobe",
+    "Yokohama y Nagoya"
+   ],
+   "correct": 1,
+   "explanation": "Las bombas cayeron el 6 y el 9 de agosto de 1945. Japón anunció su rendición pocos días después."
+  },
+  {
+   "id": "his-111",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama la escritura con dibujos de los antiguos egipcios?",
+   "answers": [
+    "Cuneiforme",
+    "Runas",
+    "Jeroglíficos",
+    "Alfabeto latino"
+   ],
+   "correct": 2,
+   "explanation": "Los jeroglíficos combinaban signos que representaban sonidos e ideas. Se grababan en templos y tumbas."
+  },
+  {
+   "id": "his-112",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué piedra, hallada en 1799, permitió descifrar los jeroglíficos egipcios?",
+   "answers": [
+    "La piedra de Palermo",
+    "La piedra del Sol",
+    "La estela de Hammurabi",
+    "La piedra de Rosetta"
+   ],
+   "correct": 3,
+   "explanation": "Tiene el mismo texto en jeroglíficos, demótico y griego. Hoy está en el Museo Británico de Londres."
+  },
+  {
+   "id": "his-113",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué estudioso francés descifró los jeroglíficos egipcios en 1822?",
+   "answers": [
+    "Howard Carter",
+    "Auguste Mariette",
+    "Napoleón Bonaparte",
+    "Jean-François Champollion"
+   ],
+   "correct": 3,
+   "explanation": "Champollion comparó los nombres de reyes en griego y en jeroglíficos de la piedra de Rosetta."
+  },
+  {
+   "id": "his-114",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué movimiento cultural nació en Italia en el siglo XV, con artistas como Leonardo y Miguel Ángel?",
+   "answers": [
+    "El Barroco",
+    "El Romanticismo",
+    "El Gótico",
+    "El Renacimiento"
+   ],
+   "correct": 3,
+   "explanation": "El Renacimiento recuperó el arte y el pensamiento de la Antigüedad clásica y puso al ser humano en el centro."
+  },
+  {
+   "id": "his-115",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué monje alemán inició la Reforma protestante en 1517?",
+   "answers": [
+    "Juan Calvino",
+    "Erasmo de Róterdam",
+    "Ulrico Zuinglio",
+    "Martín Lutero"
+   ],
+   "correct": 3,
+   "explanation": "Según la tradición, Lutero clavó sus 95 tesis en la puerta de una iglesia de Wittenberg."
+  },
+  {
+   "id": "his-116",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué reina apoyó el viaje de Cristóbal Colón en 1492?",
+   "answers": [
+    "Isabel la Católica",
+    "Juana la Loca",
+    "Isabel I de Inglaterra",
+    "María Tudor"
+   ],
+   "correct": 0,
+   "explanation": "Isabel de Castilla firmó con Colón las Capitulaciones de Santa Fe en abril de 1492."
+  },
+  {
+   "id": "his-117",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llamaban las tres naves del primer viaje de Colón?",
+   "answers": [
+    "La Victoria, la Trinidad y la Concepción",
+    "La Nao, la Carabela y el Galeón",
+    "La Esperanza, la Fe y la Caridad",
+    "La Pinta, la Niña y la Santa María"
+   ],
+   "correct": 3,
+   "explanation": "La Santa María era la nave capitana y encalló en la isla La Española en diciembre de 1492."
+  },
+  {
+   "id": "his-118",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué pueblo fundó la ciudad de Cartago, en el norte de África?",
+   "answers": [
+    "Los romanos",
+    "Los fenicios",
+    "Los griegos",
+    "Los egipcios"
+   ],
+   "correct": 1,
+   "explanation": "Según la tradición, colonos fenicios de Tiro fundaron Cartago hacia el 814 a. C. Roma la destruyó en el 146 a. C."
+  },
+  {
+   "id": "his-119",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿De qué imperio fue Persépolis una de las capitales?",
+   "answers": [
+    "Del Imperio persa aqueménida",
+    "Del Imperio otomano",
+    "Del Imperio bizantino",
+    "Del Imperio mongol"
+   ],
+   "correct": 0,
+   "explanation": "Darío I empezó a construirla hacia el 518 a. C. Alejandro Magno la incendió en el 330 a. C."
+  },
+  {
+   "id": "his-120",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué rey de Macedonia conquistó el Imperio persa en el siglo IV a. C.?",
+   "answers": [
+    "Filipo II",
+    "Leónidas",
+    "Pericles",
+    "Alejandro Magno"
+   ],
+   "correct": 3,
+   "explanation": "Alejandro llegó hasta la India y fundó numerosas ciudades llamadas Alejandría. Murió en Babilonia con 32 años."
+  },
+  {
+   "id": "his-121",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué año cayó el Imperio romano de Occidente?",
+   "answers": [
+    "410",
+    "1453",
+    "476",
+    "395"
+   ],
+   "correct": 2,
+   "explanation": "En el 476 el jefe germano Odoacro depuso al último emperador, Rómulo Augústulo. Es la fecha que suele marcar el inicio de la Edad Media."
+  },
+  {
+   "id": "his-122",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué documento inglés de 1215 limitó por primera vez el poder del rey?",
+   "answers": [
+    "La Declaración de Derechos",
+    "El Domesday Book",
+    "La Carta Magna",
+    "El Acta de Unión"
+   ],
+   "correct": 2,
+   "explanation": "El rey Juan sin Tierra tuvo que firmarla ante los barones. Es un precedente de los derechos y libertades modernos."
+  },
+  {
+   "id": "his-123",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué nombre recibió la gran epidemia de peste que asoló Europa hacia 1347-1351?",
+   "answers": [
+    "La gripe española",
+    "La peste de Atenas",
+    "La Peste Negra",
+    "La plaga de Justiniano"
+   ],
+   "correct": 2,
+   "explanation": "La Peste Negra mató a entre un tercio y la mitad de la población europea. La transmitían pulgas de las ratas."
+  },
+  {
+   "id": "his-124",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué líder encabezó la revolución cubana que triunfó en 1959?",
+   "answers": [
+    "Fidel Castro",
+    "Che Guevara",
+    "Fulgencio Batista",
+    "Hugo Chávez"
+   ],
+   "correct": 0,
+   "explanation": "Fidel Castro derrocó al dictador Batista y gobernó Cuba hasta 2008. El Che Guevara fue uno de sus comandantes."
+  },
+  {
+   "id": "his-125",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué libertador sudamericano dio nombre a Bolivia?",
+   "answers": [
+    "Simón Bolívar",
+    "José de San Martín",
+    "Antonio José de Sucre",
+    "Bernardo O'Higgins"
+   ],
+   "correct": 0,
+   "explanation": "Bolívar lideró la independencia de Venezuela, Colombia, Ecuador, Perú y Bolivia. La capital constitucional de Bolivia se llama Sucre."
+  },
+  {
+   "id": "his-126",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué general argentino cruzó los Andes para liberar Chile y Perú?",
+   "answers": [
+    "Simón Bolívar",
+    "Manuel Belgrano",
+    "Juan Manuel de Rosas",
+    "José de San Martín"
+   ],
+   "correct": 3,
+   "explanation": "San Martín cruzó la cordillera en 1817 con el Ejército de los Andes y proclamó la independencia de Perú en 1821."
+  },
+  {
+   "id": "his-127",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué sacerdote inició la lucha por la independencia de México con el «Grito de Dolores» en 1810?",
+   "answers": [
+    "José María Morelos",
+    "Agustín de Iturbide",
+    "Miguel Hidalgo",
+    "Benito Juárez"
+   ],
+   "correct": 2,
+   "explanation": "El 16 de septiembre, fecha del Grito, es hoy la fiesta nacional de México. La independencia se consumó en 1821."
+  },
+  {
+   "id": "his-128",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué tratado, firmado en 1992, creó la Unión Europea?",
+   "answers": [
+    "El Tratado de Roma",
+    "El Tratado de Lisboa",
+    "El Tratado de Niza",
+    "El Tratado de Maastricht"
+   ],
+   "correct": 3,
+   "explanation": "El Tratado de Maastricht creó la UE y preparó la moneda única. El Tratado de Roma (1957) había creado la Comunidad Económica Europea."
+  },
+  {
+   "id": "his-129",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué año entró España en la Comunidad Económica Europea?",
+   "answers": [
+    "1986",
+    "1978",
+    "1992",
+    "2002"
+   ],
+   "correct": 0,
+   "explanation": "España y Portugal ingresaron el 1 de enero de 1986. El euro llegaría en 2002."
+  },
+  {
+   "id": "his-130",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién fue el primer presidente del Gobierno elegido en las urnas tras la dictadura, en 1977?",
+   "answers": [
+    "Felipe González",
+    "Leopoldo Calvo-Sotelo",
+    "Carlos Arias Navarro",
+    "Adolfo Suárez"
+   ],
+   "correct": 3,
+   "explanation": "Adolfo Suárez ganó las primeras elecciones democráticas, el 15 de junio de 1977, con la UCD."
+  },
+  {
+   "id": "his-131",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué militar irrumpió pistola en mano en el Congreso durante el intento de golpe del 23-F de 1981?",
+   "answers": [
+    "Jaime Milans del Bosch",
+    "Alfonso Armada",
+    "Antonio Tejero",
+    "Gutiérrez Mellado"
+   ],
+   "correct": 2,
+   "explanation": "El teniente coronel Tejero entró con guardias civiles durante la votación de investidura de Calvo-Sotelo. El golpe fracasó esa misma noche."
+  },
+  {
+   "id": "his-132",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué aviadora fue la primera mujer en cruzar sola el Atlántico en avión, en 1932?",
+   "answers": [
+    "Bessie Coleman",
+    "Amelia Earhart",
+    "Amy Johnson",
+    "Jacqueline Cochran"
+   ],
+   "correct": 1,
+   "explanation": "Amelia Earhart desapareció en 1937 en el Pacífico mientras intentaba dar la vuelta al mundo."
+  },
+  {
+   "id": "his-133",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué presidente de Estados Unidos dimitió en 1974 por el escándalo Watergate?",
+   "answers": [
+    "Gerald Ford",
+    "Lyndon B. Johnson",
+    "Jimmy Carter",
+    "Richard Nixon"
+   ],
+   "correct": 3,
+   "explanation": "Nixon es el único presidente estadounidense que ha dimitido. Le sustituyó su vicepresidente, Gerald Ford."
+  },
+  {
+   "id": "his-134",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué líder soviético impulsó la «perestroika» en los años ochenta?",
+   "answers": [
+    "Borís Yeltsin",
+    "Mijaíl Gorbachov",
+    "Leonid Brézhnev",
+    "Nikita Jruschov"
+   ],
+   "correct": 1,
+   "explanation": "Las reformas de Gorbachov, la perestroika y la glásnost, abrieron el camino al fin de la URSS en 1991."
+  },
+  {
+   "id": "his-135",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué navegante portugués llegó a la India por mar en 1498?",
+   "answers": [
+    "Vasco da Gama",
+    "Fernando de Magallanes",
+    "Pedro Álvares Cabral",
+    "Enrique el Navegante"
+   ],
+   "correct": 0,
+   "explanation": "Vasco da Gama rodeó África y llegó a Calicut, abriendo la ruta marítima de las especias."
+  },
+  {
+   "id": "his-136",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué navegante portugués fue el primero en doblar el cabo de Buena Esperanza, en 1488?",
+   "answers": [
+    "Vasco da Gama",
+    "Pedro Álvares Cabral",
+    "Bartolomeu Dias",
+    "Diogo Cão"
+   ],
+   "correct": 2,
+   "explanation": "Dias lo llamó «cabo de las Tormentas»; el rey Juan II lo rebautizó con un nombre más optimista."
+  },
+  {
+   "id": "his-137",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué dinastía china construyó la Ciudad Prohibida de Pekín?",
+   "answers": [
+    "La dinastía Ming",
+    "La dinastía Han",
+    "La dinastía Tang",
+    "La dinastía Song"
+   ],
+   "correct": 0,
+   "explanation": "Se construyó entre 1406 y 1420 bajo el emperador Yongle y fue palacio imperial durante casi 500 años."
+  },
+  {
+   "id": "his-138",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué emperador romano gobernaba cuando se produjo el gran incendio de Roma del año 64?",
+   "answers": [
+    "Calígula",
+    "Tiberio",
+    "Nerón",
+    "Vespasiano"
+   ],
+   "correct": 2,
+   "explanation": "Según la leyenda, Nerón cantaba mientras Roma ardía. Después culpó a los cristianos del incendio."
+  },
+  {
+   "id": "his-139",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué ciudad italiana gobernó la poderosa familia Médici?",
+   "answers": [
+    "Venecia",
+    "Florencia",
+    "Milán",
+    "Génova"
+   ],
+   "correct": 1,
+   "explanation": "Los Médici, banqueros, fueron grandes mecenas del Renacimiento y protegieron a artistas como Botticelli y Miguel Ángel."
+  },
+  {
+   "id": "his-140",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué época de la Prehistoria se pintaron los bisontes de la cueva de Altamira?",
+   "answers": [
+    "En el Paleolítico",
+    "En el Neolítico",
+    "En la Edad del Bronce",
+    "En la Edad del Hierro"
+   ],
+   "correct": 0,
+   "explanation": "Las pinturas de Altamira (Cantabria) tienen entre unos 36.000 y 13.000 años y se descubrieron en 1879."
+  },
+  {
+   "id": "his-141",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué invento patentó Alexander Graham Bell en 1876?",
+   "answers": [
+    "La radio",
+    "El telégrafo",
+    "La televisión",
+    "El teléfono"
+   ],
+   "correct": 3,
+   "explanation": "Bell patentó el teléfono en Estados Unidos. Hoy se reconoce también el trabajo previo del italiano Antonio Meucci."
+  },
+  {
+   "id": "his-142",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué mujer se negó en 1955 a ceder su asiento en un autobús a un blanco en Alabama?",
+   "answers": [
+    "Harriet Tubman",
+    "Angela Davis",
+    "Coretta Scott King",
+    "Rosa Parks"
+   ],
+   "correct": 3,
+   "explanation": "Su detención en Montgomery provocó un boicot a los autobuses de más de un año, clave en el movimiento por los derechos civiles."
   }
  ]
 }

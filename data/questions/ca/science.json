@@ -1382,6 +1382,801 @@
    ],
    "correct": 1,
    "explanation": "L'observatori LIGO les va detectar el setembre del 2015, procedents del xoc de dos forats negres."
+  },
+  {
+   "id": "cie-093",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin gas expulsem quan expirem?",
+   "answers": [
+    "Diòxid de carboni",
+    "Oxigen",
+    "Heli",
+    "Hidrogen"
+   ],
+   "correct": 0,
+   "explanation": "Quan respirem agafem oxigen i expulsem diòxid de carboni, que produeixen les nostres cèl·lules en obtenir energia."
+  },
+  {
+   "id": "cie-094",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quins són els tres estats de la matèria que s'estudien a l'escola?",
+   "answers": [
+    "Fred, temperat i calent",
+    "Sòlid, líquid i gasós",
+    "Dur, tou i elàstic",
+    "Aigua, aire i terra"
+   ],
+   "correct": 1,
+   "explanation": "L'aigua pot ser gel (sòlid), aigua (líquid) o vapor (gas). Hi ha un quart estat, el plasma, com a les estrelles."
+  },
+  {
+   "id": "cie-095",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin d'aquests animals és un rèptil?",
+   "answers": [
+    "La tortuga",
+    "La granota",
+    "El dofí",
+    "El pingüí"
+   ],
+   "correct": 0,
+   "explanation": "Els rèptils, com les tortugues, els llangardaixos i les serps, tenen escates i ponen ous amb closca. La granota és un amfibi."
+  },
+  {
+   "id": "cie-096",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin planeta és famós per la seva Gran Taca Vermella, una tempesta gegant?",
+   "answers": [
+    "Mart",
+    "Saturn",
+    "Venus",
+    "Júpiter"
+   ],
+   "correct": 3,
+   "explanation": "La Gran Taca Vermella de Júpiter és una tempesta més gran que la Terra que s'observa des de fa segles."
+  },
+  {
+   "id": "cie-097",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin òrgan del cos fem servir per pensar?",
+   "answers": [
+    "El cervell",
+    "El cor",
+    "L'estómac",
+    "El fetge"
+   ],
+   "correct": 0,
+   "explanation": "El cervell, protegit pel crani, controla els moviments, els sentits, la memòria i el pensament."
+  },
+  {
+   "id": "cie-098",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és l'ocell més gran del món?",
+   "answers": [
+    "L'àguila daurada",
+    "El còndor",
+    "L'estruç",
+    "El pingüí emperador"
+   ],
+   "correct": 2,
+   "explanation": "L'estruç pot superar els 2,5 metres d'alçada i els 100 kg. No vola, però corre a més de 60 km/h."
+  },
+  {
+   "id": "cie-099",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina part de la planta es fa sobretot la fotosíntesi?",
+   "answers": [
+    "A les arrels",
+    "A les fulles",
+    "A les flors",
+    "A les llavors"
+   ],
+   "correct": 1,
+   "explanation": "Les fulles tenen clorofil·la, el pigment verd que captura la llum del sol per fabricar aliment."
+  },
+  {
+   "id": "cie-100",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Què passa si apropes els pols nord de dos imants?",
+   "answers": [
+    "S'atrauen",
+    "Es repel·leixen",
+    "S'escalfen",
+    "S'enganxen per sempre"
+   ],
+   "correct": 1,
+   "explanation": "Els pols iguals es repel·leixen i els pols oposats (nord i sud) s'atrauen."
+  },
+  {
+   "id": "cie-101",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants sentits té l'ésser humà segons la divisió tradicional?",
+   "answers": [
+    "4",
+    "6",
+    "7",
+    "5"
+   ],
+   "correct": 3,
+   "explanation": "Tradicionalment se'n compten cinc: vista, oïda, olfacte, gust i tacte. Avui se sap que també n'hi ha d'altres, com l'equilibri."
+  },
+  {
+   "id": "cie-102",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quins animals tenen el cos cobert de plomes?",
+   "answers": [
+    "Els rèptils",
+    "Els ocells",
+    "Els peixos",
+    "Els amfibis"
+   ],
+   "correct": 1,
+   "explanation": "Les plomes són exclusives dels ocells i els serveixen per volar, mantenir la calor i lluir-se."
+  },
+  {
+   "id": "cie-103",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quines cèl·lules de la sang transporten l'oxigen?",
+   "answers": [
+    "Els glòbuls vermells",
+    "Els glòbuls blancs",
+    "Les plaquetes",
+    "Les neurones"
+   ],
+   "correct": 0,
+   "explanation": "Els glòbuls vermells contenen hemoglobina, una proteïna amb ferro que s'uneix a l'oxigen i dona a la sang el seu color."
+  },
+  {
+   "id": "cie-104",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena el recorregut de l'aigua que s'evapora, forma núvols i torna a caure com a pluja?",
+   "answers": [
+    "La fotosíntesi",
+    "L'erosió",
+    "La marea",
+    "El cicle de l'aigua"
+   ],
+   "correct": 3,
+   "explanation": "En el cicle de l'aigua, el sol evapora l'aigua, el vapor es condensa en núvols i torna a la terra com a pluja o neu."
+  },
+  {
+   "id": "cie-105",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin planeta del sistema solar és més lluny del Sol?",
+   "answers": [
+    "Urà",
+    "Saturn",
+    "Plutó",
+    "Neptú"
+   ],
+   "correct": 3,
+   "explanation": "Neptú és el vuitè i últim planeta. Plutó, més llunyà, es considera un planeta nan des del 2006."
+  },
+  {
+   "id": "cie-106",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és l'animal terrestre més gran del món?",
+   "answers": [
+    "El rinoceront blanc",
+    "L'hipopòtam",
+    "La girafa",
+    "L'elefant africà"
+   ],
+   "correct": 3,
+   "explanation": "Un elefant africà mascle pot pesar més de 6 tones. La girafa és el més alt, però no el més pesant."
+  },
+  {
+   "id": "cie-107",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin os protegeix el cervell?",
+   "answers": [
+    "La columna vertebral",
+    "L'estèrnum",
+    "La pelvis",
+    "El crani"
+   ],
+   "correct": 3,
+   "explanation": "El crani està format per diversos ossos units que formen una caixa resistent al voltant del cervell."
+  },
+  {
+   "id": "cie-108",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Què fan les abelles quan van de flor en flor, a més de recollir nèctar?",
+   "answers": [
+    "Fabriquen llavors",
+    "Pol·linitzen les plantes",
+    "Reguen les flors",
+    "Mengen fulles"
+   ],
+   "correct": 1,
+   "explanation": "Quan es mouen entre flors transporten pol·len, cosa que permet que moltes plantes facin fruits i llavors."
+  },
+  {
+   "id": "cie-109",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu la nostra galàxia?",
+   "answers": [
+    "Andròmeda",
+    "La Via Làctia",
+    "El Núvol de Magalhães",
+    "El Cinturó d'Orió"
+   ],
+   "correct": 1,
+   "explanation": "El sistema solar és en un dels braços de la Via Làctia, una galàxia espiral amb centenars de milers de milions d'estrelles."
+  },
+  {
+   "id": "cie-110",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin tipus d'energia s'obté del vent?",
+   "answers": [
+    "Eòlica",
+    "Solar",
+    "Hidràulica",
+    "Nuclear"
+   ],
+   "correct": 0,
+   "explanation": "Els aerogeneradors transformen la força del vent en electricitat. El nom ve d'Èol, déu grec dels vents."
+  },
+  {
+   "id": "cie-111",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quantes cavitats (cambres) té el cor humà?",
+   "answers": [
+    "2",
+    "3",
+    "6",
+    "4"
+   ],
+   "correct": 3,
+   "explanation": "El cor té dues aurícules a dalt i dos ventricles a baix, separats en costat dret i esquerre."
+  },
+  {
+   "id": "cie-112",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin gas emès per les activitats humanes és el principal causant de l'escalfament global?",
+   "answers": [
+    "Oxigen",
+    "Nitrogen",
+    "Heli",
+    "Diòxid de carboni"
+   ],
+   "correct": 3,
+   "explanation": "Cremar carbó, petroli i gas allibera diòxid de carboni, que reté calor a l'atmosfera."
+  },
+  {
+   "id": "cie-113",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin científic va descobrir la radioactivitat natural el 1896?",
+   "answers": [
+    "Henri Becquerel",
+    "Pierre Curie",
+    "Wilhelm Röntgen",
+    "Ernest Rutherford"
+   ],
+   "correct": 0,
+   "explanation": "Becquerel va veure que unes sals d'urani velaven plaques fotogràfiques sense llum. Va compartir el Nobel del 1903 amb els Curie."
+  },
+  {
+   "id": "cie-114",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el símbol químic del sodi?",
+   "answers": [
+    "So",
+    "S",
+    "Na",
+    "Sd"
+   ],
+   "correct": 2,
+   "explanation": "Na ve del llatí «natrium». S és el sofre."
+  },
+  {
+   "id": "cie-115",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el símbol químic del potassi?",
+   "answers": [
+    "K",
+    "P",
+    "Po",
+    "Pt"
+   ],
+   "correct": 0,
+   "explanation": "K ve de «kalium». P és el fòsfor, Po el poloni i Pt el platí."
+  },
+  {
+   "id": "cie-116",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quants dies terrestres dura aproximadament un any a Mart?",
+   "answers": [
+    "365",
+    "225",
+    "1.200",
+    "687"
+   ],
+   "correct": 3,
+   "explanation": "Mart és més lluny del Sol i triga uns 687 dies a completar la seva òrbita, gairebé dos anys terrestres."
+  },
+  {
+   "id": "cie-117",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "A quin planeta un dia dura més que un any?",
+   "answers": [
+    "Mercuri",
+    "Venus",
+    "Mart",
+    "Neptú"
+   ],
+   "correct": 1,
+   "explanation": "Venus triga uns 243 dies terrestres a girar sobre si mateix i només uns 225 a fer la volta al Sol."
+  },
+  {
+   "id": "cie-118",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la gran galàxia més propera a la Via Làctia?",
+   "answers": [
+    "El Barret",
+    "El Remolí",
+    "La galàxia del Triangle",
+    "Andròmeda"
+   ],
+   "correct": 3,
+   "explanation": "Andròmeda és a uns 2,5 milions d'anys llum i es pot veure a ull nu en nits molt fosques."
+  },
+  {
+   "id": "cie-119",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina energia aprofita la calor de l'interior de la Terra?",
+   "answers": [
+    "Mareomotriu",
+    "Geotèrmica",
+    "Eòlica",
+    "Fotovoltaica"
+   ],
+   "correct": 1,
+   "explanation": "Islàndia obté gran part de la calefacció i l'electricitat de l'energia geotèrmica."
+  },
+  {
+   "id": "cie-120",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quins òrgans filtren la sang i produeixen l'orina?",
+   "answers": [
+    "Els pulmons",
+    "L'estómac",
+    "Els ronyons",
+    "El cor"
+   ],
+   "correct": 2,
+   "explanation": "Els dos ronyons filtren uns 180 litres de sang al dia i eliminen els residus amb l'orina."
+  },
+  {
+   "id": "cie-121",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina escala, creada el 1935, es va fer famosa per mesurar la magnitud dels terratrèmols?",
+   "answers": [
+    "Beaufort",
+    "Mohs",
+    "Celsius",
+    "Richter"
+   ],
+   "correct": 3,
+   "explanation": "Charles Richter la va crear a Califòrnia. L'escala de Beaufort mesura el vent i la de Mohs, la duresa dels minerals."
+  },
+  {
+   "id": "cie-122",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el mineral més dur de l'escala de Mohs?",
+   "answers": [
+    "El diamant",
+    "El quars",
+    "El talc",
+    "El topazi"
+   ],
+   "correct": 0,
+   "explanation": "El diamant té la duresa màxima, 10. El talc és el més tou, amb 1."
+  },
+  {
+   "id": "cie-123",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena la capa més externa de la Terra, sobre la qual vivim?",
+   "answers": [
+    "El mantell",
+    "L'escorça",
+    "El nucli",
+    "L'atmosfera"
+   ],
+   "correct": 1,
+   "explanation": "L'escorça és una capa fina de roca: sota els oceans fa uns 7 km i sota els continents, uns 35 km."
+  },
+  {
+   "id": "cie-124",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina part de la Terra està formada sobretot per ferro i níquel?",
+   "answers": [
+    "L'escorça",
+    "El nucli",
+    "El mantell",
+    "La hidrosfera"
+   ],
+   "correct": 1,
+   "explanation": "El nucli extern és líquid i el seu moviment genera el camp magnètic terrestre; l'intern és sòlid."
+  },
+  {
+   "id": "cie-125",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quina unitat es mesura l'energia al Sistema Internacional?",
+   "answers": [
+    "Joule",
+    "Volt",
+    "Kelvin",
+    "Metre"
+   ],
+   "correct": 0,
+   "explanation": "El joule deu el nom a James Prescott Joule. Una caloria equival a uns 4,18 joules."
+  },
+  {
+   "id": "cie-126",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin savi grec va cridar «Eureka!» quan va descobrir el principi de flotació?",
+   "answers": [
+    "Pitàgores",
+    "Arquimedes",
+    "Euclides",
+    "Aristòtil"
+   ],
+   "correct": 1,
+   "explanation": "Segons la llegenda, Arquimedes el va descobrir al bany en veure com pujava l'aigua quan s'hi ficava."
+  },
+  {
+   "id": "cie-127",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va desenvolupar el 1796 la primera vacuna, contra la verola?",
+   "answers": [
+    "Louis Pasteur",
+    "Edward Jenner",
+    "Alexander Fleming",
+    "Robert Koch"
+   ],
+   "correct": 1,
+   "explanation": "Jenner va fer servir material de la verola de les vaques; d'aquí ve la paraula «vacuna»."
+  },
+  {
+   "id": "cie-128",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin científic francès va donar nom al procés d'escalfar la llet per eliminar microbis?",
+   "answers": [
+    "Louis Pasteur",
+    "Antoine Lavoisier",
+    "Marie Curie",
+    "Blaise Pascal"
+   ],
+   "correct": 0,
+   "explanation": "Pasteur va demostrar que els microbis causen la fermentació i moltes malalties. També va crear la vacuna contra la ràbia."
+  },
+  {
+   "id": "cie-129",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quins vasos sanguinis porten la sang des del cor a la resta del cos?",
+   "answers": [
+    "Les artèries",
+    "Les venes",
+    "Els capil·lars limfàtics",
+    "Els nervis"
+   ],
+   "correct": 0,
+   "explanation": "Les artèries porten la sang que surt del cor; les venes la retornen. Els capil·lars connecten totes dues."
+  },
+  {
+   "id": "cie-130",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants parells de costelles té normalment una persona?",
+   "answers": [
+    "10",
+    "14",
+    "12",
+    "24"
+   ],
+   "correct": 2,
+   "explanation": "Tenim 12 parells, 24 costelles en total, que protegeixen el cor i els pulmons."
+  },
+  {
+   "id": "cie-131",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin element químic es representa amb la lletra O?",
+   "answers": [
+    "Or",
+    "Osmi",
+    "Ozó",
+    "Oxigen"
+   ],
+   "correct": 3,
+   "explanation": "L'oxigen és l'element 8. L'or és Au, l'osmi Os, i l'ozó no és un element sinó una molècula de tres àtoms d'oxigen."
+  },
+  {
+   "id": "cie-132",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què mesura un any llum?",
+   "answers": [
+    "Un temps",
+    "Una velocitat",
+    "Una brillantor",
+    "Una distància"
+   ],
+   "correct": 3,
+   "explanation": "És la distància que recorre la llum en un any: uns 9,46 bilions de quilòmetres."
+  },
+  {
+   "id": "cie-133",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin és el nombre atòmic de l'oxigen?",
+   "answers": [
+    "8",
+    "6",
+    "16",
+    "12"
+   ],
+   "correct": 0,
+   "explanation": "L'oxigen té 8 protons. El seu isòtop més comú té una massa de 16."
+  },
+  {
+   "id": "cie-134",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin astrònom polonès va proposar el 1543 que la Terra gira al voltant del Sol?",
+   "answers": [
+    "Tycho Brahe",
+    "Galileo Galilei",
+    "Nicolau Copèrnic",
+    "Claudi Ptolemeu"
+   ],
+   "correct": 2,
+   "explanation": "Copèrnic va publicar el seu model heliocèntric l'any de la seva mort. Ptolemeu defensava que la Terra era el centre."
+  },
+  {
+   "id": "cie-135",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin científic, nascut a Nova Zelanda, va descobrir el nucli de l'àtom el 1911?",
+   "answers": [
+    "Niels Bohr",
+    "Max Planck",
+    "Enrico Fermi",
+    "Ernest Rutherford"
+   ],
+   "correct": 3,
+   "explanation": "Rutherford va llançar partícules alfa contra una làmina d'or i va veure que algunes rebotaven: l'àtom tenia un nucli petit i dens."
+  },
+  {
+   "id": "cie-136",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina científica nord-americana va descobrir els «gens saltadors» i va guanyar el Nobel el 1983?",
+   "answers": [
+    "Rosalind Franklin",
+    "Rachel Carson",
+    "Barbara McClintock",
+    "Jennifer Doudna"
+   ],
+   "correct": 2,
+   "explanation": "McClintock va descobrir en el blat de moro que alguns fragments d'ADN canvien de lloc al genoma."
+  },
+  {
+   "id": "cie-137",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin tipus d'enllaç uneix els àtoms d'hidrogen i oxigen dins d'una molècula d'aigua?",
+   "answers": [
+    "Covalent",
+    "Iònic",
+    "Metàl·lic",
+    "Magnètic"
+   ],
+   "correct": 0,
+   "explanation": "En l'enllaç covalent els àtoms comparteixen electrons. Entre molècules d'aigua diferents actuen els ponts d'hidrogen."
+  },
+  {
+   "id": "cie-138",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina part de la cèl·lula vegetal fa la fotosíntesi?",
+   "answers": [
+    "El cloroplast",
+    "El mitocondri",
+    "El nucli",
+    "El vacúol"
+   ],
+   "correct": 0,
+   "explanation": "Els cloroplasts contenen clorofil·la. Les cèl·lules animals no en tenen."
+  },
+  {
+   "id": "cie-139",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina molècula emmagatzema i transporta l'energia dins de les cèl·lules?",
+   "answers": [
+    "ADN",
+    "ATP",
+    "ARN",
+    "Glicogen"
+   ],
+   "correct": 1,
+   "explanation": "L'ATP (adenosina trifosfat) allibera energia quan trenca un dels seus enllaços de fosfat. El produeixen sobretot els mitocondris."
+  },
+  {
+   "id": "cie-140",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "On és el punt més profund conegut dels oceans?",
+   "answers": [
+    "A la fossa de Puerto Rico",
+    "Al mar Mort",
+    "Al golf de Mèxic",
+    "A la fossa de les Marianes"
+   ],
+   "correct": 3,
+   "explanation": "L'abisme Challenger, a la fossa de les Marianes (Pacífic), supera els 10.900 metres de fondària."
+  },
+  {
+   "id": "cie-141",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin planeta nan es troba al cinturó d'asteroides, entre Mart i Júpiter?",
+   "answers": [
+    "Plutó",
+    "Eris",
+    "Ceres",
+    "Makemake"
+   ],
+   "correct": 2,
+   "explanation": "Ceres és l'objecte més gran del cinturó d'asteroides. La sonda Dawn el va visitar el 2015."
+  },
+  {
+   "id": "cie-142",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la temperatura aproximada de la superfície del Sol?",
+   "answers": [
+    "550 °C",
+    "5.500 °C",
+    "55.000 °C",
+    "1.500.000 °C"
+   ],
+   "correct": 1,
+   "explanation": "La superfície visible del Sol és d'uns 5.500 °C, mentre que el nucli arriba a uns 15 milions de graus."
+  },
+  {
+   "id": "cie-143",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin gas radioactiu, incolor i inodor, es pot acumular en soterranis de zones granítiques?",
+   "answers": [
+    "Argó",
+    "Radó",
+    "Neó",
+    "Clor"
+   ],
+   "correct": 1,
+   "explanation": "El radó prové de la desintegració de l'urani d'algunes roques. Ventilar les cases en redueix la concentració."
+  },
+  {
+   "id": "cie-144",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina llei diu que, a temperatura constant, el volum d'un gas disminueix quan augmenta la pressió?",
+   "answers": [
+    "La llei d'Ohm",
+    "La llei de Hooke",
+    "La llei de Boyle",
+    "La llei de Snell"
+   ],
+   "correct": 2,
+   "explanation": "Robert Boyle la va publicar el 1662: si es duplica la pressió d'un gas, el seu volum es redueix a la meitat."
+  },
+  {
+   "id": "cie-145",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina estació comença a l'hemisferi nord amb el solstici de juny?",
+   "answers": [
+    "La primavera",
+    "La tardor",
+    "L'estiu",
+    "L'hivern"
+   ],
+   "correct": 2,
+   "explanation": "Cap al 21 de juny el Sol arriba al punt més alt a l'hemisferi nord: és el dia més llarg de l'any allà."
   }
  ]
 }

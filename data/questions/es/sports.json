@@ -1367,6 +1367,801 @@
    ],
    "correct": 3,
    "explanation": "Michael Schumacher ganó siete títulos (1994, 1995 y de 2000 a 2004), igualado después por Lewis Hamilton."
+  },
+  {
+   "id": "dep-092",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué selección ganó el Mundial de fútbol de 2022, disputado en Catar?",
+   "answers": [
+    "Francia",
+    "Croacia",
+    "Marruecos",
+    "Argentina"
+   ],
+   "correct": 3,
+   "explanation": "Argentina venció a Francia en la tanda de penaltis tras un 3-3 en una final histórica."
+  },
+  {
+   "id": "dep-093",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué selección ganó el Mundial femenino de fútbol de 2023?",
+   "answers": [
+    "Inglaterra",
+    "Suecia",
+    "Estados Unidos",
+    "España"
+   ],
+   "correct": 3,
+   "explanation": "España venció 1-0 a Inglaterra en Sídney con un gol de Olga Carmona."
+  },
+  {
+   "id": "dep-094",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién marcó el gol de España en la final del Mundial de 2010?",
+   "answers": [
+    "David Villa",
+    "Fernando Torres",
+    "Xavi Hernández",
+    "Andrés Iniesta"
+   ],
+   "correct": 3,
+   "explanation": "Iniesta marcó en el minuto 116 de la prórroga ante Países Bajos en Johannesburgo."
+  },
+  {
+   "id": "dep-095",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos Mundiales de fútbol ganó Pelé como jugador?",
+   "answers": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "correct": 0,
+   "explanation": "Pelé ganó con Brasil los Mundiales de 1958, 1962 y 1970; es el único jugador con tres títulos."
+  },
+  {
+   "id": "dep-096",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Contra qué selección marcó Maradona el gol de «la mano de Dios» en 1986?",
+   "answers": [
+    "Inglaterra",
+    "Alemania",
+    "Italia",
+    "Bélgica"
+   ],
+   "correct": 0,
+   "explanation": "En los cuartos de final de México 86 Maradona marcó con la mano y, minutos después, el «gol del siglo»."
+  },
+  {
+   "id": "dep-097",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿A qué selección venció España en la final de la Eurocopa 2024?",
+   "answers": [
+    "Francia",
+    "Alemania",
+    "Italia",
+    "Inglaterra"
+   ],
+   "correct": 3,
+   "explanation": "España ganó 2-1 en Berlín con goles de Nico Williams y Mikel Oyarzabal."
+  },
+  {
+   "id": "dep-098",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Contra qué equipo ganó el Real Madrid la final de la Liga de Campeones de 2024?",
+   "answers": [
+    "Bayern de Múnich",
+    "Liverpool",
+    "Borussia Dortmund",
+    "Inter de Milán"
+   ],
+   "correct": 2,
+   "explanation": "El Real Madrid ganó 2-0 en Wembley y sumó su decimoquinta Copa de Europa."
+  },
+  {
+   "id": "dep-099",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué futbolista española ganó el Balón de Oro femenino en 2023?",
+   "answers": [
+    "Alexia Putellas",
+    "Aitana Bonmatí",
+    "Jenni Hermoso",
+    "Salma Paralluelo"
+   ],
+   "correct": 1,
+   "explanation": "Aitana Bonmatí recogió el Balón de Oro de 2023 tras ganar el Mundial con España."
+  },
+  {
+   "id": "dep-100",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿A qué distancia de la portería está el punto de penalti en fútbol?",
+   "answers": [
+    "9 metros",
+    "12 metros",
+    "11 metros",
+    "16 metros"
+   ],
+   "correct": 2,
+   "explanation": "El punto de penalti está a 11 metros (12 yardas) de la línea de gol."
+  },
+  {
+   "id": "dep-101",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama la infracción de un atacante que está por delante del penúltimo defensor cuando le pasan el balón?",
+   "answers": [
+    "Fuera de juego",
+    "Falta en ataque",
+    "Mano",
+    "Saque de banda"
+   ],
+   "correct": 0,
+   "explanation": "El fuera de juego se pita si el atacante está más adelantado que el penúltimo defensor en el momento del pase."
+  },
+  {
+   "id": "dep-102",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Con cuántas faltas personales queda eliminado un jugador de baloncesto con reglas FIBA?",
+   "answers": [
+    "4",
+    "6",
+    "5",
+    "7"
+   ],
+   "correct": 2,
+   "explanation": "Con reglas FIBA un jugador queda fuera del partido con 5 faltas; en la NBA hacen falta 6."
+  },
+  {
+   "id": "dep-103",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué equipo de la NBA ganó Michael Jordan sus seis anillos?",
+   "answers": [
+    "Los Angeles Lakers",
+    "Chicago Bulls",
+    "Boston Celtics",
+    "Washington Wizards"
+   ],
+   "correct": 1,
+   "explanation": "Jordan ganó dos «tripletes» con los Bulls: 1991-1993 y 1996-1998."
+  },
+  {
+   "id": "dep-104",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué jugador superó en 2023 a Kareem Abdul-Jabbar como máximo anotador de la historia de la NBA?",
+   "answers": [
+    "Kevin Durant",
+    "LeBron James",
+    "Stephen Curry",
+    "Kobe Bryant"
+   ],
+   "correct": 1,
+   "explanation": "LeBron James batió en febrero de 2023 un récord que Abdul-Jabbar tenía desde 1984."
+  },
+  {
+   "id": "dep-105",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué selección ganó el EuroBasket masculino de 2022?",
+   "answers": [
+    "Francia",
+    "Serbia",
+    "España",
+    "Eslovenia"
+   ],
+   "correct": 2,
+   "explanation": "España venció a Francia en la final de Berlín y logró su cuarto título europeo."
+  },
+  {
+   "id": "dep-106",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué ciudad australiana se juega el Open de Australia de tenis?",
+   "answers": [
+    "Melbourne",
+    "Sídney",
+    "Brisbane",
+    "Perth"
+   ],
+   "correct": 0,
+   "explanation": "El Open de Australia abre la temporada de Grand Slam cada enero en Melbourne."
+  },
+  {
+   "id": "dep-107",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Sobre qué superficie se juega el US Open de tenis?",
+   "answers": [
+    "Hierba",
+    "Tierra batida",
+    "Pista dura",
+    "Moqueta"
+   ],
+   "correct": 2,
+   "explanation": "El US Open se juega en pista dura en Flushing Meadows, Nueva York."
+  },
+  {
+   "id": "dep-108",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama en tenis el saque que el rival ni siquiera consigue tocar?",
+   "answers": [
+    "Smash",
+    "Lob",
+    "Ace",
+    "Passing"
+   ],
+   "correct": 2,
+   "explanation": "Un ace es un saque válido que el restador no llega a tocar con la raqueta."
+  },
+  {
+   "id": "dep-109",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es el tenista Novak Djokovic?",
+   "answers": [
+    "Croacia",
+    "Serbia",
+    "Rusia",
+    "Montenegro"
+   ],
+   "correct": 1,
+   "explanation": "Djokovic nació en Belgrado en 1987 y ha ganado más títulos de Grand Slam que ningún otro hombre."
+  },
+  {
+   "id": "dep-110",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué tenista español ganó Wimbledon en 2023 tras vencer a Djokovic en la final?",
+   "answers": [
+    "Rafael Nadal",
+    "David Ferrer",
+    "Pablo Carreño",
+    "Carlos Alcaraz"
+   ],
+   "correct": 3,
+   "explanation": "Alcaraz ganó la final en cinco sets y repitió título en 2024, de nuevo ante Djokovic."
+  },
+  {
+   "id": "dep-111",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos títulos individuales de Grand Slam ganó Rafael Nadal?",
+   "answers": [
+    "20",
+    "24",
+    "22",
+    "18"
+   ],
+   "correct": 2,
+   "explanation": "Nadal ganó 22 Grand Slams, 14 de ellos en Roland Garros, antes de retirarse en 2024."
+  },
+  {
+   "id": "dep-112",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cómo se llama la competición de tenis por equipos nacionales femeninos, equivalente a la Copa Davis?",
+   "answers": [
+    "Billie Jean King Cup",
+    "Copa Hopman",
+    "Copa Laver",
+    "Copa Wightman"
+   ],
+   "correct": 0,
+   "explanation": "Hasta 2020 se llamaba Copa Federación (Fed Cup); se rebautizó en honor de Billie Jean King."
+  },
+  {
+   "id": "dep-113",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué escudería de Fórmula 1 tiene como símbolo un caballo rampante?",
+   "answers": [
+    "McLaren",
+    "Ferrari",
+    "Red Bull",
+    "Mercedes"
+   ],
+   "correct": 1,
+   "explanation": "El «cavallino rampante» de Ferrari procede del avión del aviador italiano Francesco Baracca."
+  },
+  {
+   "id": "dep-114",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué país se corre el Gran Premio de F1 por las calles de Montecarlo?",
+   "answers": [
+    "Mónaco",
+    "Francia",
+    "Italia",
+    "Bélgica"
+   ],
+   "correct": 0,
+   "explanation": "El Gran Premio de Mónaco se disputa desde 1929 en un estrecho circuito urbano."
+  },
+  {
+   "id": "dep-115",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué color es el maillot del líder de la Vuelta a España?",
+   "answers": [
+    "Amarillo",
+    "Rosa",
+    "Verde",
+    "Rojo"
+   ],
+   "correct": 3,
+   "explanation": "Desde 2010 el líder de la Vuelta viste el maillot rojo; antes fue amarillo y oro, entre otros."
+  },
+  {
+   "id": "dep-116",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué color es la «maglia» del líder del Giro de Italia?",
+   "answers": [
+    "Amarillo",
+    "Rojo",
+    "Rosa",
+    "Azul"
+   ],
+   "correct": 2,
+   "explanation": "La maglia rosa viene del color del papel de La Gazzetta dello Sport, el periódico que creó la carrera."
+  },
+  {
+   "id": "dep-117",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué ciudad termina tradicionalmente el Tour de Francia?",
+   "answers": [
+    "París",
+    "Lyon",
+    "Niza",
+    "Marsella"
+   ],
+   "correct": 0,
+   "explanation": "Desde 1975 el Tour suele acabar en los Campos Elíseos de París; en 2024 terminó en Niza por los Juegos Olímpicos."
+  },
+  {
+   "id": "dep-118",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántas pruebas forman el decatlón?",
+   "answers": [
+    "8",
+    "7",
+    "12",
+    "10"
+   ],
+   "correct": 3,
+   "explanation": "El decatlón masculino reúne 10 pruebas en dos días; el heptatlón femenino tiene 7."
+  },
+  {
+   "id": "dep-119",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "Según la leyenda, ¿qué soldado griego corrió de Maratón a Atenas para anunciar la victoria?",
+   "answers": [
+    "Leónidas",
+    "Aquiles",
+    "Pericles",
+    "Filípides"
+   ],
+   "correct": 3,
+   "explanation": "La leyenda dice que Filípides murió tras dar la noticia; inspiró la prueba de maratón de 1896."
+  },
+  {
+   "id": "dep-120",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué atleta sueco ha batido una y otra vez el récord mundial de salto con pértiga?",
+   "answers": [
+    "Renaud Lavillenie",
+    "Armand Duplantis",
+    "Serguéi Bubka",
+    "Sam Kendricks"
+   ],
+   "correct": 1,
+   "explanation": "Armand «Mondo» Duplantis ha superado su propio récord mundial más de diez veces, por encima de los 6 metros."
+  },
+  {
+   "id": "dep-121",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué lugar de Grecia se enciende la llama olímpica?",
+   "answers": [
+    "Atenas",
+    "Esparta",
+    "Delfos",
+    "Olimpia"
+   ],
+   "correct": 3,
+   "explanation": "La llama se enciende con los rayos del sol y un espejo parabólico en el santuario de Olimpia."
+  },
+  {
+   "id": "dep-122",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué significa el lema olímpico «Citius, Altius, Fortius»?",
+   "answers": [
+    "Unidos por el deporte",
+    "Más rápido, más alto, más fuerte",
+    "Lo importante es participar",
+    "Paz, juego y gloria"
+   ],
+   "correct": 1,
+   "explanation": "En 2021 se le añadió «Communiter», que significa «juntos»."
+  },
+  {
+   "id": "dep-123",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién impulsó los Juegos Olímpicos modernos?",
+   "answers": [
+    "Juan Antonio Samaranch",
+    "Pierre de Coubertin",
+    "Avery Brundage",
+    "Jesse Owens"
+   ],
+   "correct": 1,
+   "explanation": "El francés Pierre de Coubertin fundó el Comité Olímpico Internacional en 1894."
+  },
+  {
+   "id": "dep-124",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué ciudad organizó los Juegos Olímpicos de verano de 2024?",
+   "answers": [
+    "Los Ángeles",
+    "Tokio",
+    "Roma",
+    "París"
+   ],
+   "correct": 3,
+   "explanation": "París acogió los Juegos por tercera vez, cien años después de los de 1924."
+  },
+  {
+   "id": "dep-125",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué año se celebraron realmente los Juegos de Tokio 2020?",
+   "answers": [
+    "2020",
+    "2022",
+    "2019",
+    "2021"
+   ],
+   "correct": 3,
+   "explanation": "Los Juegos se aplazaron un año por la pandemia de COVID-19, pero mantuvieron el nombre de Tokio 2020."
+  },
+  {
+   "id": "dep-126",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué estilo de natación es el único que se nada boca arriba?",
+   "answers": [
+    "Mariposa",
+    "Espalda",
+    "Braza",
+    "Crol"
+   ],
+   "correct": 1,
+   "explanation": "En espalda el nadador va boca arriba; por eso las salidas se hacen desde el agua."
+  },
+  {
+   "id": "dep-127",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Con qué estilo empieza la prueba de natación de estilos individual?",
+   "answers": [
+    "Espalda",
+    "Braza",
+    "Mariposa",
+    "Libre"
+   ],
+   "correct": 2,
+   "explanation": "El orden es mariposa, espalda, braza y libre; en los relevos de estilos se empieza por espalda."
+  },
+  {
+   "id": "dep-128",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué deporte destaca la nadadora española Mireia Belmonte?",
+   "answers": [
+    "Natación",
+    "Atletismo",
+    "Triatlón",
+    "Waterpolo"
+   ],
+   "correct": 0,
+   "explanation": "Mireia Belmonte ganó el oro olímpico en 200 metros mariposa en Río 2016."
+  },
+  {
+   "id": "dep-129",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué deporte fue campeona olímpica Carolina Marín?",
+   "answers": [
+    "Tenis",
+    "Pádel",
+    "Squash",
+    "Bádminton"
+   ],
+   "correct": 3,
+   "explanation": "Carolina Marín, de Huelva, ganó el oro olímpico de bádminton en Río 2016."
+  },
+  {
+   "id": "dep-130",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué deporte es una leyenda el catalán Kilian Jornet?",
+   "answers": [
+    "Ciclismo",
+    "Escalada deportiva",
+    "Carreras de montaña",
+    "Esquí acuático"
+   ],
+   "correct": 2,
+   "explanation": "Kilian Jornet ha ganado las principales carreras de montaña y subido al Everest sin oxígeno embotellado."
+  },
+  {
+   "id": "dep-131",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué disciplina se usan la cinta, el aro, la pelota y las mazas?",
+   "answers": [
+    "Gimnasia artística",
+    "Patinaje artístico",
+    "Gimnasia rítmica",
+    "Natación artística"
+   ],
+   "correct": 2,
+   "explanation": "La gimnasia rítmica combina danza y manejo de aparatos al ritmo de la música."
+  },
+  {
+   "id": "dep-132",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál de estas armas no se usa en la esgrima olímpica?",
+   "answers": [
+    "Cimitarra",
+    "Florete",
+    "Espada",
+    "Sable"
+   ],
+   "correct": 0,
+   "explanation": "La esgrima olímpica tiene tres armas: florete, espada y sable."
+  },
+  {
+   "id": "dep-133",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es originario el taekwondo?",
+   "answers": [
+    "Corea",
+    "Japón",
+    "China",
+    "Tailandia"
+   ],
+   "correct": 0,
+   "explanation": "El taekwondo nació en Corea y es deporte olímpico oficial desde Sídney 2000."
+  },
+  {
+   "id": "dep-134",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es tradicional la lucha de sumo?",
+   "answers": [
+    "China",
+    "Mongolia",
+    "Japón",
+    "Corea del Sur"
+   ],
+   "correct": 2,
+   "explanation": "El sumo tiene más de mil años de historia y conserva rituales sintoístas."
+  },
+  {
+   "id": "dep-135",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama en golf hacer un hoyo con un golpe menos que el par?",
+   "answers": [
+    "Eagle",
+    "Bogey",
+    "Albatros",
+    "Birdie"
+   ],
+   "correct": 3,
+   "explanation": "Un birdie es un golpe bajo par; un eagle, dos; y un bogey, uno por encima."
+  },
+  {
+   "id": "dep-136",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué prenda recibe el ganador del Masters de Augusta de golf?",
+   "answers": [
+    "Un jersey rojo",
+    "Una gorra dorada",
+    "Un chaleco azul",
+    "Una chaqueta verde"
+   ],
+   "correct": 3,
+   "explanation": "La chaqueta verde se entrega desde 1949; Seve Ballesteros la ganó en 1980 y 1983."
+  },
+  {
+   "id": "dep-137",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llamaba Muhammad Ali antes de cambiar de nombre?",
+   "answers": [
+    "Joe Frazier",
+    "Cassius Clay",
+    "Sonny Liston",
+    "George Foreman"
+   ],
+   "correct": 1,
+   "explanation": "Cassius Clay adoptó el nombre de Muhammad Ali en 1964, el año en que ganó su primer título mundial."
+  },
+  {
+   "id": "dep-138",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quién ganó la primera medalla de oro de España en unos Juegos Olímpicos de invierno?",
+   "answers": [
+    "Blanca Fernández Ochoa",
+    "Francisco Fernández Ochoa",
+    "Javier Fernández",
+    "Queralt Castellet"
+   ],
+   "correct": 1,
+   "explanation": "«Paquito» Fernández Ochoa ganó el eslalon en Sapporo 1972."
+  },
+  {
+   "id": "dep-139",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué selección forma parte del torneo de rugby Seis Naciones junto a Inglaterra, Escocia, Gales, Irlanda y Francia?",
+   "answers": [
+    "España",
+    "Argentina",
+    "Georgia",
+    "Italia"
+   ],
+   "correct": 3,
+   "explanation": "Italia entró en el año 2000 y el antiguo Cinco Naciones pasó a llamarse Seis Naciones."
+  },
+  {
+   "id": "dep-140",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama la gran final de la liga de fútbol americano NFL?",
+   "answers": [
+    "World Series",
+    "Super Bowl",
+    "Stanley Cup",
+    "NBA Finals"
+   ],
+   "correct": 1,
+   "explanation": "La Super Bowl se juega cada año en febrero y es uno de los eventos más vistos de Estados Unidos."
+  },
+  {
+   "id": "dep-141",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántas entradas (innings) tiene un partido de béisbol reglamentario?",
+   "answers": [
+    "7",
+    "10",
+    "9",
+    "12"
+   ],
+   "correct": 2,
+   "explanation": "Un partido de béisbol tiene 9 entradas; si hay empate, se juegan entradas extra."
+  },
+  {
+   "id": "dep-142",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos jugadores de cada equipo hay sobre el hielo en hockey, portero incluido?",
+   "answers": [
+    "6",
+    "5",
+    "7",
+    "11"
+   ],
+   "correct": 0,
+   "explanation": "En el hockey sobre hielo juegan cinco jugadores de campo y un portero por equipo."
+  },
+  {
+   "id": "dep-143",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué deporte se disputó la Copa América celebrada en Barcelona en 2024?",
+   "answers": [
+    "Fútbol",
+    "Remo",
+    "Waterpolo",
+    "Vela"
+   ],
+   "correct": 3,
+   "explanation": "La Copa América de vela, nacida en 1851, es uno de los trofeos deportivos más antiguos."
+  },
+  {
+   "id": "dep-144",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué selección ganó la Copa América de fútbol de 2024?",
+   "answers": [
+    "Argentina",
+    "Colombia",
+    "Uruguay",
+    "Brasil"
+   ],
+   "correct": 0,
+   "explanation": "Argentina venció 1-0 a Colombia en la prórroga de la final en Miami."
   }
  ]
 }

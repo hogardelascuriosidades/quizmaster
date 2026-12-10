@@ -2185,6 +2185,846 @@
    ],
    "correct": 1,
    "explanation": "Toronto is Canada's most populous city. The capital, Ottawa, is quite a lot smaller."
+  },
+  {
+   "id": "geo-143",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the highest mountain in the Americas?",
+   "answers": [
+    "Chimborazo",
+    "Aconcagua",
+    "Denali",
+    "Huascarán"
+   ],
+   "correct": 1,
+   "explanation": "Aconcagua, in the Argentine Andes, is about 6,961 metres high and is the roof of the Americas."
+  },
+  {
+   "id": "geo-144",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which lake do Peru and Bolivia share?",
+   "answers": [
+    "Maracaibo",
+    "Nicaragua",
+    "Titicaca",
+    "Poopó"
+   ],
+   "correct": 2,
+   "explanation": "Titicaca lies at about 3,800 metres and is the highest navigable lake in the world."
+  },
+  {
+   "id": "geo-145",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which country is Angel Falls, the world's highest waterfall?",
+   "answers": [
+    "Brazil",
+    "Colombia",
+    "Venezuela",
+    "Guyana"
+   ],
+   "correct": 2,
+   "explanation": "Angel Falls drops about 979 metres and is in Canaima National Park."
+  },
+  {
+   "id": "geo-146",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which two countries are Victoria Falls between?",
+   "answers": [
+    "Kenya and Tanzania",
+    "Zambia and Zimbabwe",
+    "Angola and Namibia",
+    "Uganda and Rwanda"
+   ],
+   "correct": 1,
+   "explanation": "Victoria Falls are formed by the Zambezi River on the border between Zambia and Zimbabwe."
+  },
+  {
+   "id": "geo-147",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the capital of Colombia?",
+   "answers": [
+    "Medellín",
+    "Cali",
+    "Cartagena",
+    "Bogotá"
+   ],
+   "correct": 3,
+   "explanation": "Bogotá sits about 2,600 metres up in the Eastern Range of the Andes."
+  },
+  {
+   "id": "geo-148",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the capital of Chile?",
+   "answers": [
+    "Valparaíso",
+    "Santiago",
+    "Concepción",
+    "Antofagasta"
+   ],
+   "correct": 1,
+   "explanation": "Santiago de Chile was founded in 1541 and lies in a valley between the Andes and the Coastal Range."
+  },
+  {
+   "id": "geo-149",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the capital of Uruguay?",
+   "answers": [
+    "Punta del Este",
+    "Montevideo",
+    "Salto",
+    "Colonia del Sacramento"
+   ],
+   "correct": 1,
+   "explanation": "Montevideo lies on the Río de la Plata and is home to almost half the country's population."
+  },
+  {
+   "id": "geo-150",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the capital of Paraguay?",
+   "answers": [
+    "Asunción",
+    "Ciudad del Este",
+    "Encarnación",
+    "Concepción"
+   ],
+   "correct": 0,
+   "explanation": "Asunción, on the Paraguay River, is one of the oldest cities in South America."
+  },
+  {
+   "id": "geo-151",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the capital of South Korea?",
+   "answers": [
+    "Seoul",
+    "Busan",
+    "Pyongyang",
+    "Incheon"
+   ],
+   "correct": 0,
+   "explanation": "Seoul is crossed by the Han River; Pyongyang is the capital of North Korea."
+  },
+  {
+   "id": "geo-152",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the capital of Thailand?",
+   "answers": [
+    "Bangkok",
+    "Phuket",
+    "Chiang Mai",
+    "Pattaya"
+   ],
+   "correct": 0,
+   "explanation": "Bangkok sits on the Chao Phraya River and is famous for its temples and floating markets."
+  },
+  {
+   "id": "geo-153",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the capital of Pakistan?",
+   "answers": [
+    "Karachi",
+    "Lahore",
+    "Islamabad",
+    "Peshawar"
+   ],
+   "correct": 2,
+   "explanation": "Islamabad was built as the capital in the 1960s; Karachi is the most populous city."
+  },
+  {
+   "id": "geo-154",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the capital of Saudi Arabia?",
+   "answers": [
+    "Jeddah",
+    "Mecca",
+    "Medina",
+    "Riyadh"
+   ],
+   "correct": 3,
+   "explanation": "Riyadh is in the middle of the Arabian Peninsula; Jeddah is the great Red Sea port."
+  },
+  {
+   "id": "geo-155",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the capital of Hungary?",
+   "answers": [
+    "Budapest",
+    "Debrecen",
+    "Vienna",
+    "Bratislava"
+   ],
+   "correct": 0,
+   "explanation": "Budapest was formed by joining Buda and Pest, on either side of the Danube, in 1873."
+  },
+  {
+   "id": "geo-156",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which river flows through Paris?",
+   "answers": [
+    "Loire",
+    "Rhône",
+    "Garonne",
+    "Seine"
+   ],
+   "correct": 3,
+   "explanation": "The Seine crosses Paris from east to west and flows into the English Channel."
+  },
+  {
+   "id": "geo-157",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which river runs through Rome?",
+   "answers": [
+    "Po",
+    "Arno",
+    "Tiber",
+    "Adige"
+   ],
+   "correct": 2,
+   "explanation": "Legend says Romulus and Remus were left in a basket on the River Tiber."
+  },
+  {
+   "id": "geo-158",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which river flows through Prague?",
+   "answers": [
+    "Elbe",
+    "Vltava",
+    "Oder",
+    "Danube"
+   ],
+   "correct": 1,
+   "explanation": "The Vltava passes under the famous Charles Bridge before joining the Elbe."
+  },
+  {
+   "id": "geo-159",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the longest river that flows entirely within Spain?",
+   "answers": [
+    "Guadalquivir",
+    "Ebro",
+    "Douro",
+    "Júcar"
+   ],
+   "correct": 1,
+   "explanation": "The Ebro runs about 910 km; the Tagus is longer but part of it is in Portugal."
+  },
+  {
+   "id": "geo-160",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the highest mountain on the Iberian Peninsula?",
+   "answers": [
+    "Aneto",
+    "Veleta",
+    "Almanzor",
+    "Mulhacén"
+   ],
+   "correct": 3,
+   "explanation": "Mulhacén, in Sierra Nevada (Granada), is 3,479 metres; Teide is higher but is in the Canary Islands."
+  },
+  {
+   "id": "geo-161",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the highest peak in the Pyrenees?",
+   "answers": [
+    "Monte Perdido",
+    "Posets",
+    "Pica d'Estats",
+    "Aneto"
+   ],
+   "correct": 3,
+   "explanation": "Aneto, in Huesca, reaches 3,404 metres and has one of the largest glaciers in the Pyrenees."
+  },
+  {
+   "id": "geo-162",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the largest of the Balearic Islands?",
+   "answers": [
+    "Majorca",
+    "Minorca",
+    "Ibiza",
+    "Formentera"
+   ],
+   "correct": 0,
+   "explanation": "Majorca covers about 3,600 km² and its capital, Palma, is also the capital of the whole region."
+  },
+  {
+   "id": "geo-163",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many autonomous communities does Spain have?",
+   "answers": [
+    "15",
+    "19",
+    "17",
+    "21"
+   ],
+   "correct": 2,
+   "explanation": "Spain has 17 autonomous communities, plus the autonomous cities of Ceuta and Melilla."
+  },
+  {
+   "id": "geo-164",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the capital of Galicia?",
+   "answers": [
+    "Santiago de Compostela",
+    "A Coruña",
+    "Vigo",
+    "Lugo"
+   ],
+   "correct": 0,
+   "explanation": "Santiago de Compostela is the seat of the Galician government and the end of the Way of St James."
+  },
+  {
+   "id": "geo-165",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the largest country in Africa by area?",
+   "answers": [
+    "Egypt",
+    "Algeria",
+    "South Africa",
+    "Nigeria"
+   ],
+   "correct": 1,
+   "explanation": "Algeria covers about 2.38 million km², much of it in the Sahara Desert."
+  },
+  {
+   "id": "geo-166",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the most populous country in Africa?",
+   "answers": [
+    "Egypt",
+    "Ethiopia",
+    "Nigeria",
+    "South Africa"
+   ],
+   "correct": 2,
+   "explanation": "Nigeria has more than 200 million people and Lagos is one of the continent's biggest cities."
+  },
+  {
+   "id": "geo-167",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which canal links the Mediterranean Sea with the Red Sea?",
+   "answers": [
+    "Suez Canal",
+    "Panama Canal",
+    "Corinth Canal",
+    "Kiel Canal"
+   ],
+   "correct": 0,
+   "explanation": "The Suez Canal, in Egypt, opened in 1869 and saves ships from sailing around Africa."
+  },
+  {
+   "id": "geo-168",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the largest island in the Mediterranean Sea?",
+   "answers": [
+    "Sardinia",
+    "Cyprus",
+    "Corsica",
+    "Sicily"
+   ],
+   "correct": 3,
+   "explanation": "Sicily covers about 25,700 km² and is home to the volcano Etna."
+  },
+  {
+   "id": "geo-169",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does the island of Corsica belong to?",
+   "answers": [
+    "France",
+    "Italy",
+    "Spain",
+    "Greece"
+   ],
+   "correct": 0,
+   "explanation": "Corsica has been French since 1768, and Napoleon Bonaparte was born there, in Ajaccio."
+  },
+  {
+   "id": "geo-170",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the capital of Malta?",
+   "answers": [
+    "Mdina",
+    "Sliema",
+    "Gozo",
+    "Valletta"
+   ],
+   "correct": 3,
+   "explanation": "Valletta, built by the Knights of St John, is one of the smallest capitals in the European Union."
+  },
+  {
+   "id": "geo-171",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which strait separates Sicily from the Italian mainland?",
+   "answers": [
+    "Strait of Otranto",
+    "Strait of Messina",
+    "Strait of Bonifacio",
+    "Dardanelles"
+   ],
+   "correct": 1,
+   "explanation": "The Strait of Messina is about 3 km wide at its narrowest point."
+  },
+  {
+   "id": "geo-172",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which sea separates Italy from the Balkans?",
+   "answers": [
+    "Adriatic Sea",
+    "Aegean Sea",
+    "Tyrrhenian Sea",
+    "Ionian Sea"
+   ],
+   "correct": 0,
+   "explanation": "The Adriatic washes Venice and the coast of Croatia, among others."
+  },
+  {
+   "id": "geo-173",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the largest lake in the world?",
+   "answers": [
+    "Caspian Sea",
+    "Lake Superior",
+    "Lake Victoria",
+    "Lake Baikal"
+   ],
+   "correct": 0,
+   "explanation": "The Caspian Sea, between Europe and Asia, covers about 371,000 km² and is brackish."
+  },
+  {
+   "id": "geo-174",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the largest lake in Europe (not counting the Caspian)?",
+   "answers": [
+    "Ladoga",
+    "Onega",
+    "Vänern",
+    "Balaton"
+   ],
+   "correct": 0,
+   "explanation": "Lake Ladoga, near Saint Petersburg, covers about 17,700 km²."
+  },
+  {
+   "id": "geo-175",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the lowest point on dry land on Earth?",
+   "answers": [
+    "Death Valley",
+    "The shore of the Dead Sea",
+    "The Qattara Depression",
+    "Lake Assal"
+   ],
+   "correct": 1,
+   "explanation": "The shore of the Dead Sea lies more than 430 metres below sea level."
+  },
+  {
+   "id": "geo-176",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country has most of the Amazon rainforest?",
+   "answers": [
+    "Peru",
+    "Colombia",
+    "Venezuela",
+    "Brazil"
+   ],
+   "correct": 3,
+   "explanation": "Around 60% of the Amazon is in Brazil."
+  },
+  {
+   "id": "geo-177",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country does Easter Island belong to?",
+   "answers": [
+    "Peru",
+    "Ecuador",
+    "Chile",
+    "New Zealand"
+   ],
+   "correct": 2,
+   "explanation": "Easter Island, famous for its moai statues, lies in the Pacific more than 3,500 km from mainland Chile."
+  },
+  {
+   "id": "geo-178",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country do the Galápagos Islands belong to?",
+   "answers": [
+    "Ecuador",
+    "Peru",
+    "Colombia",
+    "Chile"
+   ],
+   "correct": 0,
+   "explanation": "In the Galápagos Darwin observed the finches that helped him develop his theory of evolution."
+  },
+  {
+   "id": "geo-179",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which cape, at the southern tip of Chile, did sailors fear for its storms?",
+   "answers": [
+    "Cape of Good Hope",
+    "Cape Horn",
+    "Cape Verde",
+    "North Cape"
+   ],
+   "correct": 1,
+   "explanation": "Cape Horn is where the Atlantic and Pacific meet, with fierce winds and waves."
+  },
+  {
+   "id": "geo-180",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which country is the Cape of Good Hope?",
+   "answers": [
+    "Namibia",
+    "South Africa",
+    "Mozambique",
+    "Madagascar"
+   ],
+   "correct": 1,
+   "explanation": "Bartolomeu Dias rounded it in 1488, opening the sea route to India."
+  },
+  {
+   "id": "geo-181",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which country is the great red rock of Uluru?",
+   "answers": [
+    "United States",
+    "Australia",
+    "South Africa",
+    "Argentina"
+   ],
+   "correct": 1,
+   "explanation": "Uluru, also called Ayers Rock, is a sacred site for Aboriginal Australians."
+  },
+  {
+   "id": "geo-182",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which river carved the Grand Canyon?",
+   "answers": [
+    "Mississippi",
+    "Colorado",
+    "Missouri",
+    "Rio Grande"
+   ],
+   "correct": 1,
+   "explanation": "The Colorado River took millions of years to carve the Grand Canyon, in Arizona."
+  },
+  {
+   "id": "geo-183",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the largest state in the United States?",
+   "answers": [
+    "Texas",
+    "Alaska",
+    "California",
+    "Montana"
+   ],
+   "correct": 1,
+   "explanation": "Alaska covers more than 1.7 million km², more than twice the size of Texas."
+  },
+  {
+   "id": "geo-184",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which Canadian province is French the only official language?",
+   "answers": [
+    "Ontario",
+    "New Brunswick",
+    "Manitoba",
+    "Quebec"
+   ],
+   "correct": 3,
+   "explanation": "In Quebec French is the only official language; New Brunswick is officially bilingual."
+  },
+  {
+   "id": "geo-185",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country is known as \"the land of a thousand lakes\"?",
+   "answers": [
+    "Finland",
+    "Sweden",
+    "Canada",
+    "Scotland"
+   ],
+   "correct": 0,
+   "explanation": "Finland actually has about 188,000 lakes across its territory."
+  },
+  {
+   "id": "geo-186",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the capital of Latvia?",
+   "answers": [
+    "Vilnius",
+    "Tallinn",
+    "Kaunas",
+    "Riga"
+   ],
+   "correct": 3,
+   "explanation": "Riga, on the Baltic, has one of the largest collections of Art Nouveau buildings in Europe."
+  },
+  {
+   "id": "geo-187",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the capital of Liechtenstein?",
+   "answers": [
+    "Schaan",
+    "Monaco",
+    "Vaduz",
+    "San Marino"
+   ],
+   "correct": 2,
+   "explanation": "Vaduz is the capital of this small principality between Switzerland and Austria."
+  },
+  {
+   "id": "geo-188",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What was Sri Lanka's former name?",
+   "answers": [
+    "Siam",
+    "Burma",
+    "Formosa",
+    "Ceylon"
+   ],
+   "correct": 3,
+   "explanation": "Sri Lanka took its current name in 1972; before that it was called Ceylon, famous for its tea."
+  },
+  {
+   "id": "geo-189",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country used to be called Siam?",
+   "answers": [
+    "Cambodia",
+    "Laos",
+    "Thailand",
+    "Vietnam"
+   ],
+   "correct": 2,
+   "explanation": "Siam was officially renamed Thailand in 1939."
+  },
+  {
+   "id": "geo-190",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which country is the temple of Angkor Wat?",
+   "answers": [
+    "Cambodia",
+    "Thailand",
+    "Vietnam",
+    "Indonesia"
+   ],
+   "correct": 0,
+   "explanation": "Angkor Wat is the largest religious monument in the world and appears on Cambodia's flag."
+  },
+  {
+   "id": "geo-191",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which meridian is used as the reference for 0° longitude?",
+   "answers": [
+    "Greenwich",
+    "Paris",
+    "Madrid",
+    "Rome"
+   ],
+   "correct": 0,
+   "explanation": "The Greenwich meridian, in London, was adopted as the prime meridian in 1884."
+  },
+  {
+   "id": "geo-192",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the largest continent?",
+   "answers": [
+    "Africa",
+    "Asia",
+    "America",
+    "Antarctica"
+   ],
+   "correct": 1,
+   "explanation": "Asia covers nearly a third of the Earth's land and holds more than half of the world's population."
+  },
+  {
+   "id": "geo-193",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which city is the government of South Africa based?",
+   "answers": [
+    "Cape Town",
+    "Johannesburg",
+    "Durban",
+    "Pretoria"
+   ],
+   "correct": 3,
+   "explanation": "South Africa splits its powers: the government in Pretoria, Parliament in Cape Town and the Supreme Court in Bloemfontein."
+  },
+  {
+   "id": "geo-194",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which desert stretches across Mongolia and northern China?",
+   "answers": [
+    "Kalahari",
+    "Taklamakan",
+    "Gobi",
+    "Thar"
+   ],
+   "correct": 2,
+   "explanation": "The Gobi is a cold desert where many dinosaur fossils and eggs have been found."
+  },
+  {
+   "id": "geo-195",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which strait separates mainland Patagonia from Tierra del Fuego?",
+   "answers": [
+    "Strait of Magellan",
+    "Drake Passage",
+    "Bering Strait",
+    "Beagle Channel"
+   ],
+   "correct": 0,
+   "explanation": "Magellan sailed through it in 1520 during the first voyage around the world."
+  },
+  {
+   "id": "geo-196",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which city is the Christ the Redeemer statue on Corcovado?",
+   "answers": [
+    "São Paulo",
+    "Buenos Aires",
+    "Rio de Janeiro",
+    "Lima"
+   ],
+   "correct": 2,
+   "explanation": "The statue is about 30 metres tall (plus its pedestal) and has overlooked Rio de Janeiro since 1931."
+  },
+  {
+   "id": "geo-197",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the highest mountain in the Alps?",
+   "answers": [
+    "Matterhorn",
+    "Monte Rosa",
+    "Eiger",
+    "Mont Blanc"
+   ],
+   "correct": 3,
+   "explanation": "Mont Blanc, between France and Italy, rises above 4,800 metres."
+  },
+  {
+   "id": "geo-198",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which country is the Cappadocia region, famous for its hot-air balloons?",
+   "answers": [
+    "Turkey",
+    "Greece",
+    "Morocco",
+    "Jordan"
+   ],
+   "correct": 0,
+   "explanation": "Cappadocia, in central Turkey, has fairy chimneys and cities carved into the rock."
   }
  ]
 }

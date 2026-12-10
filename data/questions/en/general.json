@@ -1352,6 +1352,786 @@
    ],
    "correct": 2,
    "explanation": "Bécquer is the great poet of Spanish late Romanticism. His \"Rimas\" were published after his death, in 1871."
+  },
+  {
+   "id": "cul-091",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the currency of the United Kingdom?",
+   "answers": [
+    "The euro",
+    "The dollar",
+    "The pound sterling",
+    "The crown"
+   ],
+   "correct": 2,
+   "explanation": "The pound sterling is one of the oldest currencies still in use."
+  },
+  {
+   "id": "cul-092",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the currency of Switzerland?",
+   "answers": [
+    "The euro",
+    "The Swiss franc",
+    "The Swiss crown",
+    "The mark"
+   ],
+   "correct": 1,
+   "explanation": "Switzerland is not in the European Union and keeps its own currency, the franc."
+  },
+  {
+   "id": "cul-093",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the currency of India?",
+   "answers": [
+    "The yuan",
+    "The baht",
+    "The dinar",
+    "The rupee"
+   ],
+   "correct": 3,
+   "explanation": "The Indian rupee is divided into 100 paise."
+  },
+  {
+   "id": "cul-094",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is a baby horse called?",
+   "answers": [
+    "A calf",
+    "A lamb",
+    "A kid",
+    "A foal"
+   ],
+   "correct": 3,
+   "explanation": "A foal is a young horse; a baby cow is a calf and a baby sheep is a lamb."
+  },
+  {
+   "id": "cul-095",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which fruit is the base of guacamole?",
+   "answers": [
+    "Lemon",
+    "Tomato",
+    "Mango",
+    "Avocado"
+   ],
+   "correct": 3,
+   "explanation": "Guacamole is a Mexican dip of mashed avocado with lime, onion and coriander."
+  },
+  {
+   "id": "cul-096",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country does pizza come from?",
+   "answers": [
+    "Greece",
+    "United States",
+    "France",
+    "Italy"
+   ],
+   "correct": 3,
+   "explanation": "Modern pizza was born in Naples; the margherita shows the colours of the Italian flag."
+  },
+  {
+   "id": "cul-097",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Spanish region is paella typical of?",
+   "answers": [
+    "Andalusia",
+    "Valencia",
+    "Catalonia",
+    "Galicia"
+   ],
+   "correct": 1,
+   "explanation": "Paella was born in the rice fields of the Albufera near Valencia."
+  },
+  {
+   "id": "cul-098",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the main ingredient of hummus?",
+   "answers": [
+    "Lentils",
+    "Beans",
+    "Aubergine",
+    "Chickpeas"
+   ],
+   "correct": 3,
+   "explanation": "Hummus is a purée of chickpeas with tahini, lemon, garlic and olive oil."
+  },
+  {
+   "id": "cul-099",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country is Roquefort cheese from?",
+   "answers": [
+    "Italy",
+    "Switzerland",
+    "France",
+    "Spain"
+   ],
+   "correct": 2,
+   "explanation": "Roquefort is a blue sheep's-milk cheese aged in caves in the south of France."
+  },
+  {
+   "id": "cul-100",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which fruit is chocolate made from?",
+   "answers": [
+    "Coffee",
+    "Vanilla",
+    "Carob",
+    "Cacao"
+   ],
+   "correct": 3,
+   "explanation": "Cacao seeds are fermented, roasted and ground to make chocolate."
+  },
+  {
+   "id": "cul-101",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is a sommelier?",
+   "answers": [
+    "A pastry chef",
+    "A wine expert",
+    "A bartender",
+    "A cheese taster"
+   ],
+   "correct": 1,
+   "explanation": "A sommelier recommends and serves the wines in a restaurant."
+  },
+  {
+   "id": "cul-102",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who painted \"The Starry Night\"?",
+   "answers": [
+    "Vincent van Gogh",
+    "Claude Monet",
+    "Paul Gauguin",
+    "Pablo Picasso"
+   ],
+   "correct": 0,
+   "explanation": "Van Gogh painted it in 1889 from the window of an asylum in Saint-Rémy-de-Provence."
+  },
+  {
+   "id": "cul-103",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who painted \"The Scream\"?",
+   "answers": [
+    "Gustav Klimt",
+    "Egon Schiele",
+    "Edvard Munch",
+    "Wassily Kandinsky"
+   ],
+   "correct": 2,
+   "explanation": "Norwegian Edvard Munch made several versions of \"The Scream\" from 1893 onwards."
+  },
+  {
+   "id": "cul-104",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who painted the frescoes on the ceiling of the Sistine Chapel?",
+   "answers": [
+    "Raphael",
+    "Leonardo da Vinci",
+    "Michelangelo",
+    "Titian"
+   ],
+   "correct": 2,
+   "explanation": "Michelangelo painted them between 1508 and 1512; they include the famous \"Creation of Adam\"."
+  },
+  {
+   "id": "cul-105",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which art movement did Pablo Picasso and Georges Braque create?",
+   "answers": [
+    "Surrealism",
+    "Cubism",
+    "Impressionism",
+    "Fauvism"
+   ],
+   "correct": 1,
+   "explanation": "Cubism shows objects with geometric shapes and several viewpoints at once."
+  },
+  {
+   "id": "cul-106",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which painter gave Impressionism its name with \"Impression, Sunrise\"?",
+   "answers": [
+    "Édouard Manet",
+    "Edgar Degas",
+    "Claude Monet",
+    "Auguste Renoir"
+   ],
+   "correct": 2,
+   "explanation": "A critic mocked the title of Monet's painting (1872) and the name stuck."
+  },
+  {
+   "id": "cul-107",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which city is Rembrandt's \"The Night Watch\" on display?",
+   "answers": [
+    "Amsterdam",
+    "The Hague",
+    "Brussels",
+    "London"
+   ],
+   "correct": 0,
+   "explanation": "\"The Night Watch\" (1642) is the star piece of the Rijksmuseum in Amsterdam."
+  },
+  {
+   "id": "cul-108",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which city is the Alhambra?",
+   "answers": [
+    "Córdoba",
+    "Seville",
+    "Toledo",
+    "Granada"
+   ],
+   "correct": 3,
+   "explanation": "The Alhambra was the palace and fortress of the Nasrid dynasty, the last Muslim kingdom in Iberia."
+  },
+  {
+   "id": "cul-109",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who is the Greek god of the sea?",
+   "answers": [
+    "Zeus",
+    "Hades",
+    "Poseidon",
+    "Apollo"
+   ],
+   "correct": 2,
+   "explanation": "Poseidon carries a trident; the Romans called him Neptune."
+  },
+  {
+   "id": "cul-110",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who was the Roman god of war?",
+   "answers": [
+    "Jupiter",
+    "Mercury",
+    "Mars",
+    "Vulcan"
+   ],
+   "correct": 2,
+   "explanation": "Mars is the equivalent of the Greek Ares and gave his name to the red planet and to March."
+  },
+  {
+   "id": "cul-111",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Greek hero was vulnerable only in his heel?",
+   "answers": [
+    "Hercules",
+    "Achilles",
+    "Odysseus",
+    "Perseus"
+   ],
+   "correct": 1,
+   "explanation": "His mother dipped him in the River Styx holding him by the heel, hence the phrase \"Achilles' heel\"."
+  },
+  {
+   "id": "cul-112",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which mythological creature has a bull's head and a man's body?",
+   "answers": [
+    "The centaur",
+    "The sphinx",
+    "The griffin",
+    "The Minotaur"
+   ],
+   "correct": 3,
+   "explanation": "The Minotaur lived in the labyrinth of Crete until Theseus defeated him."
+  },
+  {
+   "id": "cul-113",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who is the father of the gods in Norse mythology?",
+   "answers": [
+    "Odin",
+    "Thor",
+    "Loki",
+    "Freyr"
+   ],
+   "correct": 0,
+   "explanation": "Odin gave up an eye in exchange for wisdom; \"Wednesday\" comes from his name."
+  },
+  {
+   "id": "cul-114",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which mythical bird is reborn from its own ashes?",
+   "answers": [
+    "The griffin",
+    "The phoenix",
+    "The harpy",
+    "Pegasus"
+   ],
+   "correct": 1,
+   "explanation": "The phoenix is a symbol of rebirth; when it dies it bursts into flames and rises from its ashes."
+  },
+  {
+   "id": "cul-115",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which country was the furniture company IKEA founded?",
+   "answers": [
+    "Denmark",
+    "Norway",
+    "Sweden",
+    "Finland"
+   ],
+   "correct": 2,
+   "explanation": "Ingvar Kamprad founded IKEA in 1943; the name combines his initials with those of his farm and village."
+  },
+  {
+   "id": "cul-116",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country do LEGO bricks come from?",
+   "answers": [
+    "Sweden",
+    "Germany",
+    "Denmark",
+    "Netherlands"
+   ],
+   "correct": 2,
+   "explanation": "LEGO comes from the Danish \"leg godt\", meaning \"play well\"."
+  },
+  {
+   "id": "cul-117",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What do the letters \"www\" in web addresses stand for?",
+   "answers": [
+    "Web World Wireless",
+    "Wide Web Works",
+    "World Web Window",
+    "World Wide Web"
+   ],
+   "correct": 3,
+   "explanation": "Tim Berners-Lee created the World Wide Web at CERN in 1989."
+  },
+  {
+   "id": "cul-118",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many countries are in the European Union?",
+   "answers": [
+    "25",
+    "28",
+    "27",
+    "30"
+   ],
+   "correct": 2,
+   "explanation": "The EU has had 27 members since the United Kingdom left in 2020."
+  },
+  {
+   "id": "cul-119",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many stars are on the flag of the European Union?",
+   "answers": [
+    "27",
+    "15",
+    "10",
+    "12"
+   ],
+   "correct": 3,
+   "explanation": "The 12 stars symbolise unity and perfection; they don't depend on the number of countries."
+  },
+  {
+   "id": "cul-120",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which bird is traditionally eaten at Thanksgiving in the United States?",
+   "answers": [
+    "Chicken",
+    "Duck",
+    "Turkey",
+    "Quail"
+   ],
+   "correct": 2,
+   "explanation": "Thanksgiving is celebrated on the fourth Thursday of November with a big turkey dinner."
+  },
+  {
+   "id": "cul-121",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Valencian festival ends by burning huge monuments in the \"cremà\"?",
+   "answers": [
+    "La Tomatina",
+    "Bonfires of St John",
+    "Las Fallas",
+    "Moors and Christians"
+   ],
+   "correct": 2,
+   "explanation": "Las Fallas take place in March and end on the night of the 19th, St Joseph's Day."
+  },
+  {
+   "id": "cul-122",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which city is the San Fermín festival held?",
+   "answers": [
+    "Bilbao",
+    "Logroño",
+    "Pamplona",
+    "Burgos"
+   ],
+   "correct": 2,
+   "explanation": "San Fermín starts on 6 July with the \"chupinazo\" and is famous for the running of the bulls."
+  },
+  {
+   "id": "cul-123",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What happens at the Tomatina in Buñol?",
+   "answers": [
+    "People cook gazpacho",
+    "People throw tomatoes",
+    "People tread grapes",
+    "A bull run"
+   ],
+   "correct": 1,
+   "explanation": "Every last Wednesday of August thousands of people throw tonnes of ripe tomatoes at each other."
+  },
+  {
+   "id": "cul-124",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What are Catalonia's traditional human towers called?",
+   "answers": [
+    "Castells",
+    "Sardanas",
+    "Correfocs",
+    "Gegants"
+   ],
+   "correct": 0,
+   "explanation": "Castells have been UNESCO Intangible Cultural Heritage since 2010; a child, the \"enxaneta\", climbs to the top."
+  },
+  {
+   "id": "cul-125",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which language is spoken in the Netherlands?",
+   "answers": [
+    "German",
+    "Danish",
+    "Flemish",
+    "Dutch"
+   ],
+   "correct": 3,
+   "explanation": "Dutch is also spoken in Flanders, in Belgium, and in Suriname."
+  },
+  {
+   "id": "cul-126",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many national languages does Switzerland have?",
+   "answers": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct": 2,
+   "explanation": "Switzerland has four national languages: German, French, Italian and Romansh."
+  },
+  {
+   "id": "cul-127",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many signs are there in the Western zodiac?",
+   "answers": [
+    "10",
+    "12",
+    "13",
+    "7"
+   ],
+   "correct": 1,
+   "explanation": "They run from Aries to Pisces, roughly one for each month."
+  },
+  {
+   "id": "cul-128",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which chess piece moves in an \"L\" shape?",
+   "answers": [
+    "The bishop",
+    "The knight",
+    "The rook",
+    "The queen"
+   ],
+   "correct": 1,
+   "explanation": "The knight is the only piece that can jump over others."
+  },
+  {
+   "id": "cul-129",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many squares are there on a chessboard?",
+   "answers": [
+    "36",
+    "81",
+    "64",
+    "100"
+   ],
+   "correct": 2,
+   "explanation": "The board has 8 rows and 8 columns: 8 × 8 = 64 squares, alternating light and dark."
+  },
+  {
+   "id": "cul-130",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which city is known as \"the Big Apple\"?",
+   "answers": [
+    "Chicago",
+    "Los Angeles",
+    "New York",
+    "Boston"
+   ],
+   "correct": 2,
+   "explanation": "The nickname caught on in the 1920s and a tourism campaign revived it in the 1970s."
+  },
+  {
+   "id": "cul-131",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which city is known as \"the Eternal City\"?",
+   "answers": [
+    "Athens",
+    "Jerusalem",
+    "Istanbul",
+    "Rome"
+   ],
+   "correct": 3,
+   "explanation": "Roman poets already called it that because they believed the empire would last for ever."
+  },
+  {
+   "id": "cul-132",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which company created the iPhone?",
+   "answers": [
+    "Apple",
+    "Samsung",
+    "Google",
+    "Nokia"
+   ],
+   "correct": 0,
+   "explanation": "Steve Jobs unveiled the first iPhone in January 2007."
+  },
+  {
+   "id": "cul-133",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who founded Microsoft with Paul Allen in 1975?",
+   "answers": [
+    "Steve Jobs",
+    "Mark Zuckerberg",
+    "Bill Gates",
+    "Larry Page"
+   ],
+   "correct": 2,
+   "explanation": "Bill Gates and Paul Allen were childhood friends; Windows arrived in 1985."
+  },
+  {
+   "id": "cul-134",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which social network had a blue bird as its logo until 2023?",
+   "answers": [
+    "Twitter",
+    "Facebook",
+    "Instagram",
+    "Telegram"
+   ],
+   "correct": 0,
+   "explanation": "In 2023 Twitter was renamed X and swapped the bird for a letter X."
+  },
+  {
+   "id": "cul-135",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What does the Latin expression \"in situ\" mean?",
+   "answers": [
+    "In writing",
+    "By heart",
+    "On the spot",
+    "For ever"
+   ],
+   "correct": 2,
+   "explanation": "\"In situ\" means something is done or studied in its original place."
+  },
+  {
+   "id": "cul-136",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is an ornithologist?",
+   "answers": [
+    "A bird expert",
+    "A reptile expert",
+    "An ear doctor",
+    "A mineral expert"
+   ],
+   "correct": 0,
+   "explanation": "\"Ornitho\" comes from the Greek \"órnis\", meaning bird."
+  },
+  {
+   "id": "cul-137",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which Florence museum is Botticelli's \"The Birth of Venus\" displayed?",
+   "answers": [
+    "Uffizi Gallery",
+    "Vatican Museums",
+    "Borghese Gallery",
+    "Louvre Museum"
+   ],
+   "correct": 0,
+   "explanation": "The Uffizi holds one of the finest collections of Italian Renaissance art."
+  },
+  {
+   "id": "cul-138",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What does International Women's Day, on 8 March, celebrate?",
+   "answers": [
+    "Mother's Day",
+    "The start of spring",
+    "The founding of the UN",
+    "The struggle for women's equality"
+   ],
+   "correct": 3,
+   "explanation": "The UN has officially marked it since 1975 to champion women's rights."
+  },
+  {
+   "id": "cul-139",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What kind of animal is an orca?",
+   "answers": [
+    "A fish",
+    "A reptile",
+    "A mammal",
+    "A shark"
+   ],
+   "correct": 2,
+   "explanation": "The orca is the largest member of the dolphin family and breathes air with lungs."
+  },
+  {
+   "id": "cul-140",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which animal appears with the emu on Australia's coat of arms?",
+   "answers": [
+    "The kangaroo",
+    "The koala",
+    "The platypus",
+    "The dingo"
+   ],
+   "correct": 0,
+   "explanation": "The kangaroo and emu are on the coat of arms because, it is said, they rarely walk backwards."
+  },
+  {
+   "id": "cul-141",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which festival is celebrated on the night of 31 October with costumes and pumpkins?",
+   "answers": [
+    "Carnival",
+    "Christmas",
+    "Halloween",
+    "Midsummer"
+   ],
+   "correct": 2,
+   "explanation": "Halloween comes from \"All Hallows' Eve\", the night before All Saints' Day."
+  },
+  {
+   "id": "cul-142",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the Catalan All Saints' celebration with panellets called?",
+   "answers": [
+    "Calçotada",
+    "Diada",
+    "Revetlla",
+    "Castanyada"
+   ],
+   "correct": 3,
+   "explanation": "On the night of 31 October people eat roast chestnuts, sweet potatoes and panellets."
   }
  ]
 }

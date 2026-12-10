@@ -1367,6 +1367,771 @@
    ],
    "correct": 1,
    "explanation": "Marie Curie va néixer a Varsòvia el 1867 amb el nom de Maria Skłodowska i es va traslladar a París per estudiar a la Sorbona."
+  },
+  {
+   "id": "his-092",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin poble va construir aqüeductes com el de Segòvia?",
+   "answers": [
+    "Els àrabs",
+    "Els romans",
+    "Els visigots",
+    "Els grecs"
+   ],
+   "correct": 1,
+   "explanation": "L'aqüeducte de Segòvia es va aixecar cap al segle I o II amb blocs de granit encaixats sense morter."
+  },
+  {
+   "id": "his-093",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va ser el primer ésser humà a viatjar a l'espai, el 1961?",
+   "answers": [
+    "Neil Armstrong",
+    "Iuri Gagarin",
+    "John Glenn",
+    "Aleksei Leónov"
+   ],
+   "correct": 1,
+   "explanation": "El soviètic Iuri Gagarin va fer una volta a la Terra a bord de la nau Vostok 1 el 12 d'abril de 1961."
+  },
+  {
+   "id": "his-094",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va ser la primera dona a viatjar a l'espai, el 1963?",
+   "answers": [
+    "Sally Ride",
+    "Svetlana Savítskaia",
+    "Valentina Tereixkova",
+    "Mae Jemison"
+   ],
+   "correct": 2,
+   "explanation": "La soviètica Valentina Tereixkova va passar gairebé tres dies en òrbita a bord de la Vostok 6."
+  },
+  {
+   "id": "his-095",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin vaixell va portar els pelegrins anglesos a Amèrica del Nord el 1620?",
+   "answers": [
+    "L'Endeavour",
+    "El Mayflower",
+    "La Santa María",
+    "El Beagle"
+   ],
+   "correct": 1,
+   "explanation": "Els pelegrins del Mayflower van fundar la colònia de Plymouth, a l'actual Massachusetts."
+  },
+  {
+   "id": "his-096",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin inventor nord-americà va desenvolupar una bombeta elèctrica pràctica el 1879?",
+   "answers": [
+    "Thomas Edison",
+    "Nikola Tesla",
+    "Alexander Graham Bell",
+    "Henry Ford"
+   ],
+   "correct": 0,
+   "explanation": "Edison va aconseguir un filament que durava moltes hores i també va crear la primera central elèctrica comercial."
+  },
+  {
+   "id": "his-097",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quins germans van fer el 1903 el primer vol amb un avió de motor?",
+   "answers": [
+    "Els germans Lumière",
+    "Els germans Wright",
+    "Els germans Montgolfier",
+    "Els germans Marx"
+   ],
+   "correct": 1,
+   "explanation": "Orville i Wilbur Wright van volar 12 segons a Kitty Hawk (Carolina del Nord). Els Montgolfier havien inventat el globus."
+  },
+  {
+   "id": "his-098",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va ser coronat emperador dels francesos el 1804?",
+   "answers": [
+    "Lluís XVIII",
+    "Carlemany",
+    "Napoleó Bonaparte",
+    "Lluís Felip I"
+   ],
+   "correct": 2,
+   "explanation": "Napoleó es va coronar ell mateix a la catedral de Notre-Dame de París, en presència del papa Pius VII."
+  },
+  {
+   "id": "his-099",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina civilització va crear els Jocs Olímpics a l'Antiguitat?",
+   "answers": [
+    "La grega",
+    "La romana",
+    "L'egípcia",
+    "La persa"
+   ],
+   "correct": 0,
+   "explanation": "Els primers Jocs es van celebrar a Olímpia el 776 aC en honor de Zeus."
+  },
+  {
+   "id": "his-100",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin far va ser una de les set meravelles del món antic?",
+   "answers": [
+    "El far d'Alexandria",
+    "La Torre d'Hèrcules",
+    "El far de Rodes",
+    "El far de Cartago"
+   ],
+   "correct": 0,
+   "explanation": "El far d'Alexandria, a l'illa de Faros, feia més de 100 metres. Els terratrèmols el van destruir a l'edat mitjana."
+  },
+  {
+   "id": "his-101",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és l'única de les set meravelles del món antic que encara es manté dreta?",
+   "answers": [
+    "El Colós de Rodes",
+    "Els jardins penjants de Babilònia",
+    "El temple d'Àrtemis",
+    "La Gran Piràmide de Gizeh"
+   ],
+   "correct": 3,
+   "explanation": "La Gran Piràmide, tomba del faraó Kheops, té uns 4.500 anys i és també la meravella més antiga."
+  },
+  {
+   "id": "his-102",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin polític va ser primer ministre britànic durant gairebé tota la Segona Guerra Mundial?",
+   "answers": [
+    "Neville Chamberlain",
+    "Clement Attlee",
+    "Winston Churchill",
+    "Margaret Thatcher"
+   ],
+   "correct": 2,
+   "explanation": "Churchill va governar des del maig del 1940 fins al juliol del 1945 i és famós pels seus discursos durant la guerra."
+  },
+  {
+   "id": "his-103",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin president dels Estats Units va impulsar el «New Deal» contra la Gran Depressió?",
+   "answers": [
+    "Franklin D. Roosevelt",
+    "Herbert Hoover",
+    "Harry S. Truman",
+    "Theodore Roosevelt"
+   ],
+   "correct": 0,
+   "explanation": "Franklin D. Roosevelt va ser elegit quatre vegades, més que cap altre president, entre el 1932 i el 1944."
+  },
+  {
+   "id": "his-104",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin rei espanyol va enviar l'Armada Invencible contra Anglaterra el 1588?",
+   "answers": [
+    "Carles I",
+    "Felip III",
+    "Felip II",
+    "Felip IV"
+   ],
+   "correct": 2,
+   "explanation": "La flota va fracassar per la resistència anglesa i les tempestes. A Anglaterra regnava aleshores Elisabet I."
+  },
+  {
+   "id": "his-105",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quina ciutat es va amagar Anna Frank amb la seva família durant la Segona Guerra Mundial?",
+   "answers": [
+    "Berlín",
+    "Frankfurt",
+    "Brussel·les",
+    "Amsterdam"
+   ],
+   "correct": 3,
+   "explanation": "La família Frank va viure amagada en un annex secret d'Amsterdam entre el 1942 i el 1944. Avui és la Casa d'Anna Frank."
+  },
+  {
+   "id": "his-106",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin emperador romà va fer aixecar un mur al nord de Britània?",
+   "answers": [
+    "Trajà",
+    "Neró",
+    "August",
+    "Adrià"
+   ],
+   "correct": 3,
+   "explanation": "El Mur d'Adrià, d'uns 117 km, es va començar a construir l'any 122 i encara se'n conserven trams llargs."
+  },
+  {
+   "id": "his-107",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin emperador xinès va ser enterrat amb un exèrcit de guerrers de terracota?",
+   "answers": [
+    "Kublai Khan",
+    "Puyi",
+    "Hongwu",
+    "Qin Shi Huang"
+   ],
+   "correct": 3,
+   "explanation": "Qin Shi Huang va unificar la Xina el 221 aC. El seu exèrcit de més de 7.000 figures es va descobrir el 1974 a prop de Xi'an."
+  },
+  {
+   "id": "his-108",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin poble va excavar a la roca la ciutat de Petra, a l'actual Jordània?",
+   "answers": [
+    "Els nabateus",
+    "Els fenicis",
+    "Els hitites",
+    "Els assiris"
+   ],
+   "correct": 0,
+   "explanation": "Els nabateus controlaven rutes de caravanes i van tallar a la roca rosada edificis com el famós Tresor."
+  },
+  {
+   "id": "his-109",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país va atacar la base nord-americana de Pearl Harbor el desembre del 1941?",
+   "answers": [
+    "El Japó",
+    "Alemanya",
+    "Itàlia",
+    "La Unió Soviètica"
+   ],
+   "correct": 0,
+   "explanation": "L'atac del 7 de desembre de 1941 va fer que els Estats Units entressin a la Segona Guerra Mundial."
+  },
+  {
+   "id": "his-110",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Sobre quines dues ciutats japoneses es van llançar bombes atòmiques el 1945?",
+   "answers": [
+    "Tòquio i Osaka",
+    "Hiroshima i Nagasaki",
+    "Kyoto i Kobe",
+    "Yokohama i Nagoya"
+   ],
+   "correct": 1,
+   "explanation": "Les bombes van caure el 6 i el 9 d'agost de 1945. El Japó va anunciar la rendició pocs dies després."
+  },
+  {
+   "id": "his-111",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena l'escriptura amb dibuixos dels antics egipcis?",
+   "answers": [
+    "Cuneïforme",
+    "Runes",
+    "Jeroglífics",
+    "Alfabet llatí"
+   ],
+   "correct": 2,
+   "explanation": "Els jeroglífics combinaven signes que representaven sons i idees. Es gravaven en temples i tombes."
+  },
+  {
+   "id": "his-112",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina pedra, trobada el 1799, va permetre desxifrar els jeroglífics egipcis?",
+   "answers": [
+    "La pedra de Palerm",
+    "La pedra del Sol",
+    "L'estela d'Hammurabi",
+    "La pedra de Rosetta"
+   ],
+   "correct": 3,
+   "explanation": "Té el mateix text en jeroglífics, demòtic i grec. Avui és al Museu Britànic de Londres."
+  },
+  {
+   "id": "his-113",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin estudiós francès va desxifrar els jeroglífics egipcis el 1822?",
+   "answers": [
+    "Howard Carter",
+    "Auguste Mariette",
+    "Napoleó Bonaparte",
+    "Jean-François Champollion"
+   ],
+   "correct": 3,
+   "explanation": "Champollion va comparar els noms de reis en grec i en jeroglífics de la pedra de Rosetta."
+  },
+  {
+   "id": "his-114",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin moviment cultural va néixer a Itàlia al segle XV, amb artistes com Leonardo i Miquel Àngel?",
+   "answers": [
+    "El Barroc",
+    "El Romanticisme",
+    "El Gòtic",
+    "El Renaixement"
+   ],
+   "correct": 3,
+   "explanation": "El Renaixement va recuperar l'art i el pensament de l'Antiguitat clàssica i va posar l'ésser humà al centre."
+  },
+  {
+   "id": "his-115",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin monjo alemany va iniciar la Reforma protestant el 1517?",
+   "answers": [
+    "Joan Calví",
+    "Erasme de Rotterdam",
+    "Ulrich Zwingli",
+    "Martí Luter"
+   ],
+   "correct": 3,
+   "explanation": "Segons la tradició, Luter va clavar les seves 95 tesis a la porta d'una església de Wittenberg."
+  },
+  {
+   "id": "his-116",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina reina va donar suport al viatge de Cristòfor Colom el 1492?",
+   "answers": [
+    "Isabel la Catòlica",
+    "Joana la Boja",
+    "Elisabet I d'Anglaterra",
+    "Maria Tudor"
+   ],
+   "correct": 0,
+   "explanation": "Isabel de Castella va signar amb Colom les Capitulacions de Santa Fe l'abril del 1492."
+  },
+  {
+   "id": "his-117",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es deien les tres naus del primer viatge de Colom?",
+   "answers": [
+    "La Victoria, la Trinidad i la Concepción",
+    "La Nau, la Caravel·la i el Galió",
+    "L'Esperança, la Fe i la Caritat",
+    "La Pinta, la Niña i la Santa María"
+   ],
+   "correct": 3,
+   "explanation": "La Santa María era la nau capitana i va encallar a l'illa de La Española el desembre del 1492."
+  },
+  {
+   "id": "his-118",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin poble va fundar la ciutat de Cartago, al nord d'Àfrica?",
+   "answers": [
+    "Els romans",
+    "Els fenicis",
+    "Els grecs",
+    "Els egipcis"
+   ],
+   "correct": 1,
+   "explanation": "Segons la tradició, colons fenicis de Tir van fundar Cartago cap al 814 aC. Roma la va destruir el 146 aC."
+  },
+  {
+   "id": "his-119",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "De quin imperi va ser Persèpolis una de les capitals?",
+   "answers": [
+    "De l'Imperi persa aquemènida",
+    "De l'Imperi otomà",
+    "De l'Imperi romà d'Orient",
+    "De l'Imperi mongol"
+   ],
+   "correct": 0,
+   "explanation": "Darios I la va començar a construir cap al 518 aC. Alexandre el Gran la va incendiar el 330 aC."
+  },
+  {
+   "id": "his-120",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin rei de Macedònia va conquerir l'Imperi persa al segle IV aC?",
+   "answers": [
+    "Filip II",
+    "Lleònides",
+    "Pèricles",
+    "Alexandre el Gran"
+   ],
+   "correct": 3,
+   "explanation": "Alexandre va arribar fins a l'Índia i va fundar nombroses ciutats anomenades Alexandria. Va morir a Babilònia amb 32 anys."
+  },
+  {
+   "id": "his-121",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin any va caure l'Imperi romà d'Occident?",
+   "answers": [
+    "410",
+    "1453",
+    "476",
+    "395"
+   ],
+   "correct": 2,
+   "explanation": "El 476 el cabdill germànic Odoacre va deposar l'últim emperador, Ròmul Augústul. És la data que sol marcar l'inici de l'edat mitjana."
+  },
+  {
+   "id": "his-122",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin document anglès del 1215 va limitar per primera vegada el poder del rei?",
+   "answers": [
+    "La Declaració de Drets",
+    "El Domesday Book",
+    "La Carta Magna",
+    "L'Acta d'Unió"
+   ],
+   "correct": 2,
+   "explanation": "El rei Joan sense Terra la va haver de signar davant dels barons. És un precedent dels drets i llibertats moderns."
+  },
+  {
+   "id": "his-123",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin nom va rebre la gran epidèmia de pesta que va assolar Europa cap al 1347-1351?",
+   "answers": [
+    "La grip espanyola",
+    "La pesta d'Atenes",
+    "La Pesta Negra",
+    "La plaga de Justinià"
+   ],
+   "correct": 2,
+   "explanation": "La Pesta Negra va matar entre un terç i la meitat de la població europea. La transmetien puces de les rates."
+  },
+  {
+   "id": "his-124",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin líder va encapçalar la revolució cubana que va triomfar el 1959?",
+   "answers": [
+    "Fidel Castro",
+    "Che Guevara",
+    "Fulgencio Batista",
+    "Hugo Chávez"
+   ],
+   "correct": 0,
+   "explanation": "Fidel Castro va enderrocar el dictador Batista i va governar Cuba fins al 2008. El Che Guevara va ser un dels seus comandants."
+  },
+  {
+   "id": "his-125",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin alliberador sud-americà va donar nom a Bolívia?",
+   "answers": [
+    "Simón Bolívar",
+    "José de San Martín",
+    "Antonio José de Sucre",
+    "Bernardo O'Higgins"
+   ],
+   "correct": 0,
+   "explanation": "Bolívar va liderar la independència de Veneçuela, Colòmbia, l'Equador, el Perú i Bolívia. La capital constitucional de Bolívia es diu Sucre."
+  },
+  {
+   "id": "his-126",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin general argentí va creuar els Andes per alliberar Xile i el Perú?",
+   "answers": [
+    "Simón Bolívar",
+    "Manuel Belgrano",
+    "Juan Manuel de Rosas",
+    "José de San Martín"
+   ],
+   "correct": 3,
+   "explanation": "San Martín va creuar la serralada el 1817 amb l'Exèrcit dels Andes i va proclamar la independència del Perú el 1821."
+  },
+  {
+   "id": "his-127",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin sacerdot va iniciar la lluita per la independència de Mèxic amb el «Crit de Dolores» el 1810?",
+   "answers": [
+    "José María Morelos",
+    "Agustín de Iturbide",
+    "Miguel Hidalgo",
+    "Benito Juárez"
+   ],
+   "correct": 2,
+   "explanation": "El 16 de setembre, data del Crit, és avui la festa nacional de Mèxic. La independència es va consumar el 1821."
+  },
+  {
+   "id": "his-128",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin tractat, signat el 1992, va crear la Unió Europea?",
+   "answers": [
+    "El Tractat de Roma",
+    "El Tractat de Lisboa",
+    "El Tractat de Niça",
+    "El Tractat de Maastricht"
+   ],
+   "correct": 3,
+   "explanation": "El Tractat de Maastricht va crear la UE i va preparar la moneda única. El Tractat de Roma (1957) havia creat la Comunitat Econòmica Europea."
+  },
+  {
+   "id": "his-129",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin any va entrar Espanya a la Comunitat Econòmica Europea?",
+   "answers": [
+    "1986",
+    "1978",
+    "1992",
+    "2002"
+   ],
+   "correct": 0,
+   "explanation": "Espanya i Portugal hi van ingressar l'1 de gener de 1986. L'euro arribaria el 2002."
+  },
+  {
+   "id": "his-130",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va ser el primer president del Govern escollit a les urnes després de la dictadura, el 1977?",
+   "answers": [
+    "Felipe González",
+    "Leopoldo Calvo-Sotelo",
+    "Carlos Arias Navarro",
+    "Adolfo Suárez"
+   ],
+   "correct": 3,
+   "explanation": "Adolfo Suárez va guanyar les primeres eleccions democràtiques, el 15 de juny de 1977, amb la UCD."
+  },
+  {
+   "id": "his-131",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin militar va irrompre pistola en mà al Congrés durant l'intent de cop del 23-F del 1981?",
+   "answers": [
+    "Jaime Milans del Bosch",
+    "Alfonso Armada",
+    "Antonio Tejero",
+    "Gutiérrez Mellado"
+   ],
+   "correct": 2,
+   "explanation": "El tinent coronel Tejero va entrar amb guàrdies civils durant la votació d'investidura de Calvo-Sotelo. El cop va fracassar aquella mateixa nit."
+  },
+  {
+   "id": "his-132",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina aviadora va ser la primera dona a travessar sola l'Atlàntic en avió, el 1932?",
+   "answers": [
+    "Bessie Coleman",
+    "Amelia Earhart",
+    "Amy Johnson",
+    "Jacqueline Cochran"
+   ],
+   "correct": 1,
+   "explanation": "Amelia Earhart va desaparèixer el 1937 al Pacífic mentre intentava fer la volta al món."
+  },
+  {
+   "id": "his-133",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin president dels Estats Units va dimitir el 1974 per l'escàndol Watergate?",
+   "answers": [
+    "Gerald Ford",
+    "Lyndon B. Johnson",
+    "Jimmy Carter",
+    "Richard Nixon"
+   ],
+   "correct": 3,
+   "explanation": "Nixon és l'únic president nord-americà que ha dimitit. El va substituir el seu vicepresident, Gerald Ford."
+  },
+  {
+   "id": "his-134",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin líder soviètic va impulsar la «perestroika» als anys vuitanta?",
+   "answers": [
+    "Borís Ieltsin",
+    "Mikhaïl Gorbatxov",
+    "Leonid Bréjnev",
+    "Nikita Khruixov"
+   ],
+   "correct": 1,
+   "explanation": "Les reformes de Gorbatxov, la perestroika i la glasnost, van obrir el camí a la fi de l'URSS el 1991."
+  },
+  {
+   "id": "his-135",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin navegant portuguès va arribar a l'Índia per mar el 1498?",
+   "answers": [
+    "Vasco da Gama",
+    "Ferran de Magalhães",
+    "Pedro Álvares Cabral",
+    "Enric el Navegant"
+   ],
+   "correct": 0,
+   "explanation": "Vasco da Gama va voltar l'Àfrica i va arribar a Calicut, obrint la ruta marítima de les espècies."
+  },
+  {
+   "id": "his-136",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin navegant portuguès va ser el primer a doblar el cap de Bona Esperança, el 1488?",
+   "answers": [
+    "Vasco da Gama",
+    "Pedro Álvares Cabral",
+    "Bartolomeu Dias",
+    "Diogo Cão"
+   ],
+   "correct": 2,
+   "explanation": "Dias el va anomenar «cap de les Tempestes»; el rei Joan II el va rebatejar amb un nom més optimista."
+  },
+  {
+   "id": "his-137",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina dinastia xinesa va construir la Ciutat Prohibida de Pequín?",
+   "answers": [
+    "La dinastia Ming",
+    "La dinastia Han",
+    "La dinastia Tang",
+    "La dinastia Song"
+   ],
+   "correct": 0,
+   "explanation": "Es va construir entre el 1406 i el 1420 sota l'emperador Yongle i va ser palau imperial durant gairebé 500 anys."
+  },
+  {
+   "id": "his-138",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin emperador romà governava quan es va produir el gran incendi de Roma de l'any 64?",
+   "answers": [
+    "Calígula",
+    "Tiberi",
+    "Neró",
+    "Vespasià"
+   ],
+   "correct": 2,
+   "explanation": "Segons la llegenda, Neró cantava mentre Roma cremava. Després va culpar els cristians de l'incendi."
+  },
+  {
+   "id": "his-139",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quina ciutat italiana va governar la poderosa família Mèdici?",
+   "answers": [
+    "Venècia",
+    "Florència",
+    "Milà",
+    "Gènova"
+   ],
+   "correct": 1,
+   "explanation": "Els Mèdici, banquers, van ser grans mecenes del Renaixement i van protegir artistes com Botticelli i Miquel Àngel."
+  },
+  {
+   "id": "his-140",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quina època de la Prehistòria es van pintar els bisons de la cova d'Altamira?",
+   "answers": [
+    "Al Paleolític",
+    "Al Neolític",
+    "A l'edat del bronze",
+    "A l'edat del ferro"
+   ],
+   "correct": 0,
+   "explanation": "Les pintures d'Altamira (Cantàbria) tenen entre uns 36.000 i 13.000 anys i es van descobrir el 1879."
+  },
+  {
+   "id": "his-141",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin invent va patentar Alexander Graham Bell el 1876?",
+   "answers": [
+    "La ràdio",
+    "El telègraf",
+    "La televisió",
+    "El telèfon"
+   ],
+   "correct": 3,
+   "explanation": "Bell va patentar el telèfon als Estats Units. Avui també es reconeix la feina prèvia de l'italià Antonio Meucci."
+  },
+  {
+   "id": "his-142",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina dona es va negar el 1955 a cedir el seu seient en un autobús a un blanc a Alabama?",
+   "answers": [
+    "Harriet Tubman",
+    "Angela Davis",
+    "Coretta Scott King",
+    "Rosa Parks"
+   ],
+   "correct": 3,
+   "explanation": "La seva detenció a Montgomery va provocar un boicot als autobusos de més d'un any, clau en el moviment pels drets civils."
   }
  ]
 }

@@ -1352,6 +1352,756 @@
    ],
    "correct": 2,
    "explanation": "«Abbey Road» (1969) toma su nombre de la calle de Londres donde estaban los estudios de grabación."
+  },
+  {
+   "id": "mus-091",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De dónde es el cantante Bad Bunny?",
+   "answers": [
+    "Puerto Rico",
+    "Colombia",
+    "Cuba",
+    "República Dominicana"
+   ],
+   "correct": 0,
+   "explanation": "Benito Antonio Martínez, Bad Bunny, nació en Puerto Rico en 1994 y es uno de los artistas más escuchados del mundo."
+  },
+  {
+   "id": "mus-092",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué álbum de Rosalía, de 2018, se inspira en una novela occitana medieval?",
+   "answers": [
+    "Motomami",
+    "Los Ángeles",
+    "Lux",
+    "El mal querer"
+   ],
+   "correct": 3,
+   "explanation": "«El mal querer» toma su historia de «Flamenca», una novela anónima del siglo XIII."
+  },
+  {
+   "id": "mus-093",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué grupo cantaba Beyoncé antes de su carrera en solitario?",
+   "answers": [
+    "TLC",
+    "The Pussycat Dolls",
+    "Destiny's Child",
+    "Spice Girls"
+   ],
+   "correct": 2,
+   "explanation": "Destiny's Child triunfó con temas como «Survivor» antes de que Beyoncé despegara en solitario."
+  },
+  {
+   "id": "mus-094",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántas integrantes tenían las Spice Girls?",
+   "answers": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "correct": 2,
+   "explanation": "Eran Victoria, Geri, Emma, Mel B y Mel C, cada una con su apodo «Spice»."
+  },
+  {
+   "id": "mus-095",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién era el cantante de Nirvana?",
+   "answers": [
+    "Eddie Vedder",
+    "Kurt Cobain",
+    "Dave Grohl",
+    "Chris Cornell"
+   ],
+   "correct": 1,
+   "explanation": "Kurt Cobain lideró Nirvana y el grunge con «Smells Like Teen Spirit»; Dave Grohl era el batería."
+  },
+  {
+   "id": "mus-096",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es el grupo de rock AC/DC?",
+   "answers": [
+    "Reino Unido",
+    "Australia",
+    "Estados Unidos",
+    "Canadá"
+   ],
+   "correct": 1,
+   "explanation": "AC/DC se formó en Sídney en 1973, fundado por los hermanos Malcolm y Angus Young."
+  },
+  {
+   "id": "mus-097",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país era el dúo de música electrónica Daft Punk?",
+   "answers": [
+    "Francia",
+    "Alemania",
+    "Reino Unido",
+    "Suecia"
+   ],
+   "correct": 0,
+   "explanation": "Daft Punk, siempre con cascos de robot, se formó en París y se separó en 2021."
+  },
+  {
+   "id": "mus-098",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué cantante británico pelirrojo publicó «Shape of You»?",
+   "answers": [
+    "Harry Styles",
+    "Sam Smith",
+    "Ed Sheeran",
+    "Lewis Capaldi"
+   ],
+   "correct": 2,
+   "explanation": "«Shape of You» (2017) fue durante años la canción más reproducida de Spotify."
+  },
+  {
+   "id": "mus-099",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién es el cantante de Coldplay?",
+   "answers": [
+    "Bono",
+    "Thom Yorke",
+    "Chris Martin",
+    "Brandon Flowers"
+   ],
+   "correct": 2,
+   "explanation": "Chris Martin fundó Coldplay en Londres en 1996 con compañeros de universidad."
+  },
+  {
+   "id": "mus-100",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué grupo publicó «Bohemian Rhapsody» en 1975?",
+   "answers": [
+    "Queen",
+    "The Who",
+    "Genesis",
+    "Deep Purple"
+   ],
+   "correct": 0,
+   "explanation": "«Bohemian Rhapsody» dura casi seis minutos y mezcla balada, ópera y rock duro."
+  },
+  {
+   "id": "mus-101",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Con qué canción ganó Massiel Eurovisión en 1968?",
+   "answers": [
+    "«Vivo cantando»",
+    "«La, la, la»",
+    "«Eres tú»",
+    "«Bailemos un vals»"
+   ],
+   "correct": 1,
+   "explanation": "Fue la primera victoria de España en Eurovisión; en 1969 Salomé ganó con «Vivo cantando»."
+  },
+  {
+   "id": "mus-102",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país ganó Eurovisión 2024 con Nemo y «The Code»?",
+   "answers": [
+    "Croacia",
+    "Ucrania",
+    "Suiza",
+    "Francia"
+   ],
+   "correct": 2,
+   "explanation": "Nemo dio a Suiza su tercera victoria, y Basilea organizó el festival de 2025."
+  },
+  {
+   "id": "mus-103",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué grupo español cantaba «La flaca»?",
+   "answers": [
+    "Estopa",
+    "Fito & Fitipaldis",
+    "Jarabe de Palo",
+    "Los Rodríguez"
+   ],
+   "correct": 2,
+   "explanation": "«La flaca» (1996), de Pau Donés y Jarabe de Palo, fue uno de los grandes éxitos de los noventa."
+  },
+  {
+   "id": "mus-104",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué cantante madrileño triunfó con «Corazón partío»?",
+   "answers": [
+    "David Bisbal",
+    "Pablo Alborán",
+    "Melendi",
+    "Alejandro Sanz"
+   ],
+   "correct": 3,
+   "explanation": "«Corazón partío» (1997) es del álbum «Más», uno de los más vendidos de la historia de España."
+  },
+  {
+   "id": "mus-105",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué cantante puertorriqueño interpretó «Despacito» junto a Daddy Yankee?",
+   "answers": [
+    "Luis Fonsi",
+    "Ricky Martin",
+    "Marc Anthony",
+    "Chayanne"
+   ],
+   "correct": 0,
+   "explanation": "«Despacito» (2017) fue durante años el vídeo más visto de YouTube."
+  },
+  {
+   "id": "mus-106",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué posición jugó Julio Iglesias en las categorías inferiores del Real Madrid?",
+   "answers": [
+    "Delantero",
+    "Defensa",
+    "Centrocampista",
+    "Portero"
+   ],
+   "correct": 3,
+   "explanation": "Un accidente de coche truncó su carrera de portero; durante la recuperación empezó a tocar la guitarra."
+  },
+  {
+   "id": "mus-107",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué cantaor de San Fernando grabó el disco «La leyenda del tiempo» (1979)?",
+   "answers": [
+    "Camarón de la Isla",
+    "Enrique Morente",
+    "Antonio Mairena",
+    "Diego el Cigala"
+   ],
+   "correct": 0,
+   "explanation": "Camarón revolucionó el flamenco mezclándolo con rock y jazz en ese disco."
+  },
+  {
+   "id": "mus-108",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué instrumento de percusión se toca con los dedos y acompaña a menudo las sevillanas?",
+   "answers": [
+    "El triángulo",
+    "La pandereta",
+    "Las castañuelas",
+    "El cajón"
+   ],
+   "correct": 2,
+   "explanation": "Las castañuelas son dos piezas cóncavas de madera que se hacen chocar con los dedos."
+  },
+  {
+   "id": "mus-109",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué instrumento da el «la» para que afine toda la orquesta?",
+   "answers": [
+    "El violín",
+    "La flauta",
+    "El oboe",
+    "El clarinete"
+   ],
+   "correct": 2,
+   "explanation": "Por su sonido estable y penetrante, el oboe da la nota de afinación al resto de la orquesta."
+  },
+  {
+   "id": "mus-110",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el instrumento de cuerda frotada más grave de la orquesta?",
+   "answers": [
+    "El contrabajo",
+    "El violonchelo",
+    "La viola",
+    "El fagot"
+   ],
+   "correct": 0,
+   "explanation": "El contrabajo suena una octava por debajo de lo que indica su partitura."
+  },
+  {
+   "id": "mus-111",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es originario el didgeridoo?",
+   "answers": [
+    "Nueva Zelanda",
+    "Indonesia",
+    "Kenia",
+    "Australia"
+   ],
+   "correct": 3,
+   "explanation": "Los aborígenes australianos tocan este largo tubo de madera desde hace siglos."
+  },
+  {
+   "id": "mus-112",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué instrumento de cuerda indio popularizó Ravi Shankar en Occidente?",
+   "answers": [
+    "El ukelele",
+    "El laúd",
+    "El sitar",
+    "La cítara alpina"
+   ],
+   "correct": 2,
+   "explanation": "Ravi Shankar enseñó sitar a George Harrison, de los Beatles."
+  },
+  {
+   "id": "mus-113",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Con qué lugar se asocia el ukelele, aunque derive de un instrumento portugués?",
+   "answers": [
+    "Brasil",
+    "Hawái",
+    "México",
+    "Filipinas"
+   ],
+   "correct": 1,
+   "explanation": "Los inmigrantes de Madeira lo llevaron a Hawái a finales del siglo XIX."
+  },
+  {
+   "id": "mus-114",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué símbolo se coloca al principio del pentagrama para fijar el nombre de las notas?",
+   "answers": [
+    "El compás",
+    "El bemol",
+    "La clave",
+    "La ligadura"
+   ],
+   "correct": 2,
+   "explanation": "Las claves más comunes son la de sol y la de fa."
+  },
+  {
+   "id": "mus-115",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué alteración baja una nota medio tono?",
+   "answers": [
+    "El sostenido",
+    "El becuadro",
+    "El bemol",
+    "El puntillo"
+   ],
+   "correct": 2,
+   "explanation": "El sostenido sube medio tono, el bemol lo baja y el becuadro anula la alteración."
+  },
+  {
+   "id": "mus-116",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué indica la palabra «crescendo» en una partitura?",
+   "answers": [
+    "Tocar más despacio",
+    "Repetir desde el principio",
+    "Aumentar poco a poco la intensidad",
+    "Tocar las notas separadas"
+   ],
+   "correct": 2,
+   "explanation": "Lo contrario es «diminuendo» o «decrescendo», que pide bajar poco a poco el volumen."
+  },
+  {
+   "id": "mus-117",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién compuso la famosa pieza para piano «Para Elisa»?",
+   "answers": [
+    "Wolfgang Amadeus Mozart",
+    "Ludwig van Beethoven",
+    "Frédéric Chopin",
+    "Franz Schubert"
+   ],
+   "correct": 1,
+   "explanation": "Beethoven la escribió hacia 1810, pero no se publicó hasta 1867, cuarenta años después de su muerte."
+  },
+  {
+   "id": "mus-118",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué compositor escribió el oratorio «El Mesías», con su famoso «Aleluya»?",
+   "answers": [
+    "Georg Friedrich Händel",
+    "Johann Sebastian Bach",
+    "Antonio Vivaldi",
+    "Joseph Haydn"
+   ],
+   "correct": 0,
+   "explanation": "Händel lo compuso en unas tres semanas y se estrenó en Dublín en 1742."
+  },
+  {
+   "id": "mus-119",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué compositor dejó inacabado su «Réquiem» al morir en 1791?",
+   "answers": [
+    "Wolfgang Amadeus Mozart",
+    "Ludwig van Beethoven",
+    "Joseph Haydn",
+    "Antonio Salieri"
+   ],
+   "correct": 0,
+   "explanation": "Su alumno Franz Xaver Süssmayr completó el «Réquiem» tras la muerte de Mozart."
+  },
+  {
+   "id": "mus-120",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién compuso la ópera «El barbero de Sevilla» (1816)?",
+   "answers": [
+    "Giuseppe Verdi",
+    "Giacomo Puccini",
+    "Gaetano Donizetti",
+    "Gioachino Rossini"
+   ],
+   "correct": 3,
+   "explanation": "Rossini la escribió con solo 24 años; su aria «Largo al factotum» es famosísima."
+  },
+  {
+   "id": "mus-121",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué compositor alemán escribió «Carmina Burana», con su célebre «O Fortuna»?",
+   "answers": [
+    "Carl Orff",
+    "Richard Strauss",
+    "Johannes Brahms",
+    "Robert Schumann"
+   ],
+   "correct": 0,
+   "explanation": "Orff se basó en poemas medievales en latín y alemán; se estrenó en 1937."
+  },
+  {
+   "id": "mus-122",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué compositor estadounidense escribió «Rhapsody in Blue» (1924)?",
+   "answers": [
+    "Leonard Bernstein",
+    "Aaron Copland",
+    "Duke Ellington",
+    "George Gershwin"
+   ],
+   "correct": 3,
+   "explanation": "Gershwin mezcló la música clásica con el jazz en esta obra para piano y orquesta."
+  },
+  {
+   "id": "mus-123",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué tenor italiano, célebre por «Nessun dorma», formó parte de Los Tres Tenores?",
+   "answers": [
+    "Luciano Pavarotti",
+    "Andrea Bocelli",
+    "Enrico Caruso",
+    "Plácido Domingo"
+   ],
+   "correct": 0,
+   "explanation": "Los Tres Tenores eran Pavarotti, Plácido Domingo y Josep Carreras; debutaron juntos en Roma en 1990."
+  },
+  {
+   "id": "mus-124",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué cantante es conocida como «la Reina del Pop»?",
+   "answers": [
+    "Whitney Houston",
+    "Cher",
+    "Kylie Minogue",
+    "Madonna"
+   ],
+   "correct": 3,
+   "explanation": "Madonna triunfó en los ochenta con «Like a Virgin» y «Like a Prayer»."
+  },
+  {
+   "id": "mus-125",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué cantante interpretó «I Will Always Love You» en la película «El guardaespaldas»?",
+   "answers": [
+    "Mariah Carey",
+    "Céline Dion",
+    "Tina Turner",
+    "Whitney Houston"
+   ],
+   "correct": 3,
+   "explanation": "La canción la escribió Dolly Parton en 1973; la versión de Whitney Houston (1992) es una de las más vendidas."
+  },
+  {
+   "id": "mus-126",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es el grupo de K-pop BTS?",
+   "answers": [
+    "Japón",
+    "China",
+    "Tailandia",
+    "Corea del Sur"
+   ],
+   "correct": 3,
+   "explanation": "BTS se formó en Seúl en 2013 y fue el primer grupo surcoreano en liderar el Billboard Hot 100."
+  },
+  {
+   "id": "mus-127",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué cantante británica grabó «Rehab» y el álbum «Back to Black»?",
+   "answers": [
+    "Adele",
+    "Amy Winehouse",
+    "Duffy",
+    "Lily Allen"
+   ],
+   "correct": 1,
+   "explanation": "Amy Winehouse ganó cinco Grammy en 2008 gracias a «Back to Black»."
+  },
+  {
+   "id": "mus-128",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Con qué familiar compone y produce sus canciones Billie Eilish?",
+   "answers": [
+    "Con su madre",
+    "Con su padre",
+    "Con su prima",
+    "Con su hermano Finneas"
+   ],
+   "correct": 3,
+   "explanation": "Billie Eilish y su hermano Finneas O'Connell empezaron grabando canciones en un dormitorio de su casa."
+  },
+  {
+   "id": "mus-129",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué productor argentino es famoso por sus «sessions» con artistas como Shakira o Quevedo?",
+   "answers": [
+    "Bizarrap",
+    "Tainy",
+    "Ovy on the Drums",
+    "Skrillex"
+   ],
+   "correct": 0,
+   "explanation": "Bizarrap graba sus sesiones con una gorra y gafas de sol, sin mostrar apenas la cara."
+  },
+  {
+   "id": "mus-130",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué músico irlandés organizó los conciertos benéficos Live Aid en 1985?",
+   "answers": [
+    "Bono",
+    "Sinéad O'Connor",
+    "Bob Geldof",
+    "Van Morrison"
+   ],
+   "correct": 2,
+   "explanation": "Live Aid se celebró a la vez en Londres y Filadelfia para recaudar fondos contra la hambruna en Etiopía."
+  },
+  {
+   "id": "mus-131",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué ciudad es el grupo La Oreja de Van Gogh?",
+   "answers": [
+    "San Sebastián",
+    "Bilbao",
+    "Madrid",
+    "Pamplona"
+   ],
+   "correct": 0,
+   "explanation": "La Oreja de Van Gogh se formó en San Sebastián en 1996 y triunfó con «Rosas»."
+  },
+  {
+   "id": "mus-132",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué dúo de hermanos de Cornellà cantaba «La raja de tu falda»?",
+   "answers": [
+    "Andy y Lucas",
+    "Estopa",
+    "Café Quijano",
+    "Los Delinqüentes"
+   ],
+   "correct": 1,
+   "explanation": "Los hermanos José y David Muñoz debutaron con un disco que vendió más de un millón de copias."
+  },
+  {
+   "id": "mus-133",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué dúo sevillano cantaba la «Macarena»?",
+   "answers": [
+    "Las Ketchup",
+    "Azúcar Moreno",
+    "Los del Río",
+    "Camela"
+   ],
+   "correct": 2,
+   "explanation": "La «Macarena» (1993) se convirtió en un fenómeno mundial con su baile tras un remix de 1995."
+  },
+  {
+   "id": "mus-134",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué obra procede el himno de la Unión Europea?",
+   "answers": [
+    "Del «Bolero» de Ravel",
+    "De la Novena sinfonía de Beethoven",
+    "De «La flauta mágica» de Mozart",
+    "Del «Mesías» de Händel"
+   ],
+   "correct": 1,
+   "explanation": "Es el «Himno a la alegría», con texto original del poeta Friedrich Schiller."
+  },
+  {
+   "id": "mus-135",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántas cuerdas tiene un bajo eléctrico estándar?",
+   "answers": [
+    "5",
+    "4",
+    "6",
+    "8"
+   ],
+   "correct": 1,
+   "explanation": "El bajo eléctrico estándar se afina como las cuatro cuerdas graves de la guitarra, una octava más abajo."
+  },
+  {
+   "id": "mus-136",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué instrumento tocaba Ringo Starr en los Beatles?",
+   "answers": [
+    "El bajo",
+    "La batería",
+    "La guitarra",
+    "El teclado"
+   ],
+   "correct": 1,
+   "explanation": "Ringo Starr sustituyó a Pete Best en la batería en 1962."
+  },
+  {
+   "id": "mus-137",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué cantante de Barbados triunfó con «Umbrella»?",
+   "answers": [
+    "Rihanna",
+    "Beyoncé",
+    "Nicki Minaj",
+    "Alicia Keys"
+   ],
+   "correct": 0,
+   "explanation": "«Umbrella» (2007) estuvo diez semanas en lo más alto de las listas británicas."
+  },
+  {
+   "id": "mus-138",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es el cantante PSY, autor de «Gangnam Style»?",
+   "answers": [
+    "Japón",
+    "Corea del Sur",
+    "China",
+    "Filipinas"
+   ],
+   "correct": 1,
+   "explanation": "«Gangnam Style» (2012) fue el primer vídeo de YouTube en superar los mil millones de visitas."
+  },
+  {
+   "id": "mus-139",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué músico estadounidense publicó el álbum y la película «Purple Rain» en 1984?",
+   "answers": [
+    "Stevie Wonder",
+    "Lionel Richie",
+    "Michael Jackson",
+    "Prince"
+   ],
+   "correct": 3,
+   "explanation": "Prince ganó un Óscar a la mejor banda sonora original por «Purple Rain»."
+  },
+  {
+   "id": "mus-140",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué cantante popularizó «Mi gran noche» en 1967?",
+   "answers": [
+    "Raphael",
+    "Camilo Sesto",
+    "Nino Bravo",
+    "Julio Iglesias"
+   ],
+   "correct": 0,
+   "explanation": "Raphael, nacido en Linares, la cantó en 1967 y sigue siendo uno de sus grandes éxitos."
   }
  ]
 }

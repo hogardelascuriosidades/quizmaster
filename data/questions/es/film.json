@@ -1337,6 +1337,801 @@
    ],
    "correct": 3,
    "explanation": "La película de Juan José Campanella fue el segundo Óscar para Argentina, tras «La historia oficial» (1986)."
+  },
+  {
+   "id": "cin-090",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el pequeño ser verde de «The Mandalorian», conocido como «Baby Yoda»?",
+   "answers": [
+    "Yoda",
+    "Ewok",
+    "Gizmo",
+    "Grogu"
+   ],
+   "correct": 3,
+   "explanation": "En la segunda temporada se revela que el nombre del pequeño es Grogu."
+  },
+  {
+   "id": "cin-091",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el pequeño maestro jedi de piel verde de «Star Wars»?",
+   "answers": [
+    "Obi-Wan Kenobi",
+    "Chewbacca",
+    "Yoda",
+    "Jabba"
+   ],
+   "correct": 2,
+   "explanation": "Yoda entrena a Luke Skywalker en el planeta pantanoso Dagobah."
+  },
+  {
+   "id": "cin-092",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué actor interpretó a Iron Man en el universo cinematográfico de Marvel?",
+   "answers": [
+    "Robert Downey Jr.",
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Mark Ruffalo"
+   ],
+   "correct": 0,
+   "explanation": "Robert Downey Jr. fue Tony Stark desde «Iron Man» (2008) hasta «Vengadores: Endgame» (2019)."
+  },
+  {
+   "id": "cin-093",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el martillo de Thor?",
+   "answers": [
+    "Excalibur",
+    "Gungnir",
+    "Mjölnir",
+    "Stormbreaker"
+   ],
+   "correct": 2,
+   "explanation": "Según la mitología nórdica y los cómics, solo quien sea digno puede levantar Mjölnir."
+  },
+  {
+   "id": "cin-094",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la identidad secreta de Spider-Man?",
+   "answers": [
+    "Clark Kent",
+    "Tony Stark",
+    "Peter Parker",
+    "Bruce Banner"
+   ],
+   "correct": 2,
+   "explanation": "Peter Parker obtiene sus poderes tras la picadura de una araña modificada."
+  },
+  {
+   "id": "cin-095",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué planeta procede Superman?",
+   "answers": [
+    "Marte",
+    "Krypton",
+    "Asgard",
+    "Vulcano"
+   ],
+   "correct": 1,
+   "explanation": "Superman nació en Krypton y fue enviado a la Tierra de bebé antes de que su planeta explotara."
+  },
+  {
+   "id": "cin-096",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué villano busca las Gemas del Infinito en «Vengadores»?",
+   "answers": [
+    "Loki",
+    "Ultrón",
+    "Thanos",
+    "Red Skull"
+   ],
+   "correct": 2,
+   "explanation": "Con las seis gemas en su guantelete, Thanos hace desaparecer a la mitad de los seres vivos."
+  },
+  {
+   "id": "cin-097",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el país africano ficticio de «Black Panther»?",
+   "answers": [
+    "Zamunda",
+    "Genovia",
+    "Wakanda",
+    "Latveria"
+   ],
+   "correct": 2,
+   "explanation": "Wakanda es un reino oculto y muy avanzado gracias al metal llamado vibranium."
+  },
+  {
+   "id": "cin-098",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Con qué levanta el anciano Carl su casa en la película de Pixar «Up»?",
+   "answers": [
+    "Con un cohete",
+    "Con un dirigible",
+    "Con miles de globos",
+    "Con hélices"
+   ],
+   "correct": 2,
+   "explanation": "Carl ata miles de globos a su casa para viajar hasta Sudamérica."
+  },
+  {
+   "id": "cin-099",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué ciudad transcurre la película de Pixar «Ratatouille»?",
+   "answers": [
+    "Roma",
+    "Lyon",
+    "París",
+    "Nueva York"
+   ],
+   "correct": 2,
+   "explanation": "Remy, una rata con talento para la cocina, sueña con triunfar en un restaurante de París."
+  },
+  {
+   "id": "cin-100",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el monstruo verde de un solo ojo de «Monstruos, S.A.»?",
+   "answers": [
+    "Sulley",
+    "Randall",
+    "Mike Wazowski",
+    "Boo"
+   ],
+   "correct": 2,
+   "explanation": "Mike Wazowski es el inseparable amigo de Sulley; Boo es la niña humana."
+  },
+  {
+   "id": "cin-101",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el coche de carreras protagonista de «Cars»?",
+   "answers": [
+    "Mate",
+    "Doc Hudson",
+    "Rayo McQueen",
+    "Sally"
+   ],
+   "correct": 2,
+   "explanation": "Rayo McQueen lleva el número 95 y aprende a ir más despacio en Radiador Springs."
+  },
+  {
+   "id": "cin-102",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el guardián espacial amigo de Woody en «Toy Story»?",
+   "answers": [
+    "Buzz Lightyear",
+    "Rex",
+    "Jessie",
+    "Zurg"
+   ],
+   "correct": 0,
+   "explanation": "Buzz Lightyear cree al principio que es un auténtico guardián espacial y no un juguete."
+  },
+  {
+   "id": "cin-103",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué actor dio voz original al Genio en «Aladdín» (1992)?",
+   "answers": [
+    "Robin Williams",
+    "Eddie Murphy",
+    "Jim Carrey",
+    "Will Smith"
+   ],
+   "correct": 0,
+   "explanation": "Robin Williams improvisó muchas frases; Will Smith fue el Genio en la versión de 2019."
+  },
+  {
+   "id": "cin-104",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el semidiós que acompaña a Vaiana (Moana) en su viaje?",
+   "answers": [
+    "Tamatoa",
+    "Hei Hei",
+    "Maui",
+    "Te Kā"
+   ],
+   "correct": 2,
+   "explanation": "Maui, con su anzuelo mágico, ayuda a Vaiana a devolver el corazón de Te Fiti."
+  },
+  {
+   "id": "cin-105",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué país se inspira la película de Disney «Encanto»?",
+   "answers": [
+    "México",
+    "Perú",
+    "Cuba",
+    "Colombia"
+   ],
+   "correct": 3,
+   "explanation": "La familia Madrigal vive en una casa mágica en las montañas de Colombia."
+  },
+  {
+   "id": "cin-106",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el tío malvado de Simba en «El rey león»?",
+   "answers": [
+    "Mufasa",
+    "Rafiki",
+    "Scar",
+    "Zazú"
+   ],
+   "correct": 2,
+   "explanation": "Scar provoca la muerte de Mufasa para quedarse con el trono."
+  },
+  {
+   "id": "cin-107",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama la tetera parlante de «La bella y la bestia»?",
+   "answers": [
+    "Lumière",
+    "Din Don",
+    "Señora Potts",
+    "Chip"
+   ],
+   "correct": 2,
+   "explanation": "La Señora Potts es la madre de Chip, la tacita; Lumière es el candelabro."
+  },
+  {
+   "id": "cin-108",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿A qué personaje de «Shrek» pone voz Antonio Banderas?",
+   "answers": [
+    "Asno",
+    "Lord Farquaad",
+    "El Príncipe Azul",
+    "El Gato con Botas"
+   ],
+   "correct": 3,
+   "explanation": "El Gato con Botas apareció en «Shrek 2» y después tuvo sus propias películas."
+  },
+  {
+   "id": "cin-109",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué actor interpretó a Indiana Jones y a Han Solo?",
+   "answers": [
+    "Mark Hamill",
+    "Kevin Costner",
+    "Harrison Ford",
+    "Mel Gibson"
+   ],
+   "correct": 2,
+   "explanation": "Harrison Ford fue Han Solo en «Star Wars» (1977) y el arqueólogo Indiana Jones desde 1981."
+  },
+  {
+   "id": "cin-110",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué actor protagonizó «Terminator» (1984)?",
+   "answers": [
+    "Sylvester Stallone",
+    "Bruce Willis",
+    "Arnold Schwarzenegger",
+    "Jean-Claude Van Damme"
+   ],
+   "correct": 2,
+   "explanation": "Schwarzenegger interpretó al cíborg enviado desde el futuro y pronunció el famoso «Volveré»."
+  },
+  {
+   "id": "cin-111",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cómo se llama el pueblo costero amenazado por el tiburón en «Tiburón» (1975)?",
+   "answers": [
+    "Hill Valley",
+    "Castle Rock",
+    "Twin Peaks",
+    "Amity"
+   ],
+   "correct": 3,
+   "explanation": "El jefe de policía Brody intenta cerrar las playas de Amity, pero el alcalde se niega."
+  },
+  {
+   "id": "cin-112",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué actriz interpretó a la teniente Ripley en «Alien» (1979)?",
+   "answers": [
+    "Jamie Lee Curtis",
+    "Linda Hamilton",
+    "Meryl Streep",
+    "Sigourney Weaver"
+   ],
+   "correct": 3,
+   "explanation": "Sigourney Weaver interpretó a Ellen Ripley en las cuatro primeras películas de la saga."
+  },
+  {
+   "id": "cin-113",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué actor protagonizó «Gladiator» (2000)?",
+   "answers": [
+    "Russell Crowe",
+    "Mel Gibson",
+    "Brad Pitt",
+    "Joaquin Phoenix"
+   ],
+   "correct": 0,
+   "explanation": "Russell Crowe ganó el Óscar como Máximo; Joaquin Phoenix interpretó al emperador Cómodo."
+  },
+  {
+   "id": "cin-114",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién dirigió «El padrino» (1972)?",
+   "answers": [
+    "Martin Scorsese",
+    "Brian De Palma",
+    "Francis Ford Coppola",
+    "Sergio Leone"
+   ],
+   "correct": 2,
+   "explanation": "Coppola dirigió la trilogía de los Corleone, basada en la novela de Mario Puzo."
+  },
+  {
+   "id": "cin-115",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué película de Spielberg sobre el Holocausto se rodó casi entera en blanco y negro?",
+   "answers": [
+    "Salvar al soldado Ryan",
+    "El imperio del sol",
+    "Munich",
+    "La lista de Schindler"
+   ],
+   "correct": 3,
+   "explanation": "«La lista de Schindler» (1993) ganó siete Óscar, entre ellos mejor película y mejor director."
+  },
+  {
+   "id": "cin-116",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2024?",
+   "answers": [
+    "Barbie",
+    "Pobres criaturas",
+    "Los que se quedan",
+    "Oppenheimer"
+   ],
+   "correct": 3,
+   "explanation": "«Oppenheimer», de Christopher Nolan, ganó siete Óscar, incluido mejor director."
+  },
+  {
+   "id": "cin-117",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién dirigió la película «Barbie» (2023)?",
+   "answers": [
+    "Sofia Coppola",
+    "Margot Robbie",
+    "Kathryn Bigelow",
+    "Greta Gerwig"
+   ],
+   "correct": 3,
+   "explanation": "Greta Gerwig dirigió «Barbie», protagonizada por Margot Robbie y Ryan Gosling."
+  },
+  {
+   "id": "cin-118",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué actor protagonizó «Casablanca» (1942) junto a Ingrid Bergman?",
+   "answers": [
+    "Cary Grant",
+    "Humphrey Bogart",
+    "Clark Gable",
+    "James Stewart"
+   ],
+   "correct": 1,
+   "explanation": "Bogart interpretó a Rick Blaine, dueño del Rick's Café en el Marruecos de la Segunda Guerra Mundial."
+  },
+  {
+   "id": "cin-119",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué actriz protagoniza la famosa escena del vestido blanco levantado por el aire del metro?",
+   "answers": [
+    "Marilyn Monroe",
+    "Audrey Hepburn",
+    "Grace Kelly",
+    "Elizabeth Taylor"
+   ],
+   "correct": 0,
+   "explanation": "La escena es de «La tentación vive arriba» (1955), de Billy Wilder."
+  },
+  {
+   "id": "cin-120",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué premios entrega cada año el cine español?",
+   "answers": [
+    "Los César",
+    "Los BAFTA",
+    "Los Goya",
+    "Los Gaudí"
+   ],
+   "correct": 2,
+   "explanation": "Los Goya los entrega la Academia de Cine desde 1987; los Gaudí son los del cine catalán."
+  },
+  {
+   "id": "cin-121",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué premios entrega la Academia de Televisión de Estados Unidos?",
+   "answers": [
+    "Los Emmy",
+    "Los Grammy",
+    "Los Tony",
+    "Los Globos de Oro"
+   ],
+   "correct": 0,
+   "explanation": "Los Emmy premian la televisión; los Grammy, la música; y los Tony, el teatro."
+  },
+  {
+   "id": "cin-122",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué premio principal entrega el Festival de Cine de Berlín?",
+   "answers": [
+    "El León de Oro",
+    "La Concha de Oro",
+    "El Oso de Oro",
+    "La Palma de Oro"
+   ],
+   "correct": 2,
+   "explanation": "Berlín da el Oso de Oro; Venecia, el León de Oro; y San Sebastián, la Concha de Oro."
+  },
+  {
+   "id": "cin-123",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Por qué película ganó Penélope Cruz el Óscar a la mejor actriz de reparto?",
+   "answers": [
+    "Volver",
+    "Vicky Cristina Barcelona",
+    "Todo sobre mi madre",
+    "Dolor y gloria"
+   ],
+   "correct": 1,
+   "explanation": "Penélope Cruz fue la primera actriz española en ganar un Óscar, en 2009, por la película de Woody Allen."
+  },
+  {
+   "id": "cin-124",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué comedia de 2014 sobre un sevillano que se hace pasar por vasco es una de las películas españolas más taquilleras?",
+   "answers": [
+    "Ocho apellidos vascos",
+    "Campeones",
+    "Torrente",
+    "Lo imposible"
+   ],
+   "correct": 0,
+   "explanation": "«Ocho apellidos vascos», con Dani Rovira y Clara Lago, superó los 9 millones de espectadores en España."
+  },
+  {
+   "id": "cin-125",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es la serie «El juego del calamar»?",
+   "answers": [
+    "Japón",
+    "China",
+    "Tailandia",
+    "Corea del Sur"
+   ],
+   "correct": 3,
+   "explanation": "La serie surcoreana de 2021 se convirtió en la más vista de la historia de Netflix."
+  },
+  {
+   "id": "cin-126",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Sobre qué monarca trata la serie «The Crown»?",
+   "answers": [
+    "Isabel II",
+    "Victoria",
+    "Jorge VI",
+    "Carlos III"
+   ],
+   "correct": 0,
+   "explanation": "«The Crown» repasa el reinado de Isabel II del Reino Unido desde su boda en 1947."
+  },
+  {
+   "id": "cin-127",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿A qué se dedica la empresa Dunder Mifflin de la serie «The Office»?",
+   "answers": [
+    "A fabricar coches",
+    "A vender papel",
+    "A vender seguros",
+    "A la publicidad"
+   ],
+   "correct": 1,
+   "explanation": "La oficina de Scranton vende papel y la dirige el excéntrico Michael Scott."
+  },
+  {
+   "id": "cin-128",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el físico excéntrico de «The Big Bang Theory» que tiene «su sitio» en el sofá?",
+   "answers": [
+    "Leonard Hofstadter",
+    "Sheldon Cooper",
+    "Howard Wolowitz",
+    "Raj Koothrappali"
+   ],
+   "correct": 1,
+   "explanation": "Sheldon Cooper tuvo después su propia serie sobre su infancia, «El joven Sheldon»."
+  },
+  {
+   "id": "cin-129",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué ciudad viven los Simpson?",
+   "answers": [
+    "Shelbyville",
+    "Quahog",
+    "Springfield",
+    "South Park"
+   ],
+   "correct": 2,
+   "explanation": "Springfield se eligió porque hay ciudades con ese nombre en muchos estados de EE. UU."
+  },
+  {
+   "id": "cin-130",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama la cafetería donde se reúnen los protagonistas de «Friends»?",
+   "answers": [
+    "Central Perk",
+    "Monk's Café",
+    "MacLaren's",
+    "Luke's Diner"
+   ],
+   "correct": 0,
+   "explanation": "En el sofá naranja del Central Perk transcurren muchas escenas de la serie."
+  },
+  {
+   "id": "cin-131",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué asignatura enseña el profesor protagonista de la serie catalana «Merlí»?",
+   "answers": [
+    "Filosofía",
+    "Historia",
+    "Literatura",
+    "Matemáticas"
+   ],
+   "correct": 0,
+   "explanation": "Merlí Bergeron enseña filosofía a sus alumnos con métodos poco convencionales."
+  },
+  {
+   "id": "cin-132",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se apellida la familia protagonista de «Cuéntame cómo pasó»?",
+   "answers": [
+    "Alcántara",
+    "Martínez",
+    "Serrano",
+    "Cuesta"
+   ],
+   "correct": 0,
+   "explanation": "Los Alcántara recorrieron la historia de España desde 1968 durante más de veinte años en antena."
+  },
+  {
+   "id": "cin-133",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el protagonista de «Dragon Ball»?",
+   "answers": [
+    "Vegeta",
+    "Naruto",
+    "Luffy",
+    "Son Goku"
+   ],
+   "correct": 3,
+   "explanation": "Son Goku es un guerrero saiyan que busca las siete bolas de dragón; lo creó Akira Toriyama."
+  },
+  {
+   "id": "cin-134",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué Pokémon acompaña siempre a Ash en la serie de animación?",
+   "answers": [
+    "Charmander",
+    "Bulbasaur",
+    "Meowth",
+    "Pikachu"
+   ],
+   "correct": 3,
+   "explanation": "Pikachu, de tipo eléctrico, se niega a entrar en su Poké Ball."
+  },
+  {
+   "id": "cin-135",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué director cofundó Studio Ghibli y dirigió «Mi vecino Totoro»?",
+   "answers": [
+    "Hayao Miyazaki",
+    "Isao Takahata",
+    "Makoto Shinkai",
+    "Mamoru Hosoda"
+   ],
+   "correct": 0,
+   "explanation": "Miyazaki fundó Ghibli en 1985 junto con Isao Takahata y el productor Toshio Suzuki."
+  },
+  {
+   "id": "cin-136",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué actor interpretó a Harry Potter en el cine?",
+   "answers": [
+    "Daniel Radcliffe",
+    "Rupert Grint",
+    "Tom Felton",
+    "Elijah Wood"
+   ],
+   "correct": 0,
+   "explanation": "Daniel Radcliffe tenía once años cuando rodó la primera película, estrenada en 2001."
+  },
+  {
+   "id": "cin-137",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué país se rodó la trilogía de «El señor de los anillos»?",
+   "answers": [
+    "Irlanda",
+    "Escocia",
+    "Nueva Zelanda",
+    "Canadá"
+   ],
+   "correct": 2,
+   "explanation": "Peter Jackson rodó en Nueva Zelanda, su país, y allí se conserva el pueblo hobbit de Hobbiton."
+  },
+  {
+   "id": "cin-138",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué actriz interpretó a Mary Poppins en la película de 1964?",
+   "answers": [
+    "Julie Andrews",
+    "Audrey Hepburn",
+    "Debbie Reynolds",
+    "Judy Garland"
+   ],
+   "correct": 0,
+   "explanation": "Julie Andrews ganó el Óscar con su primera película y al año siguiente protagonizó «Sonrisas y lágrimas»."
+  },
+  {
+   "id": "cin-139",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué isla ficticia está el parque de «Parque Jurásico»?",
+   "answers": [
+    "Isla Nublar",
+    "Isla Calavera",
+    "Isla Sorna",
+    "Isla Tortuga"
+   ],
+   "correct": 0,
+   "explanation": "Isla Nublar está frente a Costa Rica; en las secuelas aparece también Isla Sorna."
+  },
+  {
+   "id": "cin-140",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué actor protagonizó «Top Gun» (1986) como el piloto Maverick?",
+   "answers": [
+    "Val Kilmer",
+    "Kevin Bacon",
+    "Patrick Swayze",
+    "Tom Cruise"
+   ],
+   "correct": 3,
+   "explanation": "Tom Cruise volvió a ser Maverick en «Top Gun: Maverick» (2022)."
+  },
+  {
+   "id": "cin-141",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Las canciones de qué grupo forman el musical «Mamma Mia!»?",
+   "answers": [
+    "ABBA",
+    "Queen",
+    "Bee Gees",
+    "The Beatles"
+   ],
+   "correct": 0,
+   "explanation": "«Mamma Mia!» se estrenó en el teatro en 1999 y en el cine en 2008, con Meryl Streep."
+  },
+  {
+   "id": "cin-142",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué director dirigió varios episodios de la serie «Miércoles» (2022)?",
+   "answers": [
+    "Tim Burton",
+    "Guillermo del Toro",
+    "Steven Spielberg",
+    "J. J. Abrams"
+   ],
+   "correct": 0,
+   "explanation": "Tim Burton dirigió la mitad de los episodios de la primera temporada, protagonizada por Jenna Ortega."
   }
  ]
 }

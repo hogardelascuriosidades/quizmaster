@@ -1352,6 +1352,756 @@
    ],
    "correct": 2,
    "explanation": "\"Abbey Road\" (1969) is named after the London street where the recording studios were."
+  },
+  {
+   "id": "mus-091",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Where is singer Bad Bunny from?",
+   "answers": [
+    "Puerto Rico",
+    "Colombia",
+    "Cuba",
+    "Dominican Republic"
+   ],
+   "correct": 0,
+   "explanation": "Benito Antonio Martínez, Bad Bunny, was born in Puerto Rico in 1994 and is one of the most-streamed artists in the world."
+  },
+  {
+   "id": "mus-092",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which 2018 Rosalía album is inspired by a medieval Occitan novel?",
+   "answers": [
+    "Motomami",
+    "Los Ángeles",
+    "Lux",
+    "El mal querer"
+   ],
+   "correct": 3,
+   "explanation": "\"El mal querer\" takes its story from \"Flamenca\", an anonymous 13th-century novel."
+  },
+  {
+   "id": "mus-093",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which group did Beyoncé sing in before her solo career?",
+   "answers": [
+    "TLC",
+    "The Pussycat Dolls",
+    "Destiny's Child",
+    "Spice Girls"
+   ],
+   "correct": 2,
+   "explanation": "Destiny's Child had hits like \"Survivor\" before Beyoncé took off as a solo artist."
+  },
+  {
+   "id": "mus-094",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many members did the Spice Girls have?",
+   "answers": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "correct": 2,
+   "explanation": "They were Victoria, Geri, Emma, Mel B and Mel C, each with her own \"Spice\" nickname."
+  },
+  {
+   "id": "mus-095",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who was the singer of Nirvana?",
+   "answers": [
+    "Eddie Vedder",
+    "Kurt Cobain",
+    "Dave Grohl",
+    "Chris Cornell"
+   ],
+   "correct": 1,
+   "explanation": "Kurt Cobain led Nirvana and grunge with \"Smells Like Teen Spirit\"; Dave Grohl was the drummer."
+  },
+  {
+   "id": "mus-096",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country is the rock band AC/DC from?",
+   "answers": [
+    "United Kingdom",
+    "Australia",
+    "United States",
+    "Canada"
+   ],
+   "correct": 1,
+   "explanation": "AC/DC formed in Sydney in 1973, founded by brothers Malcolm and Angus Young."
+  },
+  {
+   "id": "mus-097",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country was the electronic duo Daft Punk from?",
+   "answers": [
+    "France",
+    "Germany",
+    "United Kingdom",
+    "Sweden"
+   ],
+   "correct": 0,
+   "explanation": "Daft Punk, always wearing robot helmets, formed in Paris and split up in 2021."
+  },
+  {
+   "id": "mus-098",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which red-haired British singer released \"Shape of You\"?",
+   "answers": [
+    "Harry Styles",
+    "Sam Smith",
+    "Ed Sheeran",
+    "Lewis Capaldi"
+   ],
+   "correct": 2,
+   "explanation": "\"Shape of You\" (2017) was for years the most-streamed song on Spotify."
+  },
+  {
+   "id": "mus-099",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who is the lead singer of Coldplay?",
+   "answers": [
+    "Bono",
+    "Thom Yorke",
+    "Chris Martin",
+    "Brandon Flowers"
+   ],
+   "correct": 2,
+   "explanation": "Chris Martin founded Coldplay in London in 1996 with university friends."
+  },
+  {
+   "id": "mus-100",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which band released \"Bohemian Rhapsody\" in 1975?",
+   "answers": [
+    "Queen",
+    "The Who",
+    "Genesis",
+    "Deep Purple"
+   ],
+   "correct": 0,
+   "explanation": "\"Bohemian Rhapsody\" lasts almost six minutes and mixes ballad, opera and hard rock."
+  },
+  {
+   "id": "mus-101",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which song did Massiel win Eurovision with in 1968?",
+   "answers": [
+    "\"Vivo cantando\"",
+    "\"La, la, la\"",
+    "\"Eres tú\"",
+    "\"Bailemos un vals\""
+   ],
+   "correct": 1,
+   "explanation": "It was Spain's first Eurovision win; in 1969 Salomé won with \"Vivo cantando\"."
+  },
+  {
+   "id": "mus-102",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country won Eurovision 2024 with Nemo and \"The Code\"?",
+   "answers": [
+    "Croatia",
+    "Ukraine",
+    "Switzerland",
+    "France"
+   ],
+   "correct": 2,
+   "explanation": "Nemo gave Switzerland its third win, and Basel hosted the 2025 contest."
+  },
+  {
+   "id": "mus-103",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Spanish band sang \"La flaca\"?",
+   "answers": [
+    "Estopa",
+    "Fito & Fitipaldis",
+    "Jarabe de Palo",
+    "Los Rodríguez"
+   ],
+   "correct": 2,
+   "explanation": "\"La flaca\" (1996), by Pau Donés and Jarabe de Palo, was one of the big hits of the nineties."
+  },
+  {
+   "id": "mus-104",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which singer from Madrid had a hit with \"Corazón partío\"?",
+   "answers": [
+    "David Bisbal",
+    "Pablo Alborán",
+    "Melendi",
+    "Alejandro Sanz"
+   ],
+   "correct": 3,
+   "explanation": "\"Corazón partío\" (1997) is from the album \"Más\", one of the best-selling in Spanish history."
+  },
+  {
+   "id": "mus-105",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Puerto Rican singer performed \"Despacito\" with Daddy Yankee?",
+   "answers": [
+    "Luis Fonsi",
+    "Ricky Martin",
+    "Marc Anthony",
+    "Chayanne"
+   ],
+   "correct": 0,
+   "explanation": "\"Despacito\" (2017) was for years the most-viewed video on YouTube."
+  },
+  {
+   "id": "mus-106",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What position did Julio Iglesias play in Real Madrid's youth teams?",
+   "answers": [
+    "Striker",
+    "Defender",
+    "Midfielder",
+    "Goalkeeper"
+   ],
+   "correct": 3,
+   "explanation": "A car accident ended his goalkeeping career; while recovering he started playing the guitar."
+  },
+  {
+   "id": "mus-107",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which flamenco singer from San Fernando recorded the album \"La leyenda del tiempo\" (1979)?",
+   "answers": [
+    "Camarón de la Isla",
+    "Enrique Morente",
+    "Antonio Mairena",
+    "Diego el Cigala"
+   ],
+   "correct": 0,
+   "explanation": "Camarón revolutionised flamenco by mixing it with rock and jazz on that album."
+  },
+  {
+   "id": "mus-108",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which percussion instrument is played with the fingers and often accompanies sevillanas?",
+   "answers": [
+    "Triangle",
+    "Tambourine",
+    "Castanets",
+    "Cajón"
+   ],
+   "correct": 2,
+   "explanation": "Castanets are two concave pieces of wood clicked together with the fingers."
+  },
+  {
+   "id": "mus-109",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which instrument gives the \"A\" for the whole orchestra to tune to?",
+   "answers": [
+    "The violin",
+    "The flute",
+    "The oboe",
+    "The clarinet"
+   ],
+   "correct": 2,
+   "explanation": "Thanks to its steady, piercing sound, the oboe gives the tuning note to the rest of the orchestra."
+  },
+  {
+   "id": "mus-110",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the lowest-pitched bowed string instrument in the orchestra?",
+   "answers": [
+    "The double bass",
+    "The cello",
+    "The viola",
+    "The bassoon"
+   ],
+   "correct": 0,
+   "explanation": "The double bass sounds an octave lower than written."
+  },
+  {
+   "id": "mus-111",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does the didgeridoo come from?",
+   "answers": [
+    "New Zealand",
+    "Indonesia",
+    "Kenya",
+    "Australia"
+   ],
+   "correct": 3,
+   "explanation": "Aboriginal Australians have played this long wooden tube for centuries."
+  },
+  {
+   "id": "mus-112",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Indian string instrument did Ravi Shankar popularise in the West?",
+   "answers": [
+    "The ukulele",
+    "The lute",
+    "The sitar",
+    "The zither"
+   ],
+   "correct": 2,
+   "explanation": "Ravi Shankar taught the sitar to George Harrison of the Beatles."
+  },
+  {
+   "id": "mus-113",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which place is the ukulele associated with, although it derives from a Portuguese instrument?",
+   "answers": [
+    "Brazil",
+    "Hawaii",
+    "Mexico",
+    "Philippines"
+   ],
+   "correct": 1,
+   "explanation": "Immigrants from Madeira brought it to Hawaii in the late 19th century."
+  },
+  {
+   "id": "mus-114",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which symbol at the start of the staff fixes the names of the notes?",
+   "answers": [
+    "The time signature",
+    "The flat",
+    "The clef",
+    "The tie"
+   ],
+   "correct": 2,
+   "explanation": "The most common clefs are the treble clef and the bass clef."
+  },
+  {
+   "id": "mus-115",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which accidental lowers a note by a semitone?",
+   "answers": [
+    "The sharp",
+    "The natural",
+    "The flat",
+    "The dot"
+   ],
+   "correct": 2,
+   "explanation": "A sharp raises a note a semitone, a flat lowers it and a natural cancels the alteration."
+  },
+  {
+   "id": "mus-116",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What does the word \"crescendo\" mean in a score?",
+   "answers": [
+    "Play more slowly",
+    "Repeat from the beginning",
+    "Gradually get louder",
+    "Play the notes detached"
+   ],
+   "correct": 2,
+   "explanation": "The opposite is \"diminuendo\" or \"decrescendo\", which asks for the volume to drop gradually."
+  },
+  {
+   "id": "mus-117",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who composed the famous piano piece \"Für Elise\"?",
+   "answers": [
+    "Wolfgang Amadeus Mozart",
+    "Ludwig van Beethoven",
+    "Frédéric Chopin",
+    "Franz Schubert"
+   ],
+   "correct": 1,
+   "explanation": "Beethoven wrote it around 1810, but it wasn't published until 1867, forty years after his death."
+  },
+  {
+   "id": "mus-118",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which composer wrote the oratorio \"Messiah\", with its famous \"Hallelujah\"?",
+   "answers": [
+    "George Frideric Handel",
+    "Johann Sebastian Bach",
+    "Antonio Vivaldi",
+    "Joseph Haydn"
+   ],
+   "correct": 0,
+   "explanation": "Handel composed it in about three weeks and it premiered in Dublin in 1742."
+  },
+  {
+   "id": "mus-119",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which composer left his \"Requiem\" unfinished when he died in 1791?",
+   "answers": [
+    "Wolfgang Amadeus Mozart",
+    "Ludwig van Beethoven",
+    "Joseph Haydn",
+    "Antonio Salieri"
+   ],
+   "correct": 0,
+   "explanation": "His pupil Franz Xaver Süssmayr completed the Requiem after Mozart's death."
+  },
+  {
+   "id": "mus-120",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who composed the opera \"The Barber of Seville\" (1816)?",
+   "answers": [
+    "Giuseppe Verdi",
+    "Giacomo Puccini",
+    "Gaetano Donizetti",
+    "Gioachino Rossini"
+   ],
+   "correct": 3,
+   "explanation": "Rossini wrote it aged only 24; its aria \"Largo al factotum\" is hugely famous."
+  },
+  {
+   "id": "mus-121",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which German composer wrote \"Carmina Burana\", with its famous \"O Fortuna\"?",
+   "answers": [
+    "Carl Orff",
+    "Richard Strauss",
+    "Johannes Brahms",
+    "Robert Schumann"
+   ],
+   "correct": 0,
+   "explanation": "Orff based it on medieval poems in Latin and German; it premiered in 1937."
+  },
+  {
+   "id": "mus-122",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which American composer wrote \"Rhapsody in Blue\" (1924)?",
+   "answers": [
+    "Leonard Bernstein",
+    "Aaron Copland",
+    "Duke Ellington",
+    "George Gershwin"
+   ],
+   "correct": 3,
+   "explanation": "Gershwin blended classical music and jazz in this work for piano and orchestra."
+  },
+  {
+   "id": "mus-123",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Italian tenor, famous for \"Nessun dorma\", was one of the Three Tenors?",
+   "answers": [
+    "Luciano Pavarotti",
+    "Andrea Bocelli",
+    "Enrico Caruso",
+    "Plácido Domingo"
+   ],
+   "correct": 0,
+   "explanation": "The Three Tenors were Pavarotti, Plácido Domingo and José Carreras; they first sang together in Rome in 1990."
+  },
+  {
+   "id": "mus-124",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which singer is known as \"the Queen of Pop\"?",
+   "answers": [
+    "Whitney Houston",
+    "Cher",
+    "Kylie Minogue",
+    "Madonna"
+   ],
+   "correct": 3,
+   "explanation": "Madonna rose to fame in the eighties with \"Like a Virgin\" and \"Like a Prayer\"."
+  },
+  {
+   "id": "mus-125",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which singer performed \"I Will Always Love You\" in the film \"The Bodyguard\"?",
+   "answers": [
+    "Mariah Carey",
+    "Céline Dion",
+    "Tina Turner",
+    "Whitney Houston"
+   ],
+   "correct": 3,
+   "explanation": "Dolly Parton wrote the song in 1973; Whitney Houston's 1992 version is one of the best-selling singles ever."
+  },
+  {
+   "id": "mus-126",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country is the K-pop group BTS from?",
+   "answers": [
+    "Japan",
+    "China",
+    "Thailand",
+    "South Korea"
+   ],
+   "correct": 3,
+   "explanation": "BTS formed in Seoul in 2013 and was the first South Korean group to top the Billboard Hot 100."
+  },
+  {
+   "id": "mus-127",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which British singer recorded \"Rehab\" and the album \"Back to Black\"?",
+   "answers": [
+    "Adele",
+    "Amy Winehouse",
+    "Duffy",
+    "Lily Allen"
+   ],
+   "correct": 1,
+   "explanation": "Amy Winehouse won five Grammys in 2008 thanks to \"Back to Black\"."
+  },
+  {
+   "id": "mus-128",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which family member does Billie Eilish write and produce her songs with?",
+   "answers": [
+    "Her mother",
+    "Her father",
+    "Her cousin",
+    "Her brother Finneas"
+   ],
+   "correct": 3,
+   "explanation": "Billie Eilish and her brother Finneas O'Connell started recording songs in a bedroom at home."
+  },
+  {
+   "id": "mus-129",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Argentine producer is famous for his \"sessions\" with artists like Shakira and Quevedo?",
+   "answers": [
+    "Bizarrap",
+    "Tainy",
+    "Ovy on the Drums",
+    "Skrillex"
+   ],
+   "correct": 0,
+   "explanation": "Bizarrap records his sessions in a cap and sunglasses, barely showing his face."
+  },
+  {
+   "id": "mus-130",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Irish musician organised the Live Aid charity concerts in 1985?",
+   "answers": [
+    "Bono",
+    "Sinéad O'Connor",
+    "Bob Geldof",
+    "Van Morrison"
+   ],
+   "correct": 2,
+   "explanation": "Live Aid was held simultaneously in London and Philadelphia to raise money for famine relief in Ethiopia."
+  },
+  {
+   "id": "mus-131",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which city is the band La Oreja de Van Gogh from?",
+   "answers": [
+    "San Sebastián",
+    "Bilbao",
+    "Madrid",
+    "Pamplona"
+   ],
+   "correct": 0,
+   "explanation": "La Oreja de Van Gogh formed in San Sebastián in 1996 and had a hit with \"Rosas\"."
+  },
+  {
+   "id": "mus-132",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which duo of brothers from Cornellà sang \"La raja de tu falda\"?",
+   "answers": [
+    "Andy y Lucas",
+    "Estopa",
+    "Café Quijano",
+    "Los Delinqüentes"
+   ],
+   "correct": 1,
+   "explanation": "Brothers José and David Muñoz debuted with an album that sold more than a million copies."
+  },
+  {
+   "id": "mus-133",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which duo from Seville sang the \"Macarena\"?",
+   "answers": [
+    "Las Ketchup",
+    "Azúcar Moreno",
+    "Los del Río",
+    "Camela"
+   ],
+   "correct": 2,
+   "explanation": "The \"Macarena\" (1993) became a worldwide dance craze after a 1995 remix."
+  },
+  {
+   "id": "mus-134",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which work does the anthem of the European Union come from?",
+   "answers": [
+    "Ravel's \"Boléro\"",
+    "Beethoven's Ninth Symphony",
+    "Mozart's \"The Magic Flute\"",
+    "Handel's \"Messiah\""
+   ],
+   "correct": 1,
+   "explanation": "It is the \"Ode to Joy\", originally a poem by Friedrich Schiller."
+  },
+  {
+   "id": "mus-135",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many strings does a standard electric bass have?",
+   "answers": [
+    "5",
+    "4",
+    "6",
+    "8"
+   ],
+   "correct": 1,
+   "explanation": "A standard electric bass is tuned like the four lowest guitar strings, an octave lower."
+  },
+  {
+   "id": "mus-136",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which instrument did Ringo Starr play in the Beatles?",
+   "answers": [
+    "Bass",
+    "Drums",
+    "Guitar",
+    "Keyboards"
+   ],
+   "correct": 1,
+   "explanation": "Ringo Starr replaced Pete Best on drums in 1962."
+  },
+  {
+   "id": "mus-137",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which singer from Barbados had a hit with \"Umbrella\"?",
+   "answers": [
+    "Rihanna",
+    "Beyoncé",
+    "Nicki Minaj",
+    "Alicia Keys"
+   ],
+   "correct": 0,
+   "explanation": "\"Umbrella\" (2007) spent ten weeks at number one in the UK charts."
+  },
+  {
+   "id": "mus-138",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country is PSY, the singer of \"Gangnam Style\", from?",
+   "answers": [
+    "Japan",
+    "South Korea",
+    "China",
+    "Philippines"
+   ],
+   "correct": 1,
+   "explanation": "\"Gangnam Style\" (2012) was the first YouTube video to pass a billion views."
+  },
+  {
+   "id": "mus-139",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which American musician released the album and film \"Purple Rain\" in 1984?",
+   "answers": [
+    "Stevie Wonder",
+    "Lionel Richie",
+    "Michael Jackson",
+    "Prince"
+   ],
+   "correct": 3,
+   "explanation": "Prince won an Oscar for Best Original Song Score for \"Purple Rain\"."
+  },
+  {
+   "id": "mus-140",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which singer made \"Mi gran noche\" popular in 1967?",
+   "answers": [
+    "Raphael",
+    "Camilo Sesto",
+    "Nino Bravo",
+    "Julio Iglesias"
+   ],
+   "correct": 0,
+   "explanation": "Raphael, born in Linares, sang it in 1967 and it is still one of his greatest hits."
   }
  ]
 }

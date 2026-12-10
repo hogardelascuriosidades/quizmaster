@@ -1352,6 +1352,786 @@
    ],
    "correct": 2,
    "explanation": "Bécquer és el gran poeta del postromanticisme espanyol. Les seves «Rimas» es van publicar després de la seva mort, el 1871."
+  },
+  {
+   "id": "cul-091",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la moneda del Regne Unit?",
+   "answers": [
+    "L'euro",
+    "El dòlar",
+    "La lliura esterlina",
+    "La corona"
+   ],
+   "correct": 2,
+   "explanation": "La lliura esterlina és una de les monedes més antigues del món que encara es fan servir."
+  },
+  {
+   "id": "cul-092",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la moneda de Suïssa?",
+   "answers": [
+    "L'euro",
+    "El franc suís",
+    "La corona suïssa",
+    "El marc"
+   ],
+   "correct": 1,
+   "explanation": "Suïssa no forma part de la Unió Europea i manté la seva pròpia moneda, el franc."
+  },
+  {
+   "id": "cul-093",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la moneda de l'Índia?",
+   "answers": [
+    "El iuan",
+    "El baht",
+    "El dinar",
+    "La rupia"
+   ],
+   "correct": 3,
+   "explanation": "La rupia índia es divideix en 100 paise."
+  },
+  {
+   "id": "cul-094",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu la cria del cavall?",
+   "answers": [
+    "Vedell",
+    "Xai",
+    "Cabrit",
+    "Poltre"
+   ],
+   "correct": 3,
+   "explanation": "El poltre és el cavall jove; la cria de la vaca és el vedell i la de l'ovella, el xai."
+  },
+  {
+   "id": "cul-095",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina fruita és la base del guacamole?",
+   "answers": [
+    "La llimona",
+    "El tomàquet",
+    "El mango",
+    "L'alvocat"
+   ],
+   "correct": 3,
+   "explanation": "El guacamole és una salsa mexicana d'alvocat aixafat amb llima, ceba i coriandre."
+  },
+  {
+   "id": "cul-096",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és originària la pizza?",
+   "answers": [
+    "Grècia",
+    "Estats Units",
+    "França",
+    "Itàlia"
+   ],
+   "correct": 3,
+   "explanation": "La pizza moderna va néixer a Nàpols; la margarida porta els colors de la bandera italiana."
+  },
+  {
+   "id": "cul-097",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quina comunitat és típica la paella?",
+   "answers": [
+    "Andalusia",
+    "Comunitat Valenciana",
+    "Catalunya",
+    "Galícia"
+   ],
+   "correct": 1,
+   "explanation": "La paella va néixer als camps d'arròs de l'Albufera de València."
+  },
+  {
+   "id": "cul-098",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és l'ingredient principal de l'hummus?",
+   "answers": [
+    "Les llenties",
+    "Les mongetes",
+    "L'albergínia",
+    "Els cigrons"
+   ],
+   "correct": 3,
+   "explanation": "L'hummus és una crema de cigrons amb tahina, llimona, all i oli d'oliva."
+  },
+  {
+   "id": "cul-099",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és el formatge Roquefort?",
+   "answers": [
+    "Itàlia",
+    "Suïssa",
+    "França",
+    "Espanya"
+   ],
+   "correct": 2,
+   "explanation": "El Roquefort és un formatge blau de llet d'ovella que madura en coves del sud de França."
+  },
+  {
+   "id": "cul-100",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin fruit s'obté la xocolata?",
+   "answers": [
+    "Del cafè",
+    "De la vainilla",
+    "De la garrofa",
+    "Del cacau"
+   ],
+   "correct": 3,
+   "explanation": "Les llavors del cacau es fermenten, es torren i es molen per fer xocolata."
+  },
+  {
+   "id": "cul-101",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què és un sommelier?",
+   "answers": [
+    "Un cuiner de postres",
+    "Un expert en vins",
+    "Un cambrer de barra",
+    "Un tastador de formatges"
+   ],
+   "correct": 1,
+   "explanation": "El sommelier recomana i serveix els vins en un restaurant."
+  },
+  {
+   "id": "cul-102",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va pintar «La nit estelada»?",
+   "answers": [
+    "Vincent van Gogh",
+    "Claude Monet",
+    "Paul Gauguin",
+    "Pablo Picasso"
+   ],
+   "correct": 0,
+   "explanation": "Van Gogh la va pintar el 1889 des de la finestra d'un sanatori a Saint-Rémy-de-Provence."
+  },
+  {
+   "id": "cul-103",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va pintar «El crit»?",
+   "answers": [
+    "Gustav Klimt",
+    "Egon Schiele",
+    "Edvard Munch",
+    "Vassili Kandinski"
+   ],
+   "correct": 2,
+   "explanation": "El noruec Edvard Munch va fer diverses versions d'«El crit» a partir del 1893."
+  },
+  {
+   "id": "cul-104",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va pintar els frescos de la volta de la Capella Sixtina?",
+   "answers": [
+    "Rafael",
+    "Leonardo da Vinci",
+    "Miquel Àngel",
+    "Ticià"
+   ],
+   "correct": 2,
+   "explanation": "Miquel Àngel els va pintar entre el 1508 i el 1512; inclouen la famosa «Creació d'Adam»."
+  },
+  {
+   "id": "cul-105",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin moviment artístic van crear Pablo Picasso i Georges Braque?",
+   "answers": [
+    "El surrealisme",
+    "El cubisme",
+    "L'impressionisme",
+    "El fauvisme"
+   ],
+   "correct": 1,
+   "explanation": "El cubisme representa els objectes amb formes geomètriques i diversos punts de vista alhora."
+  },
+  {
+   "id": "cul-106",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin pintor va donar nom a l'impressionisme amb el quadre «Impressió, sol naixent»?",
+   "answers": [
+    "Édouard Manet",
+    "Edgar Degas",
+    "Claude Monet",
+    "Auguste Renoir"
+   ],
+   "correct": 2,
+   "explanation": "Un crític es va burlar del títol del quadre de Monet (1872) i el nom es va acabar quedant."
+  },
+  {
+   "id": "cul-107",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "A quina ciutat s'exposa «La ronda de nit», de Rembrandt?",
+   "answers": [
+    "Amsterdam",
+    "la Haia",
+    "Brussel·les",
+    "Londres"
+   ],
+   "correct": 0,
+   "explanation": "«La ronda de nit» (1642) és l'obra estrella del Rijksmuseum d'Amsterdam."
+  },
+  {
+   "id": "cul-108",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quina ciutat hi ha l'Alhambra?",
+   "answers": [
+    "Còrdova",
+    "Sevilla",
+    "Toledo",
+    "Granada"
+   ],
+   "correct": 3,
+   "explanation": "L'Alhambra va ser palau i fortalesa de la dinastia nassarita, l'últim regne musulmà de la península."
+  },
+  {
+   "id": "cul-109",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui és el déu grec del mar?",
+   "answers": [
+    "Zeus",
+    "Hades",
+    "Posidó",
+    "Apol·lo"
+   ],
+   "correct": 2,
+   "explanation": "Posidó porta un trident; els romans l'anomenaven Neptú."
+  },
+  {
+   "id": "cul-110",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui era el déu romà de la guerra?",
+   "answers": [
+    "Júpiter",
+    "Mercuri",
+    "Mart",
+    "Vulcà"
+   ],
+   "correct": 2,
+   "explanation": "Mart equival a l'Ares grec i va donar nom al planeta vermell i al mes de març."
+  },
+  {
+   "id": "cul-111",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin heroi grec només era vulnerable al taló?",
+   "answers": [
+    "Hèracles",
+    "Aquil·les",
+    "Ulisses",
+    "Perseu"
+   ],
+   "correct": 1,
+   "explanation": "La seva mare el va banyar a la llacuna Estígia agafant-lo pel taló; d'aquí l'expressió «taló d'Aquil·les»."
+  },
+  {
+   "id": "cul-112",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina criatura mitològica té cap de toro i cos d'home?",
+   "answers": [
+    "El centaure",
+    "L'esfinx",
+    "El griu",
+    "El Minotaure"
+   ],
+   "correct": 3,
+   "explanation": "El Minotaure vivia al laberint de Creta fins que Teseu el va derrotar."
+  },
+  {
+   "id": "cul-113",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui és el pare dels déus en la mitologia nòrdica?",
+   "answers": [
+    "Odin",
+    "Thor",
+    "Loki",
+    "Freyr"
+   ],
+   "correct": 0,
+   "explanation": "Odin va sacrificar un ull a canvi de saviesa; el dimecres en anglès, «Wednesday», ve del seu nom."
+  },
+  {
+   "id": "cul-114",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin ocell mitològic reneix de les seves pròpies cendres?",
+   "answers": [
+    "El griu",
+    "El fènix",
+    "L'harpia",
+    "El pegàs"
+   ],
+   "correct": 1,
+   "explanation": "El fènix és símbol de renaixement; en morir crema i torna a néixer de les cendres."
+  },
+  {
+   "id": "cul-115",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin país va néixer l'empresa de mobles IKEA?",
+   "answers": [
+    "Dinamarca",
+    "Noruega",
+    "Suècia",
+    "Finlàndia"
+   ],
+   "correct": 2,
+   "explanation": "Ingvar Kamprad va fundar IKEA el 1943; el nom uneix les seves inicials amb les de la seva granja i el seu poble."
+  },
+  {
+   "id": "cul-116",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país són les peces de construcció LEGO?",
+   "answers": [
+    "Suècia",
+    "Alemanya",
+    "Dinamarca",
+    "Països Baixos"
+   ],
+   "correct": 2,
+   "explanation": "LEGO ve del danès «leg godt», que vol dir «juga bé»."
+  },
+  {
+   "id": "cul-117",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què signifiquen les lletres «www» de les adreces web?",
+   "answers": [
+    "Web World Wireless",
+    "Wide Web Works",
+    "World Web Window",
+    "World Wide Web"
+   ],
+   "correct": 3,
+   "explanation": "Tim Berners-Lee va crear la World Wide Web al CERN el 1989."
+  },
+  {
+   "id": "cul-118",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants països formen la Unió Europea?",
+   "answers": [
+    "25",
+    "28",
+    "27",
+    "30"
+   ],
+   "correct": 2,
+   "explanation": "La UE té 27 membres des que el Regne Unit la va abandonar el 2020."
+  },
+  {
+   "id": "cul-119",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quantes estrelles té la bandera de la Unió Europea?",
+   "answers": [
+    "27",
+    "15",
+    "10",
+    "12"
+   ],
+   "correct": 3,
+   "explanation": "Les 12 estrelles simbolitzen la unitat i la perfecció; no depenen del nombre de països."
+  },
+  {
+   "id": "cul-120",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin ocell es menja tradicionalment per Acció de Gràcies als Estats Units?",
+   "answers": [
+    "El pollastre",
+    "L'ànec",
+    "El gall dindi",
+    "La guatlla"
+   ],
+   "correct": 2,
+   "explanation": "Acció de Gràcies se celebra el quart dijous de novembre amb un gran sopar de gall dindi."
+  },
+  {
+   "id": "cul-121",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina festa valenciana acaba cremant grans monuments a la «cremà»?",
+   "answers": [
+    "La Tomatina",
+    "Les Fogueres de Sant Joan",
+    "Les Falles",
+    "Moros i Cristians"
+   ],
+   "correct": 2,
+   "explanation": "Les Falles se celebren al març i acaben la nit del 19, dia de Sant Josep."
+  },
+  {
+   "id": "cul-122",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina ciutat se celebren els Sanfermines?",
+   "answers": [
+    "Bilbao",
+    "Logronyo",
+    "Pamplona",
+    "Burgos"
+   ],
+   "correct": 2,
+   "explanation": "Els Sanfermines comencen el 6 de juliol amb el «chupinazo» i són famosos pels «encierros»."
+  },
+  {
+   "id": "cul-123",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En què consisteix la Tomatina de Buñol?",
+   "answers": [
+    "A cuinar gaspatxo",
+    "A llançar-se tomàquets",
+    "A trepitjar raïm",
+    "En una cursa de bous"
+   ],
+   "correct": 1,
+   "explanation": "Cada últim dimecres d'agost milers de persones es llancen tones de tomàquets madurs."
+  },
+  {
+   "id": "cul-124",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diuen les torres humanes tradicionals de Catalunya?",
+   "answers": [
+    "Castells",
+    "Sardanes",
+    "Correfocs",
+    "Gegants"
+   ],
+   "correct": 0,
+   "explanation": "Els castells són Patrimoni Cultural Immaterial de la Humanitat des del 2010; a dalt de tot hi puja un infant, l'enxaneta."
+  },
+  {
+   "id": "cul-125",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina llengua es parla als Països Baixos?",
+   "answers": [
+    "Alemany",
+    "Danès",
+    "Flamenc",
+    "Neerlandès"
+   ],
+   "correct": 3,
+   "explanation": "El neerlandès (holandès) es parla també a Flandes, a Bèlgica, i a Surinam."
+  },
+  {
+   "id": "cul-126",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quantes llengües nacionals té Suïssa?",
+   "answers": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct": 2,
+   "explanation": "Suïssa té quatre llengües nacionals: alemany, francès, italià i romanx."
+  },
+  {
+   "id": "cul-127",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants signes té el zodíac occidental?",
+   "answers": [
+    "10",
+    "12",
+    "13",
+    "7"
+   ],
+   "correct": 1,
+   "explanation": "Van d'Àries a Peixos, un per cada mes aproximadament."
+  },
+  {
+   "id": "cul-128",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina peça d'escacs es mou en forma de «L»?",
+   "answers": [
+    "L'alfil",
+    "El cavall",
+    "La torre",
+    "La reina"
+   ],
+   "correct": 1,
+   "explanation": "El cavall és l'única peça que pot saltar per sobre de les altres."
+  },
+  {
+   "id": "cul-129",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quantes caselles té un tauler d'escacs?",
+   "answers": [
+    "36",
+    "81",
+    "64",
+    "100"
+   ],
+   "correct": 2,
+   "explanation": "El tauler té 8 files i 8 columnes: 8 × 8 = 64 caselles, alternant blanques i negres."
+  },
+  {
+   "id": "cul-130",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina ciutat és coneguda com «la Gran Poma»?",
+   "answers": [
+    "Chicago",
+    "Los Angeles",
+    "Nova York",
+    "Boston"
+   ],
+   "correct": 2,
+   "explanation": "El sobrenom es va popularitzar als anys vint i una campanya turística el va rellançar als setanta."
+  },
+  {
+   "id": "cul-131",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina ciutat és coneguda com «la Ciutat Eterna»?",
+   "answers": [
+    "Atenes",
+    "Jerusalem",
+    "Istanbul",
+    "Roma"
+   ],
+   "correct": 3,
+   "explanation": "Els poetes romans ja l'anomenaven així perquè creien que l'imperi duraria per sempre."
+  },
+  {
+   "id": "cul-132",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina empresa va crear l'iPhone?",
+   "answers": [
+    "Apple",
+    "Samsung",
+    "Google",
+    "Nokia"
+   ],
+   "correct": 0,
+   "explanation": "Steve Jobs va presentar el primer iPhone el gener del 2007."
+  },
+  {
+   "id": "cul-133",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va fundar Microsoft amb Paul Allen el 1975?",
+   "answers": [
+    "Steve Jobs",
+    "Mark Zuckerberg",
+    "Bill Gates",
+    "Larry Page"
+   ],
+   "correct": 2,
+   "explanation": "Bill Gates i Paul Allen eren amics d'infantesa; Windows va arribar el 1985."
+  },
+  {
+   "id": "cul-134",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina xarxa social va tenir un ocell blau com a logotip fins al 2023?",
+   "answers": [
+    "Twitter",
+    "Facebook",
+    "Instagram",
+    "Telegram"
+   ],
+   "correct": 0,
+   "explanation": "El 2023 Twitter va passar a dir-se X i va canviar l'ocell per una lletra X."
+  },
+  {
+   "id": "cul-135",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què vol dir l'expressió llatina «in situ»?",
+   "answers": [
+    "Per escrit",
+    "De memòria",
+    "Al lloc",
+    "Per sempre"
+   ],
+   "correct": 2,
+   "explanation": "«In situ» s'utilitza per dir que una cosa es fa o s'estudia al seu lloc original."
+  },
+  {
+   "id": "cul-136",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què és un ornitòleg?",
+   "answers": [
+    "Un expert en ocells",
+    "Un expert en rèptils",
+    "Un metge de les orelles",
+    "Un expert en minerals"
+   ],
+   "correct": 0,
+   "explanation": "«Ornito» ve del grec «órnis», que vol dir ocell."
+  },
+  {
+   "id": "cul-137",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quin museu de Florència s'exposa «El naixement de Venus», de Botticelli?",
+   "answers": [
+    "Galeria dels Uffizi",
+    "Museus Vaticans",
+    "Galeria Borghese",
+    "Museu del Louvre"
+   ],
+   "correct": 0,
+   "explanation": "La Galeria dels Uffizi guarda una de les millors col·leccions del Renaixement italià."
+  },
+  {
+   "id": "cul-138",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què celebra el Dia Internacional de la Dona, el 8 de març?",
+   "answers": [
+    "El Dia de la Mare",
+    "L'inici de la primavera",
+    "La fundació de l'ONU",
+    "La lluita per la igualtat de les dones"
+   ],
+   "correct": 3,
+   "explanation": "L'ONU el celebra oficialment des del 1975 per reivindicar els drets de les dones."
+  },
+  {
+   "id": "cul-139",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin tipus d'animal és una orca?",
+   "answers": [
+    "Un peix",
+    "Un rèptil",
+    "Un mamífer",
+    "Un tauró"
+   ],
+   "correct": 2,
+   "explanation": "L'orca és el membre més gran de la família dels dofins i respira aire amb pulmons."
+  },
+  {
+   "id": "cul-140",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin animal és símbol nacional d'Austràlia juntament amb l'emú al seu escut?",
+   "answers": [
+    "El cangur",
+    "El coala",
+    "L'ornitorinc",
+    "El dingo"
+   ],
+   "correct": 0,
+   "explanation": "El cangur i l'emú apareixen a l'escut perquè, segons es diu, no solen caminar enrere."
+  },
+  {
+   "id": "cul-141",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina festa se celebra la nit del 31 d'octubre amb disfresses i carabasses?",
+   "answers": [
+    "Carnaval",
+    "Nadal",
+    "Halloween",
+    "Sant Joan"
+   ],
+   "correct": 2,
+   "explanation": "Halloween ve d'«All Hallows' Eve», la vigília de Tots Sants."
+  },
+  {
+   "id": "cul-142",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu la festa catalana amb panellets que se celebra per Tots Sants?",
+   "answers": [
+    "Calçotada",
+    "Diada",
+    "Revetlla",
+    "Castanyada"
+   ],
+   "correct": 3,
+   "explanation": "La nit del 31 d'octubre es mengen castanyes torrades, moniatos i panellets."
   }
  ]
 }
