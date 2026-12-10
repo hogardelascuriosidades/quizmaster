@@ -48,7 +48,8 @@
     "avatarLabel": "Elige tu avatar",
     "start": "Empezar a jugar",
     "nameMissing": "Escribe un nombre para continuar",
-    "installTip": "Consejo: en Safari pulsa Compartir y luego «Añadir a pantalla de inicio» para instalar QuizMaster como una app."
+    "installTip": "Consejo: en Safari pulsa Compartir y luego «Añadir a pantalla de inicio» para instalar QuizMaster como una app.",
+    "language": "Idioma"
   },
   "home": {
     "greeting": "Hola, {name}",

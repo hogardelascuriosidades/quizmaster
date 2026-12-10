@@ -1,0 +1,757 @@
+{
+ "category": "music",
+ "lang": "ca",
+ "version": 1,
+ "questions": [
+  {
+   "id": "mus-001",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin grup britànic formaven John, Paul, George i Ringo?",
+   "answers": [
+    "The Rolling Stones",
+    "Queen",
+    "The Who",
+    "The Beatles"
+   ],
+   "correct": 3,
+   "explanation": "The Beatles, de Liverpool, es van separar el 1970 i continuen sent un dels grups més venuts de la història."
+  },
+  {
+   "id": "mus-002",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quantes cordes té una guitarra espanyola clàssica?",
+   "answers": [
+    "4",
+    "5",
+    "6",
+    "12"
+   ],
+   "correct": 2,
+   "explanation": "La guitarra clàssica té sis cordes. Hi ha guitarres de dotze cordes, però són un altre tipus d'instrument."
+  },
+  {
+   "id": "mus-003",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin compositor alemany va continuar component obres mestres després de quedar-se sord?",
+   "answers": [
+    "Johann Sebastian Bach",
+    "Johannes Brahms",
+    "Ludwig van Beethoven",
+    "Richard Wagner"
+   ],
+   "correct": 2,
+   "explanation": "Beethoven era pràcticament sord quan va compondre la Novena simfonia, estrenada el 1824."
+  },
+  {
+   "id": "mus-004",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui és conegut com «el Rei del Rock and Roll»?",
+   "answers": [
+    "Chuck Berry",
+    "Elvis Presley",
+    "Little Richard",
+    "Jerry Lee Lewis"
+   ],
+   "correct": 1,
+   "explanation": "Elvis Presley va popularitzar el rock and roll als anys cinquanta amb cançons com «Jailhouse Rock»."
+  },
+  {
+   "id": "mus-005",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina família d'instruments pertany el violí?",
+   "answers": [
+    "Vent fusta",
+    "Corda",
+    "Vent metall",
+    "Percussió"
+   ],
+   "correct": 1,
+   "explanation": "El violí és un instrument de corda fregada, com la viola, el violoncel i el contrabaix."
+  },
+  {
+   "id": "mus-006",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui era el cantant principal de Queen?",
+   "answers": [
+    "Brian May",
+    "Mick Jagger",
+    "Freddie Mercury",
+    "David Bowie"
+   ],
+   "correct": 2,
+   "explanation": "Freddie Mercury va ser la veu de Queen i va escriure cançons com «Bohemian Rhapsody». Brian May era el guitarrista."
+  },
+  {
+   "id": "mus-007",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quantes notes té l'escala musical do, re, mi, fa, sol, la, si?",
+   "answers": [
+    "5",
+    "7",
+    "8",
+    "12"
+   ],
+   "correct": 1,
+   "explanation": "L'escala diatònica té set notes; després es repeteix el do una octava més aguda."
+  },
+  {
+   "id": "mus-008",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin cantant és conegut com «el Rei del Pop»?",
+   "answers": [
+    "Prince",
+    "Michael Jackson",
+    "Elton John",
+    "Justin Timberlake"
+   ],
+   "correct": 1,
+   "explanation": "Michael Jackson va triomfar amb àlbums com «Thriller» i va popularitzar el famós pas de ball anomenat moonwalk."
+  },
+  {
+   "id": "mus-009",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin país va néixer el flamenc?",
+   "answers": [
+    "Portugal",
+    "Mèxic",
+    "Argentina",
+    "Espanya"
+   ],
+   "correct": 3,
+   "explanation": "El flamenc va néixer a Andalusia i el 2010 la UNESCO el va declarar Patrimoni Cultural Immaterial de la Humanitat."
+  },
+  {
+   "id": "mus-010",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin país va néixer el tango?",
+   "answers": [
+    "Argentina",
+    "Cuba",
+    "Espanya",
+    "Brasil"
+   ],
+   "correct": 0,
+   "explanation": "El tango va sorgir a finals del segle XIX a la regió del Río de la Plata, a Buenos Aires i Montevideo."
+  },
+  {
+   "id": "mus-011",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin instrument té tecles blanques i negres?",
+   "answers": [
+    "L'arpa",
+    "El violoncel",
+    "La flauta",
+    "El piano"
+   ],
+   "correct": 3,
+   "explanation": "Al piano, les tecles blanques corresponen a les notes naturals i les negres, als sostinguts i bemolls."
+  },
+  {
+   "id": "mus-012",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin grup suec va guanyar Eurovisió el 1974 amb la cançó «Waterloo»?",
+   "answers": [
+    "Roxette",
+    "Ace of Base",
+    "Europe",
+    "ABBA"
+   ],
+   "correct": 3,
+   "explanation": "ABBA es va fer famós arreu del món amb «Waterloo» i després va triomfar amb cançons com «Dancing Queen»."
+  },
+  {
+   "id": "mus-013",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena el conjunt de tambors i plats que toca un sol músic en un grup de rock?",
+   "answers": [
+    "Timbal",
+    "Bateria",
+    "Xilòfon",
+    "Pandereta"
+   ],
+   "correct": 1,
+   "explanation": "La bateria sol incloure bombo, caixa, toms i plats, i marca el ritme del grup."
+  },
+  {
+   "id": "mus-014",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la veu femenina més aguda?",
+   "answers": [
+    "Contralt",
+    "Mezzosoprano",
+    "Tenor",
+    "Soprano"
+   ],
+   "correct": 3,
+   "explanation": "De més aguda a més greu, les veus femenines són soprano, mezzosoprano i contralt. El tenor és una veu masculina."
+  },
+  {
+   "id": "mus-015",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina cantant colombiana interpreta «Hips Don't Lie»?",
+   "answers": [
+    "Karol G",
+    "Thalía",
+    "Shakira",
+    "Jennifer Lopez"
+   ],
+   "correct": 2,
+   "explanation": "Shakira, nascuda a Barranquilla, va publicar «Hips Don't Lie» el 2006 amb Wyclef Jean."
+  },
+  {
+   "id": "mus-016",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin compositor va escriure «Les quatre estacions»?",
+   "answers": [
+    "Antonio Vivaldi",
+    "Johann Sebastian Bach",
+    "Wolfgang Amadeus Mozart",
+    "Georg Friedrich Händel"
+   ],
+   "correct": 0,
+   "explanation": "Vivaldi, compositor venecià del barroc, va publicar aquests quatre concerts per a violí el 1725."
+  },
+  {
+   "id": "mus-017",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin instrument tradicional comparteixen Escòcia i Galícia?",
+   "answers": [
+    "L'arpa",
+    "L'acordió",
+    "El violí",
+    "La gaita"
+   ],
+   "correct": 3,
+   "explanation": "La gaita, amb el sac d'aire i els tubs, és un símbol musical tant d'Escòcia com de Galícia i Astúries."
+  },
+  {
+   "id": "mus-018",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quantes tecles té un piano modern estàndard?",
+   "answers": [
+    "88",
+    "76",
+    "85",
+    "96"
+   ],
+   "correct": 0,
+   "explanation": "Un piano estàndard té 88 tecles: 52 de blanques i 36 de negres, que cobreixen una mica més de set octaves."
+  },
+  {
+   "id": "mus-019",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quina ciutat va néixer Wolfgang Amadeus Mozart?",
+   "answers": [
+    "Viena",
+    "Bonn",
+    "Praga",
+    "Salzburg"
+   ],
+   "correct": 3,
+   "explanation": "Mozart va néixer a Salzburg el 1756 i va morir a Viena el 1791. Bonn és la ciutat natal de Beethoven."
+  },
+  {
+   "id": "mus-020",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és l'àlbum més venut de Michael Jackson?",
+   "answers": [
+    "Bad",
+    "Off the Wall",
+    "Dangerous",
+    "Thriller"
+   ],
+   "correct": 3,
+   "explanation": "«Thriller» (1982) es considera l'àlbum més venut de la història de la música."
+  },
+  {
+   "id": "mus-021",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina òpera de Georges Bizet transcorre a Sevilla?",
+   "answers": [
+    "Aida",
+    "La traviata",
+    "Carmen",
+    "Tosca"
+   ],
+   "correct": 2,
+   "explanation": "«Carmen» (1875) explica la història d'una cigarrera sevillana i conté la famosa havanera «L'amour est un oiseau rebelle»."
+  },
+  {
+   "id": "mus-022",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin compositor espanyol va crear el «Concert d'Aranjuez»?",
+   "answers": [
+    "Manuel de Falla",
+    "Isaac Albéniz",
+    "Joaquín Rodrigo",
+    "Enric Granados"
+   ],
+   "correct": 2,
+   "explanation": "Joaquín Rodrigo va compondre aquest concert per a guitarra i orquestra el 1939. El segon moviment és famós arreu del món."
+  },
+  {
+   "id": "mus-023",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina banda va gravar l'àlbum «The Dark Side of the Moon» (1973)?",
+   "answers": [
+    "Led Zeppelin",
+    "The Doors",
+    "Pink Floyd",
+    "Genesis"
+   ],
+   "correct": 2,
+   "explanation": "L'àlbum de Pink Floyd va romandre més de 900 setmanes a la llista Billboard 200 dels Estats Units."
+  },
+  {
+   "id": "mus-024",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin instrument tocava Paco de Lucía?",
+   "answers": [
+    "La guitarra",
+    "El piano",
+    "La bandúrria",
+    "El violí"
+   ],
+   "correct": 0,
+   "explanation": "Paco de Lucía va revolucionar la guitarra flamenca. La seva rumba «Entre dos aguas» (1973) va ser un gran èxit."
+  },
+  {
+   "id": "mus-025",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quantes línies té un pentagrama?",
+   "answers": [
+    "4",
+    "6",
+    "5",
+    "7"
+   ],
+   "correct": 2,
+   "explanation": "El pentagrama, del grec «penta» (cinc), té cinc línies i quatre espais on s'escriuen les notes."
+  },
+  {
+   "id": "mus-026",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin músic de jazz era conegut com a «Satchmo»?",
+   "answers": [
+    "Miles Davis",
+    "Louis Armstrong",
+    "Duke Ellington",
+    "Dizzy Gillespie"
+   ],
+   "correct": 1,
+   "explanation": "Louis Armstrong, trompetista i cantant de Nova Orleans, va gravar èxits com «What a Wonderful World»."
+  },
+  {
+   "id": "mus-027",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és el grup U2?",
+   "answers": [
+    "Irlanda",
+    "Regne Unit",
+    "Austràlia",
+    "Estats Units"
+   ],
+   "correct": 0,
+   "explanation": "U2 es va formar a Dublín el 1976. El seu cantant, Bono, també és conegut pel seu activisme."
+  },
+  {
+   "id": "mus-028",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin compositor va escriure el ballet «El llac dels cignes»?",
+   "answers": [
+    "Piotr Txaikovski",
+    "Nikolai Rimski-Kórsakov",
+    "Serguei Prokófiev",
+    "Ígor Stravinski"
+   ],
+   "correct": 0,
+   "explanation": "Txaikovski va estrenar «El llac dels cignes» el 1877. També va compondre «El trencanous» i «La bella dorment»."
+  },
+  {
+   "id": "mus-029",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin gènere musical va popularitzar Bob Marley a tot el món?",
+   "answers": [
+    "Salsa",
+    "Reggae",
+    "Calipso",
+    "Bossa nova"
+   ],
+   "correct": 1,
+   "explanation": "El reggae va néixer a Jamaica a finals dels anys seixanta. Bob Marley el va portar al públic internacional."
+  },
+  {
+   "id": "mus-030",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què indica la paraula «forte» en una partitura?",
+   "answers": [
+    "Que es toqui suau",
+    "Que es toqui ràpid",
+    "Que es toqui a poc a poc",
+    "Que es toqui fort"
+   ],
+   "correct": 3,
+   "explanation": "«Forte» (f) vol dir fort en italià. El contrari és «piano» (p), que vol dir suau."
+  },
+  {
+   "id": "mus-031",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina cantant britànica va publicar l'àlbum «21», amb «Rolling in the Deep»?",
+   "answers": [
+    "Amy Winehouse",
+    "Duffy",
+    "Florence Welch",
+    "Adele"
+   ],
+   "correct": 3,
+   "explanation": "«21» (2011) d'Adele va guanyar el Grammy a l'àlbum de l'any i va ser un dels discos més venuts de la dècada."
+  },
+  {
+   "id": "mus-032",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin instrument tocava Jimi Hendrix?",
+   "answers": [
+    "La guitarra elèctrica",
+    "El baix",
+    "La bateria",
+    "El teclat"
+   ],
+   "correct": 0,
+   "explanation": "Jimi Hendrix es considera un dels guitarristes més influents del rock. Tocava amb una guitarra per a destres invertida."
+  },
+  {
+   "id": "mus-033",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin compositor va escriure «La Passió segons sant Mateu»?",
+   "answers": [
+    "Georg Friedrich Händel",
+    "Georg Philipp Telemann",
+    "Ludwig van Beethoven",
+    "Johann Sebastian Bach"
+   ],
+   "correct": 3,
+   "explanation": "Bach va compondre aquesta obra per a l'església de Sant Tomàs de Leipzig. Mendelssohn la va recuperar el 1829, gairebé un segle després."
+  },
+  {
+   "id": "mus-034",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la veu masculina més greu?",
+   "answers": [
+    "Baríton",
+    "Tenor",
+    "Baix",
+    "Contratenor"
+   ],
+   "correct": 2,
+   "explanation": "De més aguda a més greu, les principals veus masculines són tenor, baríton i baix."
+  },
+  {
+   "id": "mus-035",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin grup de rock és cantant Mick Jagger?",
+   "answers": [
+    "The Beatles",
+    "The Kinks",
+    "The Who",
+    "The Rolling Stones"
+   ],
+   "correct": 3,
+   "explanation": "The Rolling Stones es van formar a Londres el 1962 i són un dels grups de rock més longeus."
+  },
+  {
+   "id": "mus-036",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quantes simfonies va completar Beethoven?",
+   "answers": [
+    "7",
+    "9",
+    "10",
+    "41"
+   ],
+   "correct": 1,
+   "explanation": "Beethoven va completar nou simfonies. La Novena inclou l'«Himne de l'alegria», avui himne de la Unió Europea. Mozart en va compondre 41."
+  },
+  {
+   "id": "mus-037",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin compositor gadità va escriure «El amor brujo»?",
+   "answers": [
+    "Isaac Albéniz",
+    "Enric Granados",
+    "Manuel de Falla",
+    "Joaquín Turina"
+   ],
+   "correct": 2,
+   "explanation": "Manuel de Falla, nascut a Cadis, va compondre «El amor brujo», que inclou la famosa «Dansa ritual del foc»."
+  },
+  {
+   "id": "mus-038",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin compositor rus va escriure «La consagració de la primavera»?",
+   "answers": [
+    "Piotr Txaikovski",
+    "Serguei Rakhmàninov",
+    "Dmitri Xostakóvitx",
+    "Ígor Stravinski"
+   ],
+   "correct": 3,
+   "explanation": "L'estrena a París el 1913 va provocar un escàndol enorme pel ritme i la coreografia trencadors."
+  },
+  {
+   "id": "mus-039",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quins instruments formen un quartet de corda clàssic?",
+   "answers": [
+    "Violí, viola, violoncel i contrabaix",
+    "Dos violins i dos violoncels",
+    "Violí, guitarra, viola i arpa",
+    "Dos violins, viola i violoncel"
+   ],
+   "correct": 3,
+   "explanation": "El quartet de corda, amb dos violins, viola i violoncel, es va consolidar amb Haydn al segle XVIII."
+  },
+  {
+   "id": "mus-040",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui va compondre l'òpera «La flauta màgica»?",
+   "answers": [
+    "Giuseppe Verdi",
+    "Richard Wagner",
+    "Wolfgang Amadeus Mozart",
+    "Gioachino Rossini"
+   ],
+   "correct": 2,
+   "explanation": "Mozart la va estrenar a Viena el 1791, poques setmanes abans de morir. Inclou l'ària de la Reina de la Nit."
+  },
+  {
+   "id": "mus-041",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quin any es va celebrar el festival de Woodstock?",
+   "answers": [
+    "1969",
+    "1967",
+    "1971",
+    "1965"
+   ],
+   "correct": 0,
+   "explanation": "Woodstock va reunir centenars de milers de persones l'agost del 1969, amb artistes com Jimi Hendrix i Janis Joplin."
+  },
+  {
+   "id": "mus-042",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin interval hi ha entre les notes do i sol ascendent?",
+   "answers": [
+    "Una quarta justa",
+    "Una tercera major",
+    "Una quinta justa",
+    "Una sexta major"
+   ],
+   "correct": 2,
+   "explanation": "De do a sol hi ha cinc notes comptant-les totes dues (do, re, mi, fa, sol), així que l'interval és una quinta."
+  },
+  {
+   "id": "mus-043",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin instrument va inventar el belga Adolphe Sax cap al 1840?",
+   "answers": [
+    "El clarinet",
+    "La tuba",
+    "El fagot",
+    "El saxòfon"
+   ],
+   "correct": 3,
+   "explanation": "Adolphe Sax va patentar el saxòfon el 1846. Tot i ser de metall, pertany a la família de vent fusta per la llengüeta."
+  },
+  {
+   "id": "mus-044",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin compositor italià va escriure les òperes «Aida» i «La traviata»?",
+   "answers": [
+    "Giuseppe Verdi",
+    "Giacomo Puccini",
+    "Gioachino Rossini",
+    "Gaetano Donizetti"
+   ],
+   "correct": 0,
+   "explanation": "Giuseppe Verdi és un dels grans autors d'òpera del segle XIX. «Aida» es va estrenar al Caire el 1871."
+  },
+  {
+   "id": "mus-045",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin era el nom real de Freddie Mercury?",
+   "answers": [
+    "Reginald Dwight",
+    "David Jones",
+    "Farrokh Bulsara",
+    "Gordon Sumner"
+   ],
+   "correct": 2,
+   "explanation": "Freddie Mercury va néixer a Zanzíbar amb el nom de Farrokh Bulsara. Els altres noms són els reals d'Elton John, David Bowie i Sting."
+  },
+  {
+   "id": "mus-046",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui va compondre el «Bolero» (1928)?",
+   "answers": [
+    "Claude Debussy",
+    "Erik Satie",
+    "Maurice Ravel",
+    "Georges Bizet"
+   ],
+   "correct": 2,
+   "explanation": "El «Bolero» de Ravel repeteix la mateixa melodia amb un crescendo continu durant uns 15 minuts."
+  },
+  {
+   "id": "mus-047",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Què vol dir cantar «a cappella»?",
+   "answers": [
+    "Sense acompanyament instrumental",
+    "Amb acompanyament d'orgue",
+    "En veu molt baixa",
+    "A dues veus"
+   ],
+   "correct": 0,
+   "explanation": "L'expressió italiana vol dir «a la manera de la capella», on tradicionalment es cantava sense instruments."
+  },
+  {
+   "id": "mus-048",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quants temps té cada compàs en una peça escrita en 3/4?",
+   "answers": [
+    "4",
+    "2",
+    "3",
+    "6"
+   ],
+   "correct": 2,
+   "explanation": "En 3/4 cada compàs té tres temps de negra. És el compàs típic del vals."
+  },
+  {
+   "id": "mus-049",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin grup espanyol va publicar la cançó «Entre dos tierras» el 1990?",
+   "answers": [
+    "Mecano",
+    "Los Secretos",
+    "Héroes del Silencio",
+    "Radio Futura"
+   ],
+   "correct": 2,
+   "explanation": "Héroes del Silencio, de Saragossa, va incloure «Entre dos tierras» a l'àlbum «Senderos de traición»."
+  },
+  {
+   "id": "mus-050",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin cantautor va publicar l'àlbum «Mediterráneo» el 1971?",
+   "answers": [
+    "Lluís Llach",
+    "Joaquín Sabina",
+    "Raimon",
+    "Joan Manuel Serrat"
+   ],
+   "correct": 3,
+   "explanation": "«Mediterráneo» és una de les cançons més conegudes de Joan Manuel Serrat, cantautor nascut a Barcelona el 1943."
+  }
+ ]
+}

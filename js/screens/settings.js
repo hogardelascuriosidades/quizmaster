@@ -50,7 +50,7 @@ export default {
     });
     $('#snd', view).addEventListener('change', (e) => update((s) => { s.settings.sound = e.target.checked; }));
     $('#rm', view).addEventListener('change', (e) => { update((s) => { s.settings.reduceMotion = e.target.checked; }); applyTheme(); });
-    $('#lng', view).addEventListener('change', (e) => { update((s) => { s.settings.lang = e.target.value; }); location.reload(); });
+    $('#lng', view).addEventListener('change', (e) => { update((s) => { s.settings.lang = e.target.value; s.settings.langChosen = true; }); location.reload(); });
 
     return onAction(view, {
       back: (el) => go(el.dataset.to),

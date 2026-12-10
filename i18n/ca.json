@@ -1,0 +1,474 @@
+{
+  "app": {
+    "name": "QuizMaster",
+    "tagline": "Cultura general amb estil",
+    "loading": "Carregant…",
+    "loadError": "No s'han pogut carregar les preguntes. Comprova la connexió i torna a obrir l'app."
+  },
+  "common": {
+    "back": "Tornar",
+    "close": "Tancar",
+    "confirm": "Confirmar",
+    "cancel": "Cancel·lar",
+    "continue": "Continuar",
+    "play": "Jugar",
+    "playAgain": "Tornar a jugar",
+    "home": "Tornar a l'inici",
+    "level": "Nivell {n}",
+    "coins": "Monedes",
+    "xp": "XP",
+    "seconds": "{n} s",
+    "questions": {
+      "one": "{n} pregunta",
+      "other": "{n} preguntes"
+    },
+    "days": {
+      "one": "{n} dia",
+      "other": "{n} dies"
+    },
+    "soon": "Properament",
+    "locked": "Bloquejat",
+    "unlockAtLevel": "Nivell {n}",
+    "buy": "Comprar",
+    "use": "Fer servir",
+    "inUse": "En ús",
+    "of": "{a} de {b}"
+  },
+  "nav": {
+    "home": "Inici",
+    "play": "Jugar",
+    "achievements": "Èxits",
+    "profile": "Perfil"
+  },
+  "welcome": {
+    "title": "Benvingut a QuizMaster",
+    "subtitle": "Vuit categories, vuit modes de joc i centenars de preguntes per posar a prova el que saps.",
+    "nameLabel": "Com et dius?",
+    "namePlaceholder": "El teu nom de jugador",
+    "avatarLabel": "Tria el teu avatar",
+    "start": "Començar a jugar",
+    "nameMissing": "Escriu un nom per continuar",
+    "installTip": "Consell: a Safari prem Comparteix i després «Afegeix a la pantalla d'inici» per instal·lar QuizMaster com una app.",
+    "language": "Idioma"
+  },
+  "home": {
+    "greeting": "Hola, {name}",
+    "dailyKicker": "Repte diari",
+    "dailyTitle": "10 preguntes de totes les categories",
+    "dailyReward": "Recompensa d'avui: {coins} monedes i {xp} XP",
+    "dailyDone": "Completat avui amb {score} punts. Torna demà per a un repte nou.",
+    "dailyCta": "Jugar el repte",
+    "dailyView": "Veure el repte",
+    "streak": {
+      "one": "{n} dia",
+      "other": "{n} dies"
+    },
+    "modesTitle": "Modes de joc",
+    "allModes": "Veure'ls tots",
+    "quickRanking": "Classificació",
+    "quickCustomize": "Personalitzar",
+    "quickSettings": "Ajustos",
+    "friendsTitle": "Juga amb la teva parella o amics",
+    "friendsDuel": "Duel en aquest mòbil",
+    "friendsChallenge": "Reptar per enllaç"
+  },
+  "modes": {
+    "title": "Tria un mode",
+    "classic": {
+      "name": "Clàssic",
+      "desc": "10 preguntes, 15 segons cadascuna. Punts per encert, rapidesa i ratxes."
+    },
+    "timeattack": {
+      "name": "Contrarellotge",
+      "desc": "60 segons per encertar-ne tantes com puguis. Cada error resta 3 segons."
+    },
+    "survival": {
+      "name": "Supervivència",
+      "desc": "Tres vides. Cada error en costa una. Les preguntes són cada cop més difícils."
+    },
+    "daily": {
+      "name": "Repte diari",
+      "desc": "Un repte nou cada dia, igual per a tothom. Recompensa especial un cop al dia."
+    },
+    "expert": {
+      "name": "Expert",
+      "desc": "Només preguntes difícils i 12 segons. Punts i recompenses x1,5."
+    },
+    "marathon": {
+      "name": "Marató",
+      "desc": "50 preguntes seguides. Demostra la teva resistència."
+    },
+    "category": {
+      "name": "Per categories",
+      "desc": "Tria categoria i dificultat."
+    },
+    "random": {
+      "name": "Aleatori",
+      "desc": "10 preguntes a l'atzar de totes les categories i dificultats."
+    },
+    "best": "Rècord: {n}",
+    "noBest": "Encara sense rècord",
+    "expertLocked": "Es desbloqueja al nivell {n}",
+    "duel": {
+      "name": "Duel al mateix mòbil",
+      "desc": "Dos jugadors, les mateixes 10 preguntes per torns. Guanya qui aconsegueixi més punts."
+    },
+    "challenge": {
+      "name": "Repte per enllaç",
+      "desc": "Juga 10 preguntes i envia l'enllaç: el teu rival respondrà exactament les mateixes."
+    },
+    "friendsTitle": "Jugar amb amics"
+  },
+  "categories": {
+    "title": "Categories",
+    "difficulty": "Dificultat",
+    "geography": "Geografia",
+    "sports": "Esports",
+    "film": "Cinema i televisió",
+    "science": "Ciència",
+    "history": "Història",
+    "music": "Música",
+    "math": "Matemàtiques i lògica",
+    "general": "Cultura general",
+    "accuracy": "{n} % d'encerts",
+    "notPlayed": "Sense jugar"
+  },
+  "difficulty": {
+    "any": "Totes",
+    "easy": "Fàcil",
+    "medium": "Mitjana",
+    "hard": "Difícil"
+  },
+  "game": {
+    "question": "Pregunta {n} de {total}",
+    "questionN": "Pregunta {n}",
+    "points": "Punts",
+    "streak": "Ratxa x{n}",
+    "correct": "Correcte!",
+    "wrong": "Incorrecte",
+    "timeout": "S'ha acabat el temps",
+    "theAnswerWas": "La resposta correcta era: {a}",
+    "didYouKnow": "Sabies que",
+    "next": "Següent",
+    "finish": "Veure resultats",
+    "quit": "Sortir de la partida",
+    "quitTitle": "Vols sortir de la partida?",
+    "quitBody": "Perdràs el progrés d'aquesta partida i no rebràs recompenses.",
+    "quitOk": "Sortir",
+    "lives": "Vides",
+    "timeLeft": "Temps",
+    "penalty": "−{n} s",
+    "gain": "+{n}",
+    "notEnough": "Encara no hi ha prou preguntes per a aquest mode.",
+    "ready": "Preparat?",
+    "go": "Som-hi!",
+    "turnOf": "Torn de {name}"
+  },
+  "results": {
+    "finished": "Partida acabada: {mode}",
+    "newRecord": "Nou rècord personal",
+    "rank": "Posició {n} a la teva classificació",
+    "correct": "Encerts",
+    "bestStreak": "Millor ratxa",
+    "avgTime": "Temps mitjà",
+    "rewards": "Recompenses",
+    "levelUp": "Has pujat al nivell {n}!",
+    "fatigue": "Avui has jugat molt: les recompenses es redueixen fins demà.",
+    "dailyBonus": "Bonificació del repte diari inclosa",
+    "achievement": "Èxit desbloquejat: {name}",
+    "review": "Repassar respostes",
+    "yourAnswer": "La teva resposta: {a}",
+    "noAnswer": "Sense respondre",
+    "titles": {
+      "perfect": "Perfecte!",
+      "great": "Gran partida!",
+      "good": "Ben jugat",
+      "keep": "Continua practicant"
+    },
+    "bonusItem": "Regal del repte diari: comodí {name}",
+    "challengeShare": "Reptar algú amb aquestes preguntes",
+    "challengeYou": "Tu",
+    "challengeWin": "Has guanyat el repte!",
+    "challengeLose": "{name} guanya aquesta vegada",
+    "challengeTie": "Empat!",
+    "challengeReturn": "Tornar el repte"
+  },
+  "daily": {
+    "title": "Repte diari",
+    "subtitle": "Un repte diferent cada dia amb preguntes de totes les categories. La recompensa es cobra un cop al dia.",
+    "reward": "Recompensa: {coins} monedes i {xp} XP",
+    "done": "Ja has completat el repte d'avui",
+    "doneScore": "El teu resultat: {score} punts ({correct}/10 encerts)",
+    "replay": "Tornar a jugar (sense recompensa)",
+    "start": "Començar el repte",
+    "streak": "Reptes seguits: {n}",
+    "nextIn": "Nou repte d'aquí a {h} h {m} min",
+    "week": "Últims 7 dies",
+    "weekdays": "Dg,Dl,Dt,Dc,Dj,Dv,Ds"
+  },
+  "leaderboard": {
+    "title": "Classificació local",
+    "subtitle": "Les teves millors partides en aquest dispositiu.",
+    "empty": "Encara no hi ha partides en aquest mode. Juga'n una per aparèixer aquí!",
+    "pts": "{n} pts"
+  },
+  "achievementsScreen": {
+    "title": "Èxits",
+    "progress": "{a} de {b} desbloquejats",
+    "medals": "Medalles per categoria",
+    "medalNext": "{n} encerts per a la següent",
+    "medalMax": "Medalla d'or",
+    "list": "Tots els èxits",
+    "reward": "+{n} monedes"
+  },
+  "medal": {
+    "none": "Sense medalla",
+    "bronze": "Bronze",
+    "silver": "Plata",
+    "gold": "Or"
+  },
+  "achievements": {
+    "first_game": {
+      "name": "Primer pas",
+      "desc": "Acaba la teva primera partida."
+    },
+    "games_10": {
+      "name": "Aficionat",
+      "desc": "Acaba 10 partides."
+    },
+    "games_50": {
+      "name": "Habitual",
+      "desc": "Acaba 50 partides."
+    },
+    "games_200": {
+      "name": "Incansable",
+      "desc": "Acaba 200 partides."
+    },
+    "correct_100": {
+      "name": "Cent encerts",
+      "desc": "Encerta 100 preguntes en total."
+    },
+    "correct_500": {
+      "name": "Erudit",
+      "desc": "Encerta 500 preguntes en total."
+    },
+    "correct_1000": {
+      "name": "Enciclopèdia",
+      "desc": "Encerta 1.000 preguntes en total."
+    },
+    "perfect_classic": {
+      "name": "Ple",
+      "desc": "Encerta les 10 preguntes d'una partida clàssica."
+    },
+    "streak_5": {
+      "name": "En ratxa",
+      "desc": "Aconsegueix 5 encerts seguits."
+    },
+    "streak_10": {
+      "name": "Imparable",
+      "desc": "Aconsegueix 10 encerts seguits."
+    },
+    "streak_20": {
+      "name": "Llegenda",
+      "desc": "Aconsegueix 20 encerts seguits."
+    },
+    "speed": {
+      "name": "Llamp",
+      "desc": "Encerta una pregunta en menys de 2 segons."
+    },
+    "timeattack_15": {
+      "name": "Contra rellotge",
+      "desc": "Encerta 15 preguntes en una partida de Contrarellotge."
+    },
+    "survival_15": {
+      "name": "Supervivent",
+      "desc": "Encerta 15 preguntes a Supervivència."
+    },
+    "survival_30": {
+      "name": "Indestructible",
+      "desc": "Encerta 30 preguntes a Supervivència."
+    },
+    "expert_7": {
+      "name": "Expert de debò",
+      "desc": "Encerta 7 preguntes en mode Expert."
+    },
+    "marathon_done": {
+      "name": "Maratonià",
+      "desc": "Acaba una Marató de 50 preguntes."
+    },
+    "marathon_40": {
+      "name": "Fondista d'elit",
+      "desc": "Encerta 40 preguntes en una Marató."
+    },
+    "daily_first": {
+      "name": "Cita diària",
+      "desc": "Completa el teu primer repte diari."
+    },
+    "daily_7": {
+      "name": "Setmana perfecta",
+      "desc": "Completa el repte diari 7 dies seguits."
+    },
+    "days_7": {
+      "name": "Constància",
+      "desc": "Juga 7 dies seguits."
+    },
+    "days_30": {
+      "name": "Disciplina",
+      "desc": "Juga 30 dies seguits."
+    },
+    "all_categories": {
+      "name": "Tot terreny",
+      "desc": "Respon preguntes de les 8 categories."
+    },
+    "first_medal": {
+      "name": "Primera medalla",
+      "desc": "Aconsegueix una medalla de bronze en qualsevol categoria."
+    },
+    "gold_medal": {
+      "name": "Mestre",
+      "desc": "Aconsegueix una medalla d'or en una categoria."
+    },
+    "level_5": {
+      "name": "Nivell 5",
+      "desc": "Arriba al nivell 5."
+    },
+    "level_10": {
+      "name": "Nivell 10",
+      "desc": "Arriba al nivell 10."
+    },
+    "level_25": {
+      "name": "Nivell 25",
+      "desc": "Arriba al nivell 25."
+    }
+  },
+  "profile": {
+    "title": "Perfil",
+    "edit": "Editar el perfil",
+    "xpToNext": "{a} / {b} XP per al nivell {n}",
+    "summary": "Resum",
+    "games": "Partides",
+    "accuracy": "Encerts",
+    "bestScore": "Millor puntuació",
+    "bestStreak": "Millor ratxa",
+    "dayStreak": "Dies seguits",
+    "answered": "Respostes",
+    "timePlayed": "Temps jugat",
+    "byCategory": "Per categoria",
+    "byMode": "Rècords per mode",
+    "customize": "Personalització",
+    "leaderboard": "Classificació local",
+    "settings": "Ajustos",
+    "minutes": "{n} min",
+    "hours": "{h} h {m} min"
+  },
+  "customize": {
+    "title": "Personalització",
+    "avatars": "Avatars",
+    "frames": "Marcs",
+    "themes": "Temes de color",
+    "badges": "Insígnies",
+    "badgesHint": "Cada èxit desbloqueja una insígnia per mostrar al costat del teu nom.",
+    "noBadge": "Cap",
+    "buyTitle": "Vols desbloquejar {name}?",
+    "buyBody": "Costa {n} monedes. En tens {have}.",
+    "notEnough": "Et falten {n} monedes",
+    "needLevel": "Disponible al nivell {n}",
+    "unlocked": "{name} desbloquejat"
+  },
+  "avatar": {
+    "planet": "Planeta",
+    "moon": "Lluna",
+    "wave": "Onada",
+    "leaf": "Fulla",
+    "flame": "Flama",
+    "bolt": "Llamp",
+    "mountain": "Muntanya",
+    "atom": "Àtom",
+    "eye": "Mirada",
+    "diamond": "Diamant",
+    "star": "Estrella",
+    "crown": "Corona"
+  },
+  "frame": {
+    "basic": "Bàsic",
+    "silver": "Plata",
+    "gold": "Or",
+    "aurora": "Aurora",
+    "ember": "Brasa"
+  },
+  "theme": {
+    "violet": "Violeta",
+    "ocean": "Oceà",
+    "emerald": "Maragda",
+    "ruby": "Robí",
+    "aurora": "Aurora",
+    "gold": "Or"
+  },
+  "settings": {
+    "title": "Ajustos",
+    "player": "Jugador",
+    "name": "Nom",
+    "save": "Desar",
+    "saved": "Desat",
+    "game": "Joc",
+    "sound": "So",
+    "reduceMotion": "Reduir animacions",
+    "language": "Idioma",
+    "data": "Dades",
+    "dataInfo": "El teu progrés només es desa en aquest iPhone. Si esborres les dades de Safari o desinstal·les l'app, es perdrà.",
+    "reset": "Esborrar tot el progrés",
+    "resetTitle": "Vols esborrar tot el progrés?",
+    "resetBody": "Perdràs el nivell, les monedes, els èxits, les estadístiques i els desbloquejos. No es pot desfer.",
+    "resetOk": "Esborrar-ho tot",
+    "resetDone": "Progrés esborrat",
+    "about": "Quant a",
+    "version": "Versió {v}",
+    "questionsCount": "{n} preguntes al banc",
+    "install": "Instal·lar a l'iPhone",
+    "installSteps": "A Safari prem el botó Comparteix i tria «Afegeix a la pantalla d'inici». QuizMaster s'obrirà a pantalla completa i funcionarà sense connexió."
+  },
+  "powerups": {
+    "title": "Comodins",
+    "fifty": "50/50",
+    "time": "+10 s",
+    "skip": "Saltar",
+    "fiftyDesc": "Elimina dues respostes incorrectes.",
+    "timeDesc": "Deu segons més per a la pregunta.",
+    "skipDesc": "Canvia la pregunta per una altra sense penalització.",
+    "none": "No et queden comodins d'aquest tipus. Compra'ls a Personalització.",
+    "notHere": "En aquest mode no es poden fer servir comodins.",
+    "have": "En tens {n}",
+    "bought": "Comodí comprat",
+    "full": "Ja en tens el màxim ({n})",
+    "shopHint": "Fes-los servir durant les partides. El repte diari en regala un cada dia."
+  },
+  "duel": {
+    "title": "Duel al mateix mòbil",
+    "intro": "Cada jugador respon les mateixes 10 preguntes per torns. Passeu-vos el mòbil quan toqui.",
+    "player1": "Jugador 1",
+    "player2": "Jugador 2",
+    "start": "Començar el duel",
+    "namesMissing": "Escriviu els dos noms",
+    "handoffTitle": "Torn de {name}",
+    "handoffBody": "{prev} ha aconseguit {score} punts. Passa el mòbil a {name} sense mirar les respostes.",
+    "handoffGo": "Estic a punt",
+    "winner": "Guanya {name}!",
+    "tie": "Empat!",
+    "points": "{n} pts",
+    "correct": "{n}/10 encerts",
+    "rematch": "Revenja",
+    "home": "Tornar a l'inici",
+    "noRewards": "Els duels no compten per a les teves estadístiques ni donen recompenses."
+  },
+  "challenge": {
+    "title": "Repte per enllaç",
+    "intro": "Juga 10 preguntes. En acabar podràs enviar un enllaç per WhatsApp o missatge i el teu rival jugarà exactament les mateixes preguntes.",
+    "start": "Començar la meva partida",
+    "incoming": "{name} et repta",
+    "incomingScore": "Ha aconseguit {score} punts ({correct}/10). Pots superar-ho?",
+    "accept": "Acceptar el repte",
+    "shareText": "Et repto a QuizMaster! He fet {score} punts ({correct}/10). Pots superar-ho?",
+    "copied": "Enllaç copiat. Enganxa'l a WhatsApp o en un missatge.",
+    "invalid": "Aquest enllaç de repte no és vàlid."
+  }
+}

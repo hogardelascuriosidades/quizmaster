@@ -1,0 +1,757 @@
+{
+ "category": "science",
+ "lang": "ca",
+ "version": 1,
+ "questions": [
+  {
+   "id": "cie-001",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és el planeta més proper al Sol?",
+   "answers": [
+    "Venus",
+    "Mercuri",
+    "Mart",
+    "La Terra"
+   ],
+   "correct": 1,
+   "explanation": "Mercuri és el planeta més petit del sistema solar i el que és més a prop del Sol."
+  },
+  {
+   "id": "cie-002",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la fórmula química de l'aigua?",
+   "answers": [
+    "H₂O",
+    "CO₂",
+    "O₂",
+    "H₂O₂"
+   ],
+   "correct": 0,
+   "explanation": "Cada molècula d'aigua té dos àtoms d'hidrogen i un d'oxigen. H₂O₂ és l'aigua oxigenada."
+  },
+  {
+   "id": "cie-003",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és el planeta més gran del sistema solar?",
+   "answers": [
+    "Júpiter",
+    "Saturn",
+    "Neptú",
+    "La Terra"
+   ],
+   "correct": 0,
+   "explanation": "Júpiter és un gegant gasós amb una massa més gran que la de tots els altres planetes junts."
+  },
+  {
+   "id": "cie-004",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin gas agafen les plantes de l'aire per fer la fotosíntesi?",
+   "answers": [
+    "Oxigen",
+    "Nitrogen",
+    "Diòxid de carboni",
+    "Heli"
+   ],
+   "correct": 2,
+   "explanation": "Amb la llum del sol, les plantes transformen el diòxid de carboni i l'aigua en sucres i alliberen oxigen."
+  },
+  {
+   "id": "cie-005",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quantes potes té un insecte adult?",
+   "answers": [
+    "8",
+    "4",
+    "10",
+    "6"
+   ],
+   "correct": 3,
+   "explanation": "Els insectes tenen sis potes. Les aranyes, amb vuit, no són insectes sinó aràcnids."
+  },
+  {
+   "id": "cie-006",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin òrgan bombeja la sang per tot el cos?",
+   "answers": [
+    "El fetge",
+    "Els pulmons",
+    "Els ronyons",
+    "El cor"
+   ],
+   "correct": 3,
+   "explanation": "El cor batega unes 100.000 vegades al dia i bombeja la sang a través de les artèries."
+  },
+  {
+   "id": "cie-007",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina temperatura bull l'aigua al nivell del mar?",
+   "answers": [
+    "90 °C",
+    "100 °C",
+    "80 °C",
+    "120 °C"
+   ],
+   "correct": 1,
+   "explanation": "Al nivell del mar l'aigua bull a 100 °C. A la muntanya, amb menys pressió, bull a temperatures més baixes."
+  },
+  {
+   "id": "cie-008",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena el satèl·lit natural de la Terra?",
+   "answers": [
+    "Fobos",
+    "Europa",
+    "Tità",
+    "La Lluna"
+   ],
+   "correct": 3,
+   "explanation": "La Lluna és l'únic satèl·lit natural de la Terra. Fobos és una lluna de Mart; Europa, de Júpiter; i Tità, de Saturn."
+  },
+  {
+   "id": "cie-009",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin d'aquests animals és un mamífer?",
+   "answers": [
+    "El tauró",
+    "La balena",
+    "El pingüí",
+    "El cocodril"
+   ],
+   "correct": 1,
+   "explanation": "La balena respira aire amb pulmons i alleta les cries, com tots els mamífers."
+  },
+  {
+   "id": "cie-010",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin planeta és conegut com «el planeta vermell»?",
+   "answers": [
+    "Venus",
+    "Júpiter",
+    "Mercuri",
+    "Mart"
+   ],
+   "correct": 3,
+   "explanation": "El color vermellós de Mart es deu a l'òxid de ferro que en cobreix la superfície."
+  },
+  {
+   "id": "cie-011",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants ossos té aproximadament el cos d'una persona adulta?",
+   "answers": [
+    "156",
+    "256",
+    "306",
+    "206"
+   ],
+   "correct": 3,
+   "explanation": "Un adult té uns 206 ossos. Els nadons neixen amb més, però alguns es fusionen durant el creixement."
+  },
+  {
+   "id": "cie-012",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin estat de la matèria es troba el gel?",
+   "answers": [
+    "Líquid",
+    "Sòlid",
+    "Gasós",
+    "Plasma"
+   ],
+   "correct": 1,
+   "explanation": "El gel és aigua en estat sòlid. Es forma quan l'aigua es refreda per sota de 0 °C."
+  },
+  {
+   "id": "cie-013",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin científic va formular la llei de la gravitació universal?",
+   "answers": [
+    "Galileo Galilei",
+    "Albert Einstein",
+    "Isaac Newton",
+    "Johannes Kepler"
+   ],
+   "correct": 2,
+   "explanation": "Isaac Newton va publicar la llei de la gravitació universal el 1687, a la seva obra «Principia»."
+  },
+  {
+   "id": "cie-014",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina part de la planta absorbeix l'aigua del sòl?",
+   "answers": [
+    "L'arrel",
+    "La fulla",
+    "La flor",
+    "La tija"
+   ],
+   "correct": 0,
+   "explanation": "Les arrels absorbeixen l'aigua i les sals minerals del sòl, que després pugen per la tija fins a les fulles."
+  },
+  {
+   "id": "cie-015",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és l'estrella més propera a la Terra?",
+   "answers": [
+    "Pròxima del Centaure",
+    "Sírius",
+    "El Sol",
+    "Betelgeuse"
+   ],
+   "correct": 2,
+   "explanation": "El Sol és una estrella. La següent més propera, Pròxima del Centaure, és a uns 4,2 anys llum."
+  },
+  {
+   "id": "cie-016",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és el símbol químic de l'or?",
+   "answers": [
+    "Ag",
+    "Or",
+    "Go",
+    "Au"
+   ],
+   "correct": 3,
+   "explanation": "El símbol Au ve del llatí «aurum». Ag és el símbol de la plata (argentum)."
+  },
+  {
+   "id": "cie-017",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és l'òrgan més gran del cos humà?",
+   "answers": [
+    "La pell",
+    "El fetge",
+    "El cervell",
+    "L'intestí"
+   ],
+   "correct": 0,
+   "explanation": "La pell cobreix uns 2 m² en un adult i ens protegeix de l'exterior. El fetge és l'òrgan intern més gran."
+  },
+  {
+   "id": "cie-018",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és l'element químic més abundant a l'univers?",
+   "answers": [
+    "Heli",
+    "Oxigen",
+    "Hidrogen",
+    "Carboni"
+   ],
+   "correct": 2,
+   "explanation": "L'hidrogen suposa al voltant de tres quartes parts de la matèria ordinària de l'univers."
+  },
+  {
+   "id": "cie-019",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin gas és el més abundant a l'atmosfera terrestre?",
+   "answers": [
+    "Oxigen",
+    "Nitrogen",
+    "Argó",
+    "Diòxid de carboni"
+   ],
+   "correct": 1,
+   "explanation": "L'aire és aproximadament un 78 % nitrogen i un 21 % oxigen."
+  },
+  {
+   "id": "cie-020",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quina velocitat aproximada viatja la llum en el buit?",
+   "answers": [
+    "300.000 km/s",
+    "30.000 km/s",
+    "3.000.000 km/s",
+    "150.000 km/s"
+   ],
+   "correct": 0,
+   "explanation": "La llum recorre uns 299.792 km per segon en el buit. Res amb massa no pot viatjar tan de pressa."
+  },
+  {
+   "id": "cie-021",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina científica va guanyar premis Nobel en dues ciències diferents?",
+   "answers": [
+    "Rosalind Franklin",
+    "Lise Meitner",
+    "Ada Lovelace",
+    "Marie Curie"
+   ],
+   "correct": 3,
+   "explanation": "Marie Curie va guanyar el Nobel de Física el 1903 i el de Química el 1911."
+  },
+  {
+   "id": "cie-022",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina part de la cèl·lula produeix la major part de la seva energia?",
+   "answers": [
+    "El ribosoma",
+    "El nucli",
+    "El mitocondri",
+    "L'aparell de Golgi"
+   ],
+   "correct": 2,
+   "explanation": "Els mitocondris obtenen energia a partir dels nutrients mitjançant la respiració cel·lular."
+  },
+  {
+   "id": "cie-023",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és l'os més llarg del cos humà?",
+   "answers": [
+    "La tíbia",
+    "El fèmur",
+    "L'húmer",
+    "El peroné"
+   ],
+   "correct": 1,
+   "explanation": "El fèmur, l'os de la cuixa, és el més llarg i un dels més resistents del cos."
+  },
+  {
+   "id": "cie-024",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants cromosomes té normalment una cèl·lula humana que no és sexual?",
+   "answers": [
+    "23",
+    "44",
+    "48",
+    "46"
+   ],
+   "correct": 3,
+   "explanation": "Les cèl·lules humanes tenen 46 cromosomes organitzats en 23 parells. Els òvuls i els espermatozoides en tenen 23."
+  },
+  {
+   "id": "cie-025",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va proposar la teoria de l'evolució per selecció natural a «L'origen de les espècies»?",
+   "answers": [
+    "Charles Darwin",
+    "Jean-Baptiste Lamarck",
+    "Gregor Mendel",
+    "Louis Pasteur"
+   ],
+   "correct": 0,
+   "explanation": "Charles Darwin va publicar «L'origen de les espècies» el 1859. Alfred Russel Wallace va arribar a idees semblants pel seu compte."
+  },
+  {
+   "id": "cie-026",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin pH té l'aigua pura a 25 °C?",
+   "answers": [
+    "0",
+    "14",
+    "7",
+    "5"
+   ],
+   "correct": 2,
+   "explanation": "L'aigua pura és neutra, amb pH 7. Per sota de 7 una substància és àcida i per sobre, bàsica."
+  },
+  {
+   "id": "cie-027",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin grup sanguini es considera donant universal de glòbuls vermells?",
+   "answers": [
+    "0 negatiu",
+    "AB positiu",
+    "A positiu",
+    "B negatiu"
+   ],
+   "correct": 0,
+   "explanation": "Els glòbuls vermells del grup 0 negatiu no tenen antígens A, B ni Rh, de manera que gairebé qualsevol persona els pot rebre."
+  },
+  {
+   "id": "cie-028",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin científic va formular la teoria de la relativitat?",
+   "answers": [
+    "Max Planck",
+    "Albert Einstein",
+    "Niels Bohr",
+    "Stephen Hawking"
+   ],
+   "correct": 1,
+   "explanation": "Einstein va publicar la relativitat especial el 1905 i la relativitat general el 1915."
+  },
+  {
+   "id": "cie-029",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants planetes té el sistema solar?",
+   "answers": [
+    "8",
+    "9",
+    "7",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "Des del 2006 el sistema solar té vuit planetes: aquell any Plutó va passar a considerar-se un planeta nan."
+  },
+  {
+   "id": "cie-030",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina partícula de l'àtom té càrrega elèctrica negativa?",
+   "answers": [
+    "El protó",
+    "L'electró",
+    "El neutró",
+    "El fotó"
+   ],
+   "correct": 1,
+   "explanation": "Els electrons tenen càrrega negativa, els protons positiva i els neutrons no tenen càrrega."
+  },
+  {
+   "id": "cie-031",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina vitamina produeix la nostra pell quan rep llum solar?",
+   "answers": [
+    "Vitamina C",
+    "Vitamina A",
+    "Vitamina D",
+    "Vitamina B12"
+   ],
+   "correct": 2,
+   "explanation": "La radiació ultraviolada permet a la pell fabricar vitamina D, necessària per absorbir el calci."
+  },
+  {
+   "id": "cie-032",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com s'anomena el pas d'un líquid a gas?",
+   "answers": [
+    "Condensació",
+    "Sublimació",
+    "Vaporització",
+    "Fusió"
+   ],
+   "correct": 2,
+   "explanation": "La vaporització pot produir-se per evaporació, a la superfície, o per ebullició, en tot el líquid."
+  },
+  {
+   "id": "cie-033",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va descobrir la penicil·lina el 1928?",
+   "answers": [
+    "Alexander Fleming",
+    "Louis Pasteur",
+    "Robert Koch",
+    "Edward Jenner"
+   ],
+   "correct": 0,
+   "explanation": "Alexander Fleming va observar que una floridura, Penicillium, impedia el creixement de bacteris als seus cultius."
+  },
+  {
+   "id": "cie-034",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el símbol químic del ferro?",
+   "answers": [
+    "Hi",
+    "Ir",
+    "Fe",
+    "F"
+   ],
+   "correct": 2,
+   "explanation": "El símbol Fe ve del llatí «ferrum». Ir és l'iridi i F, el fluor."
+  },
+  {
+   "id": "cie-035",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quina capa de l'atmosfera es troba la capa d'ozó?",
+   "answers": [
+    "Troposfera",
+    "Mesosfera",
+    "Estratosfera",
+    "Termosfera"
+   ],
+   "correct": 2,
+   "explanation": "La capa d'ozó és a l'estratosfera, entre uns 15 i 35 km d'altitud, i filtra bona part de la radiació ultraviolada."
+  },
+  {
+   "id": "cie-036",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin és el nombre atòmic del carboni?",
+   "answers": [
+    "12",
+    "8",
+    "6",
+    "14"
+   ],
+   "correct": 2,
+   "explanation": "El carboni té 6 protons. El 12 és la massa de l'isòtop més comú, el carboni 12."
+  },
+  {
+   "id": "cie-037",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin científic va proposar el 1913 un model atòmic amb els electrons en òrbites fixes?",
+   "answers": [
+    "Ernest Rutherford",
+    "J. J. Thomson",
+    "John Dalton",
+    "Niels Bohr"
+   ],
+   "correct": 3,
+   "explanation": "Niels Bohr va millorar el model de Rutherford proposant que els electrons només poden ocupar certes òrbites."
+  },
+  {
+   "id": "cie-038",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quant triga aproximadament la llum del Sol a arribar a la Terra?",
+   "answers": [
+    "Uns 8 segons",
+    "Uns 80 minuts",
+    "Uns 8 minuts",
+    "Unes 8 hores"
+   ],
+   "correct": 2,
+   "explanation": "La llum recorre els uns 150 milions de km que ens separen del Sol en aproximadament 8 minuts i 20 segons."
+  },
+  {
+   "id": "cie-039",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui va publicar el 1953 el model de doble hèlix de l'ADN?",
+   "answers": [
+    "Mendel i Morgan",
+    "Pasteur i Koch",
+    "Watson i Crick",
+    "Pierre i Marie Curie"
+   ],
+   "correct": 2,
+   "explanation": "James Watson i Francis Crick van publicar el model basant-se en imatges de difracció de raigs X obtingudes per Rosalind Franklin."
+  },
+  {
+   "id": "cie-040",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin metall és líquid a temperatura ambient?",
+   "answers": [
+    "Mercuri",
+    "Estany",
+    "Plom",
+    "Alumini"
+   ],
+   "correct": 0,
+   "explanation": "El mercuri es fon a −39 °C, per això es manté líquid a temperatura ambient."
+  },
+  {
+   "id": "cie-041",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la unitat de resistència elèctrica al Sistema Internacional?",
+   "answers": [
+    "Volt",
+    "Ampere",
+    "Ohm",
+    "Watt"
+   ],
+   "correct": 2,
+   "explanation": "L'ohm deu el nom a Georg Ohm. El volt mesura tensió; l'ampere, intensitat; i el watt, potència."
+  },
+  {
+   "id": "cie-042",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin és el gas noble més lleuger?",
+   "answers": [
+    "Neó",
+    "Heli",
+    "Argó",
+    "Criptó"
+   ],
+   "correct": 1,
+   "explanation": "L'heli és el gas noble més lleuger i el segon element més lleuger, després de l'hidrogen."
+  },
+  {
+   "id": "cie-043",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la lluna més gran del sistema solar?",
+   "answers": [
+    "Tità",
+    "Ganimedes",
+    "Cal·listo",
+    "Io"
+   ],
+   "correct": 1,
+   "explanation": "Ganimedes, satèl·lit de Júpiter, és fins i tot més gran que el planeta Mercuri."
+  },
+  {
+   "id": "cie-044",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin astrònom va enunciar les tres lleis del moviment dels planetes?",
+   "answers": [
+    "Nicolau Copèrnic",
+    "Galileo Galilei",
+    "Johannes Kepler",
+    "Tycho Brahe"
+   ],
+   "correct": 2,
+   "explanation": "Kepler va publicar les seves lleis a principis del segle XVII fent servir les observacions de Tycho Brahe; la primera diu que les òrbites són el·lipses."
+  },
+  {
+   "id": "cie-045",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quants cors té un pop?",
+   "answers": [
+    "1",
+    "2",
+    "8",
+    "3"
+   ],
+   "correct": 3,
+   "explanation": "El pop té un cor principal i dos més que bombegen la sang cap a les brànquies."
+  },
+  {
+   "id": "cie-046",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Com s'anomenen les cèl·lules que no tenen un nucli definit?",
+   "answers": [
+    "Eucariotes",
+    "Procariotes",
+    "Animals",
+    "Vegetals"
+   ],
+   "correct": 1,
+   "explanation": "Els bacteris són cèl·lules procariotes: el seu material genètic no està tancat dins d'un nucli."
+  },
+  {
+   "id": "cie-047",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "A quina temperatura en graus Celsius correspon el zero absolut?",
+   "answers": [
+    "−100 °C",
+    "−273,15 °C",
+    "−459,67 °C",
+    "−373,15 °C"
+   ],
+   "correct": 1,
+   "explanation": "El zero absolut, 0 kelvin, equival a −273,15 °C. La xifra −459,67 correspon a graus Fahrenheit."
+  },
+  {
+   "id": "cie-048",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui va publicar el 1869 la taula periòdica dels elements que deixava buits per a elements encara no descoberts?",
+   "answers": [
+    "Antoine Lavoisier",
+    "Dmitri Mendeléiev",
+    "John Dalton",
+    "Niels Bohr"
+   ],
+   "correct": 1,
+   "explanation": "Mendeléiev va ordenar els elements per massa i propietats i va predir correctament elements com el gal·li i el germani."
+  },
+  {
+   "id": "cie-049",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin planeta del sistema solar té la densitat mitjana més alta?",
+   "answers": [
+    "Júpiter",
+    "La Terra",
+    "Mercuri",
+    "Saturn"
+   ],
+   "correct": 1,
+   "explanation": "La Terra té una densitat mitjana d'uns 5,5 g/cm³, lleugerament superior a la de Mercuri. Saturn és el menys dens."
+  },
+  {
+   "id": "cie-050",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la glàndula més gran del cos humà?",
+   "answers": [
+    "El fetge",
+    "El pàncrees",
+    "La tiroide",
+    "La hipòfisi"
+   ],
+   "correct": 0,
+   "explanation": "El fetge pesa al voltant d'1,5 kg en un adult i produeix la bilis, a més de complir centenars de funcions."
+  }
+ ]
+}

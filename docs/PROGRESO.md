@@ -47,3 +47,11 @@
 - Duelo en el mismo móvil por turnos (no cuenta para estadísticas).
 - Reto por enlace: mismas preguntas para el rival gracias a una semilla en el enlace; comparación de resultados.
 - `tools/update-sw.py` regenera la lista de archivos sin conexión de `sw.js`.
+
+## Versión 1.2 — catalán
+
+- Interfaz completa en catalán (`i18n/ca.json`) y las 425 preguntas traducidas (`data/questions/ca/`).
+- Selector Español/Català en la pantalla de bienvenida y en Ajustes; si el iPhone está en catalán, la app empieza en catalán.
+- Los retos por enlace funcionan entre idiomas: las preguntas son las mismas.
+- Prueba `tests/catalan.test.mjs`: mismas claves y marcadores que el español y misma respuesta correcta en cada pregunta.
+- Arreglado el tamaño de los avatares en la pantalla de bienvenida.

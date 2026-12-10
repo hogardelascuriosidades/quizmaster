@@ -1,0 +1,757 @@
+{
+ "category": "math",
+ "lang": "ca",
+ "version": 1,
+ "questions": [
+  {
+   "id": "mat-001",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quant fa 7 × 8?",
+   "answers": [
+    "56",
+    "54",
+    "48",
+    "64"
+   ],
+   "correct": 0,
+   "explanation": "7 × 8 = 56. Un truc: 5, 6, 7, 8 → 56 = 7 × 8."
+  },
+  {
+   "id": "mat-002",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és l'arrel quadrada de 81?",
+   "answers": [
+    "9",
+    "8",
+    "7",
+    "18"
+   ],
+   "correct": 0,
+   "explanation": "L'arrel quadrada de 81 és 9, perquè 9 × 9 = 81."
+  },
+  {
+   "id": "mat-003",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants costats té un hexàgon?",
+   "answers": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 1,
+   "explanation": "El prefix grec «hexa» vol dir sis. Les cel·les de les bresques de les abelles tenen forma hexagonal."
+  },
+  {
+   "id": "mat-004",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quant és el 50 % de 120?",
+   "answers": [
+    "50",
+    "70",
+    "60",
+    "24"
+   ],
+   "correct": 2,
+   "explanation": "El 50 % és la meitat: 120 ÷ 2 = 60."
+  },
+  {
+   "id": "mat-005",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin nombre segueix a la sèrie 2, 4, 6, 8…?",
+   "answers": [
+    "12",
+    "10",
+    "9",
+    "16"
+   ],
+   "correct": 1,
+   "explanation": "És la sèrie dels nombres parells: cada nombre suma 2 a l'anterior, així que després del 8 ve el 10."
+  },
+  {
+   "id": "mat-006",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants graus sumen els angles interiors d'un triangle?",
+   "answers": [
+    "90°",
+    "360°",
+    "270°",
+    "180°"
+   ],
+   "correct": 3,
+   "explanation": "En qualsevol triangle pla, els tres angles interiors sumen sempre 180°."
+  },
+  {
+   "id": "mat-007",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants minuts hi ha en dues hores i mitja?",
+   "answers": [
+    "130",
+    "120",
+    "150",
+    "250"
+   ],
+   "correct": 2,
+   "explanation": "Dues hores són 120 minuts i mitja hora són 30: en total, 150 minuts."
+  },
+  {
+   "id": "mat-008",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és el nombre primer més petit?",
+   "answers": [
+    "1",
+    "3",
+    "2",
+    "0"
+   ],
+   "correct": 2,
+   "explanation": "El 2 és el primer nombre primer i l'únic primer parell. L'1 no es considera primer perquè només té un divisor."
+  },
+  {
+   "id": "mat-009",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quant fa 15 + 27?",
+   "answers": [
+    "32",
+    "42",
+    "43",
+    "52"
+   ],
+   "correct": 1,
+   "explanation": "15 + 27 = 42: 15 + 25 = 40 i s'hi sumen els 2 que falten."
+  },
+  {
+   "id": "mat-010",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants centímetres té un metre?",
+   "answers": [
+    "10",
+    "1.000",
+    "50",
+    "100"
+   ],
+   "correct": 3,
+   "explanation": "Un metre té 100 centímetres i 1.000 mil·límetres."
+  },
+  {
+   "id": "mat-011",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Si tens tres dotzenes d'ous, quants ous tens?",
+   "answers": [
+    "30",
+    "36",
+    "33",
+    "24"
+   ],
+   "correct": 1,
+   "explanation": "Una dotzena són 12 unitats, així que tres dotzenes són 3 × 12 = 36."
+  },
+  {
+   "id": "mat-012",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin nombre representa la lletra X en nombres romans?",
+   "answers": [
+    "5",
+    "10",
+    "50",
+    "100"
+   ],
+   "correct": 1,
+   "explanation": "En nombres romans, X val 10, V val 5, L val 50 i C val 100."
+  },
+  {
+   "id": "mat-013",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quant fa 100 dividit entre 4?",
+   "answers": [
+    "20",
+    "40",
+    "24",
+    "25"
+   ],
+   "correct": 3,
+   "explanation": "100 ÷ 4 = 25, perquè 4 × 25 = 100. Dividir entre 4 és el mateix que calcular la meitat de la meitat."
+  },
+  {
+   "id": "mat-014",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena un polígon de vuit costats?",
+   "answers": [
+    "Hexàgon",
+    "Heptàgon",
+    "Decàgon",
+    "Octàgon"
+   ],
+   "correct": 3,
+   "explanation": "L'octàgon té vuit costats, com els senyals de stop. L'heptàgon en té set i el decàgon, deu."
+  },
+  {
+   "id": "mat-015",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Si avui és dilluns, quin dia serà d'aquí a tres dies?",
+   "answers": [
+    "Dimecres",
+    "Divendres",
+    "Dijous",
+    "Dimarts"
+   ],
+   "correct": 2,
+   "explanation": "Comptant des de dilluns: dimarts (1), dimecres (2) i dijous (3)."
+  },
+  {
+   "id": "mat-016",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quant fa 9 al quadrat?",
+   "answers": [
+    "18",
+    "81",
+    "72",
+    "99"
+   ],
+   "correct": 1,
+   "explanation": "Elevar al quadrat és multiplicar un nombre per si mateix: 9 × 9 = 81."
+  },
+  {
+   "id": "mat-017",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és el resultat de 3 + 4 × 2?",
+   "answers": [
+    "14",
+    "10",
+    "24",
+    "11"
+   ],
+   "correct": 3,
+   "explanation": "La multiplicació es fa abans que la suma: 4 × 2 = 8 i després 3 + 8 = 11."
+  },
+  {
+   "id": "mat-018",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin nombre segueix a la sèrie 1, 1, 2, 3, 5, 8…?",
+   "answers": [
+    "13",
+    "11",
+    "12",
+    "16"
+   ],
+   "correct": 0,
+   "explanation": "És la successió de Fibonacci: cada nombre és la suma dels dos anteriors, així que 5 + 8 = 13."
+  },
+  {
+   "id": "mat-019",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quant és el 15 % de 200?",
+   "answers": [
+    "15",
+    "20",
+    "35",
+    "30"
+   ],
+   "correct": 3,
+   "explanation": "El 10 % de 200 és 20 i el 5 % és 10; junts, el 15 % és 30."
+  },
+  {
+   "id": "mat-020",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Un tren recorre 240 km en 3 hores. Quina és la seva velocitat mitjana?",
+   "answers": [
+    "60 km/h",
+    "80 km/h",
+    "90 km/h",
+    "72 km/h"
+   ],
+   "correct": 1,
+   "explanation": "La velocitat mitjana és la distància dividida entre el temps: 240 ÷ 3 = 80 km/h."
+  },
+  {
+   "id": "mat-021",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el valor del nombre pi arrodonit a dos decimals?",
+   "answers": [
+    "3,41",
+    "3,14",
+    "3,16",
+    "2,72"
+   ],
+   "correct": 1,
+   "explanation": "Pi és la relació entre la circumferència i el diàmetre d'un cercle: 3,14159… El 2,72 és el nombre e arrodonit."
+  },
+  {
+   "id": "mat-022",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quantes diagonals té un pentàgon?",
+   "answers": [
+    "10",
+    "5",
+    "3",
+    "4"
+   ],
+   "correct": 1,
+   "explanation": "Un polígon de n costats té n × (n − 3) ÷ 2 diagonals: 5 × 2 ÷ 2 = 5. Juntes formen una estrella de cinc puntes."
+  },
+  {
+   "id": "mat-023",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin nombre segueix a la sèrie 2, 6, 18, 54…?",
+   "answers": [
+    "108",
+    "72",
+    "162",
+    "216"
+   ],
+   "correct": 2,
+   "explanation": "Cada nombre es multiplica per 3: 54 × 3 = 162."
+  },
+  {
+   "id": "mat-024",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quant fa 2 elevat a 10?",
+   "answers": [
+    "1.000",
+    "512",
+    "2.048",
+    "1.024"
+   ],
+   "correct": 3,
+   "explanation": "2¹⁰ = 1.024. Per això en informàtica un kilobyte s'ha fet servir sovint com a 1.024 bytes."
+  },
+  {
+   "id": "mat-025",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el mínim comú múltiple de 4 i 6?",
+   "answers": [
+    "24",
+    "2",
+    "10",
+    "12"
+   ],
+   "correct": 3,
+   "explanation": "Els múltiples de 4 són 4, 8, 12… i els de 6 són 6, 12… El primer que comparteixen és el 12."
+  },
+  {
+   "id": "mat-026",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Un producte costa 80 € i té un 25 % de descompte. Quant pagues?",
+   "answers": [
+    "55 €",
+    "60 €",
+    "65 €",
+    "75 €"
+   ],
+   "correct": 1,
+   "explanation": "El 25 % de 80 és 20, així que pagues 80 − 20 = 60 €."
+  },
+  {
+   "id": "mat-027",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants segons té una hora?",
+   "answers": [
+    "360",
+    "3.600",
+    "6.000",
+    "1.800"
+   ],
+   "correct": 1,
+   "explanation": "Una hora té 60 minuts de 60 segons cadascun: 60 × 60 = 3.600 segons."
+  },
+  {
+   "id": "mat-028",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin any representa el nombre romà MCMXCIX?",
+   "answers": [
+    "1899",
+    "1999",
+    "1949",
+    "2001"
+   ],
+   "correct": 1,
+   "explanation": "M = 1.000, CM = 900, XC = 90 i IX = 9. En total, 1.999."
+  },
+  {
+   "id": "mat-029",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és l'àrea d'un rectangle de 7 cm per 5 cm?",
+   "answers": [
+    "35 cm²",
+    "24 cm²",
+    "12 cm²",
+    "30 cm²"
+   ],
+   "correct": 0,
+   "explanation": "L'àrea d'un rectangle és base per altura: 7 × 5 = 35 cm². El 24 en seria el perímetre, en centímetres."
+  },
+  {
+   "id": "mat-030",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Si 5 màquines fan 5 peces en 5 minuts, quant triguen 100 màquines a fer 100 peces?",
+   "answers": [
+    "100 minuts",
+    "5 minuts",
+    "20 minuts",
+    "1 minut"
+   ],
+   "correct": 1,
+   "explanation": "Cada màquina triga 5 minuts a fer una peça. Amb 100 màquines treballant alhora, fan 100 peces en aquests mateixos 5 minuts."
+  },
+  {
+   "id": "mat-031",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el doble de la meitat de 30?",
+   "answers": [
+    "15",
+    "60",
+    "45",
+    "30"
+   ],
+   "correct": 3,
+   "explanation": "La meitat de 30 és 15 i el doble de 15 torna a ser 30."
+  },
+  {
+   "id": "mat-032",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants nombres primers hi ha entre 1 i 20?",
+   "answers": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "Són 2, 3, 5, 7, 11, 13, 17 i 19: vuit nombres primers."
+  },
+  {
+   "id": "mat-033",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Un pare té 40 anys i el seu fill 10. D'aquí a quants anys el pare tindrà el doble d'edat que el fill?",
+   "answers": [
+    "10",
+    "20",
+    "15",
+    "30"
+   ],
+   "correct": 1,
+   "explanation": "D'aquí a 20 anys el pare en tindrà 60 i el fill 30, justament la meitat. La diferència d'edat, 30 anys, no canvia mai."
+  },
+  {
+   "id": "mat-034",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quant sumen els angles interiors d'un quadrilàter?",
+   "answers": [
+    "180°",
+    "540°",
+    "360°",
+    "270°"
+   ],
+   "correct": 2,
+   "explanation": "Un quadrilàter es pot dividir en dos triangles amb una diagonal: 2 × 180° = 360°."
+  },
+  {
+   "id": "mat-035",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quant és la meitat d'un quart?",
+   "answers": [
+    "Un vuitè",
+    "Un mig",
+    "Un sisè",
+    "Dos quarts"
+   ],
+   "correct": 0,
+   "explanation": "La meitat d'1/4 és 1/4 ÷ 2 = 1/8."
+  },
+  {
+   "id": "mat-036",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Un bat i una pilota costen 1,10 € en total. El bat costa 1 € més que la pilota. Quant costa la pilota?",
+   "answers": [
+    "0,05 €",
+    "0,10 €",
+    "0,01 €",
+    "0,15 €"
+   ],
+   "correct": 0,
+   "explanation": "Si la pilota costés 0,10 €, el bat costaria 1,10 € i el total seria 1,20 €. Amb 0,05 €, el bat costa 1,05 € i el total, 1,10 €."
+  },
+  {
+   "id": "mat-037",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quants zeros té un bilió en català?",
+   "answers": [
+    "9",
+    "6",
+    "12",
+    "15"
+   ],
+   "correct": 2,
+   "explanation": "En català un bilió és un milió de milions (12 zeros). El «billion» anglès equival a mil milions (9 zeros)."
+  },
+  {
+   "id": "mat-038",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quant sumen tots els nombres enters de l'1 al 100?",
+   "answers": [
+    "5.000",
+    "5.050",
+    "10.100",
+    "4.950"
+   ],
+   "correct": 1,
+   "explanation": "Es poden aparellar 1 + 100, 2 + 99…: són 50 parelles que sumen 101, i 50 × 101 = 5.050."
+  },
+  {
+   "id": "mat-039",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quantes arestes té un cub?",
+   "answers": [
+    "8",
+    "6",
+    "12",
+    "24"
+   ],
+   "correct": 2,
+   "explanation": "Un cub té 6 cares, 8 vèrtexs i 12 arestes."
+  },
+  {
+   "id": "mat-040",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin nombre segueix a la sèrie 1, 4, 9, 16, 25…?",
+   "answers": [
+    "30",
+    "49",
+    "35",
+    "36"
+   ],
+   "correct": 3,
+   "explanation": "Són els quadrats perfectes: 1², 2², 3², 4², 5²… El següent és 6² = 36."
+  },
+  {
+   "id": "mat-041",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Un nenúfar duplica la seva mida cada dia i triga 30 dies a cobrir un llac sencer. Quin dia cobria la meitat del llac?",
+   "answers": [
+    "El dia 15",
+    "El dia 29",
+    "El dia 20",
+    "El dia 28"
+   ],
+   "correct": 1,
+   "explanation": "Com que es duplica cada dia, si el dia 30 cobreix tot el llac, el dia anterior en cobria exactament la meitat."
+  },
+  {
+   "id": "mat-042",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin és el primer nombre primer més gran que 31?",
+   "answers": [
+    "33",
+    "37",
+    "35",
+    "39"
+   ],
+   "correct": 1,
+   "explanation": "33 = 3 × 11, 35 = 5 × 7 i 39 = 3 × 13. El 37 només és divisible per 1 i per si mateix."
+  },
+  {
+   "id": "mat-043",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "De quantes maneres diferents es poden ordenar 4 llibres diferents en un prestatge?",
+   "answers": [
+    "24",
+    "16",
+    "12",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "Hi ha 4 opcions per al primer lloc, 3 per al segon, 2 per al tercer i 1 per a l'últim: 4 × 3 × 2 × 1 = 24."
+  },
+  {
+   "id": "mat-044",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En llançar dos daus normals, quina suma és la més probable?",
+   "answers": [
+    "6",
+    "8",
+    "12",
+    "7"
+   ],
+   "correct": 3,
+   "explanation": "El 7 es pot obtenir de 6 maneres (1+6, 2+5, 3+4, 4+3, 5+2, 6+1) de les 36 possibles, més que qualsevol altra suma."
+  },
+  {
+   "id": "mat-045",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina probabilitat hi ha de treure cara dues vegades seguides en llançar una moneda?",
+   "answers": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "1/8"
+   ],
+   "correct": 2,
+   "explanation": "Cada llançament té probabilitat 1/2 de sortir cara. Per a dues seguides: 1/2 × 1/2 = 1/4."
+  },
+  {
+   "id": "mat-046",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En una cursa avances el corredor que va segon. En quina posició vas ara?",
+   "answers": [
+    "Primer",
+    "Tercer",
+    "Segon",
+    "Últim"
+   ],
+   "correct": 2,
+   "explanation": "Si avances el segon, ocupes el seu lloc: vas segon. Per anar primer hauries d'avançar el primer."
+  },
+  {
+   "id": "mat-047",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quant fa 0,1 + 0,2 × 10?",
+   "answers": [
+    "3",
+    "1,2",
+    "0,3",
+    "2,1"
+   ],
+   "correct": 3,
+   "explanation": "Primer es multiplica: 0,2 × 10 = 2. Després se suma: 0,1 + 2 = 2,1."
+  },
+  {
+   "id": "mat-048",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin nombre segueix a la sèrie 3, 7, 15, 31…?",
+   "answers": [
+    "47",
+    "63",
+    "62",
+    "64"
+   ],
+   "correct": 1,
+   "explanation": "Cada nombre és el doble de l'anterior més u: 31 × 2 + 1 = 63."
+  },
+  {
+   "id": "mat-049",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin angle formen les agulles d'un rellotge a les 3:30?",
+   "answers": [
+    "75°",
+    "90°",
+    "60°",
+    "105°"
+   ],
+   "correct": 0,
+   "explanation": "La busca dels minuts és al 6 (180°). L'agulla de les hores és a mig camí entre el 3 i el 4 (105°). La diferència és de 75°."
+  },
+  {
+   "id": "mat-050",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quants quadrats de qualsevol mida hi ha en un tauler d'escacs de 8 × 8?",
+   "answers": [
+    "64",
+    "204",
+    "100",
+    "196"
+   ],
+   "correct": 1,
+   "explanation": "Hi ha 64 quadrats d'1 × 1, 49 de 2 × 2, 36 de 3 × 3… fins a 1 de 8 × 8. La suma d'1² a 8² és 204."
+  }
+ ]
+}

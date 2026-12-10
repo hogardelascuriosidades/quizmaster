@@ -1,0 +1,757 @@
+{
+ "category": "film",
+ "lang": "ca",
+ "version": 1,
+ "questions": [
+  {
+   "id": "cin-001",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va dirigir la pel·lícula «Parc Juràssic» (1993)?",
+   "answers": [
+    "James Cameron",
+    "George Lucas",
+    "Steven Spielberg",
+    "Ridley Scott"
+   ],
+   "correct": 2,
+   "explanation": "Steven Spielberg va adaptar la novel·la de Michael Crichton i va revolucionar els efectes especials amb dinosaures creats per ordinador."
+  },
+  {
+   "id": "cin-002",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el jove mag protagonista de la saga escrita per J. K. Rowling?",
+   "answers": [
+    "Percy Jackson",
+    "Harry Potter",
+    "Frodo Saquet",
+    "Eragon"
+   ],
+   "correct": 1,
+   "explanation": "Harry Potter protagonitza set novel·les i vuit pel·lícules estrenades entre el 2001 i el 2011."
+  },
+  {
+   "id": "cin-003",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina pel·lícula del 1997 narra l'enfonsament d'un famós transatlàntic?",
+   "answers": [
+    "Poseidó",
+    "Titanic",
+    "L'abisme",
+    "Waterworld"
+   ],
+   "correct": 1,
+   "explanation": "«Titanic», de James Cameron, s'inspira en el naufragi real del 1912 i va ser durant anys la pel·lícula més taquillera de la història."
+  },
+  {
+   "id": "cin-004",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el vaquer de joguina protagonista de «Toy Story»?",
+   "answers": [
+    "Buzz Lightyear",
+    "Woody",
+    "Jessie",
+    "Andy"
+   ],
+   "correct": 1,
+   "explanation": "Woody és el vaquer preferit de l'Andy. Buzz Lightyear és l'astronauta que arriba per fer-li la competència."
+  },
+  {
+   "id": "cin-005",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina ciutat se celebra la cerimònia de lliurament dels Oscar?",
+   "answers": [
+    "Los Angeles",
+    "Nova York",
+    "Canes",
+    "Venècia"
+   ],
+   "correct": 0,
+   "explanation": "Els Oscar es lliuren a Los Angeles, al barri de Hollywood, seu tradicional de la indústria del cinema nord-americà."
+  },
+  {
+   "id": "cin-006",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina saga cinematogràfica pertany Darth Vader?",
+   "answers": [
+    "Star Trek",
+    "Alien",
+    "Dune",
+    "Star Wars"
+   ],
+   "correct": 3,
+   "explanation": "Darth Vader és el gran dolent de la trilogia original de Star Wars, iniciada per George Lucas el 1977."
+  },
+  {
+   "id": "cin-007",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin animal és Simba, el protagonista d'«El rei lleó»?",
+   "answers": [
+    "Un lleó",
+    "Un tigre",
+    "Un guepard",
+    "Un lleopard"
+   ],
+   "correct": 0,
+   "explanation": "Simba és un cadell de lleó que ha de recuperar el tron de la sabana després de la mort del seu pare, Mufasa."
+  },
+  {
+   "id": "cin-008",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu la família groga de la sèrie d'animació creada per Matt Groening?",
+   "answers": [
+    "Els Simpson",
+    "Els Griffin",
+    "Els Picapedra",
+    "Els Supersònics"
+   ],
+   "correct": 0,
+   "explanation": "«Els Simpson» s'emet des del 1989 i és la sèrie d'animació nord-americana amb més temporades."
+  },
+  {
+   "id": "cin-009",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin superheroi és en realitat el milionari Bruce Wayne?",
+   "answers": [
+    "Batman",
+    "Superman",
+    "Iron Man",
+    "Spider-Man"
+   ],
+   "correct": 0,
+   "explanation": "Bruce Wayne es converteix en Batman després de l'assassinat dels seus pares. Iron Man és Tony Stark."
+  },
+  {
+   "id": "cin-010",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin actor va interpretar el capità Jack Sparrow a «Pirates del Carib»?",
+   "answers": [
+    "Orlando Bloom",
+    "Johnny Depp",
+    "Brad Pitt",
+    "Leonardo DiCaprio"
+   ],
+   "correct": 1,
+   "explanation": "Johnny Depp va ser nominat a l'Oscar pel paper de Jack Sparrow a la primera pel·lícula de la saga, del 2003."
+  },
+  {
+   "id": "cin-011",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A «Matrix», de quin color és la pastilla que pren Neo per conèixer la veritat?",
+   "answers": [
+    "Blava",
+    "Verda",
+    "Blanca",
+    "Vermella"
+   ],
+   "correct": 3,
+   "explanation": "Morfeu ofereix a Neo una pastilla blava per continuar en la il·lusió o una de vermella per descobrir la realitat. Neo tria la vermella."
+  },
+  {
+   "id": "cin-012",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin país va néixer el director de cinema Pedro Almodóvar?",
+   "answers": [
+    "Espanya",
+    "Mèxic",
+    "Argentina",
+    "Itàlia"
+   ],
+   "correct": 0,
+   "explanation": "Pedro Almodóvar va néixer a Calzada de Calatrava (Ciudad Real) i ha guanyat dos premis Oscar."
+  },
+  {
+   "id": "cin-013",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu l'ogre verd que viu en un pantà a la pel·lícula de DreamWorks del 2001?",
+   "answers": [
+    "Grinch",
+    "Shrek",
+    "Hulk",
+    "Yoda"
+   ],
+   "correct": 1,
+   "explanation": "«Shrek» va guanyar el primer Oscar a la millor pel·lícula d'animació, que es va lliurar per primera vegada el 2002."
+  },
+  {
+   "id": "cin-014",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el petit robot de Pixar que neteja una Terra abandonada?",
+   "answers": [
+    "EVA",
+    "WALL·E",
+    "R2-D2",
+    "Baymax"
+   ],
+   "correct": 1,
+   "explanation": "WALL·E és un robot compactador d'escombraries que s'enamora d'EVA, una robot exploradora, a la pel·lícula del 2008."
+  },
+  {
+   "id": "cin-015",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin famós detectiu de ficció viu al 221B de Baker Street, a Londres?",
+   "answers": [
+    "Hercule Poirot",
+    "Philip Marlowe",
+    "Sherlock Holmes",
+    "Miss Marple"
+   ],
+   "correct": 2,
+   "explanation": "Sherlock Holmes, creat per Arthur Conan Doyle, és un dels personatges més adaptats al cinema i a la televisió."
+  },
+  {
+   "id": "cin-016",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quina pel·lícula de Disney són protagonistes les germanes Elsa i Anna?",
+   "answers": [
+    "Enredats",
+    "Frozen",
+    "Brave",
+    "Vaiana"
+   ],
+   "correct": 1,
+   "explanation": "«Frozen» (2013) s'inspira lliurement en el conte «La reina de les neus», de Hans Christian Andersen."
+  },
+  {
+   "id": "cin-017",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin agent secret britànic s'identifica amb el número 007?",
+   "answers": [
+    "Jason Bourne",
+    "Ethan Hunt",
+    "Jack Ryan",
+    "James Bond"
+   ],
+   "correct": 3,
+   "explanation": "James Bond el va crear l'escriptor Ian Fleming el 1953 i va arribar al cinema el 1962 amb «Agent 007 contra el Dr. No»."
+  },
+  {
+   "id": "cin-018",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants premis Oscar va guanyar la pel·lícula «Titanic»?",
+   "answers": [
+    "9",
+    "11",
+    "12",
+    "14"
+   ],
+   "correct": 1,
+   "explanation": "«Titanic» va guanyar 11 Oscar, un rècord que comparteix amb «Ben-Hur» i «El senyor dels anells: el retorn del rei»."
+  },
+  {
+   "id": "cin-019",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va dirigir la pel·lícula «Pulp Fiction» (1994)?",
+   "answers": [
+    "Martin Scorsese",
+    "Quentin Tarantino",
+    "Guy Ritchie",
+    "Robert Rodriguez"
+   ],
+   "correct": 1,
+   "explanation": "«Pulp Fiction» va guanyar la Palma d'Or a Canes i l'Oscar al millor guió original."
+  },
+  {
+   "id": "cin-020",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina sèrie de televisió transcorre als Set Regnes de Ponent?",
+   "answers": [
+    "Joc de trons",
+    "The Witcher",
+    "Vikings",
+    "Els anells de poder"
+   ],
+   "correct": 0,
+   "explanation": "«Joc de trons», basada en les novel·les de George R. R. Martin, es va emetre a HBO entre el 2011 i el 2019."
+  },
+  {
+   "id": "cin-021",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin actor va interpretar Vito Corleone a «El padrí» (1972)?",
+   "answers": [
+    "Marlon Brando",
+    "Al Pacino",
+    "Robert De Niro",
+    "James Caan"
+   ],
+   "correct": 0,
+   "explanation": "Marlon Brando va guanyar l'Oscar per aquest paper. Robert De Niro va interpretar el jove Vito a «El padrí II»."
+  },
+  {
+   "id": "cin-022",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quina ciutat transcorre la sèrie «Friends»?",
+   "answers": [
+    "Los Angeles",
+    "Chicago",
+    "Boston",
+    "Nova York"
+   ],
+   "correct": 3,
+   "explanation": "Els sis amics viuen a Manhattan i es troben a la cafeteria Central Perk. La sèrie es va emetre entre el 1994 i el 2004."
+  },
+  {
+   "id": "cin-023",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el professor de química que protagonitza «Breaking Bad»?",
+   "answers": [
+    "Jesse Pinkman",
+    "Saul Goodman",
+    "Walter White",
+    "Hank Schrader"
+   ],
+   "correct": 2,
+   "explanation": "Bryan Cranston va interpretar Walter White, un professor que es converteix en fabricant de metamfetamina."
+  },
+  {
+   "id": "cin-024",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin director espanyol va guanyar l'Oscar a la millor pel·lícula de parla no anglesa amb «Mar adentro»?",
+   "answers": [
+    "Alejandro Amenábar",
+    "Pedro Almodóvar",
+    "Fernando Trueba",
+    "J. A. Bayona"
+   ],
+   "correct": 0,
+   "explanation": "«Mar adentro» (2004), protagonitzada per Javier Bardem, va guanyar l'Oscar a la cerimònia del 2005."
+  },
+  {
+   "id": "cin-025",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quina saga cinematogràfica és protagonista el hòbbit Frodo Saquet?",
+   "answers": [
+    "El senyor dels anells",
+    "Les cròniques de Nàrnia",
+    "Harry Potter",
+    "La història interminable"
+   ],
+   "correct": 0,
+   "explanation": "Peter Jackson va dirigir la trilogia d'«El senyor dels anells», basada en l'obra de J. R. R. Tolkien, entre el 2001 i el 2003."
+  },
+  {
+   "id": "cin-026",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va dirigir «Psicosi» (1960)?",
+   "answers": [
+    "Alfred Hitchcock",
+    "Stanley Kubrick",
+    "Orson Welles",
+    "Billy Wilder"
+   ],
+   "correct": 0,
+   "explanation": "Alfred Hitchcock, conegut com «el mestre del suspens», va rodar a «Psicosi» la famosa escena de la dutxa."
+  },
+  {
+   "id": "cin-027",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quina pel·lícula del 1939 viatgen la Dorothy i el seu gos Totó per un camí de rajoles grogues?",
+   "answers": [
+    "Allò que el vent s'endugué",
+    "Alícia al país de les meravelles",
+    "El màgic d'Oz",
+    "Peter Pan"
+   ],
+   "correct": 2,
+   "explanation": "«El màgic d'Oz», protagonitzada per Judy Garland, és un dels grans clàssics del cinema musical."
+  },
+  {
+   "id": "cin-028",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin va ser el primer llargmetratge d'animació de Walt Disney?",
+   "answers": [
+    "Pinotxo",
+    "Fantasia",
+    "Bambi",
+    "La Blancaneu i els set nans"
+   ],
+   "correct": 3,
+   "explanation": "«La Blancaneu i els set nans» es va estrenar el 1937 i va ser el primer llargmetratge animat de Disney."
+  },
+  {
+   "id": "cin-029",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina actriu va interpretar Holly Golightly a «Esmorzar amb diamants»?",
+   "answers": [
+    "Marilyn Monroe",
+    "Audrey Hepburn",
+    "Grace Kelly",
+    "Elizabeth Taylor"
+   ],
+   "correct": 1,
+   "explanation": "Audrey Hepburn va protagonitzar aquesta pel·lícula del 1961, basada en una novel·la curta de Truman Capote."
+  },
+  {
+   "id": "cin-030",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin any es va estrenar la primera pel·lícula de «Star Wars»?",
+   "answers": [
+    "1980",
+    "1977",
+    "1975",
+    "1983"
+   ],
+   "correct": 1,
+   "explanation": "«La guerra de les galàxies» es va estrenar el 1977. Més endavant es va titular «Episodi IV: Una nova esperança»."
+  },
+  {
+   "id": "cin-031",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin compositor va crear la música de «Tauró» i de «Star Wars»?",
+   "answers": [
+    "Hans Zimmer",
+    "Ennio Morricone",
+    "John Williams",
+    "Howard Shore"
+   ],
+   "correct": 2,
+   "explanation": "John Williams és una de les persones amb més nominacions a l'Oscar de la història."
+  },
+  {
+   "id": "cin-032",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el petit peix pallasso que busca el seu pare en una pel·lícula de Pixar del 2003?",
+   "answers": [
+    "Dory",
+    "Nemo",
+    "Marlin",
+    "Gill"
+   ],
+   "correct": 1,
+   "explanation": "A «Buscant en Nemo», en Marlin travessa l'oceà per trobar el seu fill Nemo amb l'ajuda de la Dory."
+  },
+  {
+   "id": "cin-033",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina sèrie d'HBO segueix la vida del mafiós Tony i la seva família a Nova Jersey?",
+   "answers": [
+    "Els Soprano",
+    "Boardwalk Empire",
+    "The Wire",
+    "Peaky Blinders"
+   ],
+   "correct": 0,
+   "explanation": "«Els Soprano» es va emetre entre el 1999 i el 2007 i es considera una de les millors sèries de la història."
+  },
+  {
+   "id": "cin-034",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin actor va protagonitzar «Forrest Gump» (1994)?",
+   "answers": [
+    "Kevin Costner",
+    "Robin Williams",
+    "Tom Hanks",
+    "Tom Cruise"
+   ],
+   "correct": 2,
+   "explanation": "Tom Hanks va guanyar amb «Forrest Gump» el seu segon Oscar consecutiu al millor actor, després de «Philadelphia»."
+  },
+  {
+   "id": "cin-035",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin festival de cinema lliura la Palma d'Or?",
+   "answers": [
+    "Festival de Venècia",
+    "Festival de Canes",
+    "Festival de Berlín",
+    "Festival de Sant Sebastià"
+   ],
+   "correct": 1,
+   "explanation": "La Palma d'Or és el premi principal de Canes. Venècia lliura el Lleó d'Or, Berlín l'Ós d'Or i Sant Sebastià la Conquilla d'Or."
+  },
+  {
+   "id": "cin-036",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina pel·lícula va guanyar el primer Oscar a la millor pel·lícula, a la cerimònia del 1929?",
+   "answers": [
+    "Aurora",
+    "El cantant de jazz",
+    "Ales",
+    "Metròpolis"
+   ],
+   "correct": 2,
+   "explanation": "«Ales» («Wings», 1927), una pel·lícula sobre pilots de la Primera Guerra Mundial, va ser la primera guanyadora del premi principal."
+  },
+  {
+   "id": "cin-037",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina pel·lícula d'Orson Welles gira entorn del misteri de la paraula «Rosebud»?",
+   "answers": [
+    "El tercer home",
+    "Ciutadà Kane",
+    "Set de mal",
+    "La dama de Xangai"
+   ],
+   "correct": 1,
+   "explanation": "«Ciutadà Kane» (1941) va ser el primer llargmetratge de Welles i apareix sovint a les llistes de millors pel·lícules de la història."
+  },
+  {
+   "id": "cin-038",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin director japonès va dirigir «Els set samurais» (1954)?",
+   "answers": [
+    "Akira Kurosawa",
+    "Yasujirō Ozu",
+    "Hayao Miyazaki",
+    "Kenji Mizoguchi"
+   ],
+   "correct": 0,
+   "explanation": "Akira Kurosawa va influir en el cinema occidental: «Els set samurais» va inspirar el western «Els set magnífics»."
+  },
+  {
+   "id": "cin-039",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina pel·lícula de l'Studio Ghibli va guanyar l'Oscar a la millor pel·lícula d'animació el 2003?",
+   "answers": [
+    "La princesa Mononoke",
+    "El meu veí Totoro",
+    "El viatge de Chihiro",
+    "El castell ambulant"
+   ],
+   "correct": 2,
+   "explanation": "«El viatge de Chihiro», de Hayao Miyazaki, també va guanyar l'Ós d'Or de Berlín el 2002."
+  },
+  {
+   "id": "cin-040",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina pel·lícula de Luis Buñuel va guanyar l'Oscar a la millor pel·lícula de parla no anglesa el 1973?",
+   "answers": [
+    "Viridiana",
+    "Belle de jour",
+    "El discret encant de la burgesia",
+    "Un chien andalou"
+   ],
+   "correct": 2,
+   "explanation": "Buñuel va rodar aquesta sàtira a França, que la va presentar als Oscar. «Viridiana» havia guanyat la Palma d'Or el 1961."
+  },
+  {
+   "id": "cin-041",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui va ser la primera dona a guanyar l'Oscar a la millor direcció?",
+   "answers": [
+    "Jane Campion",
+    "Kathryn Bigelow",
+    "Sofia Coppola",
+    "Chloé Zhao"
+   ],
+   "correct": 1,
+   "explanation": "Kathryn Bigelow el va guanyar el 2010 per «En terra hostil», una pel·lícula sobre artificiers a la guerra de l'Iraq."
+  },
+  {
+   "id": "cin-042",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Com es diu l'hotel on transcorre «El resplendor» (1980)?",
+   "answers": [
+    "Hotel Overlook",
+    "Motel Bates",
+    "Hotel Cecil",
+    "Gran Hotel Budapest"
+   ],
+   "correct": 0,
+   "explanation": "A la pel·lícula de Stanley Kubrick, basada en la novel·la de Stephen King, Jack Torrance té cura de l'aïllat Hotel Overlook a l'hivern."
+  },
+  {
+   "id": "cin-043",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin actor espanyol va guanyar l'Oscar al millor actor secundari per «No és país per a vells»?",
+   "answers": [
+    "Antonio Banderas",
+    "Javier Bardem",
+    "Eduardo Noriega",
+    "Jordi Mollà"
+   ],
+   "correct": 1,
+   "explanation": "Javier Bardem va interpretar l'inquietant Anton Chigurh i va ser el primer actor espanyol a guanyar un Oscar d'interpretació, el 2008."
+  },
+  {
+   "id": "cin-044",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina pel·lícula muda del 1927, dirigida per Fritz Lang, mostra una ciutat futurista i un robot?",
+   "answers": [
+    "Nosferatu",
+    "El gabinet del doctor Caligari",
+    "Metròpolis",
+    "M, el vampir de Düsseldorf"
+   ],
+   "correct": 2,
+   "explanation": "«Metròpolis» és una obra mestra de l'expressionisme alemany i una de les primeres grans pel·lícules de ciència-ficció."
+  },
+  {
+   "id": "cin-045",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina sèrie britànica, estrenada el 1963, segueix un viatger del temps que fa servir una cabina de policia blava?",
+   "answers": [
+    "Black Mirror",
+    "Red Dwarf",
+    "Star Trek",
+    "Doctor Who"
+   ],
+   "correct": 3,
+   "explanation": "«Doctor Who» és una de les sèries de ciència-ficció més longeves. La nau del Doctor es diu TARDIS."
+  },
+  {
+   "id": "cin-046",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina actriu va guanyar quatre Oscar a la millor actriu principal entre el 1934 i el 1982?",
+   "answers": [
+    "Meryl Streep",
+    "Katharine Hepburn",
+    "Bette Davis",
+    "Ingrid Bergman"
+   ],
+   "correct": 1,
+   "explanation": "Katharine Hepburn els va guanyar per «Glòria d'un dia», «Endevina qui ve a sopar», «El lleó a l'hivern» i «En el llac daurat»."
+  },
+  {
+   "id": "cin-047",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina pel·lícula de Christopher Nolan transcorre en gran part dins dels somnis?",
+   "answers": [
+    "Interstellar",
+    "Origen",
+    "Memento",
+    "Tenet"
+   ],
+   "correct": 1,
+   "explanation": "A «Origen» (2010) un equip de lladres s'infiltra en els somnis per robar o implantar idees."
+  },
+  {
+   "id": "cin-048",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quina pel·lícula de Stanley Kubrick apareix l'ordinador HAL 9000?",
+   "answers": [
+    "La taronja mecànica",
+    "2001: una odissea de l'espai",
+    "El resplendor",
+    "Doctor Strangelove"
+   ],
+   "correct": 1,
+   "explanation": "HAL 9000 controla la nau Discovery One a «2001: una odissea de l'espai» (1968)."
+  },
+  {
+   "id": "cin-049",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Per què va ser pionera «Toy Story» (1995)?",
+   "answers": [
+    "Va ser la primera pel·lícula d'animació en color",
+    "Va ser el primer llargmetratge creat íntegrament per ordinador",
+    "Va ser la primera pel·lícula sonora de Disney",
+    "Va ser la primera pel·lícula en 3D estereoscòpic"
+   ],
+   "correct": 1,
+   "explanation": "Pixar va trigar uns quatre anys a completar «Toy Story», el primer llargmetratge animat totalment per ordinador."
+  },
+  {
+   "id": "cin-050",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina pel·lícula de Guillermo del Toro va guanyar l'Oscar a la millor pel·lícula el 2018?",
+   "answers": [
+    "El laberint del faune",
+    "Pinotxo",
+    "El carreró de les ànimes perdudes",
+    "La forma de l'aigua"
+   ],
+   "correct": 3,
+   "explanation": "«La forma de l'aigua» va guanyar quatre Oscar, inclosos millor pel·lícula i millor direcció."
+  }
+ ]
+}

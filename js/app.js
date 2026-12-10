@@ -50,6 +50,11 @@ function setTab(screen) {
 
 async function boot() {
   load();
+  // First launch on a phone set to Catalan: start in Catalan.
+  const st0 = getState();
+  if (!st0.onboarded && !st0.settings.langChosen && /^ca\b/i.test(navigator.language || '')) {
+    st0.settings.lang = 'ca';
+  }
   applyTheme();
   await initI18n(getState().settings.lang);
   document.title = t('app.name');

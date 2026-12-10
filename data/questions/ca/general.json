@@ -1,0 +1,757 @@
+{
+ "category": "general",
+ "lang": "ca",
+ "version": 1,
+ "questions": [
+  {
+   "id": "cul-001",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants dies té un any de traspàs?",
+   "answers": [
+    "365",
+    "364",
+    "367",
+    "366"
+   ],
+   "correct": 3,
+   "explanation": "Els anys de traspàs afegeixen el 29 de febrer per compensar que la Terra triga uns 365,25 dies a fer la volta al Sol."
+  },
+  {
+   "id": "cul-002",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va pintar «La Gioconda»?",
+   "answers": [
+    "Miquel Àngel",
+    "Leonardo da Vinci",
+    "Rafael",
+    "Sandro Botticelli"
+   ],
+   "correct": 1,
+   "explanation": "Leonardo da Vinci la va pintar a principis del segle XVI. Avui s'exposa al Museu del Louvre de París."
+  },
+  {
+   "id": "cul-003",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va escriure «Don Quixot de la Manxa»?",
+   "answers": [
+    "Lope de Vega",
+    "Francisco de Quevedo",
+    "Miguel de Cervantes",
+    "Luis de Góngora"
+   ],
+   "correct": 2,
+   "explanation": "Cervantes va publicar la primera part del Quixot el 1605 i la segona el 1615."
+  },
+  {
+   "id": "cul-004",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants colors es distingeixen tradicionalment a l'arc de Sant Martí?",
+   "answers": [
+    "5",
+    "6",
+    "8",
+    "7"
+   ],
+   "correct": 3,
+   "explanation": "Tradicionalment se'n distingeixen set: vermell, taronja, groc, verd, blau, anyil i violeta. La divisió ve d'Isaac Newton."
+  },
+  {
+   "id": "cul-005",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina llengua té més parlants nadius al món?",
+   "answers": [
+    "Castellà",
+    "Anglès",
+    "Hindi",
+    "Xinès mandarí"
+   ],
+   "correct": 3,
+   "explanation": "El xinès mandarí és la llengua amb més parlants nadius. El castellà ocupa el segon lloc."
+  },
+  {
+   "id": "cul-006",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la moneda del Japó?",
+   "answers": [
+    "El ien",
+    "El iuan",
+    "El won",
+    "La rupia"
+   ],
+   "correct": 0,
+   "explanation": "El ien és la moneda del Japó. El iuan és la de la Xina i el won, la de Corea del Sud."
+  },
+  {
+   "id": "cul-007",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants mesos de l'any tenen 31 dies?",
+   "answers": [
+    "7",
+    "6",
+    "5",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "Tenen 31 dies gener, març, maig, juliol, agost, octubre i desembre."
+  },
+  {
+   "id": "cul-008",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és l'animal més gran que existeix?",
+   "answers": [
+    "L'elefant africà",
+    "La balena blava",
+    "El tauró balena",
+    "La girafa"
+   ],
+   "correct": 1,
+   "explanation": "La balena blava pot superar els 30 metres de llargada i és l'animal més gran que es coneix, dinosaures inclosos."
+  },
+  {
+   "id": "cul-009",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin museu s'exposa «Las meninas», de Velázquez?",
+   "answers": [
+    "Museu del Prado",
+    "Museu del Louvre",
+    "Museu Reina Sofía",
+    "Museu Thyssen-Bornemisza"
+   ],
+   "correct": 0,
+   "explanation": "«Las meninas» (1656) és una de les obres més famoses del Museu del Prado, a Madrid."
+  },
+  {
+   "id": "cul-010",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina planta és un dels símbols d'Irlanda?",
+   "answers": [
+    "La rosa",
+    "El trèvol",
+    "El card",
+    "El narcís"
+   ],
+   "correct": 1,
+   "explanation": "El trèvol s'associa a sant Patrici, patró d'Irlanda. El card és símbol d'Escòcia i la rosa, d'Anglaterra."
+  },
+  {
+   "id": "cul-011",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és l'animal terrestre més ràpid?",
+   "answers": [
+    "El lleó",
+    "El guepard",
+    "L'antílop",
+    "El cavall"
+   ],
+   "correct": 1,
+   "explanation": "El guepard pot arribar a uns 100 km/h en curses curtes."
+  },
+  {
+   "id": "cul-012",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va escriure «Romeu i Julieta»?",
+   "answers": [
+    "William Shakespeare",
+    "Miguel de Cervantes",
+    "Molière",
+    "Charles Dickens"
+   ],
+   "correct": 0,
+   "explanation": "Shakespeare va escriure aquesta tragèdia cap al 1595. Transcorre a la ciutat italiana de Verona."
+  },
+  {
+   "id": "cul-013",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin color s'obté en barrejar pintura blava i groga?",
+   "answers": [
+    "Verd",
+    "Morat",
+    "Taronja",
+    "Marró"
+   ],
+   "correct": 0,
+   "explanation": "El blau i el groc donen verd. El morat surt del blau i el vermell, i el taronja, del vermell i el groc."
+  },
+  {
+   "id": "cul-014",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin país es troba el Taj Mahal?",
+   "answers": [
+    "Pakistan",
+    "Iran",
+    "Egipte",
+    "Índia"
+   ],
+   "correct": 3,
+   "explanation": "El Taj Mahal, a Agra, és un mausoleu de marbre blanc que l'emperador Shah Jahan va fer construir per a la seva esposa."
+  },
+  {
+   "id": "cul-015",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin instrument es fa servir per mesurar la temperatura?",
+   "answers": [
+    "El baròmetre",
+    "L'higròmetre",
+    "L'anemòmetre",
+    "El termòmetre"
+   ],
+   "correct": 3,
+   "explanation": "El termòmetre mesura la temperatura; el baròmetre, la pressió; l'higròmetre, la humitat; i l'anemòmetre, la velocitat del vent."
+  },
+  {
+   "id": "cul-016",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la llengua oficial del Brasil?",
+   "answers": [
+    "Portuguès",
+    "Castellà",
+    "Anglès",
+    "Francès"
+   ],
+   "correct": 0,
+   "explanation": "El Brasil va ser colònia portuguesa i és el país amb més parlants de portuguès del món."
+  },
+  {
+   "id": "cul-017",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin ocell es fa servir tradicionalment com a símbol de la pau?",
+   "answers": [
+    "L'àliga",
+    "El cigne",
+    "El colom blanc",
+    "El duc"
+   ],
+   "correct": 2,
+   "explanation": "El colom blanc amb una branca d'olivera és un símbol de pau molt antic. Picasso el va popularitzar en un famós cartell del 1949."
+  },
+  {
+   "id": "cul-018",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quant sumen sempre les cares oposades d'un dau normal de sis cares?",
+   "answers": [
+    "6",
+    "8",
+    "7",
+    "12"
+   ],
+   "correct": 2,
+   "explanation": "En un dau estàndard, l'1 és davant del 6, el 2 davant del 5 i el 3 davant del 4: sempre sumen 7."
+  },
+  {
+   "id": "cul-019",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin mamífer pon ous?",
+   "answers": [
+    "El ratpenat",
+    "El cangur",
+    "L'ornitorinc",
+    "El dofí"
+   ],
+   "correct": 2,
+   "explanation": "L'ornitorinc, d'Austràlia, és un dels pocs mamífers que ponen ous, juntament amb els equidnes."
+  },
+  {
+   "id": "cul-020",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va pintar el «Guernica»?",
+   "answers": [
+    "Salvador Dalí",
+    "Joan Miró",
+    "Pablo Picasso",
+    "Francisco de Goya"
+   ],
+   "correct": 2,
+   "explanation": "Picasso el va pintar el 1937 després del bombardeig de Guernica. Avui s'exposa al Museu Reina Sofía de Madrid."
+  },
+  {
+   "id": "cul-021",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «Cent anys de solitud»?",
+   "answers": [
+    "Mario Vargas Llosa",
+    "Gabriel García Márquez",
+    "Julio Cortázar",
+    "Jorge Luis Borges"
+   ],
+   "correct": 1,
+   "explanation": "El colombià García Márquez va publicar la novel·la el 1967 i va guanyar el Nobel de Literatura el 1982."
+  },
+  {
+   "id": "cul-022",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Amb quantes peces comença cada jugador una partida d'escacs?",
+   "answers": [
+    "12",
+    "18",
+    "20",
+    "16"
+   ],
+   "correct": 3,
+   "explanation": "Cada jugador té 16 peces: 8 peons, 2 torres, 2 cavalls, 2 alfils, 1 reina i 1 rei."
+  },
+  {
+   "id": "cul-023",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin arquitecte va dissenyar la Sagrada Família de Barcelona?",
+   "answers": [
+    "Santiago Calatrava",
+    "Antoni Gaudí",
+    "Lluís Domènech i Montaner",
+    "Josep Puig i Cadafalch"
+   ],
+   "correct": 1,
+   "explanation": "Gaudí va dedicar a la Sagrada Família més de 40 anys, fins a la seva mort el 1926. El temple encara està en construcció."
+  },
+  {
+   "id": "cul-024",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és l'únic mamífer capaç de volar de veritat?",
+   "answers": [
+    "L'esquirol volador",
+    "El ratpenat",
+    "El petaure del sucre",
+    "El colugo"
+   ],
+   "correct": 1,
+   "explanation": "Els ratpenats baten les ales per volar. L'esquirol volador, el petaure i el colugo només planen."
+  },
+  {
+   "id": "cul-025",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin país es va inventar el paper?",
+   "answers": [
+    "Xina",
+    "Egipte",
+    "Índia",
+    "Grècia"
+   ],
+   "correct": 0,
+   "explanation": "Segons la tradició, Cai Lun va perfeccionar la fabricació de paper a la Xina cap a l'any 105. El papir egipci és un material diferent."
+  },
+  {
+   "id": "cul-026",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin escriptor espanyol va guanyar el Premi Nobel de Literatura el 1989?",
+   "answers": [
+    "Camilo José Cela",
+    "Vicente Aleixandre",
+    "Juan Ramón Jiménez",
+    "Jacinto Benavente"
+   ],
+   "correct": 0,
+   "explanation": "Camilo José Cela, autor de «La familia de Pascual Duarte», va guanyar el Nobel el 1989. Aleixandre l'havia guanyat el 1977."
+  },
+  {
+   "id": "cul-027",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants anys són un lustre?",
+   "answers": [
+    "10",
+    "5",
+    "4",
+    "15"
+   ],
+   "correct": 1,
+   "explanation": "Un lustre són cinc anys; una dècada, deu; i un segle, cent."
+  },
+  {
+   "id": "cul-028",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com s'anomenen les noces que celebren 50 anys de matrimoni?",
+   "answers": [
+    "Noces de plata",
+    "Noces de diamant",
+    "Noces d'or",
+    "Noces de robí"
+   ],
+   "correct": 2,
+   "explanation": "Les noces de plata celebren 25 anys, les de robí 40, les d'or 50 i les de diamant 60."
+  },
+  {
+   "id": "cul-029",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin pintor es va tallar part d'una orella el 1888?",
+   "answers": [
+    "Paul Gauguin",
+    "Claude Monet",
+    "Salvador Dalí",
+    "Vincent van Gogh"
+   ],
+   "correct": 3,
+   "explanation": "Van Gogh es va ferir l'orella a Arle després d'una discussió amb Paul Gauguin i després es va pintar amb el cap embenat."
+  },
+  {
+   "id": "cul-030",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin museu de París té una gran piràmide de vidre a l'entrada?",
+   "answers": [
+    "El Louvre",
+    "El Museu d'Orsay",
+    "El Centre Pompidou",
+    "El Museu Rodin"
+   ],
+   "correct": 0,
+   "explanation": "La piràmide del Louvre, dissenyada per l'arquitecte I. M. Pei, es va inaugurar el 1989."
+  },
+  {
+   "id": "cul-031",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què signifiquen les sigles ONU?",
+   "answers": [
+    "Organització de les Nacions Unides",
+    "Oficina de Nacions Unificades",
+    "Organització de Nacions Universals",
+    "Ordre de les Nacions Unides"
+   ],
+   "correct": 0,
+   "explanation": "L'ONU es va fundar el 1945, després de la Segona Guerra Mundial. La seu és a Nova York."
+  },
+  {
+   "id": "cul-032",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin joc de taula es pot fer «escac i mat»?",
+   "answers": [
+    "Dames",
+    "Go",
+    "Escacs",
+    "Parxís"
+   ],
+   "correct": 2,
+   "explanation": "Escac i mat vol dir que el rei està atacat i no pot escapar: la partida s'acaba."
+  },
+  {
+   "id": "cul-033",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin animal apareix al logotip de l'organització ecologista WWF?",
+   "answers": [
+    "El coala",
+    "L'ós polar",
+    "El tigre",
+    "El panda gegant"
+   ],
+   "correct": 3,
+   "explanation": "El panda gegant és el símbol de WWF des de la seva fundació el 1961."
+  },
+  {
+   "id": "cul-034",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina escriptora va crear el detectiu Hercule Poirot?",
+   "answers": [
+    "Agatha Christie",
+    "Arthur Conan Doyle",
+    "Georges Simenon",
+    "Raymond Chandler"
+   ],
+   "correct": 0,
+   "explanation": "Agatha Christie va presentar Poirot el 1920 i el va fer protagonista de més de 30 novel·les."
+  },
+  {
+   "id": "cul-035",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la matèria primera principal del vidre?",
+   "answers": [
+    "Sorra de sílice",
+    "Argila",
+    "Sal",
+    "Carbó"
+   ],
+   "correct": 0,
+   "explanation": "El vidre es fabrica fonent sorra rica en sílice a temperatures altes, normalment amb sosa i calç."
+  },
+  {
+   "id": "cul-036",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quin any va obrir les portes el Museu del Prado?",
+   "answers": [
+    "1785",
+    "1868",
+    "1900",
+    "1819"
+   ],
+   "correct": 3,
+   "explanation": "El Prado es va inaugurar el 19 de novembre de 1819. L'edifici de Juan de Villanueva s'havia projectat el 1785 com a gabinet de ciències."
+  },
+  {
+   "id": "cul-037",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin escriptor portuguès va guanyar el Premi Nobel de Literatura el 1998?",
+   "answers": [
+    "José Saramago",
+    "Fernando Pessoa",
+    "António Lobo Antunes",
+    "Eça de Queirós"
+   ],
+   "correct": 0,
+   "explanation": "José Saramago, autor d'«Assaig sobre la ceguesa», és l'únic escriptor en llengua portuguesa que ha guanyat el Nobel de Literatura."
+  },
+  {
+   "id": "cul-038",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Com s'anomena la por intensa a les aranyes?",
+   "answers": [
+    "Agorafòbia",
+    "Aracnofòbia",
+    "Acrofòbia",
+    "Claustrofòbia"
+   ],
+   "correct": 1,
+   "explanation": "L'aracnofòbia és una de les fòbies més comunes. L'acrofòbia és la por a les altures i la claustrofòbia, als espais tancats."
+  },
+  {
+   "id": "cul-039",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin pintor va crear «La persistència de la memòria», el quadre dels rellotges tous?",
+   "answers": [
+    "Joan Miró",
+    "Pablo Picasso",
+    "Salvador Dalí",
+    "René Magritte"
+   ],
+   "correct": 2,
+   "explanation": "Dalí el va pintar el 1931. És una de les obres més famoses del surrealisme i és al MoMA de Nova York."
+  },
+  {
+   "id": "cul-040",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin alfabet es fa servir per escriure la llengua russa?",
+   "answers": [
+    "Grec",
+    "Llatí",
+    "Ciríl·lic",
+    "Àrab"
+   ],
+   "correct": 2,
+   "explanation": "L'alfabet ciríl·lic es va desenvolupar al segle IX i també el fan servir el búlgar, el serbi i l'ucraïnès, entre d'altres."
+  },
+  {
+   "id": "cul-041",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Què vol dir l'expressió llatina «carpe diem»?",
+   "answers": [
+    "Coneix-te a tu mateix",
+    "La sort està tirada",
+    "Divideix i venceràs",
+    "Aprofita el dia"
+   ],
+   "correct": 3,
+   "explanation": "«Carpe diem» prové d'un poema de l'autor romà Horaci i anima a gaudir del present."
+  },
+  {
+   "id": "cul-042",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Què és un palíndrom?",
+   "answers": [
+    "Una paraula que conté totes les vocals",
+    "Una paraula o frase que es llegeix igual al revés",
+    "Una paraula amb dos significats",
+    "Una paraula d'origen grec"
+   ],
+   "correct": 1,
+   "explanation": "«Radar» i «Senén té sis nens i set nenes» són palíndroms: es llegeixen igual d'esquerra a dreta que al revés."
+  },
+  {
+   "id": "cul-043",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és l'obra més famosa de Dante Alighieri?",
+   "answers": [
+    "El Decameró",
+    "El Cançoner",
+    "La Divina Comèdia",
+    "El príncep"
+   ],
+   "correct": 2,
+   "explanation": "La Divina Comèdia narra un viatge per l'Infern, el Purgatori i el Paradís. El Decameró és de Boccaccio i El príncep, de Maquiavel."
+  },
+  {
+   "id": "cul-044",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin escultor va crear «El pensador»?",
+   "answers": [
+    "Miquel Àngel",
+    "Gian Lorenzo Bernini",
+    "Auguste Rodin",
+    "Antonio Canova"
+   ],
+   "correct": 2,
+   "explanation": "Rodin va concebre «El pensador» com a part de «La porta de l'Infern», inspirada en la Divina Comèdia."
+  },
+  {
+   "id": "cul-045",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin és el plural correcte d'«examen»?",
+   "answers": [
+    "Examens",
+    "Exàmens",
+    "Exàmenes",
+    "Examen"
+   ],
+   "correct": 1,
+   "explanation": "El plural és «exàmens»: en afegir-hi la -s la paraula passa a ser esdrúixola i ha de portar accent."
+  },
+  {
+   "id": "cul-046",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin pintor va crear «El jardí de les delícies», que s'exposa al Prado?",
+   "answers": [
+    "El Bosch",
+    "Pieter Brueghel el Vell",
+    "Albrecht Dürer",
+    "Jan van Eyck"
+   ],
+   "correct": 0,
+   "explanation": "El Bosch, pintor flamenc, el va pintar cap al 1500. Felip II va ser un gran admirador de la seva obra."
+  },
+  {
+   "id": "cul-047",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina d'aquestes paraules és aguda?",
+   "answers": [
+    "Camió",
+    "Arbre",
+    "Llapis",
+    "Música"
+   ],
+   "correct": 0,
+   "explanation": "Les paraules agudes porten l'accent a l'última síl·laba: ca-MIÓ. Arbre i llapis són planes i música és esdrúixola."
+  },
+  {
+   "id": "cul-048",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui va escriure la novel·la «Frankenstein» (1818)?",
+   "answers": [
+    "Jane Austen",
+    "Emily Brontë",
+    "Mary Shelley",
+    "Virginia Woolf"
+   ],
+   "correct": 2,
+   "explanation": "Mary Shelley la va començar a escriure amb només 18 anys durant un estiu a Suïssa, en un repte per escriure històries de terror."
+  },
+  {
+   "id": "cul-049",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin filòsof grec va ser mestre d'Alexandre el Gran?",
+   "answers": [
+    "Plató",
+    "Aristòtil",
+    "Sòcrates",
+    "Pitàgores"
+   ],
+   "correct": 1,
+   "explanation": "Aristòtil, deixeble de Plató, va ser tutor del jove Alexandre a Macedònia."
+  },
+  {
+   "id": "cul-050",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin escriptor argentí va escriure «El Aleph»?",
+   "answers": [
+    "Jorge Luis Borges",
+    "Julio Cortázar",
+    "Ernesto Sabato",
+    "Adolfo Bioy Casares"
+   ],
+   "correct": 0,
+   "explanation": "«El Aleph» (1949) és un llibre de contes de Borges. El relat principal tracta d'un punt que conté tots els punts de l'univers."
+  }
+ ]
+}

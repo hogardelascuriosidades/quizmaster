@@ -1,0 +1,1157 @@
+{
+ "category": "geography",
+ "lang": "ca",
+ "version": 1,
+ "questions": [
+  {
+   "id": "geo-001",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital d'Austràlia?",
+   "answers": [
+    "Sydney",
+    "Melbourne",
+    "Canberra",
+    "Perth"
+   ],
+   "correct": 2,
+   "explanation": "Canberra es va triar com a capital el 1908 com a solució intermèdia entre Sydney i Melbourne, que rivalitzaven per ser-ho."
+  },
+  {
+   "id": "geo-002",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és el riu més llarg de la península Ibèrica?",
+   "answers": [
+    "Ebre",
+    "Tajo",
+    "Duero",
+    "Guadalquivir"
+   ],
+   "correct": 1,
+   "explanation": "El Tajo recorre uns 1.000 km des de la serra d'Albarrasí fins a Lisboa, on desemboca a l'oceà Atlàntic."
+  },
+  {
+   "id": "geo-003",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és l'oceà més gran de la Terra?",
+   "answers": [
+    "Atlàntic",
+    "Índic",
+    "Pacífic",
+    "Àrtic"
+   ],
+   "correct": 2,
+   "explanation": "El Pacífic cobreix aproximadament un terç de la superfície del planeta, més que totes les terres emergides juntes."
+  },
+  {
+   "id": "geo-004",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital del Canadà?",
+   "answers": [
+    "Ottawa",
+    "Toronto",
+    "Mont-real",
+    "Vancouver"
+   ],
+   "correct": 0,
+   "explanation": "Ottawa és la capital del Canadà des del 1857, tot i que Toronto és la ciutat més poblada del país."
+  },
+  {
+   "id": "geo-005",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin continent es troba la major part d'Egipte?",
+   "answers": [
+    "Àfrica",
+    "Àsia",
+    "Europa",
+    "Oceania"
+   ],
+   "correct": 0,
+   "explanation": "Gairebé tot Egipte és a l'Àfrica; només la península del Sinaí, a l'altra banda del canal de Suez, pertany a l'Àsia."
+  },
+  {
+   "id": "geo-006",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té forma de bota al mapa?",
+   "answers": [
+    "Itàlia",
+    "Grècia",
+    "Portugal",
+    "Croàcia"
+   ],
+   "correct": 0,
+   "explanation": "La península Itàlica recorda una bota que sembla que doni una puntada de peu a l'illa de Sicília."
+  },
+  {
+   "id": "geo-007",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la muntanya més alta del món sobre el nivell del mar?",
+   "answers": [
+    "K2",
+    "Everest",
+    "Kangchenjunga",
+    "Aconcagua"
+   ],
+   "correct": 1,
+   "explanation": "L'Everest, a la frontera entre el Nepal i la Xina, fa 8.849 metres segons el mesurament conjunt publicat el 2020."
+  },
+  {
+   "id": "geo-008",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital del Japó?",
+   "answers": [
+    "Kyoto",
+    "Tòquio",
+    "Osaka",
+    "Hiroshima"
+   ],
+   "correct": 1,
+   "explanation": "Tòquio és la capital del Japó des del 1868; abans la seu imperial era a Kyoto."
+  },
+  {
+   "id": "geo-009",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és el desert càlid més gran del món?",
+   "answers": [
+    "Gobi",
+    "Kalahari",
+    "Atacama",
+    "Sàhara"
+   ],
+   "correct": 3,
+   "explanation": "El Sàhara ocupa uns 9 milions de km² al nord de l'Àfrica. Si es compten els deserts freds, el més gran és l'Antàrtida."
+  },
+  {
+   "id": "geo-010",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital de Portugal?",
+   "answers": [
+    "Porto",
+    "Lisboa",
+    "Coïmbra",
+    "Braga"
+   ],
+   "correct": 1,
+   "explanation": "Lisboa, a la vora de l'estuari del Tajo, és una de les capitals més antigues de l'Europa occidental."
+  },
+  {
+   "id": "geo-011",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és el país més extens del món?",
+   "answers": [
+    "Canadà",
+    "Xina",
+    "Rússia",
+    "Estats Units"
+   ],
+   "correct": 2,
+   "explanation": "Rússia supera els 17 milions de km², gairebé el doble que el Canadà, el segon país més extens."
+  },
+  {
+   "id": "geo-012",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país porta una fulla d'auró vermella a la bandera?",
+   "answers": [
+    "Canadà",
+    "Suïssa",
+    "Àustria",
+    "Noruega"
+   ],
+   "correct": 0,
+   "explanation": "La fulla d'auró és símbol del Canadà i apareix a la seva bandera des del 1965."
+  },
+  {
+   "id": "geo-013",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quina ciutat es troba la Torre Eiffel?",
+   "answers": [
+    "Lió",
+    "Marsella",
+    "París",
+    "Brussel·les"
+   ],
+   "correct": 2,
+   "explanation": "La Torre Eiffel es va construir a París per a l'Exposició Universal del 1889."
+  },
+  {
+   "id": "geo-014",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin riu travessa la ciutat de Londres?",
+   "answers": [
+    "Sena",
+    "Danubi",
+    "Rin",
+    "Tàmesi"
+   ],
+   "correct": 3,
+   "explanation": "El Tàmesi travessa Londres i desemboca al mar del Nord. El Sena és el riu de París."
+  },
+  {
+   "id": "geo-015",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital de l'Argentina?",
+   "answers": [
+    "Buenos Aires",
+    "Córdoba",
+    "Rosario",
+    "Montevideo"
+   ],
+   "correct": 0,
+   "explanation": "Buenos Aires és a la vora del Río de la Plata. Montevideo, a l'altra riba, és la capital de l'Uruguai."
+  },
+  {
+   "id": "geo-016",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quins dos oceans uneix el canal de Panamà?",
+   "answers": [
+    "L'Atlàntic i l'Índic",
+    "El Pacífic i l'Índic",
+    "L'Atlàntic i el Pacífic",
+    "L'Àrtic i l'Atlàntic"
+   ],
+   "correct": 2,
+   "explanation": "El canal de Panamà, inaugurat el 1914, permet als vaixells passar de l'Atlàntic al Pacífic sense voltar Sud-amèrica."
+  },
+  {
+   "id": "geo-017",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital del Marroc?",
+   "answers": [
+    "Rabat",
+    "Casablanca",
+    "Marràqueix",
+    "Fes"
+   ],
+   "correct": 0,
+   "explanation": "Rabat és la capital política del Marroc, tot i que Casablanca és la ciutat més gran i el centre econòmic."
+  },
+  {
+   "id": "geo-018",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital de Turquia?",
+   "answers": [
+    "Istanbul",
+    "Ankara",
+    "Esmirna",
+    "Antalya"
+   ],
+   "correct": 1,
+   "explanation": "Ankara és la capital de Turquia des del 1923. Istanbul és la ciutat més poblada, però no la capital."
+  },
+  {
+   "id": "geo-019",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin estret separa Espanya del Marroc?",
+   "answers": [
+    "Estret del Bòsfor",
+    "Estret de Magalhães",
+    "Estret de Gibraltar",
+    "Estret d'Ormuz"
+   ],
+   "correct": 2,
+   "explanation": "L'estret de Gibraltar uneix la Mediterrània amb l'Atlàntic i al seu punt més estret fa uns 14 km."
+  },
+  {
+   "id": "geo-020",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el llac més profund del món?",
+   "answers": [
+    "Tanganyika",
+    "Baikal",
+    "Superior",
+    "Titicaca"
+   ],
+   "correct": 1,
+   "explanation": "El llac Baikal, a Sibèria, arriba a uns 1.640 metres de fondària i conté prop d'una cinquena part de l'aigua dolça superficial del planeta."
+  },
+  {
+   "id": "geo-021",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital de Nova Zelanda?",
+   "answers": [
+    "Auckland",
+    "Christchurch",
+    "Queenstown",
+    "Wellington"
+   ],
+   "correct": 3,
+   "explanation": "Wellington, a l'extrem sud de l'illa del Nord, és la capital des del 1865. Auckland és la ciutat més poblada."
+  },
+  {
+   "id": "geo-022",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quin mar desemboca el riu Danubi?",
+   "answers": [
+    "Mar Bàltic",
+    "Mar Adriàtic",
+    "Mar del Nord",
+    "Mar Negre"
+   ],
+   "correct": 3,
+   "explanation": "El Danubi neix a la Selva Negra alemanya i desemboca al mar Negre formant un gran delta entre Romania i Ucraïna."
+  },
+  {
+   "id": "geo-023",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina serralada separa la península Ibèrica de la resta d'Europa?",
+   "answers": [
+    "Alps",
+    "Serralada Cantàbrica",
+    "Sistema Central",
+    "Pirineus"
+   ],
+   "correct": 3,
+   "explanation": "Els Pirineus s'estenen uns 430 km entre el mar Cantàbric i la Mediterrània, al llarg de la frontera entre Espanya i França."
+  },
+  {
+   "id": "geo-024",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el país més petit del món?",
+   "answers": [
+    "Mònaco",
+    "San Marino",
+    "Ciutat del Vaticà",
+    "Liechtenstein"
+   ],
+   "correct": 2,
+   "explanation": "La Ciutat del Vaticà, dins de Roma, fa uns 0,44 km². Mònaco és el segon més petit."
+  },
+  {
+   "id": "geo-025",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital del Brasil?",
+   "answers": [
+    "Rio de Janeiro",
+    "Brasília",
+    "São Paulo",
+    "Salvador"
+   ],
+   "correct": 1,
+   "explanation": "Brasília es va construir a l'interior del país i es va inaugurar com a capital el 1960, en substitució de Rio de Janeiro."
+  },
+  {
+   "id": "geo-026",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin d'aquests països no té sortida al mar?",
+   "answers": [
+    "Xile",
+    "Perú",
+    "Bolívia",
+    "Equador"
+   ],
+   "correct": 2,
+   "explanation": "Bolívia va perdre la costa a la guerra del Pacífic (1879-1884) i des d'aleshores no té sortida al mar."
+  },
+  {
+   "id": "geo-027",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és l'illa més gran del món?",
+   "answers": [
+    "Groenlàndia",
+    "Nova Guinea",
+    "Borneo",
+    "Madagascar"
+   ],
+   "correct": 0,
+   "explanation": "Groenlàndia té uns 2,1 milions de km². Austràlia és més gran, però es considera un continent."
+  },
+  {
+   "id": "geo-028",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el riu més cabalós del món?",
+   "answers": [
+    "Amazones",
+    "Nil",
+    "Iang-tsé",
+    "Mississipí"
+   ],
+   "correct": 0,
+   "explanation": "L'Amazones aboca a l'oceà més aigua que els set rius més cabalosos següents junts."
+  },
+  {
+   "id": "geo-029",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quina ciutat tenen la seu el Govern i el Parlament de Suïssa?",
+   "answers": [
+    "Zuric",
+    "Ginebra",
+    "Basilea",
+    "Berna"
+   ],
+   "correct": 3,
+   "explanation": "Berna és la «ciutat federal» de Suïssa, on es reuneixen el Govern i el Parlament, tot i que Zuric és la ciutat més gran."
+  },
+  {
+   "id": "geo-030",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té un cedre al centre de la bandera?",
+   "answers": [
+    "Líban",
+    "Síria",
+    "Jordània",
+    "Xipre"
+   ],
+   "correct": 0,
+   "explanation": "El cedre del Líban simbolitza la longevitat i la fortalesa, i apareix entre dues franges vermelles a la bandera libanesa."
+  },
+  {
+   "id": "geo-031",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té l'única bandera nacional que no té forma de quadrilàter?",
+   "answers": [
+    "Suïssa",
+    "Nepal",
+    "Bhutan",
+    "Ciutat del Vaticà"
+   ],
+   "correct": 1,
+   "explanation": "La bandera del Nepal està formada per dos triangles superposats que representen els cims de l'Himàlaia."
+  },
+  {
+   "id": "geo-032",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quins dos països comparteixen la frontera terrestre més llarga del món?",
+   "answers": [
+    "Rússia i la Xina",
+    "Canadà i els Estats Units",
+    "Rússia i el Kazakhstan",
+    "Xile i l'Argentina"
+   ],
+   "correct": 1,
+   "explanation": "La frontera entre el Canadà i els Estats Units fa gairebé 9.000 km si s'hi inclou la d'Alaska."
+  },
+  {
+   "id": "geo-033",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital de Kenya?",
+   "answers": [
+    "Mombasa",
+    "Kampala",
+    "Addis Abeba",
+    "Nairobi"
+   ],
+   "correct": 3,
+   "explanation": "Nairobi és la capital de Kenya. Kampala és la capital d'Uganda i Addis Abeba la d'Etiòpia."
+  },
+  {
+   "id": "geo-034",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país sud-americà pren el nom de la línia imaginària que el travessa?",
+   "answers": [
+    "Colòmbia",
+    "Perú",
+    "Equador",
+    "Veneçuela"
+   ],
+   "correct": 2,
+   "explanation": "La línia de l'equador travessa el país molt a prop de Quito, la capital, i li va donar nom el 1830."
+  },
+  {
+   "id": "geo-035",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin continent es troba el desert d'Atacama?",
+   "answers": [
+    "Àfrica",
+    "Amèrica del Sud",
+    "Àsia",
+    "Oceania"
+   ],
+   "correct": 1,
+   "explanation": "El desert d'Atacama, al nord de Xile, és el desert no polar més sec del món."
+  },
+  {
+   "id": "geo-036",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la capital del Kazakhstan?",
+   "answers": [
+    "Astana",
+    "Almati",
+    "Taixkent",
+    "Bixkek"
+   ],
+   "correct": 0,
+   "explanation": "Astana és la capital des del 1997, quan va substituir Almati. Entre el 2019 i el 2022 es va dir Nursultan."
+  },
+  {
+   "id": "geo-037",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la muntanya més alta de l'Àfrica?",
+   "answers": [
+    "Mont Kenya",
+    "Mont Stanley",
+    "Kilimanjaro",
+    "Toubkal"
+   ],
+   "correct": 2,
+   "explanation": "El Kilimanjaro, a Tanzània, és un volcà de 5.895 metres i el cim més alt del continent africà."
+  },
+  {
+   "id": "geo-038",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la capital de Myanmar (Birmània)?",
+   "answers": [
+    "Yangon",
+    "Naypyidaw",
+    "Mandalay",
+    "Bangkok"
+   ],
+   "correct": 1,
+   "explanation": "Naypyidaw va substituir Yangon com a capital entre el 2005 i el 2006. Bangkok és la capital de Tailàndia."
+  },
+  {
+   "id": "geo-039",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país abasta més fusos horaris comptant-hi els territoris d'ultramar?",
+   "answers": [
+    "França",
+    "Rússia",
+    "Estats Units",
+    "Regne Unit"
+   ],
+   "correct": 0,
+   "explanation": "Gràcies a territoris com la Polinèsia Francesa o Nova Caledònia, França abasta 12 fusos horaris; Rússia en té 11."
+  },
+  {
+   "id": "geo-040",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la capital del Bhutan?",
+   "answers": [
+    "Katmandú",
+    "Thimphu",
+    "Dhaka",
+    "Paro"
+   ],
+   "correct": 1,
+   "explanation": "Thimphu és la capital del Bhutan. Katmandú és la capital del Nepal i Dhaka la de Bangladesh."
+  },
+  {
+   "id": "geo-041",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin riu forma bona part de la frontera entre els Estats Units i Mèxic?",
+   "answers": [
+    "Río Bravo",
+    "Riu Colorado",
+    "Riu Mississipí",
+    "Riu Pecos"
+   ],
+   "correct": 0,
+   "explanation": "El Río Bravo, anomenat Rio Grande als Estats Units, marca uns 2.000 km de la frontera entre tots dos països."
+  },
+  {
+   "id": "geo-042",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin és el llac més gran de l'Àfrica?",
+   "answers": [
+    "Llac Tanganyika",
+    "Llac Victòria",
+    "Llac Malawi",
+    "Llac Txad"
+   ],
+   "correct": 1,
+   "explanation": "El llac Victòria, compartit per Uganda, Kenya i Tanzània, té uns 68.000 km² i és una de les fonts del Nil."
+  },
+  {
+   "id": "geo-043",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la capital de Mongòlia?",
+   "answers": [
+    "Astana",
+    "Bixkek",
+    "Hohhot",
+    "Ulan Bator"
+   ],
+   "correct": 3,
+   "explanation": "Ulan Bator concentra gairebé la meitat de la població de Mongòlia i és una de les capitals més fredes del món."
+  },
+  {
+   "id": "geo-044",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país està completament envoltat per Sud-àfrica?",
+   "answers": [
+    "Lesotho",
+    "Eswatini",
+    "Botswana",
+    "Namíbia"
+   ],
+   "correct": 0,
+   "explanation": "Lesotho és un enclavament envoltat completament per Sud-àfrica. Eswatini, en canvi, també limita amb Moçambic."
+  },
+  {
+   "id": "geo-045",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quin país es troba el salar d'Uyuni, el desert de sal més gran del món?",
+   "answers": [
+    "Xile",
+    "Argentina",
+    "Perú",
+    "Bolívia"
+   ],
+   "correct": 3,
+   "explanation": "El salar d'Uyuni, a l'altiplà bolivià, ocupa més de 10.000 km² a uns 3.650 metres d'altitud."
+  },
+  {
+   "id": "geo-046",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin estret separa l'Àsia de l'Amèrica?",
+   "answers": [
+    "Estret de Magalhães",
+    "Estret de Malacca",
+    "Estret d'Ormuz",
+    "Estret de Bering"
+   ],
+   "correct": 3,
+   "explanation": "L'estret de Bering separa Rússia d'Alaska; al seu punt més estret fa uns 82 km."
+  },
+  {
+   "id": "geo-047",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin és el riu més llarg d'Europa?",
+   "answers": [
+    "Danubi",
+    "Dnièper",
+    "Volga",
+    "Rin"
+   ],
+   "correct": 2,
+   "explanation": "El Volga recorre uns 3.500 km per Rússia i desemboca al mar Caspi."
+  },
+  {
+   "id": "geo-048",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "De quin país és capital Ouagadougou?",
+   "answers": [
+    "Mali",
+    "Burkina Faso",
+    "Níger",
+    "Senegal"
+   ],
+   "correct": 1,
+   "explanation": "Ouagadougou és la capital de Burkina Faso. Les capitals de Mali, el Níger i el Senegal són Bamako, Niamey i Dakar."
+  },
+  {
+   "id": "geo-049",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin és el segon país més extens d'Amèrica del Sud?",
+   "answers": [
+    "Perú",
+    "Colòmbia",
+    "Bolívia",
+    "Argentina"
+   ],
+   "correct": 3,
+   "explanation": "L'Argentina, amb uns 2,8 milions de km², és el segon país més gran de Sud-amèrica, després del Brasil."
+  },
+  {
+   "id": "geo-050",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país mostra un fusell a la bandera?",
+   "answers": [
+    "Angola",
+    "Moçambic",
+    "Zimbàbue",
+    "Zàmbia"
+   ],
+   "correct": 1,
+   "explanation": "La bandera de Moçambic mostra un fusell AK-47 creuat amb una aixada sobre un llibre, símbols de defensa, treball i educació."
+  },
+  {
+   "id": "geo-051",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Països Baixos",
+    "Itàlia",
+    "França",
+    "Rússia"
+   ],
+   "correct": 2,
+   "explanation": "La bandera tricolor blava, blanca i vermella de França es va adoptar durant la Revolució Francesa.",
+   "image": "assets/q/flags/fr.svg"
+  },
+  {
+   "id": "geo-052",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Irlanda",
+    "Itàlia",
+    "Mèxic",
+    "Hongria"
+   ],
+   "correct": 1,
+   "explanation": "El verd, el blanc i el vermell de la bandera italiana s'utilitzen des de finals del segle XVIII. Mèxic fa servir els mateixos colors, amb l'escut al centre.",
+   "image": "assets/q/flags/it.svg"
+  },
+  {
+   "id": "geo-053",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Bèlgica",
+    "Espanya",
+    "Alemanya",
+    "Colòmbia"
+   ],
+   "correct": 2,
+   "explanation": "Els colors negre, vermell i or es remunten als moviments per la unitat alemanya del segle XIX.",
+   "image": "assets/q/flags/de.svg"
+  },
+  {
+   "id": "geo-054",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Itàlia",
+    "Irlanda",
+    "Índia",
+    "Nigèria"
+   ],
+   "correct": 1,
+   "explanation": "El verd representa la tradició catòlica, el taronja la protestant i el blanc, la pau entre totes dues.",
+   "image": "assets/q/flags/ie.svg"
+  },
+  {
+   "id": "geo-055",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Alemanya",
+    "Bèlgica",
+    "Espanya",
+    "Colòmbia"
+   ],
+   "correct": 1,
+   "explanation": "Els colors de Bèlgica provenen de l'escut de l'antic ducat de Brabant. A diferència de l'alemanya, les franges són verticals.",
+   "image": "assets/q/flags/be.svg"
+  },
+  {
+   "id": "geo-056",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "França",
+    "Rússia",
+    "Països Baixos",
+    "Croàcia"
+   ],
+   "correct": 2,
+   "explanation": "És una de les banderes tricolors més antigues. La franja superior originalment era taronja, el color de la casa d'Orange.",
+   "image": "assets/q/flags/nl.svg"
+  },
+  {
+   "id": "geo-057",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Polònia",
+    "Indonèsia",
+    "Àustria",
+    "Dinamarca"
+   ],
+   "correct": 2,
+   "explanation": "Segons la llegenda, la túnica blanca del duc Leopold V va quedar tenyida de sang excepte sota el cinturó; d'aquí el vermell, blanc i vermell.",
+   "image": "assets/q/flags/at.svg"
+  },
+  {
+   "id": "geo-058",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Polònia",
+    "Indonèsia",
+    "Mònaco",
+    "Àustria"
+   ],
+   "correct": 0,
+   "explanation": "Polònia porta el blanc a dalt i el vermell a baix. Indonèsia i Mònaco fan servir els mateixos colors, però amb el vermell a dalt.",
+   "image": "assets/q/flags/pl.svg"
+  },
+  {
+   "id": "geo-059",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Suècia",
+    "Kazakhstan",
+    "Romania",
+    "Ucraïna"
+   ],
+   "correct": 3,
+   "explanation": "El blau sobre el groc se sol interpretar com el cel sobre els camps de blat.",
+   "image": "assets/q/flags/ua.svg"
+  },
+  {
+   "id": "geo-060",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Bangladesh",
+    "Japó",
+    "Corea del Sud",
+    "Xina"
+   ],
+   "correct": 1,
+   "explanation": "La bandera del Japó s'anomena Hinomaru, «cercle del sol», i representa el sol naixent.",
+   "image": "assets/q/flags/jp.svg"
+  },
+  {
+   "id": "geo-061",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Bangladesh",
+    "Japó",
+    "Palau",
+    "Pakistan"
+   ],
+   "correct": 0,
+   "explanation": "El cercle vermell està una mica desplaçat cap al pal perquè sembli centrat quan la bandera oneja.",
+   "image": "assets/q/flags/bd.svg"
+  },
+  {
+   "id": "geo-062",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Finlàndia",
+    "Suècia",
+    "Noruega",
+    "Dinamarca"
+   ],
+   "correct": 1,
+   "explanation": "La creu groga sobre blau és una creu nòrdica, desplaçada cap al pal com a les banderes dels seus veïns.",
+   "image": "assets/q/flags/se.svg"
+  },
+  {
+   "id": "geo-063",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Islàndia",
+    "Noruega",
+    "Dinamarca",
+    "Finlàndia"
+   ],
+   "correct": 1,
+   "explanation": "Noruega combina la creu nòrdica amb el vermell, el blanc i el blau. Islàndia fa servir els mateixos colors, però amb el fons blau.",
+   "image": "assets/q/flags/no.svg"
+  },
+  {
+   "id": "geo-064",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Suïssa",
+    "Dinamarca",
+    "Noruega",
+    "Suècia"
+   ],
+   "correct": 1,
+   "explanation": "La bandera danesa, el Dannebrog, es considera la bandera nacional en ús continu més antiga del món.",
+   "image": "assets/q/flags/dk.svg"
+  },
+  {
+   "id": "geo-065",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Suècia",
+    "Grècia",
+    "Finlàndia",
+    "Islàndia"
+   ],
+   "correct": 2,
+   "explanation": "Se sol dir que el blau de la bandera finlandesa representa els seus milers de llacs i el blanc, la neu.",
+   "image": "assets/q/flags/fi.svg"
+  },
+  {
+   "id": "geo-066",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Dinamarca",
+    "Àustria",
+    "Tonga",
+    "Suïssa"
+   ],
+   "correct": 3,
+   "explanation": "Suïssa i la Ciutat del Vaticà són els dos únics països amb bandera nacional quadrada.",
+   "image": "assets/q/flags/ch.svg"
+  },
+  {
+   "id": "geo-067",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Israel",
+    "Uruguai",
+    "Grècia",
+    "Finlàndia"
+   ],
+   "correct": 2,
+   "explanation": "Les seves nou franges s'associen tradicionalment a les síl·labes del lema «Llibertat o mort» en grec.",
+   "image": "assets/q/flags/gr.svg"
+  },
+  {
+   "id": "geo-068",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Veneçuela",
+    "Equador",
+    "Romania",
+    "Colòmbia"
+   ],
+   "correct": 3,
+   "explanation": "A la bandera de Colòmbia la franja groga ocupa la meitat superior. Veneçuela i l'Equador fan servir colors semblants.",
+   "image": "assets/q/flags/co.svg"
+  },
+  {
+   "id": "geo-069",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Països Baixos",
+    "Rússia",
+    "França",
+    "Eslovàquia"
+   ],
+   "correct": 1,
+   "explanation": "El blanc, blau i vermell ja s'utilitzava en temps dels tsars i va tornar a ser la bandera del país el 1991.",
+   "image": "assets/q/flags/ru.svg"
+  },
+  {
+   "id": "geo-070",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Hongria",
+    "Itàlia",
+    "Bulgària",
+    "Iran"
+   ],
+   "correct": 0,
+   "explanation": "Hongria fa servir vermell, blanc i verd en franges horitzontals; Itàlia fa servir els mateixos colors en vertical.",
+   "image": "assets/q/flags/hu.svg"
+  },
+  {
+   "id": "geo-071",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Tunísia",
+    "Pakistan",
+    "Azerbaidjan",
+    "Turquia"
+   ],
+   "correct": 3,
+   "explanation": "La mitja lluna i l'estrella blanques sobre fons vermell ja s'utilitzaven en temps de l'Imperi otomà.",
+   "image": "assets/q/flags/tr.svg"
+  },
+  {
+   "id": "geo-072",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Xile",
+    "Cuba",
+    "Puerto Rico",
+    "Panamà"
+   ],
+   "correct": 0,
+   "explanation": "La bandera de Xile, coneguda com «l'Estrella Solitària», es va adoptar el 1817.",
+   "image": "assets/q/flags/cl.svg"
+  },
+  {
+   "id": "geo-073",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Xina",
+    "Marroc",
+    "Corea del Nord",
+    "Vietnam"
+   ],
+   "correct": 3,
+   "explanation": "Les cinc puntes de l'estrella groga representen pagesos, obrers, intel·lectuals, joves i soldats.",
+   "image": "assets/q/flags/vn.svg"
+  },
+  {
+   "id": "geo-074",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Noruega",
+    "Dinamarca",
+    "Islàndia",
+    "Illes Fèroe"
+   ],
+   "correct": 2,
+   "explanation": "Islàndia fa servir una creu vermella amb vora blanca sobre fons blau: els colors de Noruega, però invertits.",
+   "image": "assets/q/flags/is.svg"
+  },
+  {
+   "id": "geo-075",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Letònia",
+    "Lituània",
+    "Finlàndia",
+    "Estònia"
+   ],
+   "correct": 3,
+   "explanation": "Segons la interpretació més estesa, el blau és el cel, el negre la terra i el blanc, la neu i l'esperança.",
+   "image": "assets/q/flags/ee.svg"
+  }
+ ]
+}

@@ -1,0 +1,757 @@
+{
+ "category": "history",
+ "lang": "ca",
+ "version": 1,
+ "questions": [
+  {
+   "id": "his-001",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin any va arribar Cristòfor Colom a Amèrica?",
+   "answers": [
+    "1500",
+    "1492",
+    "1488",
+    "1519"
+   ],
+   "correct": 1,
+   "explanation": "Colom va desembarcar el 12 d'octubre de 1492 en una illa de les Bahames que va anomenar San Salvador."
+  },
+  {
+   "id": "his-002",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina civilització va construir les piràmides de Gizeh?",
+   "answers": [
+    "L'egípcia",
+    "La maia",
+    "La romana",
+    "La persa"
+   ],
+   "correct": 0,
+   "explanation": "Les piràmides de Gizeh es van aixecar fa uns 4.500 anys com a tombes dels faraons Kheops, Khefren i Micerí."
+  },
+  {
+   "id": "his-003",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin any va caure el Mur de Berlín?",
+   "answers": [
+    "1989",
+    "1991",
+    "1985",
+    "1975"
+   ],
+   "correct": 0,
+   "explanation": "El Mur va caure el 9 de novembre de 1989. Alemanya es va reunificar menys d'un any després, l'octubre del 1990."
+  },
+  {
+   "id": "his-004",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va ser el primer ésser humà a trepitjar la Lluna?",
+   "answers": [
+    "Buzz Aldrin",
+    "Iuri Gagarin",
+    "Michael Collins",
+    "Neil Armstrong"
+   ],
+   "correct": 3,
+   "explanation": "Neil Armstrong va trepitjar la Lluna el 20 de juliol de 1969 durant la missió Apollo 11. Gagarin va ser el primer humà a l'espai."
+  },
+  {
+   "id": "his-005",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomenaven els reis de l'antic Egipte?",
+   "answers": [
+    "Tsars",
+    "Soldans",
+    "Faraons",
+    "Xòguns"
+   ],
+   "correct": 2,
+   "explanation": "Els faraons eren considerats intermediaris entre els déus i el poble egipci."
+  },
+  {
+   "id": "his-006",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin any va acabar la Segona Guerra Mundial?",
+   "answers": [
+    "1945",
+    "1944",
+    "1939",
+    "1950"
+   ],
+   "correct": 0,
+   "explanation": "La guerra va acabar el 1945: Alemanya es va rendir al maig i el Japó, al setembre."
+  },
+  {
+   "id": "his-007",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin poble va construir la ciutadella de Machu Picchu?",
+   "answers": [
+    "Els inques",
+    "Els asteques",
+    "Els maies",
+    "Els olmeques"
+   ],
+   "correct": 0,
+   "explanation": "Machu Picchu la van construir els inques al segle XV als Andes del Perú."
+  },
+  {
+   "id": "his-008",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin any va començar la Revolució Francesa?",
+   "answers": [
+    "1776",
+    "1815",
+    "1789",
+    "1848"
+   ],
+   "correct": 2,
+   "explanation": "La presa de la Bastilla, el 14 de juliol de 1789, és el símbol de l'inici de la Revolució Francesa."
+  },
+  {
+   "id": "his-009",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin famós transatlàntic es va enfonsar el 1912 després de xocar amb un iceberg?",
+   "answers": [
+    "Lusitania",
+    "Bismarck",
+    "Mayflower",
+    "Titanic"
+   ],
+   "correct": 3,
+   "explanation": "El Titanic es va enfonsar en el seu viatge inaugural, entre Southampton i Nova York. Hi van morir més de 1.500 persones."
+  },
+  {
+   "id": "his-010",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país va regalar l'Estàtua de la Llibertat als Estats Units?",
+   "answers": [
+    "França",
+    "Regne Unit",
+    "Espanya",
+    "Itàlia"
+   ],
+   "correct": 0,
+   "explanation": "França la va regalar per commemorar el centenari de la independència nord-americana. Es va inaugurar a Nova York el 1886."
+  },
+  {
+   "id": "his-011",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin poble nòrdic navegava en vaixells anomenats drakkars?",
+   "answers": [
+    "Els celtes",
+    "Els vikings",
+    "Els visigots",
+    "Els huns"
+   ],
+   "correct": 1,
+   "explanation": "Els vikings d'Escandinàvia van arribar amb els seus vaixells a llocs tan llunyans com Groenlàndia i Amèrica del Nord."
+  },
+  {
+   "id": "his-012",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina gran construcció es va aixecar a la Xina per protegir-se dels pobles del nord?",
+   "answers": [
+    "La Gran Muralla",
+    "El Mur d'Adrià",
+    "La Ciutat Prohibida",
+    "El Gran Canal"
+   ],
+   "correct": 0,
+   "explanation": "La Gran Muralla es va construir i reconstruir durant segles; la major part del que es conserva és de la dinastia Ming."
+  },
+  {
+   "id": "his-013",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin any va començar la Guerra Civil espanyola?",
+   "answers": [
+    "1936",
+    "1931",
+    "1939",
+    "1923"
+   ],
+   "correct": 0,
+   "explanation": "La Guerra Civil va començar el juliol del 1936 amb un cop militar contra la Segona República i va acabar el 1939."
+  },
+  {
+   "id": "his-014",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin líder indi va defensar la resistència no violenta contra el domini britànic?",
+   "answers": [
+    "Mahatma Gandhi",
+    "Jawaharlal Nehru",
+    "Nelson Mandela",
+    "Simón Bolívar"
+   ],
+   "correct": 0,
+   "explanation": "Gandhi va encapçalar campanyes pacífiques com la Marxa de la Sal (1930). L'Índia es va independitzar el 1947."
+  },
+  {
+   "id": "his-015",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quina ciutat de l'antiga Grècia va néixer la democràcia?",
+   "answers": [
+    "Esparta",
+    "Atenes",
+    "Corint",
+    "Tebes"
+   ],
+   "correct": 1,
+   "explanation": "A Atenes, cap a l'any 508 aC, les reformes de Clístenes van donar veu als ciutadans a l'assemblea."
+  },
+  {
+   "id": "his-016",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va ser el primer president dels Estats Units?",
+   "answers": [
+    "Abraham Lincoln",
+    "Thomas Jefferson",
+    "George Washington",
+    "John Adams"
+   ],
+   "correct": 2,
+   "explanation": "George Washington va governar entre el 1789 i el 1797. La capital del país porta el seu nom."
+  },
+  {
+   "id": "his-017",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Què va passar l'11 de setembre de 2001 a Nova York?",
+   "answers": [
+    "La caiguda del Mur de Berlín",
+    "L'arribada de l'ésser humà a la Lluna",
+    "La fi de la Guerra Freda",
+    "Els atemptats contra les Torres Bessones"
+   ],
+   "correct": 3,
+   "explanation": "Aquell dia, diversos atemptats amb avions segrestats van destruir les Torres Bessones del World Trade Center."
+  },
+  {
+   "id": "his-018",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va ser el primer emperador de Roma?",
+   "answers": [
+    "Juli Cèsar",
+    "Neró",
+    "Calígula",
+    "August"
+   ],
+   "correct": 3,
+   "explanation": "Octavi va rebre el títol d'August el 27 aC. Juli Cèsar va ser dictador, però mai emperador."
+  },
+  {
+   "id": "his-019",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quins monarques van completar la conquesta del regne de Granada el 1492?",
+   "answers": [
+    "Carles I i Felip II",
+    "Alfons X el Savi",
+    "Els Reis Catòlics",
+    "Jaume I i Pere el Gran"
+   ],
+   "correct": 2,
+   "explanation": "Isabel de Castella i Ferran d'Aragó van entrar a Granada el 2 de gener de 1492, posant fi a l'últim regne musulmà de la península."
+  },
+  {
+   "id": "his-020",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin navegant va completar el 1522 la primera volta al món després de la mort de Magalhães?",
+   "answers": [
+    "Juan Sebastián Elcano",
+    "Vasco da Gama",
+    "Amerigo Vespucci",
+    "Francis Drake"
+   ],
+   "correct": 0,
+   "explanation": "Elcano va tornar a Sanlúcar de Barrameda amb la nau Victoria i només 18 supervivents de l'expedició."
+  },
+  {
+   "id": "his-021",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin any es va aprovar l'actual Constitució espanyola?",
+   "answers": [
+    "1975",
+    "1982",
+    "1931",
+    "1978"
+   ],
+   "correct": 3,
+   "explanation": "La Constitució es va aprovar en referèndum el 6 de desembre de 1978, data que avui és festiu nacional."
+  },
+  {
+   "id": "his-022",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina batalla naval del 1805 va enfrontar la flota britànica amb la francoespanyola?",
+   "answers": [
+    "Lepant",
+    "Trafalgar",
+    "Waterloo",
+    "Austerlitz"
+   ],
+   "correct": 1,
+   "explanation": "A Trafalgar, davant de Cadis, la flota britànica de l'almirall Nelson va vèncer, tot i que ell va morir en el combat."
+  },
+  {
+   "id": "his-023",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quina batalla va ser derrotat definitivament Napoleó el 1815?",
+   "answers": [
+    "Austerlitz",
+    "Trafalgar",
+    "Waterloo",
+    "Leipzig"
+   ],
+   "correct": 2,
+   "explanation": "Després de Waterloo, a l'actual Bèlgica, Napoleó va ser desterrat a l'illa de Santa Helena, on va morir el 1821."
+  },
+  {
+   "id": "his-024",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin poble va fundar la ciutat de Tenochtitlan, sobre la qual s'aixeca Ciutat de Mèxic?",
+   "answers": [
+    "Els maies",
+    "Els inques",
+    "Els toltecs",
+    "Els mexiques (asteques)"
+   ],
+   "correct": 3,
+   "explanation": "Els mexiques van fundar Tenochtitlan el 1325 en un illot del llac de Texcoco."
+  },
+  {
+   "id": "his-025",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui dirigia la Unió Soviètica durant la Segona Guerra Mundial?",
+   "answers": [
+    "Vladímir Lenin",
+    "Nikita Khrusxov",
+    "Lev Trotski",
+    "Ióssif Stalin"
+   ],
+   "correct": 3,
+   "explanation": "Stalin va governar l'URSS des de finals dels anys vint fins a la seva mort el 1953. Lenin havia mort el 1924."
+  },
+  {
+   "id": "his-026",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin any es va proclamar la independència dels Estats Units?",
+   "answers": [
+    "1789",
+    "1783",
+    "1812",
+    "1776"
+   ],
+   "correct": 3,
+   "explanation": "La Declaració d'Independència es va aprovar el 4 de juliol de 1776, avui festa nacional als Estats Units."
+  },
+  {
+   "id": "his-027",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin rei de França va ser guillotinat el 1793?",
+   "answers": [
+    "Lluís XIV",
+    "Lluís XV",
+    "Carles X",
+    "Lluís XVI"
+   ],
+   "correct": 3,
+   "explanation": "Lluís XVI va ser executat el gener del 1793; la seva esposa, Maria Antonieta, ho va ser l'octubre del mateix any."
+  },
+  {
+   "id": "his-028",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va fundar l'Imperi mongol a principis del segle XIII?",
+   "answers": [
+    "Kublai Khan",
+    "Tamerlà",
+    "Àtila",
+    "Genghis Khan"
+   ],
+   "correct": 3,
+   "explanation": "Genghis Khan va unificar les tribus mongoles el 1206. Els seus successors van estendre l'imperi de Corea a l'Europa oriental."
+  },
+  {
+   "id": "his-029",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin poble va entrar a la península Ibèrica l'any 711?",
+   "answers": [
+    "Els musulmans",
+    "Els visigots",
+    "Els vikings",
+    "Els cartaginesos"
+   ],
+   "correct": 0,
+   "explanation": "Tropes musulmanes van creuar l'estret el 711 i en pocs anys van dominar gairebé tota la península: començava al-Àndalus."
+  },
+  {
+   "id": "his-030",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es va anomenar la rivalitat entre els Estats Units i l'URSS després de la Segona Guerra Mundial?",
+   "answers": [
+    "Guerra de Corea",
+    "Guerra dels Sis Dies",
+    "Guerra Freda",
+    "Guerra del Vietnam"
+   ],
+   "correct": 2,
+   "explanation": "La Guerra Freda va durar des del 1947 fins a la dissolució de l'URSS el 1991, sense un enfrontament militar directe entre les dues potències."
+  },
+  {
+   "id": "his-031",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va ser el primer president negre de Sud-àfrica?",
+   "answers": [
+    "Desmond Tutu",
+    "Thabo Mbeki",
+    "Nelson Mandela",
+    "Jacob Zuma"
+   ],
+   "correct": 2,
+   "explanation": "Nelson Mandela va passar 27 anys a la presó i va ser elegit president el 1994, després de la fi de l'apartheid."
+  },
+  {
+   "id": "his-032",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin invent de Johannes Gutenberg, cap al 1450, va revolucionar la difusió del coneixement?",
+   "answers": [
+    "El telescopi",
+    "La brúixola",
+    "La impremta de tipus mòbils",
+    "El paper"
+   ],
+   "correct": 2,
+   "explanation": "La impremta de Gutenberg va permetre produir llibres molt més de pressa i més barats que copiant-los a mà."
+  },
+  {
+   "id": "his-033",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina va ser la capital de l'Imperi bizantí?",
+   "answers": [
+    "Roma",
+    "Constantinoble",
+    "Atenes",
+    "Alexandria"
+   ],
+   "correct": 1,
+   "explanation": "Constantinoble, avui Istanbul, la va fundar l'emperador Constantí l'any 330 sobre l'antiga Bizanci."
+  },
+  {
+   "id": "his-034",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin any van conquerir els otomans Constantinoble?",
+   "answers": [
+    "1492",
+    "1204",
+    "1517",
+    "1453"
+   ],
+   "correct": 3,
+   "explanation": "La caiguda de Constantinoble el 1453 va posar fi a l'Imperi bizantí i sovint es fa servir com a final de l'edat mitjana."
+  },
+  {
+   "id": "his-035",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin faraó es va descobrir el 1922 una tomba gairebé intacta a la Vall dels Reis?",
+   "answers": [
+    "Ramsès II",
+    "Kheops",
+    "Tutankamon",
+    "Akhenaton"
+   ],
+   "correct": 2,
+   "explanation": "Howard Carter va descobrir la tomba de Tutankamon, amb milers d'objectes, entre els quals la famosa màscara d'or."
+  },
+  {
+   "id": "his-036",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin tractat del 1494 va repartir entre Castella i Portugal les terres per descobrir?",
+   "answers": [
+    "Tractat de Tordesillas",
+    "Tractat d'Utrecht",
+    "Pau de Westfàlia",
+    "Tractat de Versalles"
+   ],
+   "correct": 0,
+   "explanation": "El Tractat de Tordesillas va fixar una línia a 370 llegües a l'oest de Cap Verd. Per això al Brasil es parla portuguès."
+  },
+  {
+   "id": "his-037",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin rei de Castella va ser conegut com «el Savi»?",
+   "answers": [
+    "Ferran III",
+    "Alfons X",
+    "Sanç IV",
+    "Pere I"
+   ],
+   "correct": 1,
+   "explanation": "Alfons X va impulsar l'Escola de Traductors de Toledo i obres com les Set Partides i les Cantigues de Santa Maria."
+  },
+  {
+   "id": "his-038",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quin any es va lliurar la batalla de Lepant?",
+   "answers": [
+    "1571",
+    "1588",
+    "1492",
+    "1648"
+   ],
+   "correct": 0,
+   "explanation": "A Lepant, la Lliga Santa va derrotar la flota otomana. Miguel de Cervantes hi va participar i va quedar ferit a la mà esquerra."
+  },
+  {
+   "id": "his-039",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin tractat signat el 1919 va posar fi a la guerra entre els aliats i Alemanya després de la Primera Guerra Mundial?",
+   "answers": [
+    "Tractat de Tordesillas",
+    "Tractat de Versalles",
+    "Tractat d'Utrecht",
+    "Pau de Westfàlia"
+   ],
+   "correct": 1,
+   "explanation": "El Tractat de Versalles va imposar a Alemanya condicions dures, com pèrdues territorials i el pagament de reparacions."
+  },
+  {
+   "id": "his-040",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui va ser l'últim tsar de Rússia?",
+   "answers": [
+    "Nicolau II",
+    "Alexandre III",
+    "Pere el Gran",
+    "Ivan el Terrible"
+   ],
+   "correct": 0,
+   "explanation": "Nicolau II va abdicar el 1917 durant la Revolució Russa i va ser executat amb la seva família el 1918."
+  },
+  {
+   "id": "his-041",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina civilització va desenvolupar l'escriptura cuneïforme?",
+   "answers": [
+    "La sumèria",
+    "L'egípcia",
+    "La fenícia",
+    "La grega"
+   ],
+   "correct": 0,
+   "explanation": "Els sumeris de Mesopotàmia escrivien fa més de 5.000 anys amb un punxó sobre tauletes d'argila."
+  },
+  {
+   "id": "his-042",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin general cartaginès va creuar els Alps amb elefants per atacar Roma?",
+   "answers": [
+    "Amílcar Barca",
+    "Anníbal",
+    "Asdrúbal",
+    "Escipió"
+   ],
+   "correct": 1,
+   "explanation": "Anníbal va creuar els Alps el 218 aC, durant la Segona Guerra Púnica. Escipió va ser el general romà que el va acabar derrotant."
+  },
+  {
+   "id": "his-043",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quin any va ser assassinat Juli Cèsar?",
+   "answers": [
+    "44 aC",
+    "27 aC",
+    "14 dC",
+    "79 dC"
+   ],
+   "correct": 0,
+   "explanation": "Juli Cèsar va ser apunyalat al Senat durant els idus de març, el 15 de març del 44 aC."
+  },
+  {
+   "id": "his-044",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina guerra va enfrontar Anglaterra i França entre el 1337 i el 1453?",
+   "answers": [
+    "Guerra dels Trenta Anys",
+    "Guerra dels Set Anys",
+    "Guerra de les Dues Roses",
+    "Guerra dels Cent Anys"
+   ],
+   "correct": 3,
+   "explanation": "Malgrat el nom, la guerra dels Cent Anys va durar 116 anys. Hi va destacar Joana d'Arc."
+  },
+  {
+   "id": "his-045",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin president dels Estats Units va signar la Proclamació d'Emancipació el 1863?",
+   "answers": [
+    "Abraham Lincoln",
+    "George Washington",
+    "Ulysses S. Grant",
+    "Thomas Jefferson"
+   ],
+   "correct": 0,
+   "explanation": "Lincoln va signar la proclamació durant la guerra de Secessió. L'esclavitud es va abolir a tot el país amb la Tretzena Esmena, el 1865."
+  },
+  {
+   "id": "his-046",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina va ser la capital del regne nassarita, l'últim regne musulmà de la península?",
+   "answers": [
+    "Còrdova",
+    "Sevilla",
+    "Granada",
+    "Toledo"
+   ],
+   "correct": 2,
+   "explanation": "Els nassarites van governar Granada entre el 1238 i el 1492 i van construir la major part de l'Alhambra."
+  },
+  {
+   "id": "his-047",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina ciutat mesopotàmica va ser famosa pels seus llegendaris jardins penjants?",
+   "answers": [
+    "Nínive",
+    "Ur",
+    "Babilònia",
+    "Persèpolis"
+   ],
+   "correct": 2,
+   "explanation": "Els jardins penjants de Babilònia són una de les set meravelles del món antic, tot i que no s'han trobat restes que ho confirmin."
+  },
+  {
+   "id": "his-048",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin conqueridor espanyol va derrotar l'Imperi inca?",
+   "answers": [
+    "Hernán Cortés",
+    "Francisco Pizarro",
+    "Diego de Almagro",
+    "Pedro de Valdivia"
+   ],
+   "correct": 1,
+   "explanation": "Pizarro va capturar l'emperador inca Atahualpa a Cajamarca el 1532. Hernán Cortés va conquerir l'Imperi asteca."
+  },
+  {
+   "id": "his-049",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país va ser el primer a concedir a les dones el vot en eleccions nacionals, el 1893?",
+   "answers": [
+    "Finlàndia",
+    "Regne Unit",
+    "Nova Zelanda",
+    "Estats Units"
+   ],
+   "correct": 2,
+   "explanation": "Nova Zelanda va aprovar el sufragi femení el 1893. A Espanya les dones van votar per primera vegada el 1933."
+  },
+  {
+   "id": "his-050",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui va ser l'últim rei visigot abans de l'arribada dels musulmans el 711?",
+   "answers": [
+    "Recared",
+    "Roderic",
+    "Leovigild",
+    "Wamba"
+   ],
+   "correct": 1,
+   "explanation": "Roderic va morir o desaparèixer a la batalla de Guadalete, l'any 711."
+  }
+ ]
+}

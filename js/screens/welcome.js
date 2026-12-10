@@ -3,7 +3,7 @@
 import { esc, onAction, $ } from '../ui/dom.js';
 import { logo } from '../ui/icons.js';
 import { AVATARS, avatar } from '../ui/avatars.js';
-import { t } from '../i18n.js';
+import { t, lang, LANGUAGES } from '../i18n.js';
 import { getState, update } from '../storage.js';
 import { go } from '../router.js';
 import { toast, play } from '../ui/feedback.js';
@@ -17,6 +17,9 @@ export default {
     const free = AVATARS.filter((a) => a.level <= 1);
 
     view.innerHTML = `
+      <div class="seg" role="radiogroup" aria-label="${esc(t('welcome.language'))}" style="align-self:center">
+        ${LANGUAGES.filter((l) => l.ready).map((l) => `<button type="button" role="radio" aria-checked="${l.code === lang()}" class="${l.code === lang() ? 'on' : ''}" data-action="lang" data-id="${l.code}">${esc(l.name)}</button>`).join('')}
+      </div>
       ${logo()}
       <div class="col" style="gap:8px">
         <h1 class="h1">${esc(t('welcome.title'))}</h1>
@@ -34,6 +37,12 @@ export default {
       <p class="small">${esc(t('welcome.installTip'))}</p>`;
 
     const off = onAction(view, {
+      lang: (el) => {
+        if (el.dataset.id === lang()) return;
+        const name = $('#name', view).value.trim().slice(0, 18);
+        update((s) => { s.settings.lang = el.dataset.id; s.settings.langChosen = true; s.profile.name = name; s.profile.avatar = chosen; });
+        location.reload();
+      },
       pick: (el) => {
         chosen = el.dataset.id;
         view.querySelectorAll('.avatar-pick button').forEach((b) => {

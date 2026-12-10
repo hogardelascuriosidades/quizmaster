@@ -1,0 +1,757 @@
+{
+ "category": "sports",
+ "lang": "ca",
+ "version": 1,
+ "questions": [
+  {
+   "id": "dep-001",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants jugadors té cada equip de futbol al camp en començar un partit?",
+   "answers": [
+    "10",
+    "9",
+    "12",
+    "11"
+   ],
+   "correct": 3,
+   "explanation": "Cada equip alinea 11 jugadors, un dels quals és el porter. Si un equip es queda amb menys de 7, el partit no pot continuar."
+  },
+  {
+   "id": "dep-002",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Cada quants anys se celebren normalment els Jocs Olímpics d'estiu?",
+   "answers": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "correct": 1,
+   "explanation": "Se celebren cada quatre anys. Per la pandèmia, els Jocs de Tòquio 2020 es van disputar excepcionalment el 2021."
+  },
+  {
+   "id": "dep-003",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin esport es colpeja un volant amb una raqueta?",
+   "answers": [
+    "Bàdminton",
+    "Tennis",
+    "Esquaix",
+    "Pàdel"
+   ],
+   "correct": 0,
+   "explanation": "Al bàdminton es juga amb un volant de plomes o de material sintètic que no ha de tocar a terra."
+  },
+  {
+   "id": "dep-004",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants jugadors de cada equip hi ha a la pista en un partit de bàsquet?",
+   "answers": [
+    "6",
+    "5",
+    "7",
+    "4"
+   ],
+   "correct": 1,
+   "explanation": "Al bàsquet cada equip té cinc jugadors a la pista i pot fer canvis il·limitats."
+  },
+  {
+   "id": "dep-005",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina selecció va guanyar el Mundial de futbol del 2010?",
+   "answers": [
+    "Països Baixos",
+    "Espanya",
+    "Alemanya",
+    "Brasil"
+   ],
+   "correct": 1,
+   "explanation": "Espanya va guanyar el seu primer Mundial a Sud-àfrica 2010 en vèncer 1-0 els Països Baixos amb un gol d'Andrés Iniesta a la pròrroga."
+  },
+  {
+   "id": "dep-006",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants punts val al bàsquet una cistella llançada des de darrere de la línia de triple?",
+   "answers": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "correct": 2,
+   "explanation": "El triple val tres punts; una cistella des de dins de la línia en val dos i cada tir lliure, un."
+  },
+  {
+   "id": "dep-007",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin torneig de Grand Slam de tennis es juga sobre terra batuda a París?",
+   "answers": [
+    "Wimbledon",
+    "US Open",
+    "Open d'Austràlia",
+    "Roland Garros"
+   ],
+   "correct": 3,
+   "explanation": "Roland Garros és l'únic Grand Slam que es disputa sobre terra batuda. Wimbledon es juga sobre herba."
+  },
+  {
+   "id": "dep-008",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin esport s'aconsegueix un «home run»?",
+   "answers": [
+    "Criquet",
+    "Beisbol",
+    "Rugbi",
+    "Hoquei"
+   ],
+   "correct": 1,
+   "explanation": "Al beisbol, un home run s'aconsegueix quan el batedor colpeja la pilota i recorre les quatre bases en la mateixa jugada."
+  },
+  {
+   "id": "dep-009",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quantes anelles apareixen a la bandera olímpica?",
+   "answers": [
+    "5",
+    "4",
+    "6",
+    "7"
+   ],
+   "correct": 0,
+   "explanation": "Les cinc anelles entrellaçades, dissenyades per Pierre de Coubertin, representen la unió dels continents."
+  },
+  {
+   "id": "dep-010",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la distància oficial d'una marató?",
+   "answers": [
+    "42,195 km",
+    "40 km",
+    "41,5 km",
+    "43,2 km"
+   ],
+   "correct": 0,
+   "explanation": "La distància de 42,195 km es va fixar oficialment el 1921, prenent com a referència el recorregut dels Jocs de Londres 1908."
+  },
+  {
+   "id": "dep-011",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quin esport pertany el Tour de França?",
+   "answers": [
+    "Ciclisme",
+    "Atletisme",
+    "Automobilisme",
+    "Triatló"
+   ],
+   "correct": 0,
+   "explanation": "El Tour de França és la cursa ciclista per etapes més famosa del món. Es disputa des del 1903."
+  },
+  {
+   "id": "dep-012",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin color és el mallot que porta el líder del Tour de França?",
+   "answers": [
+    "Rosa",
+    "Groc",
+    "Verd",
+    "Vermell"
+   ],
+   "correct": 1,
+   "explanation": "El líder del Tour vesteix el mallot groc. Al Giro d'Itàlia el líder porta la maglia rosa i a la Volta a Espanya, el mallot vermell."
+  },
+  {
+   "id": "dep-013",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants sets cal guanyar per vèncer en un partit masculí individual de Grand Slam?",
+   "answers": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "correct": 0,
+   "explanation": "Els partits masculins de Grand Slam es juguen al millor de cinc sets, així que guanya qui se n'emporta tres."
+  },
+  {
+   "id": "dep-014",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin esport es va fer mundialment famós Michael Jordan?",
+   "answers": [
+    "Beisbol",
+    "Golf",
+    "Futbol americà",
+    "Bàsquet"
+   ],
+   "correct": 3,
+   "explanation": "Michael Jordan va guanyar sis anells de l'NBA amb els Chicago Bulls als anys noranta."
+  },
+  {
+   "id": "dep-015",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants metres de llarg fa una piscina olímpica?",
+   "answers": [
+    "25",
+    "100",
+    "50",
+    "33"
+   ],
+   "correct": 2,
+   "explanation": "Una piscina olímpica fa 50 metres de llarg. Les de 25 metres s'anomenen de piscina curta."
+  },
+  {
+   "id": "dep-016",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quin esport es va dedicar professionalment Rafa Nadal?",
+   "answers": [
+    "Pàdel",
+    "Golf",
+    "Tennis",
+    "Futbol"
+   ],
+   "correct": 2,
+   "explanation": "Rafael Nadal va guanyar 22 títols de Grand Slam individuals abans de retirar-se el 2024."
+  },
+  {
+   "id": "dep-017",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants jugadors de cada equip hi ha a la pista en un partit de voleibol?",
+   "answers": [
+    "6",
+    "5",
+    "7",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "Al voleibol cada equip té sis jugadors a la pista i roten de posició cada vegada que recuperen el servei."
+  },
+  {
+   "id": "dep-018",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina ciutat va organitzar els Jocs Olímpics d'estiu del 1992?",
+   "answers": [
+    "Atlanta",
+    "Barcelona",
+    "Seül",
+    "Sydney"
+   ],
+   "correct": 1,
+   "explanation": "Barcelona 1992 es considera uns dels Jocs amb més èxit i va transformar la ciutat, sobretot el front marítim."
+  },
+  {
+   "id": "dep-019",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin tennista ha guanyat més vegades el torneig de Roland Garros?",
+   "answers": [
+    "Rafael Nadal",
+    "Björn Borg",
+    "Novak Djokovic",
+    "Roger Federer"
+   ],
+   "correct": 0,
+   "explanation": "Rafael Nadal va guanyar Roland Garros 14 vegades entre el 2005 i el 2022, un rècord sense precedents en un mateix Grand Slam."
+  },
+  {
+   "id": "dep-020",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants punts val un assaig al rugbi a XV?",
+   "answers": [
+    "3",
+    "5",
+    "6",
+    "7"
+   ],
+   "correct": 1,
+   "explanation": "Un assaig val cinc punts i dona dret a una transformació que en suma dos més."
+  },
+  {
+   "id": "dep-021",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants forats té un recorregut complet de golf estàndard?",
+   "answers": [
+    "18",
+    "9",
+    "12",
+    "21"
+   ],
+   "correct": 0,
+   "explanation": "Els recorreguts de golf estàndard tenen 18 forats, una norma que es va consolidar a partir del camp de St Andrews, a Escòcia."
+  },
+  {
+   "id": "dep-022",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin país va néixer el judo?",
+   "answers": [
+    "Xina",
+    "Corea del Sud",
+    "Tailàndia",
+    "Japó"
+   ],
+   "correct": 3,
+   "explanation": "El judo el va crear Jigoro Kano al Japó el 1882 i és esport olímpic des de Tòquio 1964."
+  },
+  {
+   "id": "dep-023",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quant dura el temps reglamentari d'un partit de bàsquet amb regles FIBA?",
+   "answers": [
+    "48 minuts",
+    "60 minuts",
+    "36 minuts",
+    "40 minuts"
+   ],
+   "correct": 3,
+   "explanation": "Amb regles FIBA es juguen quatre quarts de 10 minuts. A l'NBA els quarts són de 12 minuts, 48 en total."
+  },
+  {
+   "id": "dep-024",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin pilot espanyol va ser campió del món de Fórmula 1 el 2005 i el 2006?",
+   "answers": [
+    "Carlos Sainz",
+    "Pedro de la Rosa",
+    "Fernando Alonso",
+    "Marc Gené"
+   ],
+   "correct": 2,
+   "explanation": "Fernando Alonso va guanyar els seus dos títols mundials amb l'equip Renault i aleshores va ser el campió més jove de la història."
+  },
+  {
+   "id": "dep-025",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin esport es disputa la Copa Davis?",
+   "answers": [
+    "Golf",
+    "Vela",
+    "Tennis",
+    "Ciclisme"
+   ],
+   "correct": 2,
+   "explanation": "La Copa Davis és la gran competició de tennis per seleccions nacionals masculines i es disputa des del 1900."
+  },
+  {
+   "id": "dep-026",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants minuts dura un partit de futbol sense comptar-hi el temps afegit ni la pròrroga?",
+   "answers": [
+    "80",
+    "100",
+    "120",
+    "90"
+   ],
+   "correct": 3,
+   "explanation": "Un partit de futbol té dues parts de 45 minuts. La pròrroga, quan n'hi ha, afegeix dues parts de 15."
+  },
+  {
+   "id": "dep-027",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin esport es col·loca la bola sobre un «tee» abans del cop de sortida?",
+   "answers": [
+    "Criquet",
+    "Golf",
+    "Polo",
+    "Hoquei"
+   ],
+   "correct": 1,
+   "explanation": "Al golf, el tee és un petit suport que eleva la bola en el cop de sortida de cada forat."
+  },
+  {
+   "id": "dep-028",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina ciutat va organitzar els Jocs Olímpics d'estiu del 2012?",
+   "answers": [
+    "Pequín",
+    "Rio de Janeiro",
+    "Madrid",
+    "Londres"
+   ],
+   "correct": 3,
+   "explanation": "Londres 2012 va ser la tercera vegada que la ciutat organitzava els Jocs, després del 1908 i el 1948."
+  },
+  {
+   "id": "dep-029",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin atleta va establir el 2009 el rècord mundial dels 100 metres llisos amb 9,58 segons?",
+   "answers": [
+    "Carl Lewis",
+    "Yohan Blake",
+    "Asafa Powell",
+    "Usain Bolt"
+   ],
+   "correct": 3,
+   "explanation": "El jamaicà Usain Bolt va aconseguir aquesta marca al Mundial de Berlín 2009, on també va batre el rècord dels 200 metres."
+  },
+  {
+   "id": "dep-030",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com s'anomena el campionat de Fórmula 1 que es disputa entre equips?",
+   "answers": [
+    "Copa de Fabricants",
+    "Trofeu d'Escuderies",
+    "Mundial de Constructors",
+    "Gran Premi d'Equips"
+   ],
+   "correct": 2,
+   "explanation": "El Mundial de Constructors suma els punts dels dos cotxes de cada equip i es disputa des del 1958."
+  },
+  {
+   "id": "dep-031",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En tennis, com s'anomena el marcador quan tots dos jugadors tenen 40 punts?",
+   "answers": [
+    "Iguals",
+    "Avantatge",
+    "Break",
+    "Tie-break"
+   ],
+   "correct": 0,
+   "explanation": "Amb 40-40 es diu «iguals» (deuce en anglès) i cal guanyar dos punts seguits per endur-se el joc."
+  },
+  {
+   "id": "dep-032",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin esport es fan lliscar pedres de granit sobre el gel cap a una diana?",
+   "answers": [
+    "Biatló",
+    "Bobsleigh",
+    "Hoquei sobre gel",
+    "Curling"
+   ],
+   "correct": 3,
+   "explanation": "Al curling els jugadors escombren el gel davant de la pedra per controlar-ne la velocitat i la direcció."
+  },
+  {
+   "id": "dep-033",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants jugadors té cada equip de waterpolo a l'aigua, porter inclòs?",
+   "answers": [
+    "6",
+    "7",
+    "8",
+    "11"
+   ],
+   "correct": 1,
+   "explanation": "Cada equip de waterpolo juga amb sis jugadors de camp i un porter."
+  },
+  {
+   "id": "dep-034",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin club ha guanyat més vegades la Copa d'Europa o Lliga de Campions de futbol?",
+   "answers": [
+    "AC Milan",
+    "FC Barcelona",
+    "Reial Madrid",
+    "Bayern de Munic"
+   ],
+   "correct": 2,
+   "explanation": "El Reial Madrid és el club amb més títols de la competició, molt per davant de l'AC Milan, el segon de la llista."
+  },
+  {
+   "id": "dep-035",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin esport es disputa la Ryder Cup?",
+   "answers": [
+    "Tennis",
+    "Vela",
+    "Golf",
+    "Polo"
+   ],
+   "correct": 2,
+   "explanation": "La Ryder Cup enfronta cada dos anys els millors golfistes d'Europa i dels Estats Units."
+  },
+  {
+   "id": "dep-036",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina selecció va guanyar el primer Mundial de futbol, el 1930?",
+   "answers": [
+    "Argentina",
+    "Brasil",
+    "Itàlia",
+    "Uruguai"
+   ],
+   "correct": 3,
+   "explanation": "L'Uruguai va organitzar i guanyar el primer Mundial en vèncer 4-2 l'Argentina a la final de Montevideo."
+  },
+  {
+   "id": "dep-037",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quant pesa la bola que es fa servir en el llançament de pes masculí?",
+   "answers": [
+    "5 kg",
+    "7,26 kg",
+    "6,5 kg",
+    "8 kg"
+   ],
+   "correct": 1,
+   "explanation": "La bola masculina pesa 7,26 kg (16 lliures); la femenina, 4 kg."
+  },
+  {
+   "id": "dep-038",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quin any es van celebrar els primers Jocs Olímpics de l'era moderna?",
+   "answers": [
+    "1900",
+    "1888",
+    "1896",
+    "1912"
+   ],
+   "correct": 2,
+   "explanation": "Els primers Jocs moderns es van celebrar a Atenes el 1896, impulsats per Pierre de Coubertin."
+  },
+  {
+   "id": "dep-039",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui va ser la primera gimnasta a obtenir un 10 perfecte en uns Jocs Olímpics?",
+   "answers": [
+    "Olga Kórbut",
+    "Simone Biles",
+    "Larisa Latýnina",
+    "Nadia Comăneci"
+   ],
+   "correct": 3,
+   "explanation": "La romanesa Nadia Comăneci va aconseguir el primer 10 olímpic a Mont-real 1976, amb només 14 anys."
+  },
+  {
+   "id": "dep-040",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "A quina alçada és l'anella d'una cistella de bàsquet reglamentària?",
+   "answers": [
+    "3,05 m",
+    "2,90 m",
+    "3,20 m",
+    "3,50 m"
+   ],
+   "correct": 0,
+   "explanation": "L'anella és a 3,05 metres de terra, és a dir, a 10 peus, la mesura que va fer servir James Naismith quan va inventar el bàsquet."
+  },
+  {
+   "id": "dep-041",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quants jugadors formen un equip de criquet al camp?",
+   "answers": [
+    "9",
+    "11",
+    "13",
+    "15"
+   ],
+   "correct": 1,
+   "explanation": "Un equip de criquet juga amb 11 jugadors, igual que al futbol."
+  },
+  {
+   "id": "dep-042",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quin país es troba el circuit de Spa-Francorchamps?",
+   "answers": [
+    "França",
+    "Països Baixos",
+    "Luxemburg",
+    "Bèlgica"
+   ],
+   "correct": 3,
+   "explanation": "Spa-Francorchamps és a les Ardenes belgues i acull el Gran Premi de Bèlgica de Fórmula 1."
+  },
+  {
+   "id": "dep-043",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin jugador va anotar 100 punts en un sol partit de l'NBA el 1962?",
+   "answers": [
+    "Bill Russell",
+    "Kareem Abdul-Jabbar",
+    "Kobe Bryant",
+    "Wilt Chamberlain"
+   ],
+   "correct": 3,
+   "explanation": "Wilt Chamberlain va anotar 100 punts amb els Philadelphia Warriors contra els New York Knicks, un rècord que encara és vigent."
+  },
+  {
+   "id": "dep-044",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quina prova atlètica es fa servir la tècnica coneguda com a «Fosbury»?",
+   "answers": [
+    "Salt amb perxa",
+    "Salt d'alçada",
+    "Triple salt",
+    "Salt de llargada"
+   ],
+   "correct": 1,
+   "explanation": "Dick Fosbury va guanyar l'or a Mèxic 1968 saltant d'esquena al llistó, una tècnica que avui fan servir gairebé tots els saltadors."
+  },
+  {
+   "id": "dep-045",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina distància es neda en un triatló de distància olímpica?",
+   "answers": [
+    "750 m",
+    "3,8 km",
+    "1 km",
+    "1,5 km"
+   ],
+   "correct": 3,
+   "explanation": "El triatló olímpic combina 1,5 km de natació, 40 km de ciclisme i 10 km de cursa a peu."
+  },
+  {
+   "id": "dep-046",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina selecció ha participat en totes les edicions del Mundial de futbol masculí?",
+   "answers": [
+    "Alemanya",
+    "Argentina",
+    "Itàlia",
+    "Brasil"
+   ],
+   "correct": 3,
+   "explanation": "El Brasil és l'única selecció que s'ha classificat per a totes les fases finals del Mundial des del 1930."
+  },
+  {
+   "id": "dep-047",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la puntuació màxima possible en una partida de bitlles de deu bitlles?",
+   "answers": [
+    "200",
+    "250",
+    "360",
+    "300"
+   ],
+   "correct": 3,
+   "explanation": "Una partida perfecta consisteix en 12 plens seguits i suma 300 punts."
+  },
+  {
+   "id": "dep-048",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin ciclista va guanyar cinc Tours de França consecutius entre el 1991 i el 1995?",
+   "answers": [
+    "Eddy Merckx",
+    "Miguel Induráin",
+    "Bernard Hinault",
+    "Jacques Anquetil"
+   ],
+   "correct": 1,
+   "explanation": "El navarrès Miguel Induráin va ser el primer ciclista a guanyar cinc Tours seguits."
+  },
+  {
+   "id": "dep-049",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quant dura cada assalt a la boxa professional masculina?",
+   "answers": [
+    "2 minuts",
+    "4 minuts",
+    "3 minuts",
+    "5 minuts"
+   ],
+   "correct": 2,
+   "explanation": "A la boxa professional masculina cada assalt dura tres minuts, amb un minut de descans entre assalts."
+  },
+  {
+   "id": "dep-050",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país va organitzar el Mundial de futbol del 1982?",
+   "answers": [
+    "Itàlia",
+    "Argentina",
+    "Mèxic",
+    "Espanya"
+   ],
+   "correct": 3,
+   "explanation": "Espanya va organitzar el Mundial del 1982, que va guanyar Itàlia en vèncer 3-1 l'Alemanya Federal a la final del Santiago Bernabéu."
+  }
+ ]
+}
