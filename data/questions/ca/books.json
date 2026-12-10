@@ -1,0 +1,2182 @@
+{
+ "category": "books",
+ "lang": "ca",
+ "version": 1,
+ "questions": [
+  {
+   "id": "lib-001",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu l'òliba blanca de Harry Potter?",
+   "answers": [
+    "Errol",
+    "Fawkes",
+    "Crookshanks",
+    "Hedwig"
+   ],
+   "correct": 3,
+   "explanation": "Hagrid regala a Harry l'òliba Hedwig pel seu onzè aniversari."
+  },
+  {
+   "id": "lib-002",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina casa de Hogwarts estudia Harry Potter?",
+   "answers": [
+    "Slytherin",
+    "Gryffindor",
+    "Ravenclaw",
+    "Hufflepuff"
+   ],
+   "correct": 1,
+   "explanation": "El Barret Classificador va pensar en Slytherin, però Harry va demanar no anar-hi i va acabar a Gryffindor."
+  },
+  {
+   "id": "lib-003",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu l'esport que es juga volant amb escombres a Harry Potter?",
+   "answers": [
+    "Quaffle",
+    "Quidditch",
+    "Snitch",
+    "Bludger"
+   ],
+   "correct": 1,
+   "explanation": "Al quidditch, atrapar la snitch daurada dona 150 punts i acaba el partit."
+  },
+  {
+   "id": "lib-004",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants llibres té la saga principal de Harry Potter?",
+   "answers": [
+    "7",
+    "5",
+    "6",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "Va d'«Harry Potter i la pedra filosofal» (1997) a «Les relíquies de la Mort» (2007), un llibre per curs a Hogwarts."
+  },
+  {
+   "id": "lib-005",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Des de quina andana de l'estació de King's Cross surt el tren cap a Hogwarts?",
+   "answers": [
+    "7 i 1/2",
+    "9 i 3/4",
+    "10 i 1/4",
+    "12 i 3/4"
+   ],
+   "correct": 1,
+   "explanation": "Per arribar a l'andana 9 i 3/4 cal travessar la barrera entre les andanes 9 i 10."
+  },
+  {
+   "id": "lib-006",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va escriure «El senyor dels anells»?",
+   "answers": [
+    "C. S. Lewis",
+    "J. R. R. Tolkien",
+    "George R. R. Martin",
+    "Terry Pratchett"
+   ],
+   "correct": 1,
+   "explanation": "Tolkien, professor a Oxford, va inventar fins i tot llengües èlfiques completes per a la seva Terra Mitjana."
+  },
+  {
+   "id": "lib-007",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina criatura anomena l'Anell Únic «el meu tresor»?",
+   "answers": [
+    "Sauron",
+    "Gollum",
+    "Smaug",
+    "Saruman"
+   ],
+   "correct": 1,
+   "explanation": "Gollum, abans anomenat Sméagol, va guardar l'anell durant segles en una cova."
+  },
+  {
+   "id": "lib-008",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin llibre de Tolkien, anterior a «El senyor dels anells», protagonitza Bilbo Saquet?",
+   "answers": [
+    "El hòbbit",
+    "El Silmaril·lion",
+    "Els fills de Húrin",
+    "Les dues torres"
+   ],
+   "correct": 0,
+   "explanation": "«El hòbbit» (1937) explica com Bilbo troba l'anell i viatja fins a la muntanya del drac Smaug."
+  },
+  {
+   "id": "lib-009",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «Les cròniques de Nàrnia»?",
+   "answers": [
+    "J. R. R. Tolkien",
+    "Roald Dahl",
+    "Philip Pullman",
+    "C. S. Lewis"
+   ],
+   "correct": 3,
+   "explanation": "C. S. Lewis era amic de Tolkien; tots dos formaven part d'un club literari d'Oxford."
+  },
+  {
+   "id": "lib-010",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el gran lleó de Nàrnia?",
+   "answers": [
+    "Aslan",
+    "Mufasa",
+    "Rhaegal",
+    "Leo"
+   ],
+   "correct": 0,
+   "explanation": "Aslan és el creador i protector de Nàrnia; els nens hi arriben a través d'un armari."
+  },
+  {
+   "id": "lib-011",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin autor va escriure «Cançó de gel i foc», la saga que va inspirar «Joc de trons»?",
+   "answers": [
+    "George R. R. Martin",
+    "J. R. R. Tolkien",
+    "Patrick Rothfuss",
+    "Brandon Sanderson"
+   ],
+   "correct": 0,
+   "explanation": "El primer llibre, «Joc de trons», va sortir el 1996; els lectors encara esperen el sisè."
+  },
+  {
+   "id": "lib-012",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure la trilogia «Els jocs de la fam»?",
+   "answers": [
+    "Suzanne Collins",
+    "Veronica Roth",
+    "Stephenie Meyer",
+    "Cassandra Clare"
+   ],
+   "correct": 0,
+   "explanation": "Suzanne Collins va publicar el primer llibre el 2008 i el 2020 hi va afegir una preqüela."
+  },
+  {
+   "id": "lib-013",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina saga explica l'amor entre Bella Swan i el vampir Edward Cullen?",
+   "answers": [
+    "Caçadors d'ombres",
+    "Divergent",
+    "Diaris de vampirs",
+    "Crepuscle"
+   ],
+   "correct": 3,
+   "explanation": "Stephenie Meyer va publicar «Crepuscle» el 2005; la saga té quatre llibres principals."
+  },
+  {
+   "id": "lib-014",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «La història interminable»?",
+   "answers": [
+    "Michael Ende",
+    "Cornelia Funke",
+    "Roald Dahl",
+    "Jostein Gaarder"
+   ],
+   "correct": 0,
+   "explanation": "L'alemany Michael Ende la va publicar el 1979; també va escriure «Momo»."
+  },
+  {
+   "id": "lib-015",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Com es diu el nen que llegeix el llibre màgic a «La història interminable»?",
+   "answers": [
+    "Atreiu",
+    "Fújur",
+    "Bastian",
+    "Moritz"
+   ],
+   "correct": 2,
+   "explanation": "Bastian llegeix d'amagat a les golfes de l'escola i acaba entrant al món de Fantasia."
+  },
+  {
+   "id": "lib-016",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin escriptor va crear la Matilda, en Charlie Bucket i «les bruixes»?",
+   "answers": [
+    "Lewis Carroll",
+    "Roald Dahl",
+    "Michael Ende",
+    "Enid Blyton"
+   ],
+   "correct": 1,
+   "explanation": "Roald Dahl va néixer a Gal·les, de pares noruecs, i va ser pilot a la Segona Guerra Mundial."
+  },
+  {
+   "id": "lib-017",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu l'amo de la fàbrica a «Charlie i la fàbrica de xocolata»?",
+   "answers": [
+    "Willy Wonka",
+    "Augustus Gloop",
+    "Mike Teavee",
+    "Mr. Slugworth"
+   ],
+   "correct": 0,
+   "explanation": "Willy Wonka amaga cinc bitllets daurats a les seves xocolatines per convidar a visitar la fàbrica."
+  },
+  {
+   "id": "lib-018",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin nen que no volia créixer viu al País de Mai Més?",
+   "answers": [
+    "Pinotxo",
+    "Oliver Twist",
+    "Tom Sawyer",
+    "Peter Pan"
+   ],
+   "correct": 3,
+   "explanation": "J. M. Barrie va crear Peter Pan; la seva fada inseparable és la Campaneta."
+  },
+  {
+   "id": "lib-019",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «Alícia al país de les meravelles»?",
+   "answers": [
+    "Charles Dickens",
+    "Oscar Wilde",
+    "J. M. Barrie",
+    "Lewis Carroll"
+   ],
+   "correct": 3,
+   "explanation": "Lewis Carroll era el pseudònim de Charles Dodgson, professor de matemàtiques a Oxford."
+  },
+  {
+   "id": "lib-020",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin animal segueix l'Alícia quan cau pel cau?",
+   "answers": [
+    "Un gat somrient",
+    "Un conill blanc",
+    "Una eruga",
+    "Un ratolí"
+   ],
+   "correct": 1,
+   "explanation": "El conill blanc sempre va amb pressa, mirant el rellotge de butxaca."
+  },
+  {
+   "id": "lib-021",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va escriure «El petit príncep»?",
+   "answers": [
+    "Antoine de Saint-Exupéry",
+    "Jules Verne",
+    "Victor Hugo",
+    "Albert Camus"
+   ],
+   "correct": 0,
+   "explanation": "Saint-Exupéry era aviador i va il·lustrar ell mateix el llibre, publicat el 1943."
+  },
+  {
+   "id": "lib-022",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què demana el petit príncep a l'aviador que li dibuixi?",
+   "answers": [
+    "Una rosa",
+    "Un elefant",
+    "Un xai",
+    "Un avió"
+   ],
+   "correct": 2,
+   "explanation": "L'aviador acaba dibuixant una capsa i li diu que el xai és a dins."
+  },
+  {
+   "id": "lib-023",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina escriptora sueca va crear la Pippi Calcesllargues?",
+   "answers": [
+    "Selma Lagerlöf",
+    "Tove Jansson",
+    "Camilla Läckberg",
+    "Astrid Lindgren"
+   ],
+   "correct": 3,
+   "explanation": "La Pippi, la nena més forta del món, viu sola amb un cavall i un mico a Vila Xauxa."
+  },
+  {
+   "id": "lib-024",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «Donetes»?",
+   "answers": [
+    "Jane Austen",
+    "Charlotte Brontë",
+    "Harriet Beecher Stowe",
+    "Louisa May Alcott"
+   ],
+   "correct": 3,
+   "explanation": "«Donetes» (1868) segueix les germanes March: Meg, Jo, Beth i Amy."
+  },
+  {
+   "id": "lib-025",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin escriptor va crear Tom Sawyer i Huckleberry Finn?",
+   "answers": [
+    "Jack London",
+    "Herman Melville",
+    "Charles Dickens",
+    "Mark Twain"
+   ],
+   "correct": 3,
+   "explanation": "Mark Twain es va inspirar en la seva infància a la vora del riu Mississipí."
+  },
+  {
+   "id": "lib-026",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «L'illa del tresor»?",
+   "answers": [
+    "Daniel Defoe",
+    "Jules Verne",
+    "Jack London",
+    "Robert Louis Stevenson"
+   ],
+   "correct": 3,
+   "explanation": "Stevenson va crear el pirata coix Long John Silver; també va escriure «L'estrany cas del doctor Jekyll i Mr. Hyde»."
+  },
+  {
+   "id": "lib-027",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin escriptor francès va escriure «Vint mil llegües de viatge submarí»?",
+   "answers": [
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "Gustave Flaubert",
+    "Jules Verne"
+   ],
+   "correct": 3,
+   "explanation": "Jules Verne va imaginar submarins, viatges a la Lluna i altres invents abans que existissin."
+  },
+  {
+   "id": "lib-028",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el capità del submarí Nautilus?",
+   "answers": [
+    "Ahab",
+    "Garfi",
+    "Flint",
+    "Nemo"
+   ],
+   "correct": 3,
+   "explanation": "«Nemo» vol dir «ningú» en llatí; el capità és un geni misteriós que ha renunciat a la terra ferma."
+  },
+  {
+   "id": "lib-029",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quants dies aposta Phileas Fogg que farà la volta al món?",
+   "answers": [
+    "80",
+    "60",
+    "100",
+    "90"
+   ],
+   "correct": 0,
+   "explanation": "A la novel·la de Jules Verne, Fogg viatja amb el seu criat Passepartout i guanya l'aposta per un dia."
+  },
+  {
+   "id": "lib-030",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «Robinson Crusoe» (1719)?",
+   "answers": [
+    "Jonathan Swift",
+    "Robert Louis Stevenson",
+    "Walter Scott",
+    "Daniel Defoe"
+   ],
+   "correct": 3,
+   "explanation": "Defoe es va inspirar en un mariner escocès que va passar més de quatre anys sol en una illa."
+  },
+  {
+   "id": "lib-031",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el company de Robinson Crusoe a l'illa?",
+   "answers": [
+    "Diumenge",
+    "Divendres",
+    "Dilluns",
+    "Dissabte"
+   ],
+   "correct": 1,
+   "explanation": "Robinson l'anomena així perquè el coneix un divendres."
+  },
+  {
+   "id": "lib-032",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el país de gent diminuta on arriba Gulliver?",
+   "answers": [
+    "Brobdingnag",
+    "Laputa",
+    "Lil·liput",
+    "Nàrnia"
+   ],
+   "correct": 2,
+   "explanation": "A «Els viatges de Gulliver» (1726), Jonathan Swift es burla de la política de la seva època."
+  },
+  {
+   "id": "lib-033",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «Moby Dick»?",
+   "answers": [
+    "Mark Twain",
+    "Edgar Allan Poe",
+    "Herman Melville",
+    "Nathaniel Hawthorne"
+   ],
+   "correct": 2,
+   "explanation": "Melville havia treballat en un balener; la novel·la comença amb «Digueu-me Ismael»."
+  },
+  {
+   "id": "lib-034",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el capità obsessionat amb la balena blanca?",
+   "answers": [
+    "Nemo",
+    "Ahab",
+    "Garfi",
+    "Smollett"
+   ],
+   "correct": 1,
+   "explanation": "El capità Ahab va perdre una cama per culpa de Moby Dick i vol venjar-se a qualsevol preu."
+  },
+  {
+   "id": "lib-035",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin escriptor irlandès va crear el comte Dràcula?",
+   "answers": [
+    "Oscar Wilde",
+    "Bram Stoker",
+    "Mary Shelley",
+    "Edgar Allan Poe"
+   ],
+   "correct": 1,
+   "explanation": "«Dràcula» (1897) està escrita com una col·lecció de cartes i diaris."
+  },
+  {
+   "id": "lib-036",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin escriptor va crear Sherlock Holmes?",
+   "answers": [
+    "Agatha Christie",
+    "Edgar Allan Poe",
+    "Charles Dickens",
+    "Arthur Conan Doyle"
+   ],
+   "correct": 3,
+   "explanation": "Conan Doyle era metge i es va inspirar en un professor seu molt observador."
+  },
+  {
+   "id": "lib-037",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu l'inseparable company de Sherlock Holmes?",
+   "answers": [
+    "El doctor Watson",
+    "L'inspector Lestrade",
+    "Moriarty",
+    "Mycroft"
+   ],
+   "correct": 0,
+   "explanation": "John Watson és metge militar i narra gairebé totes les aventures de Holmes."
+  },
+  {
+   "id": "lib-038",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu l'anciana detectiu creada per Agatha Christie?",
+   "answers": [
+    "Jessica Fletcher",
+    "Mrs. Hudson",
+    "Miss Marple",
+    "Enola Holmes"
+   ],
+   "correct": 2,
+   "explanation": "Jane Marple resol crims des del tranquil poble anglès de St. Mary Mead."
+  },
+  {
+   "id": "lib-039",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va escriure «El codi Da Vinci»?",
+   "answers": [
+    "Dan Brown",
+    "John Grisham",
+    "Ken Follett",
+    "Stephen King"
+   ],
+   "correct": 0,
+   "explanation": "«El codi Da Vinci» (2003) és un dels llibres més venuts del segle XXI."
+  },
+  {
+   "id": "lib-040",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el professor de simbologia protagonista d'«El codi Da Vinci»?",
+   "answers": [
+    "Indiana Jones",
+    "Jack Ryan",
+    "Robert Langdon",
+    "Ethan Hunt"
+   ],
+   "correct": 2,
+   "explanation": "Robert Langdon protagonitza també «Àngels i dimonis» i «Inferno»."
+  },
+  {
+   "id": "lib-041",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin escriptor suec va crear la trilogia «Millennium»?",
+   "answers": [
+    "Henning Mankell",
+    "Jo Nesbø",
+    "Stieg Larsson",
+    "Camilla Läckberg"
+   ],
+   "correct": 2,
+   "explanation": "Stieg Larsson va morir el 2004, abans de veure publicats els seus llibres, que van ser un èxit mundial."
+  },
+  {
+   "id": "lib-042",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu la hacker protagonista de «Millennium»?",
+   "answers": [
+    "Lara Croft",
+    "Lisbeth Salander",
+    "Erika Berger",
+    "Trinity"
+   ],
+   "correct": 1,
+   "explanation": "Lisbeth Salander investiga amb el periodista Mikael Blomkvist."
+  },
+  {
+   "id": "lib-043",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin autor, anomenat «el rei del terror», va escriure «It» i «Carrie»?",
+   "answers": [
+    "Stephen King",
+    "Dean Koontz",
+    "H. P. Lovecraft",
+    "Edgar Allan Poe"
+   ],
+   "correct": 0,
+   "explanation": "Stephen King ha publicat més de 60 novel·les i moltes s'han portat al cinema."
+  },
+  {
+   "id": "lib-044",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el pallasso terrorífic d'«It»?",
+   "answers": [
+    "Pennywise",
+    "Joker",
+    "Krusty",
+    "Pogo"
+   ],
+   "correct": 0,
+   "explanation": "Pennywise apareix cada 27 anys al poble de Derry per alimentar-se de la por dels nens."
+  },
+  {
+   "id": "lib-045",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va escriure «Orgull i prejudici»?",
+   "answers": [
+    "Jane Austen",
+    "Charlotte Brontë",
+    "Virginia Woolf",
+    "George Eliot"
+   ],
+   "correct": 0,
+   "explanation": "Jane Austen va publicar la novel·la el 1813, sense signar-la amb el seu nom."
+  },
+  {
+   "id": "lib-046",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin cavaller orgullós s'enamora Elizabeth Bennet a «Orgull i prejudici»?",
+   "answers": [
+    "Del senyor Darcy",
+    "Del senyor Rochester",
+    "De Heathcliff",
+    "Del senyor Bingley"
+   ],
+   "correct": 0,
+   "explanation": "Al principi Elizabeth detesta Darcy per la seva arrogància; Bingley s'enamora de la seva germana Jane."
+  },
+  {
+   "id": "lib-047",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «Cims borrascosos»?",
+   "answers": [
+    "Charlotte Brontë",
+    "Anne Brontë",
+    "Emily Brontë",
+    "Jane Austen"
+   ],
+   "correct": 2,
+   "explanation": "Va ser l'única novel·la d'Emily Brontë, publicada el 1847 amb el pseudònim d'Ellis Bell."
+  },
+  {
+   "id": "lib-048",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «Jane Eyre»?",
+   "answers": [
+    "Emily Brontë",
+    "Jane Austen",
+    "Mary Shelley",
+    "Charlotte Brontë"
+   ],
+   "correct": 3,
+   "explanation": "Charlotte Brontë la va publicar el 1847 amb el pseudònim de Currer Bell."
+  },
+  {
+   "id": "lib-049",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «L'ombra del vent»?",
+   "answers": [
+    "Arturo Pérez-Reverte",
+    "Carlos Ruiz Zafón",
+    "Javier Marías",
+    "Eduardo Mendoza"
+   ],
+   "correct": 1,
+   "explanation": "La novel·la (2001) passa a la Barcelona de postguerra i és una de les més traduïdes de la literatura espanyola."
+  },
+  {
+   "id": "lib-050",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin lloc secret visita en Daniel a «L'ombra del vent»?",
+   "answers": [
+    "La Biblioteca de Babel",
+    "L'Arxiu d'Índies",
+    "La Torre dels Savis",
+    "El Cementiri dels Llibres Oblidats"
+   ],
+   "correct": 3,
+   "explanation": "Allà cada visitant ha de triar un llibre i protegir-lo per sempre."
+  },
+  {
+   "id": "lib-051",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «El temps entre costures»?",
+   "answers": [
+    "Almudena Grandes",
+    "María Dueñas",
+    "Rosa Montero",
+    "Dolores Redondo"
+   ],
+   "correct": 1,
+   "explanation": "La novel·la (2009) segueix Sira Quiroga, una modista que acaba treballant d'espia a Tetuan i Madrid."
+  },
+  {
+   "id": "lib-052",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «La catedral del mar», ambientada a la Barcelona medieval?",
+   "answers": [
+    "Ken Follett",
+    "Carlos Ruiz Zafón",
+    "Julia Navarro",
+    "Ildefonso Falcones"
+   ],
+   "correct": 3,
+   "explanation": "La novel·la narra la construcció de Santa Maria del Mar a través de la vida d'Arnau Estanyol."
+  },
+  {
+   "id": "lib-053",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin escriptor va crear el capità Alatriste?",
+   "answers": [
+    "Arturo Pérez-Reverte",
+    "Javier Cercas",
+    "Juan Gómez-Jurado",
+    "Eduardo Mendoza"
+   ],
+   "correct": 0,
+   "explanation": "Diego Alatriste és un soldat del Madrid del segle XVII; la saga va començar el 1996."
+  },
+  {
+   "id": "lib-054",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure la novel·la «Pàtria» (2016)?",
+   "answers": [
+    "Fernando Aramburu",
+    "Javier Marías",
+    "Manuel Vilas",
+    "Antonio Muñoz Molina"
+   ],
+   "correct": 0,
+   "explanation": "«Pàtria» explica la història de dues famílies basques separades pel terrorisme d'ETA."
+  },
+  {
+   "id": "lib-055",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va escriure «Els pilars de la Terra»?",
+   "answers": [
+    "Ken Follett",
+    "Umberto Eco",
+    "Noah Gordon",
+    "Bernard Cornwell"
+   ],
+   "correct": 0,
+   "explanation": "La novel·la (1989) narra la construcció d'una catedral a la ciutat anglesa fictícia de Kingsbridge."
+  },
+  {
+   "id": "lib-056",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «El nom de la rosa»?",
+   "answers": [
+    "Italo Calvino",
+    "Umberto Eco",
+    "Ken Follett",
+    "Alessandro Baricco"
+   ],
+   "correct": 1,
+   "explanation": "Fra Guillem de Baskerville investiga unes morts misterioses en una abadia medieval amb una gran biblioteca."
+  },
+  {
+   "id": "lib-057",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin escriptor argentí va escriure «Rayuela», una novel·la que es pot llegir en ordres diferents?",
+   "answers": [
+    "Ernesto Sabato",
+    "Adolfo Bioy Casares",
+    "Ricardo Piglia",
+    "Julio Cortázar"
+   ],
+   "correct": 3,
+   "explanation": "Cortázar proposa un «tauler de direcció» per saltar de capítol en capítol."
+  },
+  {
+   "id": "lib-058",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «Com aigua per a xocolata»?",
+   "answers": [
+    "Isabel Allende",
+    "Laura Esquivel",
+    "Ángeles Mastretta",
+    "Elena Poniatowska"
+   ],
+   "correct": 1,
+   "explanation": "La novel·la mexicana (1989) explica una història d'amor en què cada capítol comença amb una recepta."
+  },
+  {
+   "id": "lib-059",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quin poble imaginari passa «Cent anys de solitud»?",
+   "answers": [
+    "Macondo",
+    "Comala",
+    "Santa Teresa",
+    "Yoknapatawpha"
+   ],
+   "correct": 0,
+   "explanation": "Macondo és el poble fundat per la família Buendía; Comala és el de «Pedro Páramo»."
+  },
+  {
+   "id": "lib-060",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin escriptor mexicà va escriure «Pedro Páramo»?",
+   "answers": [
+    "Carlos Fuentes",
+    "Juan Rulfo",
+    "Octavio Paz",
+    "Juan José Arreola"
+   ],
+   "correct": 1,
+   "explanation": "Juan Rulfo només va publicar dos llibres, però «Pedro Páramo» (1955) va influir en tota la literatura llatinoamericana."
+  },
+  {
+   "id": "lib-061",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin escriptor peruà va guanyar el Premi Nobel de Literatura el 2010?",
+   "answers": [
+    "Alfredo Bryce Echenique",
+    "César Vallejo",
+    "Mario Vargas Llosa",
+    "Julio Ramón Ribeyro"
+   ],
+   "correct": 2,
+   "explanation": "Vargas Llosa és autor de «La ciutat i els gossos» i «La festa del Boc»."
+  },
+  {
+   "id": "lib-062",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el fidel escuder de don Quixot?",
+   "answers": [
+    "Rocinant",
+    "Dulcinea",
+    "Sansón Carrasco",
+    "Sancho Panza"
+   ],
+   "correct": 3,
+   "explanation": "Sancho Panza és un llaurador pràctic que acompanya don Quixot a canvi de la promesa de governar una illa."
+  },
+  {
+   "id": "lib-063",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Què confon don Quixot amb gegants?",
+   "answers": [
+    "Arbres",
+    "Ovelles",
+    "Molins de vent",
+    "Castells"
+   ],
+   "correct": 2,
+   "explanation": "Al famós capítol dels molins, don Quixot hi carrega amb la llança i surt volant."
+  },
+  {
+   "id": "lib-064",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el cavall de don Quixot?",
+   "answers": [
+    "Rocinant",
+    "Babieca",
+    "Bucèfal",
+    "Platero"
+   ],
+   "correct": 0,
+   "explanation": "Rocinant és un rossí magre; Babieca era el cavall del Cid i Bucèfal, el d'Alexandre el Gran."
+  },
+  {
+   "id": "lib-065",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Per què es va triar el 23 d'abril com a Dia Internacional del Llibre?",
+   "answers": [
+    "Perquè va néixer Gutenberg",
+    "Per la mort de Cervantes i Shakespeare el 1616",
+    "Perquè es va imprimir el primer llibre",
+    "Perquè va obrir la primera biblioteca pública"
+   ],
+   "correct": 1,
+   "explanation": "La UNESCO el va triar el 1995 per la data de mort de grans autors com Cervantes, Shakespeare i l'Inca Garcilaso."
+  },
+  {
+   "id": "lib-066",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin premi es considera el més important de les lletres en castellà?",
+   "answers": [
+    "El Premi Planeta",
+    "El Premi Cervantes",
+    "El Premi Nadal",
+    "El Premi Goncourt"
+   ],
+   "correct": 1,
+   "explanation": "El Cervantes es lliura cada 23 d'abril a la Universitat d'Alcalá de Henares, ciutat natal de Cervantes."
+  },
+  {
+   "id": "lib-067",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina novel·la de Carmen Laforet va guanyar el primer Premi Nadal, el 1945?",
+   "answers": [
+    "Nada",
+    "Primera memoria",
+    "Nada menos que todo un hombre",
+    "Entre visillos"
+   ],
+   "correct": 0,
+   "explanation": "Carmen Laforet tenia 23 anys quan va guanyar amb «Nada», ambientada a la Barcelona de postguerra."
+  },
+  {
+   "id": "lib-068",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure la sèrie de llibres d'«En Manolito Ulleres»?",
+   "answers": [
+    "Gloria Fuertes",
+    "Laura Gallego",
+    "Elvira Lindo",
+    "Carmen Martín Gaite"
+   ],
+   "correct": 2,
+   "explanation": "En Manolito viu a Carabanchel (Madrid) amb la seva família i el germà petit, «l'Imbècil»."
+  },
+  {
+   "id": "lib-069",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el ratolí periodista protagonista d'una famosa col·lecció de llibres infantils?",
+   "answers": [
+    "Mickey Mouse",
+    "Geronimo Stilton",
+    "Stuart Little",
+    "Ratatouille"
+   ],
+   "correct": 1,
+   "explanation": "Geronimo Stilton dirigeix «L'Eco del Rosegador» a l'Illa dels Ratolins; el va crear la italiana Elisabetta Dami."
+  },
+  {
+   "id": "lib-070",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina escriptora britànica va crear «Els Cinc»?",
+   "answers": [
+    "Agatha Christie",
+    "Enid Blyton",
+    "Beatrix Potter",
+    "J. K. Rowling"
+   ],
+   "correct": 1,
+   "explanation": "En Julian, en Dick, l'Anna, la Jordina i el gos Tim van viure 21 aventures entre el 1942 i el 1963."
+  },
+  {
+   "id": "lib-071",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina sèrie de llibres explica les desventures escolars d'en Greg Heffley?",
+   "answers": [
+    "Diari del Greg",
+    "Diari de la Nikki",
+    "Wonder",
+    "Capità Calçotets"
+   ],
+   "correct": 0,
+   "explanation": "Jeff Kinney l'escriu i l'il·lustra com si fos el diari d'en Greg, ple de dibuixos."
+  },
+  {
+   "id": "lib-072",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin animal és Platero, el protagonista del llibre de Juan Ramón Jiménez?",
+   "answers": [
+    "Un cavall",
+    "Un ase",
+    "Un gos",
+    "Un gat"
+   ],
+   "correct": 1,
+   "explanation": "«Platero i jo» comença així: «Platero és petit, pelut, suau»."
+  },
+  {
+   "id": "lib-073",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «El noi del pijama de ratlles»?",
+   "answers": [
+    "John Boyne",
+    "Markus Zusak",
+    "Morris Gleitzman",
+    "John Green"
+   ],
+   "correct": 0,
+   "explanation": "L'irlandès John Boyne va publicar el 2006 aquesta història d'amistat entre dos nens durant l'Holocaust."
+  },
+  {
+   "id": "lib-074",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui narra la novel·la «La lladre de llibres»?",
+   "answers": [
+    "La Liesel",
+    "La Mort",
+    "El seu gos",
+    "Un llibre"
+   ],
+   "correct": 1,
+   "explanation": "Markus Zusak fa que la Mort expliqui la història de la Liesel, una nena que roba llibres a l'Alemanya nazi."
+  },
+  {
+   "id": "lib-075",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina novel·la de Paulo Coelho segueix Santiago, un pastor andalús que busca un tresor?",
+   "answers": [
+    "Onze minuts",
+    "L'alquimista",
+    "Brida",
+    "La Veronika decideix morir"
+   ],
+   "correct": 1,
+   "explanation": "«L'alquimista» (1988) s'ha traduït a més de 80 llengües."
+  },
+  {
+   "id": "lib-076",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina novel·la de Harper Lee protagonitza l'advocat Atticus Finch?",
+   "answers": [
+    "El raïm de la ira",
+    "Homes i ratolins",
+    "El color porpra",
+    "Matar un rossinyol"
+   ],
+   "correct": 3,
+   "explanation": "Narrada per la seva filla Scout, la novel·la (1960) denuncia el racisme al sud dels EUA."
+  },
+  {
+   "id": "lib-077",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «El vigilant en el camp de sègol»?",
+   "answers": [
+    "Jack Kerouac",
+    "Ernest Hemingway",
+    "J. D. Salinger",
+    "John Steinbeck"
+   ],
+   "correct": 2,
+   "explanation": "El protagonista, l'adolescent Holden Caulfield, es va convertir en un símbol de la rebel·lia juvenil."
+  },
+  {
+   "id": "lib-078",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina novel·la de F. Scott Fitzgerald retrata les luxoses festes de Jay Gatsby?",
+   "answers": [
+    "El gran Gatsby",
+    "Tendra és la nit",
+    "A sang freda",
+    "Esmorzar a Tiffany's"
+   ],
+   "correct": 0,
+   "explanation": "«El gran Gatsby» (1925) és un retrat dels feliços anys vint a Nova York."
+  },
+  {
+   "id": "lib-079",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «Un món feliç», sobre una societat controlada des del naixement?",
+   "answers": [
+    "George Orwell",
+    "Ray Bradbury",
+    "H. G. Wells",
+    "Aldous Huxley"
+   ],
+   "correct": 3,
+   "explanation": "Aldous Huxley la va publicar el 1932; s'hi fabriquen els nadons en laboratoris."
+  },
+  {
+   "id": "lib-080",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quina novel·la de Ray Bradbury els bombers es dediquen a cremar llibres?",
+   "answers": [
+    "Cròniques marcianes",
+    "Un món feliç",
+    "Fahrenheit 451",
+    "1984"
+   ],
+   "correct": 2,
+   "explanation": "Els llibres estan prohibits i alguns rebels els memoritzen perquè no desapareguin."
+  },
+  {
+   "id": "lib-081",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Què indica el títol «Fahrenheit 451»?",
+   "answers": [
+    "La temperatura a la qual crema el paper",
+    "L'any en què passa",
+    "El número de la caserna de bombers",
+    "El nombre de llibres prohibits"
+   ],
+   "correct": 0,
+   "explanation": "451 graus Fahrenheit equivalen a uns 233 °C, la temperatura a la qual, segons Bradbury, crema el paper."
+  },
+  {
+   "id": "lib-082",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina novel·la de Margaret Atwood passa a la República de Gilead?",
+   "answers": [
+    "Àlies Grace",
+    "Els testaments",
+    "El conte de la serventa",
+    "Oryx i Crake"
+   ],
+   "correct": 2,
+   "explanation": "A «El conte de la serventa» (1985) les dones perden tots els drets; «Els testaments» n'és la continuació."
+  },
+  {
+   "id": "lib-083",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va escriure «Els miserables»?",
+   "answers": [
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "Émile Zola",
+    "Gustave Flaubert"
+   ],
+   "correct": 0,
+   "explanation": "La novel·la (1862) segueix Jean Valjean, un expresidiari perseguit per l'inspector Javert."
+  },
+  {
+   "id": "lib-084",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el geperut campaner de «Nostra Senyora de París»?",
+   "answers": [
+    "Frollo",
+    "Quasimodo",
+    "Gringoire",
+    "Febus"
+   ],
+   "correct": 1,
+   "explanation": "Quasimodo toca les campanes de Notre-Dame i s'enamora de la gitana Esmeralda."
+  },
+  {
+   "id": "lib-085",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va escriure «Els tres mosqueters»?",
+   "answers": [
+    "Victor Hugo",
+    "Jules Verne",
+    "Honoré de Balzac",
+    "Alexandre Dumas"
+   ],
+   "correct": 3,
+   "explanation": "El seu lema és «Un per a tots i tots per a un»; Dumas també va escriure «El comte de Montecristo»."
+  },
+  {
+   "id": "lib-086",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el jove gascó que arriba a París per ser mosqueter?",
+   "answers": [
+    "Athos",
+    "Porthos",
+    "D'Artagnan",
+    "Aramis"
+   ],
+   "correct": 2,
+   "explanation": "Athos, Porthos i Aramis són els tres mosqueters; D'Artagnan s'hi uneix."
+  },
+  {
+   "id": "lib-087",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin escriptor anglès va crear Oliver Twist i el «Conte de Nadal»?",
+   "answers": [
+    "Charles Dickens",
+    "Oscar Wilde",
+    "Thomas Hardy",
+    "Lewis Carroll"
+   ],
+   "correct": 0,
+   "explanation": "Dickens va treballar de petit en una fàbrica, una experiència que va marcar moltes de les seves novel·les."
+  },
+  {
+   "id": "lib-088",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el vell avar del «Conte de Nadal»?",
+   "answers": [
+    "Jacob Marley",
+    "Tiny Tim",
+    "Ebenezer Scrooge",
+    "Bob Cratchit"
+   ],
+   "correct": 2,
+   "explanation": "Tres fantasmes visiten Scrooge la nit de Nadal i li fan canviar la manera de ser."
+  },
+  {
+   "id": "lib-089",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «Crim i càstig»?",
+   "answers": [
+    "Lev Tolstoi",
+    "Anton Txékhov",
+    "Fiódor Dostoievski",
+    "Nikolai Gógol"
+   ],
+   "correct": 2,
+   "explanation": "L'estudiant Raskólnikov comet un assassinat i la culpa no el deixa viure."
+  },
+  {
+   "id": "lib-090",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En què es desperta convertit Gregor Samsa a «La metamorfosi», de Kafka?",
+   "answers": [
+    "En un insecte gegant",
+    "En un gos",
+    "En una estàtua",
+    "En un nen"
+   ],
+   "correct": 0,
+   "explanation": "Gregor descobreix un matí que s'ha transformat en un enorme insecte i la família el rebutja."
+  },
+  {
+   "id": "lib-091",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «El retrat de Dorian Gray»?",
+   "answers": [
+    "Bram Stoker",
+    "Robert Louis Stevenson",
+    "Henry James",
+    "Oscar Wilde"
+   ],
+   "correct": 3,
+   "explanation": "El retrat envelleix en lloc de Dorian, que es manté sempre jove."
+  },
+  {
+   "id": "lib-092",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin escriptor japonès va escriure «Tòquio blues» i «Kafka a la platja»?",
+   "answers": [
+    "Kazuo Ishiguro",
+    "Yukio Mishima",
+    "Yasunari Kawabata",
+    "Haruki Murakami"
+   ],
+   "correct": 3,
+   "explanation": "Murakami és un dels autors japonesos més llegits; els seus llibres barregen realitat i fantasia."
+  },
+  {
+   "id": "lib-093",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina expressió s'utilitza per a algú que passa hores i hores llegint?",
+   "answers": [
+    "Gat de llibreria",
+    "Peix de paper",
+    "Rata de biblioteca",
+    "Mussol de prestatgeria"
+   ],
+   "correct": 2,
+   "explanation": "En anglès es diu «bookworm», cuc de llibres."
+  },
+  {
+   "id": "lib-094",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què és un bibliòfil?",
+   "answers": [
+    "Un expert en biologia",
+    "Una persona que estima i col·lecciona llibres",
+    "Algú que té por dels llibres",
+    "Un treballador d'impremta"
+   ],
+   "correct": 1,
+   "explanation": "Ve del grec «biblíon» (llibre) i «philos» (amic, amant)."
+  },
+  {
+   "id": "lib-095",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Per a què serveix el codi ISBN d'un llibre?",
+   "answers": [
+    "Per identificar cada edició",
+    "Per indicar el preu",
+    "Per saber quantes pàgines té",
+    "Per marcar l'edat recomanada"
+   ],
+   "correct": 0,
+   "explanation": "L'ISBN (International Standard Book Number) és un número únic per a cada edició d'un llibre."
+  },
+  {
+   "id": "lib-096",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el que es deixa entre les pàgines per saber per on vas llegint?",
+   "answers": [
+    "Separador de capítols",
+    "Punt de llibre",
+    "Índex",
+    "Solapa"
+   ],
+   "correct": 1,
+   "explanation": "Un punt de llibre evita doblegar la cantonada de la pàgina, cosa que molts lectors consideren un pecat."
+  },
+  {
+   "id": "lib-097",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Què és un pseudònim?",
+   "answers": [
+    "Un llibre escrit per dues persones",
+    "Un resum d'una novel·la",
+    "Una dedicatòria",
+    "Un nom inventat que fa servir un autor"
+   ],
+   "correct": 3,
+   "explanation": "Molts autors signen amb pseudònim, com Lewis Carroll o George Orwell."
+  },
+  {
+   "id": "lib-098",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin era el nom real de Mark Twain?",
+   "answers": [
+    "Samuel Clemens",
+    "Eric Blair",
+    "Charles Dodgson",
+    "Mary Ann Evans"
+   ],
+   "correct": 0,
+   "explanation": "«Mark twain» era un crit dels barquers del Mississipí que indicava dues braces de fondària."
+  },
+  {
+   "id": "lib-099",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què és l'epíleg d'un llibre?",
+   "answers": [
+    "La llista de capítols",
+    "El text d'agraïments",
+    "La primera frase",
+    "La part final que explica què passa després"
+   ],
+   "correct": 3,
+   "explanation": "El pròleg va al principi i l'epíleg, al final de la història."
+  },
+  {
+   "id": "lib-100",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què és una distopia?",
+   "answers": [
+    "Una societat imaginària indesitjable o opressiva",
+    "Un poema de dos versos",
+    "Una novel·la d'amor",
+    "Un llibre de viatges"
+   ],
+   "correct": 0,
+   "explanation": "«1984», «Un món feliç» i «Els jocs de la fam» són distopies; el contrari és una utopia."
+  },
+  {
+   "id": "lib-101",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin dispositiu d'Amazon serveix per llegir llibres electrònics?",
+   "answers": [
+    "Echo",
+    "Kindle",
+    "Alexa",
+    "Fire Stick"
+   ],
+   "correct": 1,
+   "explanation": "El Kindle fa servir tinta electrònica, que cansa menys la vista que una pantalla normal."
+  },
+  {
+   "id": "lib-102",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina famosa biblioteca de l'Antiguitat es trobava a Egipte?",
+   "answers": [
+    "La Biblioteca d'Alexandria",
+    "La Biblioteca de Pèrgam",
+    "La Biblioteca Vaticana",
+    "La Biblioteca de Babel"
+   ],
+   "correct": 0,
+   "explanation": "Fundada cap al segle III aC, va arribar a reunir centenars de milers de rotlles de papir."
+  },
+  {
+   "id": "lib-103",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quina ciutat alemanya se celebra la fira del llibre més gran del món?",
+   "answers": [
+    "Berlín",
+    "Munic",
+    "Leipzig",
+    "Frankfurt"
+   ],
+   "correct": 3,
+   "explanation": "La Fira del Llibre de Frankfurt se celebra cada octubre i reuneix editors de tot el món."
+  },
+  {
+   "id": "lib-104",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu la famosa llibreria de Porto amb una espectacular escala vermella?",
+   "answers": [
+    "Shakespeare and Company",
+    "Llibreria Lello",
+    "El Ateneo",
+    "Bertrand"
+   ],
+   "correct": 1,
+   "explanation": "La Livraria Lello va obrir el 1906 i rep tants visitants que cobra l'entrada."
+  },
+  {
+   "id": "lib-105",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Com es diu la mítica llibreria de llibres en anglès situada davant de Notre-Dame de París?",
+   "answers": [
+    "Livraria Lello",
+    "Shakespeare and Company",
+    "Foyles",
+    "Strand"
+   ],
+   "correct": 1,
+   "explanation": "Hi van passar escriptors com Hemingway; encara avui deixa dormir joves escriptors entre les prestatgeries."
+  },
+  {
+   "id": "lib-106",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin llibre és el començament «En un lugar de la Mancha, de cuyo nombre no quiero acordarme…»?",
+   "answers": [
+    "Don Quixot de la Manxa",
+    "La Celestina",
+    "El Lazarillo de Tormes",
+    "La Regenta"
+   ],
+   "correct": 0,
+   "explanation": "És una de les primeres frases més famoses de la literatura; la novel·la es va publicar el 1605."
+  },
+  {
+   "id": "lib-107",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quina novel·la és el començament «Molts anys després, davant de l'escamot d'afusellament, el coronel Aureliano Buendía…»?",
+   "answers": [
+    "L'amor en temps del còlera",
+    "La casa dels esperits",
+    "Cent anys de solitud",
+    "Pedro Páramo"
+   ],
+   "correct": 2,
+   "explanation": "Gabriel García Márquez va publicar la novel·la el 1967; és l'obra cimera del realisme màgic."
+  },
+  {
+   "id": "lib-108",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina novel·la comença amb «Totes les famílies felices s'assemblen; cada família infeliç ho és a la seva manera»?",
+   "answers": [
+    "Guerra i pau",
+    "Anna Karènina",
+    "Crim i càstig",
+    "Madame Bovary"
+   ],
+   "correct": 1,
+   "explanation": "Lev Tolstoi va publicar «Anna Karènina» entre el 1875 i el 1877."
+  },
+  {
+   "id": "lib-109",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui és el gran enemic de Sherlock Holmes?",
+   "answers": [
+    "Irene Adler",
+    "El professor Moriarty",
+    "L'inspector Lestrade",
+    "Mycroft Holmes"
+   ],
+   "correct": 1,
+   "explanation": "Holmes l'anomena «el Napoleó del crim»; Mycroft és el seu germà gran."
+  },
+  {
+   "id": "lib-110",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el millor amic pèl-roig de Harry Potter?",
+   "answers": [
+    "Neville Longbottom",
+    "Draco Malfoy",
+    "Seamus Finnigan",
+    "Ron Weasley"
+   ],
+   "correct": 3,
+   "explanation": "En Ron és el sisè de set germans Weasley; Harry el coneix al tren cap a Hogwarts."
+  },
+  {
+   "id": "lib-111",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina amiga de Harry Potter és l'alumna més brillant del seu curs?",
+   "answers": [
+    "Ginny Weasley",
+    "Luna Lovegood",
+    "Hermione Granger",
+    "Cho Chang"
+   ],
+   "correct": 2,
+   "explanation": "L'Hermione és filla de dentistes «muggles» i sempre porta un llibre a sobre."
+  },
+  {
+   "id": "lib-112",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui és el director de Hogwarts durant gairebé tota la saga de Harry Potter?",
+   "answers": [
+    "Albus Dumbledore",
+    "Severus Snape",
+    "Minerva McGonagall",
+    "Rubeus Hagrid"
+   ],
+   "correct": 0,
+   "explanation": "Dumbledore té una llarga barba blanca i és l'únic mag a qui temia Voldemort."
+  },
+  {
+   "id": "lib-113",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin mag acompanya la Germandat de l'Anell?",
+   "answers": [
+    "Merlí",
+    "Saruman",
+    "Radagast",
+    "Gandalf"
+   ],
+   "correct": 3,
+   "explanation": "Gandalf el Gris torna com a Gandalf el Blanc després d'enfrontar-se al Balrog a Mòria."
+  },
+  {
+   "id": "lib-114",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el fidel amic i jardiner de Frodo a «El senyor dels anells»?",
+   "answers": [
+    "Sam",
+    "Pippin",
+    "Merry",
+    "Bilbo"
+   ],
+   "correct": 0,
+   "explanation": "Samseny Gamgí acompanya Frodo fins a la Muntanya del Destí i fins i tot el porta a coll."
+  },
+  {
+   "id": "lib-115",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quin districte de Panem viu Katniss Everdeen?",
+   "answers": [
+    "Al Districte 1",
+    "Al Districte 12",
+    "Al Districte 4",
+    "Al Districte 13"
+   ],
+   "correct": 1,
+   "explanation": "El Districte 12 és el més pobre i es dedica a la mineria del carbó."
+  },
+  {
+   "id": "lib-116",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure la saga de Percy Jackson, el fill de Posidó?",
+   "answers": [
+    "Rick Riordan",
+    "Christopher Paolini",
+    "Eoin Colfer",
+    "Anthony Horowitz"
+   ],
+   "correct": 0,
+   "explanation": "Rick Riordan va escriure les aventures de Percy per al seu fill, que tenia dislèxia i TDAH, com el protagonista."
+  },
+  {
+   "id": "lib-117",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina escriptora valenciana va crear la saga de fantasia «Memòries d'Idhún»?",
+   "answers": [
+    "Elia Barceló",
+    "Laura Gallego",
+    "Care Santos",
+    "Ana Alcolea"
+   ],
+   "correct": 1,
+   "explanation": "Laura Gallego va començar a escriure de petita i és una de les autores juvenils més llegides en castellà."
+  },
+  {
+   "id": "lib-118",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «Wonder», la història de l'August, un nen amb una diferència facial?",
+   "answers": [
+    "John Green",
+    "Jeff Kinney",
+    "R. J. Palacio",
+    "Kate DiCamillo"
+   ],
+   "correct": 2,
+   "explanation": "El seu lema és «Si has de triar entre tenir raó o ser amable, tria ser amable»."
+  },
+  {
+   "id": "lib-119",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina novel·la de John Green explica l'amor entre dos adolescents amb càncer?",
+   "answers": [
+    "Sota la mateixa estrella",
+    "Buscant l'Alaska",
+    "Ciutats de paper",
+    "A tots els nois dels quals em vaig enamorar"
+   ],
+   "correct": 0,
+   "explanation": "La Hazel i l'Augustus es coneixen en un grup de suport; la novel·la es va publicar el 2012."
+  },
+  {
+   "id": "lib-120",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin escriptor barceloní va crear el detectiu Pepe Carvalho?",
+   "answers": [
+    "Eduardo Mendoza",
+    "Juan Marsé",
+    "Andreu Martín",
+    "Manuel Vázquez Montalbán"
+   ],
+   "correct": 3,
+   "explanation": "Pepe Carvalho és detectiu i gran cuiner; crema llibres a la llar de foc."
+  },
+  {
+   "id": "lib-121",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui va escriure «Mecanoscrit del segon origen», molt llegit a les escoles catalanes?",
+   "answers": [
+    "Jaume Cabré",
+    "Manuel de Pedrolo",
+    "Mercè Rodoreda",
+    "Josep Pla"
+   ],
+   "correct": 1,
+   "explanation": "L'Alba i en Dídac sobreviuen a una invasió extraterrestre que arrasa la humanitat."
+  },
+  {
+   "id": "lib-122",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin escriptor català va escriure «Jo confesso» i «Les veus del Pamano»?",
+   "answers": [
+    "Quim Monzó",
+    "Albert Sánchez Piñol",
+    "Joan Sales",
+    "Jaume Cabré"
+   ],
+   "correct": 3,
+   "explanation": "Jaume Cabré és un dels autors catalans contemporanis més traduïts."
+  },
+  {
+   "id": "lib-123",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui va escriure «La Regenta», ambientada a la ciutat imaginària de Vetusta?",
+   "answers": [
+    "Benito Pérez Galdós",
+    "Emilia Pardo Bazán",
+    "Leopoldo Alas «Clarín»",
+    "Juan Valera"
+   ],
+   "correct": 2,
+   "explanation": "Vetusta és un trasllat d'Oviedo; la novel·la es va publicar el 1884 i el 1885."
+  },
+  {
+   "id": "lib-124",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «Fortunata y Jacinta» i els «Episodios nacionales»?",
+   "answers": [
+    "Benito Pérez Galdós",
+    "Pío Baroja",
+    "Miguel de Unamuno",
+    "Vicente Blasco Ibáñez"
+   ],
+   "correct": 0,
+   "explanation": "Galdós, nascut a Las Palmas, va retratar el Madrid del segle XIX en desenes de novel·les."
+  },
+  {
+   "id": "lib-125",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin poeta xilè va escriure «Vint poemes d'amor i una cançó desesperada»?",
+   "answers": [
+    "Gabriela Mistral",
+    "Pablo Neruda",
+    "Vicente Huidobro",
+    "Nicanor Parra"
+   ],
+   "correct": 1,
+   "explanation": "Neruda el va publicar amb només 19 anys, el 1924; va guanyar el Nobel el 1971."
+  },
+  {
+   "id": "lib-126",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin poeta va escriure «Caminante, no hay camino, se hace camino al andar»?",
+   "answers": [
+    "Miguel Hernández",
+    "Juan Ramón Jiménez",
+    "Rafael Alberti",
+    "Antonio Machado"
+   ],
+   "correct": 3,
+   "explanation": "Els versos són de «Campos de Castilla»; Joan Manuel Serrat els va fer famosos en una cançó."
+  },
+  {
+   "id": "lib-127",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «El Lazarillo de Tormes»?",
+   "answers": [
+    "Miguel de Cervantes",
+    "Francisco de Quevedo",
+    "Lope de Vega",
+    "És anònim"
+   ],
+   "correct": 3,
+   "explanation": "Publicat el 1554 sense autor conegut, va inaugurar la novel·la picaresca."
+  },
+  {
+   "id": "lib-128",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina obra de Fernando de Rojas té com a personatge una vella alcavota?",
+   "answers": [
+    "La vida es sueño",
+    "Fuenteovejuna",
+    "El buscón",
+    "La Celestina"
+   ],
+   "correct": 3,
+   "explanation": "L'alcavota Celestina dona nom a l'obra; avui «celestina» vol dir persona que facilita amors."
+  },
+  {
+   "id": "lib-129",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quina obra de Shakespeare es pronuncia «Ser o no ser, aquesta és la qüestió»?",
+   "answers": [
+    "Hamlet",
+    "Macbeth",
+    "El rei Lear",
+    "Otel·lo"
+   ],
+   "correct": 0,
+   "explanation": "El príncep Hamlet dubta entre venjar la mort del seu pare o no fer res."
+  },
+  {
+   "id": "lib-130",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin personatge de Shakespeare és conegut com «el moro de Venècia»?",
+   "answers": [
+    "Otel·lo",
+    "Shylock",
+    "Pròsper",
+    "Romeu"
+   ],
+   "correct": 0,
+   "explanation": "Otel·lo, enganyat per Iago, es deixa portar per la gelosia contra la seva esposa Desdèmona."
+  },
+  {
+   "id": "lib-131",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin poema èpic d'Homer narra el llarg retorn d'Ulisses a Ítaca?",
+   "answers": [
+    "La Ilíada",
+    "L'Eneida",
+    "L'Odissea",
+    "El cantar de mio Cid"
+   ],
+   "correct": 2,
+   "explanation": "El viatge d'Ulisses dura deu anys; mentrestant, la seva esposa Penèlope l'espera teixint."
+  },
+  {
+   "id": "lib-132",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina guerra narra «La Ilíada»?",
+   "answers": [
+    "Les guerres mèdiques",
+    "La guerra del Peloponès",
+    "Les guerres púniques",
+    "La guerra de Troia"
+   ],
+   "correct": 3,
+   "explanation": "La Ilíada explica unes setmanes de l'últim any de la guerra, centrades en la còlera d'Aquil·les."
+  },
+  {
+   "id": "lib-133",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin llibre reuneix els contes que Xahrazad explica al sultà cada nit?",
+   "answers": [
+    "El Decameró",
+    "Les mil i una nits",
+    "Els contes de Canterbury",
+    "Calila e Dimna"
+   ],
+   "correct": 1,
+   "explanation": "Xahrazad deixa cada història sense acabar perquè el sultà no la mati a la matinada."
+  },
+  {
+   "id": "lib-134",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin escriptor danès va escriure «La sireneta» i «L'aneguet lleig»?",
+   "answers": [
+    "Charles Perrault",
+    "Els germans Grimm",
+    "Isop",
+    "Hans Christian Andersen"
+   ],
+   "correct": 3,
+   "explanation": "Andersen va escriure més de 150 contes; a Copenhaguen hi ha una estàtua de la Sireneta."
+  },
+  {
+   "id": "lib-135",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quins germans alemanys van recopilar contes com «Hansel i Gretel» i «La Blancaneu»?",
+   "answers": [
+    "Els germans Grimm",
+    "Els germans Lumière",
+    "Els germans Wright",
+    "Els germans Marx"
+   ],
+   "correct": 0,
+   "explanation": "Jacob i Wilhelm Grimm van publicar la primera col·lecció de contes populars el 1812."
+  },
+  {
+   "id": "lib-136",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin escriptor francès va publicar el 1697 «La Caputxeta Vermella» i «El gat amb botes»?",
+   "answers": [
+    "Jean de La Fontaine",
+    "Charles Perrault",
+    "Molière",
+    "Voltaire"
+   ],
+   "correct": 1,
+   "explanation": "Perrault va fixar per escrit contes populars; en la seva versió de la Caputxeta, el llop guanya."
+  },
+  {
+   "id": "lib-137",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina escriptora britànica va escriure l'assaig «Una cambra pròpia»?",
+   "answers": [
+    "Jane Austen",
+    "Virginia Woolf",
+    "Doris Lessing",
+    "Simone de Beauvoir"
+   ],
+   "correct": 1,
+   "explanation": "Woolf va defensar que una dona necessita diners i una cambra pròpia per poder escriure."
+  },
+  {
+   "id": "lib-138",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «El vell i el mar»?",
+   "answers": [
+    "John Steinbeck",
+    "William Faulkner",
+    "Jack London",
+    "Ernest Hemingway"
+   ],
+   "correct": 3,
+   "explanation": "El vell pescador cubà Santiago lluita durant dies amb un enorme peix espasa."
+  },
+  {
+   "id": "lib-139",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu la dama de qui està enamorat don Quixot?",
+   "answers": [
+    "Teresa Panza",
+    "Marcela",
+    "Dulcinea del Toboso",
+    "Altisidora"
+   ],
+   "correct": 2,
+   "explanation": "Dulcinea és en realitat Aldonza Lorenzo, una pagesa que don Quixot idealitza."
+  },
+  {
+   "id": "lib-140",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin dibuixant argentí va crear la Mafalda?",
+   "answers": [
+    "Hergé",
+    "Quino",
+    "Francisco Ibáñez",
+    "Forges"
+   ],
+   "correct": 1,
+   "explanation": "La Mafalda és una nena preocupada pel món que odia la sopa; es va publicar entre el 1964 i el 1973."
+  },
+  {
+   "id": "lib-141",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu l'inseparable amic d'Astèrix, que va caure a la perola de poció màgica?",
+   "answers": [
+    "Panoràmix",
+    "Obèlix",
+    "Copdegarròtix",
+    "Ideafix"
+   ],
+   "correct": 1,
+   "explanation": "Obèlix va caure de petit a la perola i per això té una força sobrehumana permanent."
+  },
+  {
+   "id": "lib-142",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va crear Mortadel·lo i Filemó?",
+   "answers": [
+    "Quino",
+    "Francisco Ibáñez",
+    "Hergé",
+    "Jan"
+   ],
+   "correct": 1,
+   "explanation": "Francisco Ibáñez els va crear el 1958 i en va dibuixar les aventures durant més de 60 anys."
+  },
+  {
+   "id": "lib-143",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin sentit es llegeixen tradicionalment els manga japonesos?",
+   "answers": [
+    "De dreta a esquerra",
+    "D'esquerra a dreta",
+    "De baix a dalt",
+    "En diagonal"
+   ],
+   "correct": 0,
+   "explanation": "Les pàgines i les vinyetes es llegeixen de dreta a esquerra, com l'escriptura japonesa tradicional."
+  },
+  {
+   "id": "lib-144",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin es considera el llibre més traduït i imprès de la història?",
+   "answers": [
+    "La Bíblia",
+    "El Quixot",
+    "El petit príncep",
+    "Harry Potter"
+   ],
+   "correct": 0,
+   "explanation": "La Bíblia s'ha traduït, completa o en part, a més de 3.000 llengües."
+  },
+  {
+   "id": "lib-145",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Què és un audiollibre?",
+   "answers": [
+    "Un llibre amb música",
+    "Un llibre enregistrat per escoltar-lo",
+    "Un llibre per pintar",
+    "Un llibre amb sons d'animals"
+   ],
+   "correct": 1,
+   "explanation": "Els audiollibres permeten «llegir» mentre camines, condueixes o cuines."
+  }
+ ]
+}

@@ -2,9 +2,9 @@
 
 Juego de preguntas y respuestas de cultura general, hecho como aplicación web progresiva (PWA) para jugar en el iPhone desde Safari, también sin conexión.
 
-- 8 categorías: Geografía, Deportes, Cine y televisión, Ciencia, Historia, Música, Matemáticas y lógica, y Cultura general.
+- 9 categorías: Geografía, Deportes, Cine y televisión, Ciencia, Historia, Música, Matemáticas y lógica, Cultura general, y Lectura y libros.
 - 8 modos de juego: Clásico, Contrarreloj, Supervivencia, Desafío diario, Experto, Maratón, Por categorías y Aleatorio.
-- 400 preguntas originales con explicación, en tres dificultades.
+- 1.348 preguntas originales con explicación, en tres dificultades y en español, catalán e inglés.
 - Progresión: XP, niveles, monedas virtuales, 28 logros, medallas por categoría, rachas diarias, récords y clasificación local.
 - Personalización: avatares, marcos, temas de color e insignias que se desbloquean jugando.
 - Sin anuncios, sin compras, sin servidores: el progreso se guarda solo en el dispositivo.

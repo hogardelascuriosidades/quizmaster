@@ -1,0 +1,2182 @@
+{
+ "category": "books",
+ "lang": "es",
+ "version": 1,
+ "questions": [
+  {
+   "id": "lib-001",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama la lechuza blanca de Harry Potter?",
+   "answers": [
+    "Errol",
+    "Fawkes",
+    "Crookshanks",
+    "Hedwig"
+   ],
+   "correct": 3,
+   "explanation": "Hagrid le regala a Harry la lechuza Hedwig por su undécimo cumpleaños."
+  },
+  {
+   "id": "lib-002",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué casa de Hogwarts estudia Harry Potter?",
+   "answers": [
+    "Slytherin",
+    "Gryffindor",
+    "Ravenclaw",
+    "Hufflepuff"
+   ],
+   "correct": 1,
+   "explanation": "El Sombrero Seleccionador pensó en Slytherin, pero Harry pidió no ir allí y acabó en Gryffindor."
+  },
+  {
+   "id": "lib-003",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el deporte que se juega volando en escobas en Harry Potter?",
+   "answers": [
+    "Quaffle",
+    "Quidditch",
+    "Snitch",
+    "Bludger"
+   ],
+   "correct": 1,
+   "explanation": "En el quidditch, atrapar la snitch dorada da 150 puntos y termina el partido."
+  },
+  {
+   "id": "lib-004",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos libros tiene la saga principal de Harry Potter?",
+   "answers": [
+    "7",
+    "5",
+    "6",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "Va de «La piedra filosofal» (1997) a «Las reliquias de la Muerte» (2007), un libro por curso en Hogwarts."
+  },
+  {
+   "id": "lib-005",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Desde qué andén de la estación de King's Cross sale el tren a Hogwarts?",
+   "answers": [
+    "7 y 1/2",
+    "9 y 3/4",
+    "10 y 1/4",
+    "12 y 3/4"
+   ],
+   "correct": 1,
+   "explanation": "Para llegar al andén 9 y 3/4 hay que atravesar la barrera entre los andenes 9 y 10."
+  },
+  {
+   "id": "lib-006",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién escribió «El señor de los anillos»?",
+   "answers": [
+    "C. S. Lewis",
+    "J. R. R. Tolkien",
+    "George R. R. Martin",
+    "Terry Pratchett"
+   ],
+   "correct": 1,
+   "explanation": "Tolkien, profesor en Oxford, inventó incluso idiomas élficos completos para su Tierra Media."
+  },
+  {
+   "id": "lib-007",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué criatura llama al Anillo Único «mi tesoro»?",
+   "answers": [
+    "Sauron",
+    "Gollum",
+    "Smaug",
+    "Saruman"
+   ],
+   "correct": 1,
+   "explanation": "Gollum, antes llamado Sméagol, guardó el anillo durante siglos en una cueva."
+  },
+  {
+   "id": "lib-008",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué libro de Tolkien, anterior a «El señor de los anillos», protagoniza Bilbo Bolsón?",
+   "answers": [
+    "El hobbit",
+    "El Silmarillion",
+    "Los hijos de Húrin",
+    "Las dos torres"
+   ],
+   "correct": 0,
+   "explanation": "«El hobbit» (1937) cuenta cómo Bilbo encuentra el anillo y viaja hasta la montaña del dragón Smaug."
+  },
+  {
+   "id": "lib-009",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «Las crónicas de Narnia»?",
+   "answers": [
+    "J. R. R. Tolkien",
+    "Roald Dahl",
+    "Philip Pullman",
+    "C. S. Lewis"
+   ],
+   "correct": 3,
+   "explanation": "C. S. Lewis era amigo de Tolkien; los dos formaban parte de un club literario de Oxford."
+  },
+  {
+   "id": "lib-010",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el gran león de Narnia?",
+   "answers": [
+    "Aslan",
+    "Mufasa",
+    "Rhaegal",
+    "Leo"
+   ],
+   "correct": 0,
+   "explanation": "Aslan es el creador y protector de Narnia; los niños llegan a ese mundo a través de un armario."
+  },
+  {
+   "id": "lib-011",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué autor escribió «Canción de hielo y fuego», la saga que inspiró «Juego de tronos»?",
+   "answers": [
+    "George R. R. Martin",
+    "J. R. R. Tolkien",
+    "Patrick Rothfuss",
+    "Brandon Sanderson"
+   ],
+   "correct": 0,
+   "explanation": "El primer libro, «Juego de tronos», salió en 1996; los lectores aún esperan el sexto."
+  },
+  {
+   "id": "lib-012",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió la trilogía «Los juegos del hambre»?",
+   "answers": [
+    "Suzanne Collins",
+    "Veronica Roth",
+    "Stephenie Meyer",
+    "Cassandra Clare"
+   ],
+   "correct": 0,
+   "explanation": "Suzanne Collins publicó el primer libro en 2008 y en 2020 añadió una precuela."
+  },
+  {
+   "id": "lib-013",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué saga narra el amor entre Bella Swan y el vampiro Edward Cullen?",
+   "answers": [
+    "Cazadores de sombras",
+    "Divergente",
+    "Diarios de vampiros",
+    "Crepúsculo"
+   ],
+   "correct": 3,
+   "explanation": "Stephenie Meyer publicó «Crepúsculo» en 2005; la saga tiene cuatro libros principales."
+  },
+  {
+   "id": "lib-014",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «La historia interminable»?",
+   "answers": [
+    "Michael Ende",
+    "Cornelia Funke",
+    "Roald Dahl",
+    "Jostein Gaarder"
+   ],
+   "correct": 0,
+   "explanation": "El alemán Michael Ende la publicó en 1979; también escribió «Momo»."
+  },
+  {
+   "id": "lib-015",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cómo se llama el niño que lee el libro mágico en «La historia interminable»?",
+   "answers": [
+    "Atreyu",
+    "Fújur",
+    "Bastian",
+    "Moritz"
+   ],
+   "correct": 2,
+   "explanation": "Bastian lee a escondidas en el desván del colegio y acaba entrando en el mundo de Fantasía."
+  },
+  {
+   "id": "lib-016",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué escritor creó a Matilda, a Charlie Bucket y a «las brujas»?",
+   "answers": [
+    "Lewis Carroll",
+    "Roald Dahl",
+    "Michael Ende",
+    "Enid Blyton"
+   ],
+   "correct": 1,
+   "explanation": "Roald Dahl nació en Gales, de padres noruegos, y fue piloto en la Segunda Guerra Mundial."
+  },
+  {
+   "id": "lib-017",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el dueño de la fábrica en «Charlie y la fábrica de chocolate»?",
+   "answers": [
+    "Willy Wonka",
+    "Augustus Gloop",
+    "Mike Tevé",
+    "Mr. Slugworth"
+   ],
+   "correct": 0,
+   "explanation": "Willy Wonka esconde cinco billetes dorados en sus chocolatinas para invitar a visitar su fábrica."
+  },
+  {
+   "id": "lib-018",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué niño que no quería crecer vive en el País de Nunca Jamás?",
+   "answers": [
+    "Pinocho",
+    "Oliver Twist",
+    "Tom Sawyer",
+    "Peter Pan"
+   ],
+   "correct": 3,
+   "explanation": "J. M. Barrie creó a Peter Pan; su hada inseparable es Campanilla."
+  },
+  {
+   "id": "lib-019",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «Alicia en el país de las maravillas»?",
+   "answers": [
+    "Charles Dickens",
+    "Oscar Wilde",
+    "J. M. Barrie",
+    "Lewis Carroll"
+   ],
+   "correct": 3,
+   "explanation": "Lewis Carroll era el seudónimo de Charles Dodgson, profesor de matemáticas en Oxford."
+  },
+  {
+   "id": "lib-020",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿A qué animal sigue Alicia cuando cae por la madriguera?",
+   "answers": [
+    "A un gato sonriente",
+    "A un conejo blanco",
+    "A una oruga",
+    "A un ratón"
+   ],
+   "correct": 1,
+   "explanation": "El conejo blanco va siempre con prisa, mirando su reloj de bolsillo."
+  },
+  {
+   "id": "lib-021",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién escribió «El principito»?",
+   "answers": [
+    "Antoine de Saint-Exupéry",
+    "Julio Verne",
+    "Victor Hugo",
+    "Albert Camus"
+   ],
+   "correct": 0,
+   "explanation": "Saint-Exupéry era aviador e ilustró él mismo el libro, publicado en 1943."
+  },
+  {
+   "id": "lib-022",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué le pide el principito al aviador que le dibuje?",
+   "answers": [
+    "Una rosa",
+    "Un elefante",
+    "Un cordero",
+    "Un avión"
+   ],
+   "correct": 2,
+   "explanation": "El aviador acaba dibujando una caja y le dice que el cordero está dentro."
+  },
+  {
+   "id": "lib-023",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritora sueca creó a Pippi Calzaslargas?",
+   "answers": [
+    "Selma Lagerlöf",
+    "Tove Jansson",
+    "Camilla Läckberg",
+    "Astrid Lindgren"
+   ],
+   "correct": 3,
+   "explanation": "Pippi, la niña más fuerte del mundo, vive sola con un caballo y un mono en Villa Villekulla."
+  },
+  {
+   "id": "lib-024",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «Mujercitas»?",
+   "answers": [
+    "Jane Austen",
+    "Charlotte Brontë",
+    "Harriet Beecher Stowe",
+    "Louisa May Alcott"
+   ],
+   "correct": 3,
+   "explanation": "«Mujercitas» (1868) sigue a las hermanas March: Meg, Jo, Beth y Amy."
+  },
+  {
+   "id": "lib-025",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritor creó a Tom Sawyer y a Huckleberry Finn?",
+   "answers": [
+    "Jack London",
+    "Herman Melville",
+    "Charles Dickens",
+    "Mark Twain"
+   ],
+   "correct": 3,
+   "explanation": "Mark Twain se inspiró en su infancia a orillas del río Misisipi."
+  },
+  {
+   "id": "lib-026",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «La isla del tesoro»?",
+   "answers": [
+    "Daniel Defoe",
+    "Julio Verne",
+    "Jack London",
+    "Robert Louis Stevenson"
+   ],
+   "correct": 3,
+   "explanation": "Stevenson creó al pirata cojo Long John Silver; también escribió «El extraño caso del doctor Jekyll y míster Hyde»."
+  },
+  {
+   "id": "lib-027",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué escritor francés escribió «Veinte mil leguas de viaje submarino»?",
+   "answers": [
+    "Victor Hugo",
+    "Alejandro Dumas",
+    "Gustave Flaubert",
+    "Julio Verne"
+   ],
+   "correct": 3,
+   "explanation": "Julio Verne imaginó submarinos, viajes a la Luna y otros inventos antes de que existieran."
+  },
+  {
+   "id": "lib-028",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el capitán del submarino Nautilus?",
+   "answers": [
+    "Ahab",
+    "Garfio",
+    "Flint",
+    "Nemo"
+   ],
+   "correct": 3,
+   "explanation": "«Nemo» significa «nadie» en latín; el capitán es un genio misterioso que ha renunciado a la tierra firme."
+  },
+  {
+   "id": "lib-029",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En cuántos días apuesta Phileas Fogg que dará la vuelta al mundo?",
+   "answers": [
+    "80",
+    "60",
+    "100",
+    "90"
+   ],
+   "correct": 0,
+   "explanation": "En la novela de Julio Verne, Fogg viaja con su criado Picaporte y gana la apuesta por un día."
+  },
+  {
+   "id": "lib-030",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «Robinson Crusoe» (1719)?",
+   "answers": [
+    "Jonathan Swift",
+    "Robert Louis Stevenson",
+    "Walter Scott",
+    "Daniel Defoe"
+   ],
+   "correct": 3,
+   "explanation": "Defoe se inspiró en un marinero escocés que pasó más de cuatro años solo en una isla."
+  },
+  {
+   "id": "lib-031",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el compañero de Robinson Crusoe en la isla?",
+   "answers": [
+    "Domingo",
+    "Viernes",
+    "Lunes",
+    "Sábado"
+   ],
+   "correct": 1,
+   "explanation": "Robinson lo llama así porque lo conoce en viernes."
+  },
+  {
+   "id": "lib-032",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el país de gente diminuta al que llega Gulliver?",
+   "answers": [
+    "Brobdingnag",
+    "Laputa",
+    "Liliput",
+    "Narnia"
+   ],
+   "correct": 2,
+   "explanation": "En «Los viajes de Gulliver» (1726), Jonathan Swift se burla de la política de su época."
+  },
+  {
+   "id": "lib-033",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «Moby Dick»?",
+   "answers": [
+    "Mark Twain",
+    "Edgar Allan Poe",
+    "Herman Melville",
+    "Nathaniel Hawthorne"
+   ],
+   "correct": 2,
+   "explanation": "Melville había trabajado en un ballenero; la novela empieza con «Llamadme Ismael»."
+  },
+  {
+   "id": "lib-034",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el capitán obsesionado con la ballena blanca?",
+   "answers": [
+    "Nemo",
+    "Ahab",
+    "Garfio",
+    "Smollett"
+   ],
+   "correct": 1,
+   "explanation": "El capitán Ahab perdió una pierna por culpa de Moby Dick y quiere vengarse a toda costa."
+  },
+  {
+   "id": "lib-035",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritor irlandés creó al conde Drácula?",
+   "answers": [
+    "Oscar Wilde",
+    "Bram Stoker",
+    "Mary Shelley",
+    "Edgar Allan Poe"
+   ],
+   "correct": 1,
+   "explanation": "«Drácula» (1897) está escrita como una colección de cartas y diarios."
+  },
+  {
+   "id": "lib-036",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué escritor creó a Sherlock Holmes?",
+   "answers": [
+    "Agatha Christie",
+    "Edgar Allan Poe",
+    "Charles Dickens",
+    "Arthur Conan Doyle"
+   ],
+   "correct": 3,
+   "explanation": "Conan Doyle era médico y se inspiró en un profesor suyo muy observador."
+  },
+  {
+   "id": "lib-037",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el inseparable compañero de Sherlock Holmes?",
+   "answers": [
+    "El doctor Watson",
+    "El inspector Lestrade",
+    "Moriarty",
+    "Mycroft"
+   ],
+   "correct": 0,
+   "explanation": "John Watson es médico militar y narra casi todas las aventuras de Holmes."
+  },
+  {
+   "id": "lib-038",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama la anciana detective creada por Agatha Christie?",
+   "answers": [
+    "Jessica Fletcher",
+    "Mrs. Hudson",
+    "Miss Marple",
+    "Enola Holmes"
+   ],
+   "correct": 2,
+   "explanation": "Jane Marple resuelve crímenes desde el tranquilo pueblo inglés de St. Mary Mead."
+  },
+  {
+   "id": "lib-039",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién escribió «El código Da Vinci»?",
+   "answers": [
+    "Dan Brown",
+    "John Grisham",
+    "Ken Follett",
+    "Stephen King"
+   ],
+   "correct": 0,
+   "explanation": "«El código Da Vinci» (2003) es uno de los libros más vendidos del siglo XXI."
+  },
+  {
+   "id": "lib-040",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el profesor de simbología protagonista de «El código Da Vinci»?",
+   "answers": [
+    "Indiana Jones",
+    "Jack Ryan",
+    "Robert Langdon",
+    "Ethan Hunt"
+   ],
+   "correct": 2,
+   "explanation": "Robert Langdon protagoniza también «Ángeles y demonios» e «Inferno»."
+  },
+  {
+   "id": "lib-041",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritor sueco creó la trilogía «Millennium»?",
+   "answers": [
+    "Henning Mankell",
+    "Jo Nesbø",
+    "Stieg Larsson",
+    "Camilla Läckberg"
+   ],
+   "correct": 2,
+   "explanation": "Stieg Larsson murió en 2004, antes de ver publicados sus libros, que fueron un éxito mundial."
+  },
+  {
+   "id": "lib-042",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama la hacker protagonista de «Millennium»?",
+   "answers": [
+    "Lara Croft",
+    "Lisbeth Salander",
+    "Erika Berger",
+    "Trinity"
+   ],
+   "correct": 1,
+   "explanation": "Lisbeth Salander investiga junto al periodista Mikael Blomkvist."
+  },
+  {
+   "id": "lib-043",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué autor, llamado «el rey del terror», escribió «It» y «Carrie»?",
+   "answers": [
+    "Stephen King",
+    "Dean Koontz",
+    "H. P. Lovecraft",
+    "Edgar Allan Poe"
+   ],
+   "correct": 0,
+   "explanation": "Stephen King ha publicado más de 60 novelas y muchas se han llevado al cine."
+  },
+  {
+   "id": "lib-044",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el payaso aterrador de «It»?",
+   "answers": [
+    "Pennywise",
+    "Joker",
+    "Krusty",
+    "Pogo"
+   ],
+   "correct": 0,
+   "explanation": "Pennywise aparece cada 27 años en el pueblo de Derry para alimentarse del miedo de los niños."
+  },
+  {
+   "id": "lib-045",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién escribió «Orgullo y prejuicio»?",
+   "answers": [
+    "Jane Austen",
+    "Charlotte Brontë",
+    "Virginia Woolf",
+    "George Eliot"
+   ],
+   "correct": 0,
+   "explanation": "Jane Austen publicó la novela en 1813, sin firmar con su nombre."
+  },
+  {
+   "id": "lib-046",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué orgulloso caballero se enamora Elizabeth Bennet en «Orgullo y prejuicio»?",
+   "answers": [
+    "Del señor Darcy",
+    "Del señor Rochester",
+    "De Heathcliff",
+    "Del señor Bingley"
+   ],
+   "correct": 0,
+   "explanation": "Al principio Elizabeth detesta a Darcy por su arrogancia; Bingley se enamora de su hermana Jane."
+  },
+  {
+   "id": "lib-047",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «Cumbres borrascosas»?",
+   "answers": [
+    "Charlotte Brontë",
+    "Anne Brontë",
+    "Emily Brontë",
+    "Jane Austen"
+   ],
+   "correct": 2,
+   "explanation": "Fue la única novela de Emily Brontë, publicada en 1847 con el seudónimo de Ellis Bell."
+  },
+  {
+   "id": "lib-048",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «Jane Eyre»?",
+   "answers": [
+    "Emily Brontë",
+    "Jane Austen",
+    "Mary Shelley",
+    "Charlotte Brontë"
+   ],
+   "correct": 3,
+   "explanation": "Charlotte Brontë la publicó en 1847 con el seudónimo de Currer Bell."
+  },
+  {
+   "id": "lib-049",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «La sombra del viento»?",
+   "answers": [
+    "Arturo Pérez-Reverte",
+    "Carlos Ruiz Zafón",
+    "Javier Marías",
+    "Eduardo Mendoza"
+   ],
+   "correct": 1,
+   "explanation": "La novela (2001) transcurre en la Barcelona de posguerra y es una de las más traducidas de la literatura española."
+  },
+  {
+   "id": "lib-050",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué lugar secreto visita Daniel en «La sombra del viento»?",
+   "answers": [
+    "La Biblioteca de Babel",
+    "El Archivo de Indias",
+    "La Torre de los Sabios",
+    "El Cementerio de los Libros Olvidados"
+   ],
+   "correct": 3,
+   "explanation": "Allí cada visitante debe elegir un libro y protegerlo para siempre."
+  },
+  {
+   "id": "lib-051",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «El tiempo entre costuras»?",
+   "answers": [
+    "Almudena Grandes",
+    "María Dueñas",
+    "Rosa Montero",
+    "Dolores Redondo"
+   ],
+   "correct": 1,
+   "explanation": "La novela (2009) sigue a Sira Quiroga, una modista que acaba trabajando como espía en Tetuán y Madrid."
+  },
+  {
+   "id": "lib-052",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «La catedral del mar», ambientada en la Barcelona medieval?",
+   "answers": [
+    "Ken Follett",
+    "Carlos Ruiz Zafón",
+    "Julia Navarro",
+    "Ildefonso Falcones"
+   ],
+   "correct": 3,
+   "explanation": "La novela narra la construcción de Santa María del Mar a través de la vida de Arnau Estanyol."
+  },
+  {
+   "id": "lib-053",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritor creó al capitán Alatriste?",
+   "answers": [
+    "Arturo Pérez-Reverte",
+    "Javier Cercas",
+    "Juan Gómez-Jurado",
+    "Eduardo Mendoza"
+   ],
+   "correct": 0,
+   "explanation": "Diego Alatriste es un soldado del Madrid del siglo XVII; la saga empezó en 1996."
+  },
+  {
+   "id": "lib-054",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió la novela «Patria» (2016)?",
+   "answers": [
+    "Fernando Aramburu",
+    "Javier Marías",
+    "Manuel Vilas",
+    "Antonio Muñoz Molina"
+   ],
+   "correct": 0,
+   "explanation": "«Patria» cuenta la historia de dos familias vascas separadas por el terrorismo de ETA."
+  },
+  {
+   "id": "lib-055",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién escribió «Los pilares de la Tierra»?",
+   "answers": [
+    "Ken Follett",
+    "Umberto Eco",
+    "Noah Gordon",
+    "Bernard Cornwell"
+   ],
+   "correct": 0,
+   "explanation": "La novela (1989) narra la construcción de una catedral en la ciudad inglesa ficticia de Kingsbridge."
+  },
+  {
+   "id": "lib-056",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «El nombre de la rosa»?",
+   "answers": [
+    "Italo Calvino",
+    "Umberto Eco",
+    "Ken Follett",
+    "Alessandro Baricco"
+   ],
+   "correct": 1,
+   "explanation": "Fray Guillermo de Baskerville investiga unas muertes misteriosas en una abadía medieval con una gran biblioteca."
+  },
+  {
+   "id": "lib-057",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué escritor argentino escribió «Rayuela», una novela que puede leerse en distinto orden?",
+   "answers": [
+    "Ernesto Sabato",
+    "Adolfo Bioy Casares",
+    "Ricardo Piglia",
+    "Julio Cortázar"
+   ],
+   "correct": 3,
+   "explanation": "Cortázar propone un «tablero de dirección» para saltar de capítulo en capítulo."
+  },
+  {
+   "id": "lib-058",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «Como agua para chocolate»?",
+   "answers": [
+    "Isabel Allende",
+    "Laura Esquivel",
+    "Ángeles Mastretta",
+    "Elena Poniatowska"
+   ],
+   "correct": 1,
+   "explanation": "La novela mexicana (1989) cuenta una historia de amor en la que cada capítulo empieza con una receta."
+  },
+  {
+   "id": "lib-059",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué pueblo imaginario transcurre «Cien años de soledad»?",
+   "answers": [
+    "Macondo",
+    "Comala",
+    "Santa Teresa",
+    "Yoknapatawpha"
+   ],
+   "correct": 0,
+   "explanation": "Macondo es el pueblo fundado por la familia Buendía; Comala es el de «Pedro Páramo»."
+  },
+  {
+   "id": "lib-060",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué escritor mexicano escribió «Pedro Páramo»?",
+   "answers": [
+    "Carlos Fuentes",
+    "Juan Rulfo",
+    "Octavio Paz",
+    "Juan José Arreola"
+   ],
+   "correct": 1,
+   "explanation": "Juan Rulfo solo publicó dos libros, pero «Pedro Páramo» (1955) influyó en toda la literatura latinoamericana."
+  },
+  {
+   "id": "lib-061",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritor peruano ganó el Premio Nobel de Literatura en 2010?",
+   "answers": [
+    "Alfredo Bryce Echenique",
+    "César Vallejo",
+    "Mario Vargas Llosa",
+    "Julio Ramón Ribeyro"
+   ],
+   "correct": 2,
+   "explanation": "Vargas Llosa es autor de «La ciudad y los perros» y «La fiesta del Chivo»."
+  },
+  {
+   "id": "lib-062",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el fiel escudero de don Quijote?",
+   "answers": [
+    "Rocinante",
+    "Dulcinea",
+    "Sansón Carrasco",
+    "Sancho Panza"
+   ],
+   "correct": 3,
+   "explanation": "Sancho Panza es un labrador práctico que acompaña a don Quijote a cambio de la promesa de gobernar una ínsula."
+  },
+  {
+   "id": "lib-063",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué confunde don Quijote con gigantes?",
+   "answers": [
+    "Árboles",
+    "Ovejas",
+    "Molinos de viento",
+    "Castillos"
+   ],
+   "correct": 2,
+   "explanation": "En el famoso capítulo de los molinos, don Quijote carga contra ellos con su lanza y sale volando."
+  },
+  {
+   "id": "lib-064",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el caballo de don Quijote?",
+   "answers": [
+    "Rocinante",
+    "Babieca",
+    "Bucéfalo",
+    "Platero"
+   ],
+   "correct": 0,
+   "explanation": "Rocinante es un rocín flaco; Babieca era el caballo del Cid y Bucéfalo, el de Alejandro Magno."
+  },
+  {
+   "id": "lib-065",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Por qué se eligió el 23 de abril como Día Internacional del Libro?",
+   "answers": [
+    "Porque nació Gutenberg",
+    "Por la muerte de Cervantes y Shakespeare en 1616",
+    "Porque se imprimió el primer libro",
+    "Porque abrió la primera biblioteca pública"
+   ],
+   "correct": 1,
+   "explanation": "La UNESCO lo eligió en 1995 por la fecha de muerte de grandes autores como Cervantes, Shakespeare y el Inca Garcilaso."
+  },
+  {
+   "id": "lib-066",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué premio se considera el más importante de las letras en español?",
+   "answers": [
+    "El Premio Planeta",
+    "El Premio Cervantes",
+    "El Premio Nadal",
+    "El Premio Goncourt"
+   ],
+   "correct": 1,
+   "explanation": "El Cervantes se entrega cada 23 de abril en la Universidad de Alcalá de Henares, ciudad natal de Cervantes."
+  },
+  {
+   "id": "lib-067",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué novela de Carmen Laforet ganó el primer Premio Nadal, en 1945?",
+   "answers": [
+    "Nada",
+    "Primera memoria",
+    "Nada menos que todo un hombre",
+    "Entre visillos"
+   ],
+   "correct": 0,
+   "explanation": "Carmen Laforet tenía 23 años cuando ganó con «Nada», ambientada en la Barcelona de posguerra."
+  },
+  {
+   "id": "lib-068",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió la serie de libros de «Manolito Gafotas»?",
+   "answers": [
+    "Gloria Fuertes",
+    "Laura Gallego",
+    "Elvira Lindo",
+    "Carmen Martín Gaite"
+   ],
+   "correct": 2,
+   "explanation": "Manolito vive en Carabanchel (Madrid) con su familia y su hermano pequeño, «el Imbécil»."
+  },
+  {
+   "id": "lib-069",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el ratón periodista protagonista de una famosa colección de libros infantiles?",
+   "answers": [
+    "Mickey Mouse",
+    "Geronimo Stilton",
+    "Stuart Little",
+    "Ratatouille"
+   ],
+   "correct": 1,
+   "explanation": "Geronimo Stilton dirige «El Eco del Roedor» en la Isla de los Ratones; lo creó la italiana Elisabetta Dami."
+  },
+  {
+   "id": "lib-070",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritora británica creó a «Los Cinco»?",
+   "answers": [
+    "Agatha Christie",
+    "Enid Blyton",
+    "Beatrix Potter",
+    "J. K. Rowling"
+   ],
+   "correct": 1,
+   "explanation": "Julián, Dick, Ana, Jorge y el perro Tim vivieron 21 aventuras entre 1942 y 1963."
+  },
+  {
+   "id": "lib-071",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué serie de libros narra las desventuras escolares de Greg Heffley?",
+   "answers": [
+    "Diario de Greg",
+    "Diario de Nikki",
+    "Wonder",
+    "Capitán Calzoncillos"
+   ],
+   "correct": 0,
+   "explanation": "Jeff Kinney la escribe e ilustra como si fuera el diario de Greg, lleno de dibujos."
+  },
+  {
+   "id": "lib-072",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué animal es Platero, el protagonista del libro de Juan Ramón Jiménez?",
+   "answers": [
+    "Un caballo",
+    "Un burro",
+    "Un perro",
+    "Un gato"
+   ],
+   "correct": 1,
+   "explanation": "«Platero y yo» empieza así: «Platero es pequeño, peludo, suave»."
+  },
+  {
+   "id": "lib-073",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «El niño con el pijama de rayas»?",
+   "answers": [
+    "John Boyne",
+    "Markus Zusak",
+    "Morris Gleitzman",
+    "John Green"
+   ],
+   "correct": 0,
+   "explanation": "El irlandés John Boyne publicó en 2006 esta historia de amistad entre dos niños durante el Holocausto."
+  },
+  {
+   "id": "lib-074",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quién narra la novela «La ladrona de libros»?",
+   "answers": [
+    "Liesel",
+    "La Muerte",
+    "Su perro",
+    "Un libro"
+   ],
+   "correct": 1,
+   "explanation": "Markus Zusak hace que la Muerte cuente la historia de Liesel, una niña que roba libros en la Alemania nazi."
+  },
+  {
+   "id": "lib-075",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué novela de Paulo Coelho sigue a Santiago, un pastor andaluz que busca un tesoro?",
+   "answers": [
+    "Once minutos",
+    "El alquimista",
+    "Brida",
+    "Verónika decide morir"
+   ],
+   "correct": 1,
+   "explanation": "«El alquimista» (1988) se ha traducido a más de 80 idiomas."
+  },
+  {
+   "id": "lib-076",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué novela de Harper Lee protagoniza el abogado Atticus Finch?",
+   "answers": [
+    "Las uvas de la ira",
+    "De ratones y hombres",
+    "El color púrpura",
+    "Matar a un ruiseñor"
+   ],
+   "correct": 3,
+   "explanation": "Narrada por su hija Scout, la novela (1960) denuncia el racismo en el sur de EE. UU."
+  },
+  {
+   "id": "lib-077",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «El guardián entre el centeno»?",
+   "answers": [
+    "Jack Kerouac",
+    "Ernest Hemingway",
+    "J. D. Salinger",
+    "John Steinbeck"
+   ],
+   "correct": 2,
+   "explanation": "Su protagonista, el adolescente Holden Caulfield, se convirtió en un símbolo de la rebeldía juvenil."
+  },
+  {
+   "id": "lib-078",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué novela de F. Scott Fitzgerald retrata las lujosas fiestas de Jay Gatsby?",
+   "answers": [
+    "El gran Gatsby",
+    "Suave es la noche",
+    "A sangre fría",
+    "Desayuno en Tiffany's"
+   ],
+   "correct": 0,
+   "explanation": "«El gran Gatsby» (1925) es un retrato de los felices años veinte en Nueva York."
+  },
+  {
+   "id": "lib-079",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «Un mundo feliz», sobre una sociedad controlada desde el nacimiento?",
+   "answers": [
+    "George Orwell",
+    "Ray Bradbury",
+    "H. G. Wells",
+    "Aldous Huxley"
+   ],
+   "correct": 3,
+   "explanation": "Aldous Huxley la publicó en 1932; en ella los bebés se fabrican en laboratorios."
+  },
+  {
+   "id": "lib-080",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué novela de Ray Bradbury los bomberos se dedican a quemar libros?",
+   "answers": [
+    "Crónicas marcianas",
+    "Un mundo feliz",
+    "Fahrenheit 451",
+    "1984"
+   ],
+   "correct": 2,
+   "explanation": "Los libros están prohibidos y algunos rebeldes los memorizan para que no desaparezcan."
+  },
+  {
+   "id": "lib-081",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué indica el título «Fahrenheit 451»?",
+   "answers": [
+    "La temperatura a la que arde el papel",
+    "El año en que transcurre",
+    "El número del cuartel de bomberos",
+    "El número de libros prohibidos"
+   ],
+   "correct": 0,
+   "explanation": "451 grados Fahrenheit equivalen a unos 233 °C, la temperatura a la que, según Bradbury, arde el papel."
+  },
+  {
+   "id": "lib-082",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué novela de Margaret Atwood transcurre en la República de Gilead?",
+   "answers": [
+    "Alias Grace",
+    "Los testamentos",
+    "El cuento de la criada",
+    "Oryx y Crake"
+   ],
+   "correct": 2,
+   "explanation": "En «El cuento de la criada» (1985) las mujeres pierden todos sus derechos; «Los testamentos» es su continuación."
+  },
+  {
+   "id": "lib-083",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién escribió «Los miserables»?",
+   "answers": [
+    "Victor Hugo",
+    "Alejandro Dumas",
+    "Émile Zola",
+    "Gustave Flaubert"
+   ],
+   "correct": 0,
+   "explanation": "La novela (1862) sigue a Jean Valjean, un expresidiario perseguido por el inspector Javert."
+  },
+  {
+   "id": "lib-084",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el jorobado campanero de «Nuestra Señora de París»?",
+   "answers": [
+    "Frollo",
+    "Quasimodo",
+    "Gringoire",
+    "Febo"
+   ],
+   "correct": 1,
+   "explanation": "Quasimodo toca las campanas de Notre Dame y se enamora de la gitana Esmeralda."
+  },
+  {
+   "id": "lib-085",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién escribió «Los tres mosqueteros»?",
+   "answers": [
+    "Victor Hugo",
+    "Julio Verne",
+    "Honoré de Balzac",
+    "Alejandro Dumas"
+   ],
+   "correct": 3,
+   "explanation": "Su lema es «Uno para todos y todos para uno»; Dumas también escribió «El conde de Montecristo»."
+  },
+  {
+   "id": "lib-086",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el joven gascón que llega a París para ser mosquetero?",
+   "answers": [
+    "Athos",
+    "Porthos",
+    "D'Artagnan",
+    "Aramis"
+   ],
+   "correct": 2,
+   "explanation": "Athos, Porthos y Aramis son los tres mosqueteros; D'Artagnan se une a ellos."
+  },
+  {
+   "id": "lib-087",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué escritor inglés creó a Oliver Twist y el «Cuento de Navidad»?",
+   "answers": [
+    "Charles Dickens",
+    "Oscar Wilde",
+    "Thomas Hardy",
+    "Lewis Carroll"
+   ],
+   "correct": 0,
+   "explanation": "Dickens trabajó de niño en una fábrica, una experiencia que marcó muchas de sus novelas."
+  },
+  {
+   "id": "lib-088",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el viejo avaro de «Cuento de Navidad»?",
+   "answers": [
+    "Jacob Marley",
+    "Tiny Tim",
+    "Ebenezer Scrooge",
+    "Bob Cratchit"
+   ],
+   "correct": 2,
+   "explanation": "Tres fantasmas visitan a Scrooge en Nochebuena y le hacen cambiar su forma de ser."
+  },
+  {
+   "id": "lib-089",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «Crimen y castigo»?",
+   "answers": [
+    "León Tolstói",
+    "Antón Chéjov",
+    "Fiódor Dostoyevski",
+    "Nikolái Gógol"
+   ],
+   "correct": 2,
+   "explanation": "El estudiante Raskólnikov comete un asesinato y la culpa no lo deja vivir."
+  },
+  {
+   "id": "lib-090",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué despierta convertido Gregor Samsa en «La metamorfosis», de Kafka?",
+   "answers": [
+    "En un insecto gigante",
+    "En un perro",
+    "En una estatua",
+    "En un niño"
+   ],
+   "correct": 0,
+   "explanation": "Gregor descubre una mañana que se ha transformado en un enorme bicho y su familia lo rechaza."
+  },
+  {
+   "id": "lib-091",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «El retrato de Dorian Gray»?",
+   "answers": [
+    "Bram Stoker",
+    "Robert Louis Stevenson",
+    "Henry James",
+    "Oscar Wilde"
+   ],
+   "correct": 3,
+   "explanation": "El retrato envejece en lugar de Dorian, que permanece siempre joven."
+  },
+  {
+   "id": "lib-092",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritor japonés escribió «Tokio blues» y «Kafka en la orilla»?",
+   "answers": [
+    "Kazuo Ishiguro",
+    "Yukio Mishima",
+    "Yasunari Kawabata",
+    "Haruki Murakami"
+   ],
+   "correct": 3,
+   "explanation": "Murakami es uno de los autores japoneses más leídos; sus libros mezclan realidad y fantasía."
+  },
+  {
+   "id": "lib-093",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué expresión se usa para alguien que pasa horas y horas leyendo?",
+   "answers": [
+    "Gato de librería",
+    "Pez de papel",
+    "Ratón de biblioteca",
+    "Búho de estantería"
+   ],
+   "correct": 2,
+   "explanation": "En inglés se dice «bookworm», gusano de libros."
+  },
+  {
+   "id": "lib-094",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué es un bibliófilo?",
+   "answers": [
+    "Un experto en biología",
+    "Una persona que ama y colecciona libros",
+    "Alguien que tiene miedo a los libros",
+    "Un trabajador de imprenta"
+   ],
+   "correct": 1,
+   "explanation": "Viene del griego «biblíon» (libro) y «philos» (amigo, amante)."
+  },
+  {
+   "id": "lib-095",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Para qué sirve el código ISBN de un libro?",
+   "answers": [
+    "Para identificar cada edición",
+    "Para indicar el precio",
+    "Para saber cuántas páginas tiene",
+    "Para marcar la edad recomendada"
+   ],
+   "correct": 0,
+   "explanation": "El ISBN (International Standard Book Number) es un número único para cada edición de un libro."
+  },
+  {
+   "id": "lib-096",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama lo que se deja entre las páginas para saber por dónde vas leyendo?",
+   "answers": [
+    "Separador de capítulos",
+    "Marcapáginas",
+    "Índice",
+    "Solapa"
+   ],
+   "correct": 1,
+   "explanation": "Un marcapáginas evita doblar la esquina de la página, algo que muchos lectores consideran un pecado."
+  },
+  {
+   "id": "lib-097",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué es un seudónimo?",
+   "answers": [
+    "Un libro escrito por dos personas",
+    "Un resumen de una novela",
+    "Una dedicatoria",
+    "Un nombre inventado que usa un autor"
+   ],
+   "correct": 3,
+   "explanation": "Muchos autores firman con seudónimo, como Lewis Carroll o George Orwell."
+  },
+  {
+   "id": "lib-098",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál era el nombre real de Mark Twain?",
+   "answers": [
+    "Samuel Clemens",
+    "Eric Blair",
+    "Charles Dodgson",
+    "Mary Ann Evans"
+   ],
+   "correct": 0,
+   "explanation": "«Mark twain» era un grito de los barqueros del Misisipi que indicaba dos brazas de profundidad."
+  },
+  {
+   "id": "lib-099",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué es el epílogo de un libro?",
+   "answers": [
+    "La lista de capítulos",
+    "El texto de agradecimientos",
+    "La primera frase",
+    "La parte final que cuenta lo que pasa después"
+   ],
+   "correct": 3,
+   "explanation": "El prólogo va al principio y el epílogo, al final de la historia."
+  },
+  {
+   "id": "lib-100",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué es una distopía?",
+   "answers": [
+    "Una sociedad imaginaria indeseable u opresiva",
+    "Un poema de dos versos",
+    "Una novela de amor",
+    "Un libro de viajes"
+   ],
+   "correct": 0,
+   "explanation": "«1984», «Un mundo feliz» y «Los juegos del hambre» son distopías; lo contrario es una utopía."
+  },
+  {
+   "id": "lib-101",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué dispositivo de Amazon sirve para leer libros electrónicos?",
+   "answers": [
+    "Echo",
+    "Kindle",
+    "Alexa",
+    "Fire Stick"
+   ],
+   "correct": 1,
+   "explanation": "El Kindle usa tinta electrónica, que cansa menos la vista que una pantalla normal."
+  },
+  {
+   "id": "lib-102",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué famosa biblioteca de la Antigüedad se encontraba en Egipto?",
+   "answers": [
+    "La Biblioteca de Alejandría",
+    "La Biblioteca de Pérgamo",
+    "La Biblioteca Vaticana",
+    "La Biblioteca de Babel"
+   ],
+   "correct": 0,
+   "explanation": "Fundada hacia el siglo III a. C., llegó a reunir cientos de miles de rollos de papiro."
+  },
+  {
+   "id": "lib-103",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué ciudad alemana se celebra la mayor feria del libro del mundo?",
+   "answers": [
+    "Berlín",
+    "Múnich",
+    "Leipzig",
+    "Fráncfort"
+   ],
+   "correct": 3,
+   "explanation": "La Feria del Libro de Fráncfort se celebra cada octubre y reúne a editores de todo el mundo."
+  },
+  {
+   "id": "lib-104",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama la famosa librería de Oporto con una espectacular escalera roja?",
+   "answers": [
+    "Shakespeare and Company",
+    "Librería Lello",
+    "El Ateneo",
+    "Bertrand"
+   ],
+   "correct": 1,
+   "explanation": "La Livraria Lello abrió en 1906 y recibe tantos visitantes que cobra la entrada."
+  },
+  {
+   "id": "lib-105",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cómo se llama la mítica librería de libros en inglés situada frente a Notre Dame de París?",
+   "answers": [
+    "Livraria Lello",
+    "Shakespeare and Company",
+    "Foyles",
+    "Strand"
+   ],
+   "correct": 1,
+   "explanation": "Por ella pasaron escritores como Hemingway; aún hoy deja dormir a jóvenes escritores entre sus estanterías."
+  },
+  {
+   "id": "lib-106",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué libro es el comienzo «En un lugar de la Mancha, de cuyo nombre no quiero acordarme…»?",
+   "answers": [
+    "Don Quijote de la Mancha",
+    "La Celestina",
+    "El Lazarillo de Tormes",
+    "La Regenta"
+   ],
+   "correct": 0,
+   "explanation": "Es una de las primeras frases más famosas de la literatura; la novela se publicó en 1605."
+  },
+  {
+   "id": "lib-107",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué novela es el comienzo «Muchos años después, frente al pelotón de fusilamiento, el coronel Aureliano Buendía…»?",
+   "answers": [
+    "El amor en los tiempos del cólera",
+    "La casa de los espíritus",
+    "Cien años de soledad",
+    "Pedro Páramo"
+   ],
+   "correct": 2,
+   "explanation": "Gabriel García Márquez publicó la novela en 1967; es la obra cumbre del realismo mágico."
+  },
+  {
+   "id": "lib-108",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué novela empieza con «Todas las familias felices se parecen; cada familia infeliz lo es a su manera»?",
+   "answers": [
+    "Guerra y paz",
+    "Anna Karénina",
+    "Crimen y castigo",
+    "Madame Bovary"
+   ],
+   "correct": 1,
+   "explanation": "Lev Tolstói publicó «Anna Karénina» entre 1875 y 1877."
+  },
+  {
+   "id": "lib-109",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién es el gran enemigo de Sherlock Holmes?",
+   "answers": [
+    "Irene Adler",
+    "El profesor Moriarty",
+    "El inspector Lestrade",
+    "Mycroft Holmes"
+   ],
+   "correct": 1,
+   "explanation": "Holmes lo llama «el Napoleón del crimen»; Mycroft es su hermano mayor."
+  },
+  {
+   "id": "lib-110",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el mejor amigo pelirrojo de Harry Potter?",
+   "answers": [
+    "Neville Longbottom",
+    "Draco Malfoy",
+    "Seamus Finnigan",
+    "Ron Weasley"
+   ],
+   "correct": 3,
+   "explanation": "Ron es el sexto de siete hermanos Weasley; Harry lo conoce en el tren a Hogwarts."
+  },
+  {
+   "id": "lib-111",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué amiga de Harry Potter es la alumna más brillante de su curso?",
+   "answers": [
+    "Ginny Weasley",
+    "Luna Lovegood",
+    "Hermione Granger",
+    "Cho Chang"
+   ],
+   "correct": 2,
+   "explanation": "Hermione es hija de dentistas «muggles» y siempre lleva un libro encima."
+  },
+  {
+   "id": "lib-112",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién es el director de Hogwarts durante casi toda la saga de Harry Potter?",
+   "answers": [
+    "Albus Dumbledore",
+    "Severus Snape",
+    "Minerva McGonagall",
+    "Rubeus Hagrid"
+   ],
+   "correct": 0,
+   "explanation": "Dumbledore tiene una larga barba blanca y es el único mago al que temía Voldemort."
+  },
+  {
+   "id": "lib-113",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué mago acompaña a la Comunidad del Anillo?",
+   "answers": [
+    "Merlín",
+    "Saruman",
+    "Radagast",
+    "Gandalf"
+   ],
+   "correct": 3,
+   "explanation": "Gandalf el Gris vuelve como Gandalf el Blanco tras enfrentarse al Balrog en Moria."
+  },
+  {
+   "id": "lib-114",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el fiel amigo y jardinero de Frodo en «El señor de los anillos»?",
+   "answers": [
+    "Sam",
+    "Pippin",
+    "Merry",
+    "Bilbo"
+   ],
+   "correct": 0,
+   "explanation": "Samsagaz Gamyi acompaña a Frodo hasta el Monte del Destino y llega a cargar con él a cuestas."
+  },
+  {
+   "id": "lib-115",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué distrito de Panem vive Katniss Everdeen?",
+   "answers": [
+    "En el Distrito 1",
+    "En el Distrito 12",
+    "En el Distrito 4",
+    "En el Distrito 13"
+   ],
+   "correct": 1,
+   "explanation": "El Distrito 12 es el más pobre y se dedica a la minería del carbón."
+  },
+  {
+   "id": "lib-116",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió la saga de Percy Jackson, el hijo de Poseidón?",
+   "answers": [
+    "Rick Riordan",
+    "Christopher Paolini",
+    "Eoin Colfer",
+    "Anthony Horowitz"
+   ],
+   "correct": 0,
+   "explanation": "Rick Riordan escribió las aventuras de Percy para su hijo, que tenía dislexia y TDAH, como el protagonista."
+  },
+  {
+   "id": "lib-117",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritora valenciana creó la saga de fantasía «Memorias de Idhún»?",
+   "answers": [
+    "Elia Barceló",
+    "Laura Gallego",
+    "Care Santos",
+    "Ana Alcolea"
+   ],
+   "correct": 1,
+   "explanation": "Laura Gallego empezó a escribir de niña y es una de las autoras juveniles más leídas en español."
+  },
+  {
+   "id": "lib-118",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «Wonder», la historia de August, un niño con una diferencia facial?",
+   "answers": [
+    "John Green",
+    "Jeff Kinney",
+    "R. J. Palacio",
+    "Kate DiCamillo"
+   ],
+   "correct": 2,
+   "explanation": "Su lema es «Si tienes que elegir entre ser correcto o ser amable, elige ser amable»."
+  },
+  {
+   "id": "lib-119",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué novela de John Green cuenta el amor entre dos adolescentes con cáncer?",
+   "answers": [
+    "Bajo la misma estrella",
+    "Buscando a Alaska",
+    "Ciudades de papel",
+    "A todos los chicos de los que me enamoré"
+   ],
+   "correct": 0,
+   "explanation": "Hazel y Augustus se conocen en un grupo de apoyo; la novela se publicó en 2012."
+  },
+  {
+   "id": "lib-120",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritor barcelonés creó al detective Pepe Carvalho?",
+   "answers": [
+    "Eduardo Mendoza",
+    "Juan Marsé",
+    "Andreu Martín",
+    "Manuel Vázquez Montalbán"
+   ],
+   "correct": 3,
+   "explanation": "Pepe Carvalho es detective y gran cocinero; quema libros en la chimenea."
+  },
+  {
+   "id": "lib-121",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quién escribió «Mecanoscrit del segon origen», muy leído en las escuelas catalanas?",
+   "answers": [
+    "Jaume Cabré",
+    "Manuel de Pedrolo",
+    "Mercè Rodoreda",
+    "Josep Pla"
+   ],
+   "correct": 1,
+   "explanation": "Alba y Dídac sobreviven a una invasión extraterrestre que arrasa la humanidad."
+  },
+  {
+   "id": "lib-122",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué escritor catalán escribió «Jo confesso» y «Les veus del Pamano»?",
+   "answers": [
+    "Quim Monzó",
+    "Albert Sánchez Piñol",
+    "Joan Sales",
+    "Jaume Cabré"
+   ],
+   "correct": 3,
+   "explanation": "Jaume Cabré es uno de los autores catalanes contemporáneos más traducidos."
+  },
+  {
+   "id": "lib-123",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quién escribió «La Regenta», ambientada en la ciudad imaginaria de Vetusta?",
+   "answers": [
+    "Benito Pérez Galdós",
+    "Emilia Pardo Bazán",
+    "Leopoldo Alas «Clarín»",
+    "Juan Valera"
+   ],
+   "correct": 2,
+   "explanation": "Vetusta es un trasunto de Oviedo; la novela se publicó en 1884 y 1885."
+  },
+  {
+   "id": "lib-124",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «Fortunata y Jacinta» y los «Episodios nacionales»?",
+   "answers": [
+    "Benito Pérez Galdós",
+    "Pío Baroja",
+    "Miguel de Unamuno",
+    "Vicente Blasco Ibáñez"
+   ],
+   "correct": 0,
+   "explanation": "Galdós, nacido en Las Palmas, retrató el Madrid del siglo XIX en decenas de novelas."
+  },
+  {
+   "id": "lib-125",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué poeta chileno escribió «Veinte poemas de amor y una canción desesperada»?",
+   "answers": [
+    "Gabriela Mistral",
+    "Pablo Neruda",
+    "Vicente Huidobro",
+    "Nicanor Parra"
+   ],
+   "correct": 1,
+   "explanation": "Neruda lo publicó con solo 19 años, en 1924; ganó el Nobel en 1971."
+  },
+  {
+   "id": "lib-126",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué poeta escribió «Caminante, no hay camino, se hace camino al andar»?",
+   "answers": [
+    "Miguel Hernández",
+    "Juan Ramón Jiménez",
+    "Rafael Alberti",
+    "Antonio Machado"
+   ],
+   "correct": 3,
+   "explanation": "Los versos son de «Campos de Castilla»; Joan Manuel Serrat los hizo famosos en una canción."
+  },
+  {
+   "id": "lib-127",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «El Lazarillo de Tormes»?",
+   "answers": [
+    "Miguel de Cervantes",
+    "Francisco de Quevedo",
+    "Lope de Vega",
+    "Es anónimo"
+   ],
+   "correct": 3,
+   "explanation": "Publicado en 1554 sin autor conocido, inauguró la novela picaresca."
+  },
+  {
+   "id": "lib-128",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué obra de Fernando de Rojas tiene como personaje a una vieja alcahueta?",
+   "answers": [
+    "La vida es sueño",
+    "Fuenteovejuna",
+    "El buscón",
+    "La Celestina"
+   ],
+   "correct": 3,
+   "explanation": "La alcahueta Celestina da nombre a la obra; hoy «celestina» significa persona que facilita amores."
+  },
+  {
+   "id": "lib-129",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué obra de Shakespeare se pronuncia «Ser o no ser, esa es la cuestión»?",
+   "answers": [
+    "Hamlet",
+    "Macbeth",
+    "El rey Lear",
+    "Otelo"
+   ],
+   "correct": 0,
+   "explanation": "El príncipe Hamlet duda entre vengar la muerte de su padre o no hacer nada."
+  },
+  {
+   "id": "lib-130",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué personaje de Shakespeare es conocido como «el moro de Venecia»?",
+   "answers": [
+    "Otelo",
+    "Shylock",
+    "Próspero",
+    "Romeo"
+   ],
+   "correct": 0,
+   "explanation": "Otelo, engañado por Yago, se deja llevar por los celos contra su esposa Desdémona."
+  },
+  {
+   "id": "lib-131",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué poema épico de Homero narra el largo regreso de Ulises a Ítaca?",
+   "answers": [
+    "La Ilíada",
+    "La Eneida",
+    "La Odisea",
+    "El cantar de mío Cid"
+   ],
+   "correct": 2,
+   "explanation": "El viaje de Ulises dura diez años; mientras tanto, su esposa Penélope lo espera tejiendo."
+  },
+  {
+   "id": "lib-132",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué guerra narra «La Ilíada»?",
+   "answers": [
+    "Las guerras médicas",
+    "La guerra del Peloponeso",
+    "Las guerras púnicas",
+    "La guerra de Troya"
+   ],
+   "correct": 3,
+   "explanation": "La Ilíada cuenta unas semanas del último año de la guerra, centradas en la cólera de Aquiles."
+  },
+  {
+   "id": "lib-133",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué libro reúne los cuentos que Sherezade narra al sultán cada noche?",
+   "answers": [
+    "El Decamerón",
+    "Las mil y una noches",
+    "Los cuentos de Canterbury",
+    "Calila e Dimna"
+   ],
+   "correct": 1,
+   "explanation": "Sherezade deja cada historia sin terminar para que el sultán no la mate al amanecer."
+  },
+  {
+   "id": "lib-134",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué escritor danés escribió «La sirenita» y «El patito feo»?",
+   "answers": [
+    "Charles Perrault",
+    "Los hermanos Grimm",
+    "Esopo",
+    "Hans Christian Andersen"
+   ],
+   "correct": 3,
+   "explanation": "Andersen escribió más de 150 cuentos; en Copenhague hay una estatua de la Sirenita."
+  },
+  {
+   "id": "lib-135",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué hermanos alemanes recopilaron cuentos como «Hansel y Gretel» y «Blancanieves»?",
+   "answers": [
+    "Los hermanos Grimm",
+    "Los hermanos Lumière",
+    "Los hermanos Wright",
+    "Los hermanos Marx"
+   ],
+   "correct": 0,
+   "explanation": "Jacob y Wilhelm Grimm publicaron su primera colección de cuentos populares en 1812."
+  },
+  {
+   "id": "lib-136",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué escritor francés publicó en 1697 «Caperucita Roja» y «El gato con botas»?",
+   "answers": [
+    "Jean de La Fontaine",
+    "Charles Perrault",
+    "Molière",
+    "Voltaire"
+   ],
+   "correct": 1,
+   "explanation": "Perrault fijó por escrito cuentos populares; en su versión de Caperucita, el lobo gana."
+  },
+  {
+   "id": "lib-137",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritora británica escribió el ensayo «Una habitación propia»?",
+   "answers": [
+    "Jane Austen",
+    "Virginia Woolf",
+    "Doris Lessing",
+    "Simone de Beauvoir"
+   ],
+   "correct": 1,
+   "explanation": "Woolf defendió que una mujer necesita dinero y una habitación propia para poder escribir."
+  },
+  {
+   "id": "lib-138",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «El viejo y el mar»?",
+   "answers": [
+    "John Steinbeck",
+    "William Faulkner",
+    "Jack London",
+    "Ernest Hemingway"
+   ],
+   "correct": 3,
+   "explanation": "El anciano pescador cubano Santiago lucha durante días con un enorme pez espada."
+  },
+  {
+   "id": "lib-139",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama la dama de la que está enamorado don Quijote?",
+   "answers": [
+    "Teresa Panza",
+    "Marcela",
+    "Dulcinea del Toboso",
+    "Altisidora"
+   ],
+   "correct": 2,
+   "explanation": "Dulcinea es en realidad Aldonza Lorenzo, una campesina a la que don Quijote idealiza."
+  },
+  {
+   "id": "lib-140",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué dibujante argentino creó a Mafalda?",
+   "answers": [
+    "Hergé",
+    "Quino",
+    "Francisco Ibáñez",
+    "Forges"
+   ],
+   "correct": 1,
+   "explanation": "Mafalda es una niña preocupada por el mundo que odia la sopa; se publicó entre 1964 y 1973."
+  },
+  {
+   "id": "lib-141",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el inseparable amigo de Astérix, que cayó en la marmita de poción mágica?",
+   "answers": [
+    "Panorámix",
+    "Obélix",
+    "Abraracúrcix",
+    "Idéfix"
+   ],
+   "correct": 1,
+   "explanation": "Obélix cayó de pequeño en la marmita y por eso tiene una fuerza sobrehumana permanente."
+  },
+  {
+   "id": "lib-142",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién creó a Mortadelo y Filemón?",
+   "answers": [
+    "Quino",
+    "Francisco Ibáñez",
+    "Hergé",
+    "Jan"
+   ],
+   "correct": 1,
+   "explanation": "Francisco Ibáñez los creó en 1958 y dibujó sus aventuras durante más de 60 años."
+  },
+  {
+   "id": "lib-143",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué sentido se leen tradicionalmente los manga japoneses?",
+   "answers": [
+    "De derecha a izquierda",
+    "De izquierda a derecha",
+    "De abajo arriba",
+    "En diagonal"
+   ],
+   "correct": 0,
+   "explanation": "Las páginas y las viñetas se leen de derecha a izquierda, como la escritura japonesa tradicional."
+  },
+  {
+   "id": "lib-144",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál se considera el libro más traducido e impreso de la historia?",
+   "answers": [
+    "La Biblia",
+    "El Quijote",
+    "El principito",
+    "Harry Potter"
+   ],
+   "correct": 0,
+   "explanation": "La Biblia se ha traducido, completa o en parte, a más de 3.000 idiomas."
+  },
+  {
+   "id": "lib-145",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué es un audiolibro?",
+   "answers": [
+    "Un libro con música",
+    "Un libro grabado para escucharlo",
+    "Un libro para colorear",
+    "Un libro con sonidos de animales"
+   ],
+   "correct": 1,
+   "explanation": "Los audiolibros permiten «leer» mientras se camina, se conduce o se cocina."
+  }
+ ]
+}

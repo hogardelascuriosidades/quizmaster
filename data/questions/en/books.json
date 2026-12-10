@@ -1,0 +1,2182 @@
+{
+ "category": "books",
+ "lang": "en",
+ "version": 1,
+ "questions": [
+  {
+   "id": "lib-001",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of Harry Potter's white owl?",
+   "answers": [
+    "Errol",
+    "Fawkes",
+    "Crookshanks",
+    "Hedwig"
+   ],
+   "correct": 3,
+   "explanation": "Hagrid gives Harry the owl Hedwig for his eleventh birthday."
+  },
+  {
+   "id": "lib-002",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Hogwarts house is Harry Potter in?",
+   "answers": [
+    "Slytherin",
+    "Gryffindor",
+    "Ravenclaw",
+    "Hufflepuff"
+   ],
+   "correct": 1,
+   "explanation": "The Sorting Hat considered Slytherin, but Harry asked not to go there and ended up in Gryffindor."
+  },
+  {
+   "id": "lib-003",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the sport played on flying broomsticks in Harry Potter?",
+   "answers": [
+    "Quaffle",
+    "Quidditch",
+    "Snitch",
+    "Bludger"
+   ],
+   "correct": 1,
+   "explanation": "In Quidditch, catching the Golden Snitch is worth 150 points and ends the match."
+  },
+  {
+   "id": "lib-004",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many books are there in the main Harry Potter series?",
+   "answers": [
+    "7",
+    "5",
+    "6",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "It runs from \"The Philosopher's Stone\" (1997) to \"The Deathly Hallows\" (2007), one book per year at Hogwarts."
+  },
+  {
+   "id": "lib-005",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which platform at King's Cross does the Hogwarts train leave from?",
+   "answers": [
+    "7 and 1/2",
+    "9 and 3/4",
+    "10 and 1/4",
+    "12 and 3/4"
+   ],
+   "correct": 1,
+   "explanation": "To reach platform 9¾ you walk through the barrier between platforms 9 and 10."
+  },
+  {
+   "id": "lib-006",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who wrote \"The Lord of the Rings\"?",
+   "answers": [
+    "C. S. Lewis",
+    "J. R. R. Tolkien",
+    "George R. R. Martin",
+    "Terry Pratchett"
+   ],
+   "correct": 1,
+   "explanation": "Tolkien, an Oxford professor, even invented complete Elvish languages for his Middle-earth."
+  },
+  {
+   "id": "lib-007",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which creature calls the One Ring \"my precious\"?",
+   "answers": [
+    "Sauron",
+    "Gollum",
+    "Smaug",
+    "Saruman"
+   ],
+   "correct": 1,
+   "explanation": "Gollum, once called Sméagol, kept the ring for centuries in a cave."
+  },
+  {
+   "id": "lib-008",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Tolkien book, written before \"The Lord of the Rings\", stars Bilbo Baggins?",
+   "answers": [
+    "The Hobbit",
+    "The Silmarillion",
+    "The Children of Húrin",
+    "The Two Towers"
+   ],
+   "correct": 0,
+   "explanation": "\"The Hobbit\" (1937) tells how Bilbo finds the ring and travels to the mountain of the dragon Smaug."
+  },
+  {
+   "id": "lib-009",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"The Chronicles of Narnia\"?",
+   "answers": [
+    "J. R. R. Tolkien",
+    "Roald Dahl",
+    "Philip Pullman",
+    "C. S. Lewis"
+   ],
+   "correct": 3,
+   "explanation": "C. S. Lewis was a friend of Tolkien; both belonged to an Oxford literary club."
+  },
+  {
+   "id": "lib-010",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of the great lion of Narnia?",
+   "answers": [
+    "Aslan",
+    "Mufasa",
+    "Rhaegal",
+    "Leo"
+   ],
+   "correct": 0,
+   "explanation": "Aslan is the creator and protector of Narnia; the children reach that world through a wardrobe."
+  },
+  {
+   "id": "lib-011",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which author wrote \"A Song of Ice and Fire\", the saga behind \"Game of Thrones\"?",
+   "answers": [
+    "George R. R. Martin",
+    "J. R. R. Tolkien",
+    "Patrick Rothfuss",
+    "Brandon Sanderson"
+   ],
+   "correct": 0,
+   "explanation": "The first book, \"A Game of Thrones\", came out in 1996; readers are still waiting for the sixth."
+  },
+  {
+   "id": "lib-012",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"The Hunger Games\" trilogy?",
+   "answers": [
+    "Suzanne Collins",
+    "Veronica Roth",
+    "Stephenie Meyer",
+    "Cassandra Clare"
+   ],
+   "correct": 0,
+   "explanation": "Suzanne Collins published the first book in 2008 and added a prequel in 2020."
+  },
+  {
+   "id": "lib-013",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which saga tells the love story of Bella Swan and the vampire Edward Cullen?",
+   "answers": [
+    "The Mortal Instruments",
+    "Divergent",
+    "The Vampire Diaries",
+    "Twilight"
+   ],
+   "correct": 3,
+   "explanation": "Stephenie Meyer published \"Twilight\" in 2005; the saga has four main books."
+  },
+  {
+   "id": "lib-014",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"The Neverending Story\"?",
+   "answers": [
+    "Michael Ende",
+    "Cornelia Funke",
+    "Roald Dahl",
+    "Jostein Gaarder"
+   ],
+   "correct": 0,
+   "explanation": "German author Michael Ende published it in 1979; he also wrote \"Momo\"."
+  },
+  {
+   "id": "lib-015",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the name of the boy who reads the magic book in \"The Neverending Story\"?",
+   "answers": [
+    "Atreyu",
+    "Falkor",
+    "Bastian",
+    "Moritz"
+   ],
+   "correct": 2,
+   "explanation": "Bastian reads in secret in the school attic and ends up entering the world of Fantastica."
+  },
+  {
+   "id": "lib-016",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which writer created Matilda, Charlie Bucket and \"The Witches\"?",
+   "answers": [
+    "Lewis Carroll",
+    "Roald Dahl",
+    "Michael Ende",
+    "Enid Blyton"
+   ],
+   "correct": 1,
+   "explanation": "Roald Dahl was born in Wales to Norwegian parents and was a pilot in the Second World War."
+  },
+  {
+   "id": "lib-017",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the factory owner in \"Charlie and the Chocolate Factory\"?",
+   "answers": [
+    "Willy Wonka",
+    "Augustus Gloop",
+    "Mike Teavee",
+    "Mr Slugworth"
+   ],
+   "correct": 0,
+   "explanation": "Willy Wonka hides five golden tickets in his chocolate bars to invite visitors to his factory."
+  },
+  {
+   "id": "lib-018",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which boy who never wanted to grow up lives in Neverland?",
+   "answers": [
+    "Pinocchio",
+    "Oliver Twist",
+    "Tom Sawyer",
+    "Peter Pan"
+   ],
+   "correct": 3,
+   "explanation": "J. M. Barrie created Peter Pan; his inseparable fairy is Tinker Bell."
+  },
+  {
+   "id": "lib-019",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Alice's Adventures in Wonderland\"?",
+   "answers": [
+    "Charles Dickens",
+    "Oscar Wilde",
+    "J. M. Barrie",
+    "Lewis Carroll"
+   ],
+   "correct": 3,
+   "explanation": "Lewis Carroll was the pen name of Charles Dodgson, a maths lecturer at Oxford."
+  },
+  {
+   "id": "lib-020",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which animal does Alice follow down the rabbit hole?",
+   "answers": [
+    "A grinning cat",
+    "A white rabbit",
+    "A caterpillar",
+    "A mouse"
+   ],
+   "correct": 1,
+   "explanation": "The White Rabbit is always in a hurry, checking his pocket watch."
+  },
+  {
+   "id": "lib-021",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who wrote \"The Little Prince\"?",
+   "answers": [
+    "Antoine de Saint-Exupéry",
+    "Jules Verne",
+    "Victor Hugo",
+    "Albert Camus"
+   ],
+   "correct": 0,
+   "explanation": "Saint-Exupéry was a pilot and illustrated the book himself; it was published in 1943."
+  },
+  {
+   "id": "lib-022",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What does the Little Prince ask the pilot to draw for him?",
+   "answers": [
+    "A rose",
+    "An elephant",
+    "A sheep",
+    "An aeroplane"
+   ],
+   "correct": 2,
+   "explanation": "The pilot ends up drawing a box and tells him the sheep is inside."
+  },
+  {
+   "id": "lib-023",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Swedish writer created Pippi Longstocking?",
+   "answers": [
+    "Selma Lagerlöf",
+    "Tove Jansson",
+    "Camilla Läckberg",
+    "Astrid Lindgren"
+   ],
+   "correct": 3,
+   "explanation": "Pippi, the strongest girl in the world, lives alone with a horse and a monkey at Villa Villekulla."
+  },
+  {
+   "id": "lib-024",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Little Women\"?",
+   "answers": [
+    "Jane Austen",
+    "Charlotte Brontë",
+    "Harriet Beecher Stowe",
+    "Louisa May Alcott"
+   ],
+   "correct": 3,
+   "explanation": "\"Little Women\" (1868) follows the March sisters: Meg, Jo, Beth and Amy."
+  },
+  {
+   "id": "lib-025",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which writer created Tom Sawyer and Huckleberry Finn?",
+   "answers": [
+    "Jack London",
+    "Herman Melville",
+    "Charles Dickens",
+    "Mark Twain"
+   ],
+   "correct": 3,
+   "explanation": "Mark Twain drew on his childhood beside the Mississippi River."
+  },
+  {
+   "id": "lib-026",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Treasure Island\"?",
+   "answers": [
+    "Daniel Defoe",
+    "Jules Verne",
+    "Jack London",
+    "Robert Louis Stevenson"
+   ],
+   "correct": 3,
+   "explanation": "Stevenson created the one-legged pirate Long John Silver; he also wrote \"Strange Case of Dr Jekyll and Mr Hyde\"."
+  },
+  {
+   "id": "lib-027",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which French writer wrote \"Twenty Thousand Leagues Under the Seas\"?",
+   "answers": [
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "Gustave Flaubert",
+    "Jules Verne"
+   ],
+   "correct": 3,
+   "explanation": "Jules Verne imagined submarines, trips to the Moon and other inventions before they existed."
+  },
+  {
+   "id": "lib-028",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of the captain of the submarine Nautilus?",
+   "answers": [
+    "Ahab",
+    "Hook",
+    "Flint",
+    "Nemo"
+   ],
+   "correct": 3,
+   "explanation": "\"Nemo\" means \"nobody\" in Latin; the captain is a mysterious genius who has turned his back on dry land."
+  },
+  {
+   "id": "lib-029",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In how many days does Phileas Fogg bet he can travel around the world?",
+   "answers": [
+    "80",
+    "60",
+    "100",
+    "90"
+   ],
+   "correct": 0,
+   "explanation": "In Jules Verne's novel, Fogg travels with his servant Passepartout and wins the bet by a single day."
+  },
+  {
+   "id": "lib-030",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Robinson Crusoe\" (1719)?",
+   "answers": [
+    "Jonathan Swift",
+    "Robert Louis Stevenson",
+    "Walter Scott",
+    "Daniel Defoe"
+   ],
+   "correct": 3,
+   "explanation": "Defoe drew on a Scottish sailor who spent more than four years alone on an island."
+  },
+  {
+   "id": "lib-031",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of Robinson Crusoe's companion on the island?",
+   "answers": [
+    "Sunday",
+    "Friday",
+    "Monday",
+    "Saturday"
+   ],
+   "correct": 1,
+   "explanation": "Robinson names him that because he meets him on a Friday."
+  },
+  {
+   "id": "lib-032",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the land of tiny people that Gulliver reaches called?",
+   "answers": [
+    "Brobdingnag",
+    "Laputa",
+    "Lilliput",
+    "Narnia"
+   ],
+   "correct": 2,
+   "explanation": "In \"Gulliver's Travels\" (1726), Jonathan Swift mocks the politics of his time."
+  },
+  {
+   "id": "lib-033",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Moby-Dick\"?",
+   "answers": [
+    "Mark Twain",
+    "Edgar Allan Poe",
+    "Herman Melville",
+    "Nathaniel Hawthorne"
+   ],
+   "correct": 2,
+   "explanation": "Melville had worked on a whaler; the novel opens with \"Call me Ishmael\"."
+  },
+  {
+   "id": "lib-034",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of the captain obsessed with the white whale?",
+   "answers": [
+    "Nemo",
+    "Ahab",
+    "Hook",
+    "Smollett"
+   ],
+   "correct": 1,
+   "explanation": "Captain Ahab lost a leg to Moby Dick and wants revenge at any cost."
+  },
+  {
+   "id": "lib-035",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Irish writer created Count Dracula?",
+   "answers": [
+    "Oscar Wilde",
+    "Bram Stoker",
+    "Mary Shelley",
+    "Edgar Allan Poe"
+   ],
+   "correct": 1,
+   "explanation": "\"Dracula\" (1897) is written as a collection of letters and diaries."
+  },
+  {
+   "id": "lib-036",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which writer created Sherlock Holmes?",
+   "answers": [
+    "Agatha Christie",
+    "Edgar Allan Poe",
+    "Charles Dickens",
+    "Arthur Conan Doyle"
+   ],
+   "correct": 3,
+   "explanation": "Conan Doyle was a doctor and drew on one of his very observant teachers."
+  },
+  {
+   "id": "lib-037",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of Sherlock Holmes's inseparable companion?",
+   "answers": [
+    "Doctor Watson",
+    "Inspector Lestrade",
+    "Moriarty",
+    "Mycroft"
+   ],
+   "correct": 0,
+   "explanation": "John Watson is an army doctor and narrates almost all of Holmes's adventures."
+  },
+  {
+   "id": "lib-038",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of the elderly detective created by Agatha Christie?",
+   "answers": [
+    "Jessica Fletcher",
+    "Mrs Hudson",
+    "Miss Marple",
+    "Enola Holmes"
+   ],
+   "correct": 2,
+   "explanation": "Jane Marple solves crimes from the quiet English village of St Mary Mead."
+  },
+  {
+   "id": "lib-039",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who wrote \"The Da Vinci Code\"?",
+   "answers": [
+    "Dan Brown",
+    "John Grisham",
+    "Ken Follett",
+    "Stephen King"
+   ],
+   "correct": 0,
+   "explanation": "\"The Da Vinci Code\" (2003) is one of the best-selling books of the 21st century."
+  },
+  {
+   "id": "lib-040",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of the symbology professor in \"The Da Vinci Code\"?",
+   "answers": [
+    "Indiana Jones",
+    "Jack Ryan",
+    "Robert Langdon",
+    "Ethan Hunt"
+   ],
+   "correct": 2,
+   "explanation": "Robert Langdon also stars in \"Angels & Demons\" and \"Inferno\"."
+  },
+  {
+   "id": "lib-041",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Swedish writer created the \"Millennium\" trilogy?",
+   "answers": [
+    "Henning Mankell",
+    "Jo Nesbø",
+    "Stieg Larsson",
+    "Camilla Läckberg"
+   ],
+   "correct": 2,
+   "explanation": "Stieg Larsson died in 2004, before his books were published and became a worldwide success."
+  },
+  {
+   "id": "lib-042",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of the hacker heroine of \"Millennium\"?",
+   "answers": [
+    "Lara Croft",
+    "Lisbeth Salander",
+    "Erika Berger",
+    "Trinity"
+   ],
+   "correct": 1,
+   "explanation": "Lisbeth Salander investigates alongside journalist Mikael Blomkvist."
+  },
+  {
+   "id": "lib-043",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which author, known as \"the King of Horror\", wrote \"It\" and \"Carrie\"?",
+   "answers": [
+    "Stephen King",
+    "Dean Koontz",
+    "H. P. Lovecraft",
+    "Edgar Allan Poe"
+   ],
+   "correct": 0,
+   "explanation": "Stephen King has published more than 60 novels and many have been made into films."
+  },
+  {
+   "id": "lib-044",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of the terrifying clown in \"It\"?",
+   "answers": [
+    "Pennywise",
+    "Joker",
+    "Krusty",
+    "Pogo"
+   ],
+   "correct": 0,
+   "explanation": "Pennywise appears every 27 years in the town of Derry to feed on children's fear."
+  },
+  {
+   "id": "lib-045",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who wrote \"Pride and Prejudice\"?",
+   "answers": [
+    "Jane Austen",
+    "Charlotte Brontë",
+    "Virginia Woolf",
+    "George Eliot"
+   ],
+   "correct": 0,
+   "explanation": "Jane Austen published the novel in 1813 without putting her name on it."
+  },
+  {
+   "id": "lib-046",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which proud gentleman does Elizabeth Bennet fall for in \"Pride and Prejudice\"?",
+   "answers": [
+    "Mr Darcy",
+    "Mr Rochester",
+    "Heathcliff",
+    "Mr Bingley"
+   ],
+   "correct": 0,
+   "explanation": "At first Elizabeth detests Darcy for his arrogance; Bingley falls for her sister Jane."
+  },
+  {
+   "id": "lib-047",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Wuthering Heights\"?",
+   "answers": [
+    "Charlotte Brontë",
+    "Anne Brontë",
+    "Emily Brontë",
+    "Jane Austen"
+   ],
+   "correct": 2,
+   "explanation": "It was Emily Brontë's only novel, published in 1847 under the pen name Ellis Bell."
+  },
+  {
+   "id": "lib-048",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Jane Eyre\"?",
+   "answers": [
+    "Emily Brontë",
+    "Jane Austen",
+    "Mary Shelley",
+    "Charlotte Brontë"
+   ],
+   "correct": 3,
+   "explanation": "Charlotte Brontë published it in 1847 under the pen name Currer Bell."
+  },
+  {
+   "id": "lib-049",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"The Shadow of the Wind\"?",
+   "answers": [
+    "Arturo Pérez-Reverte",
+    "Carlos Ruiz Zafón",
+    "Javier Marías",
+    "Eduardo Mendoza"
+   ],
+   "correct": 1,
+   "explanation": "The novel (2001) is set in post-war Barcelona and is one of the most translated works of Spanish fiction."
+  },
+  {
+   "id": "lib-050",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which secret place does Daniel visit in \"The Shadow of the Wind\"?",
+   "answers": [
+    "The Library of Babel",
+    "The Archive of the Indies",
+    "The Tower of the Wise",
+    "The Cemetery of Forgotten Books"
+   ],
+   "correct": 3,
+   "explanation": "There, every visitor must choose a book and protect it for ever."
+  },
+  {
+   "id": "lib-051",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"The Time in Between\"?",
+   "answers": [
+    "Almudena Grandes",
+    "María Dueñas",
+    "Rosa Montero",
+    "Dolores Redondo"
+   ],
+   "correct": 1,
+   "explanation": "The novel (2009) follows Sira Quiroga, a dressmaker who ends up working as a spy in Tetouan and Madrid."
+  },
+  {
+   "id": "lib-052",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Cathedral of the Sea\", set in medieval Barcelona?",
+   "answers": [
+    "Ken Follett",
+    "Carlos Ruiz Zafón",
+    "Julia Navarro",
+    "Ildefonso Falcones"
+   ],
+   "correct": 3,
+   "explanation": "The novel tells of the building of Santa Maria del Mar through the life of Arnau Estanyol."
+  },
+  {
+   "id": "lib-053",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which writer created Captain Alatriste?",
+   "answers": [
+    "Arturo Pérez-Reverte",
+    "Javier Cercas",
+    "Juan Gómez-Jurado",
+    "Eduardo Mendoza"
+   ],
+   "correct": 0,
+   "explanation": "Diego Alatriste is a soldier in 17th-century Madrid; the series began in 1996."
+  },
+  {
+   "id": "lib-054",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote the novel \"Homeland\" (\"Patria\", 2016)?",
+   "answers": [
+    "Fernando Aramburu",
+    "Javier Marías",
+    "Manuel Vilas",
+    "Antonio Muñoz Molina"
+   ],
+   "correct": 0,
+   "explanation": "\"Homeland\" tells the story of two Basque families torn apart by ETA terrorism."
+  },
+  {
+   "id": "lib-055",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who wrote \"The Pillars of the Earth\"?",
+   "answers": [
+    "Ken Follett",
+    "Umberto Eco",
+    "Noah Gordon",
+    "Bernard Cornwell"
+   ],
+   "correct": 0,
+   "explanation": "The novel (1989) tells of the building of a cathedral in the fictional English town of Kingsbridge."
+  },
+  {
+   "id": "lib-056",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"The Name of the Rose\"?",
+   "answers": [
+    "Italo Calvino",
+    "Umberto Eco",
+    "Ken Follett",
+    "Alessandro Baricco"
+   ],
+   "correct": 1,
+   "explanation": "Brother William of Baskerville investigates mysterious deaths in a medieval abbey with a great library."
+  },
+  {
+   "id": "lib-057",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Argentine writer wrote \"Hopscotch\", a novel that can be read in different orders?",
+   "answers": [
+    "Ernesto Sabato",
+    "Adolfo Bioy Casares",
+    "Ricardo Piglia",
+    "Julio Cortázar"
+   ],
+   "correct": 3,
+   "explanation": "Cortázar offers a \"table of instructions\" for hopping from chapter to chapter."
+  },
+  {
+   "id": "lib-058",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Like Water for Chocolate\"?",
+   "answers": [
+    "Isabel Allende",
+    "Laura Esquivel",
+    "Ángeles Mastretta",
+    "Elena Poniatowska"
+   ],
+   "correct": 1,
+   "explanation": "The Mexican novel (1989) tells a love story in which every chapter opens with a recipe."
+  },
+  {
+   "id": "lib-059",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which imaginary town is \"One Hundred Years of Solitude\" set?",
+   "answers": [
+    "Macondo",
+    "Comala",
+    "Santa Teresa",
+    "Yoknapatawpha"
+   ],
+   "correct": 0,
+   "explanation": "Macondo is the town founded by the Buendía family; Comala is the one in \"Pedro Páramo\"."
+  },
+  {
+   "id": "lib-060",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Mexican writer wrote \"Pedro Páramo\"?",
+   "answers": [
+    "Carlos Fuentes",
+    "Juan Rulfo",
+    "Octavio Paz",
+    "Juan José Arreola"
+   ],
+   "correct": 1,
+   "explanation": "Juan Rulfo published only two books, but \"Pedro Páramo\" (1955) influenced all of Latin American literature."
+  },
+  {
+   "id": "lib-061",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Peruvian writer won the Nobel Prize in Literature in 2010?",
+   "answers": [
+    "Alfredo Bryce Echenique",
+    "César Vallejo",
+    "Mario Vargas Llosa",
+    "Julio Ramón Ribeyro"
+   ],
+   "correct": 2,
+   "explanation": "Vargas Llosa wrote \"The Time of the Hero\" and \"The Feast of the Goat\"."
+  },
+  {
+   "id": "lib-062",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of Don Quixote's loyal squire?",
+   "answers": [
+    "Rocinante",
+    "Dulcinea",
+    "Sansón Carrasco",
+    "Sancho Panza"
+   ],
+   "correct": 3,
+   "explanation": "Sancho Panza is a practical farmhand who follows Don Quixote for the promise of governing an island."
+  },
+  {
+   "id": "lib-063",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What does Don Quixote mistake for giants?",
+   "answers": [
+    "Trees",
+    "Sheep",
+    "Windmills",
+    "Castles"
+   ],
+   "correct": 2,
+   "explanation": "In the famous windmill episode, Don Quixote charges at them with his lance and is sent flying."
+  },
+  {
+   "id": "lib-064",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of Don Quixote's horse?",
+   "answers": [
+    "Rocinante",
+    "Babieca",
+    "Bucephalus",
+    "Platero"
+   ],
+   "correct": 0,
+   "explanation": "Rocinante is a scrawny nag; Babieca was El Cid's horse and Bucephalus was Alexander the Great's."
+  },
+  {
+   "id": "lib-065",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Why was 23 April chosen as World Book Day?",
+   "answers": [
+    "Because Gutenberg was born",
+    "Because Cervantes and Shakespeare died in 1616",
+    "Because the first book was printed",
+    "Because the first public library opened"
+   ],
+   "correct": 1,
+   "explanation": "UNESCO chose it in 1995 because great authors such as Cervantes, Shakespeare and Inca Garcilaso died around that date."
+  },
+  {
+   "id": "lib-066",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which prize is considered the most important in Spanish-language literature?",
+   "answers": [
+    "The Planeta Prize",
+    "The Cervantes Prize",
+    "The Nadal Prize",
+    "The Goncourt Prize"
+   ],
+   "correct": 1,
+   "explanation": "The Cervantes Prize is presented every 23 April at the University of Alcalá de Henares, Cervantes's home town."
+  },
+  {
+   "id": "lib-067",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Carmen Laforet novel won the first Nadal Prize, in 1945?",
+   "answers": [
+    "Nada",
+    "Primera memoria",
+    "Nada menos que todo un hombre",
+    "Entre visillos"
+   ],
+   "correct": 0,
+   "explanation": "Carmen Laforet was 23 when she won with \"Nada\", set in post-war Barcelona."
+  },
+  {
+   "id": "lib-068",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote the \"Manolito Gafotas\" book series?",
+   "answers": [
+    "Gloria Fuertes",
+    "Laura Gallego",
+    "Elvira Lindo",
+    "Carmen Martín Gaite"
+   ],
+   "correct": 2,
+   "explanation": "Manolito lives in Carabanchel (Madrid) with his family and his little brother, \"the Idiot\"."
+  },
+  {
+   "id": "lib-069",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the journalist mouse who stars in a famous children's book series?",
+   "answers": [
+    "Mickey Mouse",
+    "Geronimo Stilton",
+    "Stuart Little",
+    "Ratatouille"
+   ],
+   "correct": 1,
+   "explanation": "Geronimo Stilton runs \"The Rodent's Gazette\" on Mouse Island; he was created by Italy's Elisabetta Dami."
+  },
+  {
+   "id": "lib-070",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which British writer created \"The Famous Five\"?",
+   "answers": [
+    "Agatha Christie",
+    "Enid Blyton",
+    "Beatrix Potter",
+    "J. K. Rowling"
+   ],
+   "correct": 1,
+   "explanation": "Julian, Dick, Anne, George and Timmy the dog shared 21 adventures between 1942 and 1963."
+  },
+  {
+   "id": "lib-071",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which book series tells of Greg Heffley's school misadventures?",
+   "answers": [
+    "Diary of a Wimpy Kid",
+    "Dork Diaries",
+    "Wonder",
+    "Captain Underpants"
+   ],
+   "correct": 0,
+   "explanation": "Jeff Kinney writes and illustrates it as if it were Greg's diary, full of drawings."
+  },
+  {
+   "id": "lib-072",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What kind of animal is Platero, in Juan Ramón Jiménez's book?",
+   "answers": [
+    "A horse",
+    "A donkey",
+    "A dog",
+    "A cat"
+   ],
+   "correct": 1,
+   "explanation": "\"Platero and I\" begins: \"Platero is small, downy, smooth\"."
+  },
+  {
+   "id": "lib-073",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"The Boy in the Striped Pyjamas\"?",
+   "answers": [
+    "John Boyne",
+    "Markus Zusak",
+    "Morris Gleitzman",
+    "John Green"
+   ],
+   "correct": 0,
+   "explanation": "Irish writer John Boyne published this story of friendship between two boys during the Holocaust in 2006."
+  },
+  {
+   "id": "lib-074",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who narrates the novel \"The Book Thief\"?",
+   "answers": [
+    "Liesel",
+    "Death",
+    "Her dog",
+    "A book"
+   ],
+   "correct": 1,
+   "explanation": "Markus Zusak has Death tell the story of Liesel, a girl who steals books in Nazi Germany."
+  },
+  {
+   "id": "lib-075",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Paulo Coelho novel follows Santiago, an Andalusian shepherd searching for treasure?",
+   "answers": [
+    "Eleven Minutes",
+    "The Alchemist",
+    "Brida",
+    "Veronika Decides to Die"
+   ],
+   "correct": 1,
+   "explanation": "\"The Alchemist\" (1988) has been translated into more than 80 languages."
+  },
+  {
+   "id": "lib-076",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Harper Lee novel features the lawyer Atticus Finch?",
+   "answers": [
+    "The Grapes of Wrath",
+    "Of Mice and Men",
+    "The Color Purple",
+    "To Kill a Mockingbird"
+   ],
+   "correct": 3,
+   "explanation": "Narrated by his daughter Scout, the novel (1960) condemns racism in the American South."
+  },
+  {
+   "id": "lib-077",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"The Catcher in the Rye\"?",
+   "answers": [
+    "Jack Kerouac",
+    "Ernest Hemingway",
+    "J. D. Salinger",
+    "John Steinbeck"
+   ],
+   "correct": 2,
+   "explanation": "Its hero, teenager Holden Caulfield, became a symbol of youthful rebellion."
+  },
+  {
+   "id": "lib-078",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which F. Scott Fitzgerald novel portrays Jay Gatsby's lavish parties?",
+   "answers": [
+    "The Great Gatsby",
+    "Tender Is the Night",
+    "In Cold Blood",
+    "Breakfast at Tiffany's"
+   ],
+   "correct": 0,
+   "explanation": "\"The Great Gatsby\" (1925) is a portrait of the Roaring Twenties in New York."
+  },
+  {
+   "id": "lib-079",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Brave New World\", about a society controlled from birth?",
+   "answers": [
+    "George Orwell",
+    "Ray Bradbury",
+    "H. G. Wells",
+    "Aldous Huxley"
+   ],
+   "correct": 3,
+   "explanation": "Aldous Huxley published it in 1932; in it babies are produced in laboratories."
+  },
+  {
+   "id": "lib-080",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which Ray Bradbury novel do firemen burn books?",
+   "answers": [
+    "The Martian Chronicles",
+    "Brave New World",
+    "Fahrenheit 451",
+    "1984"
+   ],
+   "correct": 2,
+   "explanation": "Books are banned and some rebels memorise them so they won't disappear."
+  },
+  {
+   "id": "lib-081",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What does the title \"Fahrenheit 451\" refer to?",
+   "answers": [
+    "The temperature at which paper burns",
+    "The year it is set in",
+    "The fire station's number",
+    "The number of banned books"
+   ],
+   "correct": 0,
+   "explanation": "451 degrees Fahrenheit is about 233 °C, the temperature at which, according to Bradbury, paper burns."
+  },
+  {
+   "id": "lib-082",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Margaret Atwood novel is set in the Republic of Gilead?",
+   "answers": [
+    "Alias Grace",
+    "The Testaments",
+    "The Handmaid's Tale",
+    "Oryx and Crake"
+   ],
+   "correct": 2,
+   "explanation": "In \"The Handmaid's Tale\" (1985) women lose all their rights; \"The Testaments\" is its sequel."
+  },
+  {
+   "id": "lib-083",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who wrote \"Les Misérables\"?",
+   "answers": [
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "Émile Zola",
+    "Gustave Flaubert"
+   ],
+   "correct": 0,
+   "explanation": "The novel (1862) follows Jean Valjean, an ex-convict pursued by Inspector Javert."
+  },
+  {
+   "id": "lib-084",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the hunchbacked bell-ringer in \"The Hunchback of Notre-Dame\"?",
+   "answers": [
+    "Frollo",
+    "Quasimodo",
+    "Gringoire",
+    "Phoebus"
+   ],
+   "correct": 1,
+   "explanation": "Quasimodo rings the bells of Notre-Dame and falls in love with the Roma girl Esmeralda."
+  },
+  {
+   "id": "lib-085",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who wrote \"The Three Musketeers\"?",
+   "answers": [
+    "Victor Hugo",
+    "Jules Verne",
+    "Honoré de Balzac",
+    "Alexandre Dumas"
+   ],
+   "correct": 3,
+   "explanation": "Their motto is \"All for one and one for all\"; Dumas also wrote \"The Count of Monte Cristo\"."
+  },
+  {
+   "id": "lib-086",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of the young Gascon who comes to Paris to become a musketeer?",
+   "answers": [
+    "Athos",
+    "Porthos",
+    "D'Artagnan",
+    "Aramis"
+   ],
+   "correct": 2,
+   "explanation": "Athos, Porthos and Aramis are the three musketeers; D'Artagnan joins them."
+  },
+  {
+   "id": "lib-087",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which English writer created Oliver Twist and \"A Christmas Carol\"?",
+   "answers": [
+    "Charles Dickens",
+    "Oscar Wilde",
+    "Thomas Hardy",
+    "Lewis Carroll"
+   ],
+   "correct": 0,
+   "explanation": "Dickens worked in a factory as a child, an experience that shaped many of his novels."
+  },
+  {
+   "id": "lib-088",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the old miser in \"A Christmas Carol\"?",
+   "answers": [
+    "Jacob Marley",
+    "Tiny Tim",
+    "Ebenezer Scrooge",
+    "Bob Cratchit"
+   ],
+   "correct": 2,
+   "explanation": "Three ghosts visit Scrooge on Christmas Eve and change his ways."
+  },
+  {
+   "id": "lib-089",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Crime and Punishment\"?",
+   "answers": [
+    "Leo Tolstoy",
+    "Anton Chekhov",
+    "Fyodor Dostoevsky",
+    "Nikolai Gogol"
+   ],
+   "correct": 2,
+   "explanation": "The student Raskolnikov commits a murder and guilt gives him no peace."
+  },
+  {
+   "id": "lib-090",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What does Gregor Samsa wake up as in Kafka's \"The Metamorphosis\"?",
+   "answers": [
+    "A giant insect",
+    "A dog",
+    "A statue",
+    "A child"
+   ],
+   "correct": 0,
+   "explanation": "One morning Gregor finds he has turned into an enormous insect and his family rejects him."
+  },
+  {
+   "id": "lib-091",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"The Picture of Dorian Gray\"?",
+   "answers": [
+    "Bram Stoker",
+    "Robert Louis Stevenson",
+    "Henry James",
+    "Oscar Wilde"
+   ],
+   "correct": 3,
+   "explanation": "The portrait ages instead of Dorian, who stays young for ever."
+  },
+  {
+   "id": "lib-092",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Japanese writer wrote \"Norwegian Wood\" and \"Kafka on the Shore\"?",
+   "answers": [
+    "Kazuo Ishiguro",
+    "Yukio Mishima",
+    "Yasunari Kawabata",
+    "Haruki Murakami"
+   ],
+   "correct": 3,
+   "explanation": "Murakami is one of the most widely read Japanese authors; his books blend reality and fantasy."
+  },
+  {
+   "id": "lib-093",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What do you call someone who spends hours and hours reading?",
+   "answers": [
+    "A library cat",
+    "A paper fish",
+    "A bookworm",
+    "A shelf owl"
+   ],
+   "correct": 2,
+   "explanation": "In Spanish they say \"ratón de biblioteca\", a library mouse."
+  },
+  {
+   "id": "lib-094",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is a bibliophile?",
+   "answers": [
+    "A biology expert",
+    "A person who loves and collects books",
+    "Someone afraid of books",
+    "A print worker"
+   ],
+   "correct": 1,
+   "explanation": "It comes from the Greek \"biblíon\" (book) and \"philos\" (friend, lover)."
+  },
+  {
+   "id": "lib-095",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is a book's ISBN for?",
+   "answers": [
+    "Identifying each edition",
+    "Showing the price",
+    "Telling how many pages it has",
+    "Marking the recommended age"
+   ],
+   "correct": 0,
+   "explanation": "The ISBN (International Standard Book Number) is a unique number for each edition of a book."
+  },
+  {
+   "id": "lib-096",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What do you put between the pages to keep your place in a book?",
+   "answers": [
+    "A chapter divider",
+    "A bookmark",
+    "An index",
+    "A flap"
+   ],
+   "correct": 1,
+   "explanation": "A bookmark saves you folding the corner of the page, which many readers consider a sin."
+  },
+  {
+   "id": "lib-097",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is a pen name?",
+   "answers": [
+    "A book written by two people",
+    "A summary of a novel",
+    "A dedication",
+    "An invented name an author uses"
+   ],
+   "correct": 3,
+   "explanation": "Many authors write under a pen name, such as Lewis Carroll or George Orwell."
+  },
+  {
+   "id": "lib-098",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What was Mark Twain's real name?",
+   "answers": [
+    "Samuel Clemens",
+    "Eric Blair",
+    "Charles Dodgson",
+    "Mary Ann Evans"
+   ],
+   "correct": 0,
+   "explanation": "\"Mark twain\" was a Mississippi boatmen's call meaning two fathoms deep."
+  },
+  {
+   "id": "lib-099",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the epilogue of a book?",
+   "answers": [
+    "The list of chapters",
+    "The acknowledgements",
+    "The first sentence",
+    "The final part telling what happens afterwards"
+   ],
+   "correct": 3,
+   "explanation": "The prologue comes at the start and the epilogue at the end of the story."
+  },
+  {
+   "id": "lib-100",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is a dystopia?",
+   "answers": [
+    "An imaginary undesirable or oppressive society",
+    "A two-line poem",
+    "A love story",
+    "A travel book"
+   ],
+   "correct": 0,
+   "explanation": "\"1984\", \"Brave New World\" and \"The Hunger Games\" are dystopias; the opposite is a utopia."
+  },
+  {
+   "id": "lib-101",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Amazon device is used for reading e-books?",
+   "answers": [
+    "Echo",
+    "Kindle",
+    "Alexa",
+    "Fire Stick"
+   ],
+   "correct": 1,
+   "explanation": "The Kindle uses electronic ink, which is easier on the eyes than a normal screen."
+  },
+  {
+   "id": "lib-102",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which famous ancient library was in Egypt?",
+   "answers": [
+    "The Library of Alexandria",
+    "The Library of Pergamon",
+    "The Vatican Library",
+    "The Library of Babel"
+   ],
+   "correct": 0,
+   "explanation": "Founded around the 3rd century BC, it gathered hundreds of thousands of papyrus scrolls."
+  },
+  {
+   "id": "lib-103",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which German city is the world's biggest book fair held?",
+   "answers": [
+    "Berlin",
+    "Munich",
+    "Leipzig",
+    "Frankfurt"
+   ],
+   "correct": 3,
+   "explanation": "The Frankfurt Book Fair takes place every October and brings together publishers from around the world."
+  },
+  {
+   "id": "lib-104",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the famous Porto bookshop with a spectacular red staircase called?",
+   "answers": [
+    "Shakespeare and Company",
+    "Livraria Lello",
+    "El Ateneo",
+    "Bertrand"
+   ],
+   "correct": 1,
+   "explanation": "Livraria Lello opened in 1906 and gets so many visitors that it charges for entry."
+  },
+  {
+   "id": "lib-105",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the legendary English-language bookshop opposite Notre-Dame in Paris called?",
+   "answers": [
+    "Livraria Lello",
+    "Shakespeare and Company",
+    "Foyles",
+    "Strand"
+   ],
+   "correct": 1,
+   "explanation": "Writers like Hemingway passed through; even today it lets young writers sleep among its shelves."
+  },
+  {
+   "id": "lib-106",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which book begins \"Somewhere in La Mancha, in a place whose name I do not care to remember…\"?",
+   "answers": [
+    "Don Quixote",
+    "La Celestina",
+    "Lazarillo de Tormes",
+    "La Regenta"
+   ],
+   "correct": 0,
+   "explanation": "It is one of literature's most famous opening lines; the novel was published in 1605."
+  },
+  {
+   "id": "lib-107",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which novel begins \"Many years later, as he faced the firing squad, Colonel Aureliano Buendía…\"?",
+   "answers": [
+    "Love in the Time of Cholera",
+    "The House of the Spirits",
+    "One Hundred Years of Solitude",
+    "Pedro Páramo"
+   ],
+   "correct": 2,
+   "explanation": "Gabriel García Márquez published the novel in 1967; it is the masterpiece of magical realism."
+  },
+  {
+   "id": "lib-108",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which novel opens with \"All happy families are alike; each unhappy family is unhappy in its own way\"?",
+   "answers": [
+    "War and Peace",
+    "Anna Karenina",
+    "Crime and Punishment",
+    "Madame Bovary"
+   ],
+   "correct": 1,
+   "explanation": "Leo Tolstoy published \"Anna Karenina\" between 1875 and 1877."
+  },
+  {
+   "id": "lib-109",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who is Sherlock Holmes's great enemy?",
+   "answers": [
+    "Irene Adler",
+    "Professor Moriarty",
+    "Inspector Lestrade",
+    "Mycroft Holmes"
+   ],
+   "correct": 1,
+   "explanation": "Holmes calls him \"the Napoleon of crime\"; Mycroft is his older brother."
+  },
+  {
+   "id": "lib-110",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of Harry Potter's red-haired best friend?",
+   "answers": [
+    "Neville Longbottom",
+    "Draco Malfoy",
+    "Seamus Finnigan",
+    "Ron Weasley"
+   ],
+   "correct": 3,
+   "explanation": "Ron is the sixth of seven Weasley children; Harry meets him on the train to Hogwarts."
+  },
+  {
+   "id": "lib-111",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which of Harry Potter's friends is the brightest student in her year?",
+   "answers": [
+    "Ginny Weasley",
+    "Luna Lovegood",
+    "Hermione Granger",
+    "Cho Chang"
+   ],
+   "correct": 2,
+   "explanation": "Hermione is the daughter of Muggle dentists and always has a book with her."
+  },
+  {
+   "id": "lib-112",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who is headmaster of Hogwarts for most of the Harry Potter series?",
+   "answers": [
+    "Albus Dumbledore",
+    "Severus Snape",
+    "Minerva McGonagall",
+    "Rubeus Hagrid"
+   ],
+   "correct": 0,
+   "explanation": "Dumbledore has a long white beard and is the only wizard Voldemort ever feared."
+  },
+  {
+   "id": "lib-113",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which wizard travels with the Fellowship of the Ring?",
+   "answers": [
+    "Merlin",
+    "Saruman",
+    "Radagast",
+    "Gandalf"
+   ],
+   "correct": 3,
+   "explanation": "Gandalf the Grey returns as Gandalf the White after facing the Balrog in Moria."
+  },
+  {
+   "id": "lib-114",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of Frodo's loyal friend and gardener in \"The Lord of the Rings\"?",
+   "answers": [
+    "Sam",
+    "Pippin",
+    "Merry",
+    "Bilbo"
+   ],
+   "correct": 0,
+   "explanation": "Samwise Gamgee goes with Frodo all the way to Mount Doom and even carries him on his back."
+  },
+  {
+   "id": "lib-115",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which district of Panem does Katniss Everdeen live in?",
+   "answers": [
+    "District 1",
+    "District 12",
+    "District 4",
+    "District 13"
+   ],
+   "correct": 1,
+   "explanation": "District 12 is the poorest and lives off coal mining."
+  },
+  {
+   "id": "lib-116",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote the Percy Jackson series about the son of Poseidon?",
+   "answers": [
+    "Rick Riordan",
+    "Christopher Paolini",
+    "Eoin Colfer",
+    "Anthony Horowitz"
+   ],
+   "correct": 0,
+   "explanation": "Rick Riordan wrote Percy's adventures for his son, who had dyslexia and ADHD, like the hero."
+  },
+  {
+   "id": "lib-117",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Valencian writer created the fantasy saga \"Memorias de Idhún\"?",
+   "answers": [
+    "Elia Barceló",
+    "Laura Gallego",
+    "Care Santos",
+    "Ana Alcolea"
+   ],
+   "correct": 1,
+   "explanation": "Laura Gallego began writing as a child and is one of the most-read young adult authors in Spanish."
+  },
+  {
+   "id": "lib-118",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Wonder\", the story of August, a boy with a facial difference?",
+   "answers": [
+    "John Green",
+    "Jeff Kinney",
+    "R. J. Palacio",
+    "Kate DiCamillo"
+   ],
+   "correct": 2,
+   "explanation": "Its motto is \"When given the choice between being right or being kind, choose kind\"."
+  },
+  {
+   "id": "lib-119",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which John Green novel tells the love story of two teenagers with cancer?",
+   "answers": [
+    "The Fault in Our Stars",
+    "Looking for Alaska",
+    "Paper Towns",
+    "To All the Boys I've Loved Before"
+   ],
+   "correct": 0,
+   "explanation": "Hazel and Augustus meet at a support group; the novel came out in 2012."
+  },
+  {
+   "id": "lib-120",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Barcelona writer created the detective Pepe Carvalho?",
+   "answers": [
+    "Eduardo Mendoza",
+    "Juan Marsé",
+    "Andreu Martín",
+    "Manuel Vázquez Montalbán"
+   ],
+   "correct": 3,
+   "explanation": "Pepe Carvalho is a detective and a great cook; he burns books in his fireplace."
+  },
+  {
+   "id": "lib-121",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who wrote \"Typescript of the Second Origin\", widely read in Catalan schools?",
+   "answers": [
+    "Jaume Cabré",
+    "Manuel de Pedrolo",
+    "Mercè Rodoreda",
+    "Josep Pla"
+   ],
+   "correct": 1,
+   "explanation": "Alba and Dídac survive an alien invasion that wipes out humanity."
+  },
+  {
+   "id": "lib-122",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Catalan writer wrote \"Confessions\" (\"Jo confesso\") and \"Winter Journey\"?",
+   "answers": [
+    "Quim Monzó",
+    "Albert Sánchez Piñol",
+    "Joan Sales",
+    "Jaume Cabré"
+   ],
+   "correct": 3,
+   "explanation": "Jaume Cabré is one of the most translated contemporary Catalan authors."
+  },
+  {
+   "id": "lib-123",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who wrote \"La Regenta\", set in the imaginary city of Vetusta?",
+   "answers": [
+    "Benito Pérez Galdós",
+    "Emilia Pardo Bazán",
+    "Leopoldo Alas \"Clarín\"",
+    "Juan Valera"
+   ],
+   "correct": 2,
+   "explanation": "Vetusta is a thinly veiled Oviedo; the novel was published in 1884 and 1885."
+  },
+  {
+   "id": "lib-124",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Fortunata and Jacinta\" and the \"National Episodes\"?",
+   "answers": [
+    "Benito Pérez Galdós",
+    "Pío Baroja",
+    "Miguel de Unamuno",
+    "Vicente Blasco Ibáñez"
+   ],
+   "correct": 0,
+   "explanation": "Galdós, born in Las Palmas, portrayed 19th-century Madrid in dozens of novels."
+  },
+  {
+   "id": "lib-125",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Chilean poet wrote \"Twenty Love Poems and a Song of Despair\"?",
+   "answers": [
+    "Gabriela Mistral",
+    "Pablo Neruda",
+    "Vicente Huidobro",
+    "Nicanor Parra"
+   ],
+   "correct": 1,
+   "explanation": "Neruda published it aged only 19, in 1924; he won the Nobel Prize in 1971."
+  },
+  {
+   "id": "lib-126",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which poet wrote \"Traveller, there is no road; the road is made by walking\"?",
+   "answers": [
+    "Miguel Hernández",
+    "Juan Ramón Jiménez",
+    "Rafael Alberti",
+    "Antonio Machado"
+   ],
+   "correct": 3,
+   "explanation": "The lines are from \"Campos de Castilla\"; Joan Manuel Serrat made them famous in a song."
+  },
+  {
+   "id": "lib-127",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"Lazarillo de Tormes\"?",
+   "answers": [
+    "Miguel de Cervantes",
+    "Francisco de Quevedo",
+    "Lope de Vega",
+    "It is anonymous"
+   ],
+   "correct": 3,
+   "explanation": "Published in 1554 with no known author, it launched the picaresque novel."
+  },
+  {
+   "id": "lib-128",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which work by Fernando de Rojas features an old go-between?",
+   "answers": [
+    "Life Is a Dream",
+    "Fuenteovejuna",
+    "El Buscón",
+    "La Celestina"
+   ],
+   "correct": 3,
+   "explanation": "The go-between Celestina gives the work its name; today \"celestina\" means a matchmaker in Spanish."
+  },
+  {
+   "id": "lib-129",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which Shakespeare play is \"To be, or not to be, that is the question\" spoken?",
+   "answers": [
+    "Hamlet",
+    "Macbeth",
+    "King Lear",
+    "Othello"
+   ],
+   "correct": 0,
+   "explanation": "Prince Hamlet hesitates between avenging his father's death and doing nothing."
+  },
+  {
+   "id": "lib-130",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Shakespeare character is known as \"the Moor of Venice\"?",
+   "answers": [
+    "Othello",
+    "Shylock",
+    "Prospero",
+    "Romeo"
+   ],
+   "correct": 0,
+   "explanation": "Othello, deceived by Iago, is consumed by jealousy towards his wife Desdemona."
+  },
+  {
+   "id": "lib-131",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Homeric epic tells of Odysseus's long journey home to Ithaca?",
+   "answers": [
+    "The Iliad",
+    "The Aeneid",
+    "The Odyssey",
+    "The Song of El Cid"
+   ],
+   "correct": 2,
+   "explanation": "Odysseus's voyage lasts ten years while his wife Penelope waits for him, weaving."
+  },
+  {
+   "id": "lib-132",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which war does \"The Iliad\" tell of?",
+   "answers": [
+    "The Persian Wars",
+    "The Peloponnesian War",
+    "The Punic Wars",
+    "The Trojan War"
+   ],
+   "correct": 3,
+   "explanation": "The Iliad covers a few weeks in the last year of the war, centred on the wrath of Achilles."
+  },
+  {
+   "id": "lib-133",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which book collects the tales Scheherazade tells the sultan every night?",
+   "answers": [
+    "The Decameron",
+    "One Thousand and One Nights",
+    "The Canterbury Tales",
+    "Kalila and Dimna"
+   ],
+   "correct": 1,
+   "explanation": "Scheherazade leaves each tale unfinished so the sultan won't kill her at dawn."
+  },
+  {
+   "id": "lib-134",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Danish writer wrote \"The Little Mermaid\" and \"The Ugly Duckling\"?",
+   "answers": [
+    "Charles Perrault",
+    "The Brothers Grimm",
+    "Aesop",
+    "Hans Christian Andersen"
+   ],
+   "correct": 3,
+   "explanation": "Andersen wrote more than 150 fairy tales; there is a statue of the Little Mermaid in Copenhagen."
+  },
+  {
+   "id": "lib-135",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which German brothers collected tales such as \"Hansel and Gretel\" and \"Snow White\"?",
+   "answers": [
+    "The Brothers Grimm",
+    "The Lumière brothers",
+    "The Wright brothers",
+    "The Marx Brothers"
+   ],
+   "correct": 0,
+   "explanation": "Jacob and Wilhelm Grimm published their first collection of folk tales in 1812."
+  },
+  {
+   "id": "lib-136",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which French writer published \"Little Red Riding Hood\" and \"Puss in Boots\" in 1697?",
+   "answers": [
+    "Jean de La Fontaine",
+    "Charles Perrault",
+    "Molière",
+    "Voltaire"
+   ],
+   "correct": 1,
+   "explanation": "Perrault wrote down folk tales; in his version of Little Red Riding Hood, the wolf wins."
+  },
+  {
+   "id": "lib-137",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which British writer wrote the essay \"A Room of One's Own\"?",
+   "answers": [
+    "Jane Austen",
+    "Virginia Woolf",
+    "Doris Lessing",
+    "Simone de Beauvoir"
+   ],
+   "correct": 1,
+   "explanation": "Woolf argued that a woman needs money and a room of her own in order to write."
+  },
+  {
+   "id": "lib-138",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"The Old Man and the Sea\"?",
+   "answers": [
+    "John Steinbeck",
+    "William Faulkner",
+    "Jack London",
+    "Ernest Hemingway"
+   ],
+   "correct": 3,
+   "explanation": "The old Cuban fisherman Santiago struggles for days with an enormous marlin."
+  },
+  {
+   "id": "lib-139",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the lady Don Quixote is in love with?",
+   "answers": [
+    "Teresa Panza",
+    "Marcela",
+    "Dulcinea del Toboso",
+    "Altisidora"
+   ],
+   "correct": 2,
+   "explanation": "Dulcinea is really Aldonza Lorenzo, a peasant girl Don Quixote idealises."
+  },
+  {
+   "id": "lib-140",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Argentine cartoonist created Mafalda?",
+   "answers": [
+    "Hergé",
+    "Quino",
+    "Francisco Ibáñez",
+    "Forges"
+   ],
+   "correct": 1,
+   "explanation": "Mafalda is a little girl worried about the world who hates soup; it ran from 1964 to 1973."
+  },
+  {
+   "id": "lib-141",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of Asterix's inseparable friend, who fell into the magic potion cauldron?",
+   "answers": [
+    "Getafix",
+    "Obelix",
+    "Vitalstatistix",
+    "Dogmatix"
+   ],
+   "correct": 1,
+   "explanation": "Obelix fell into the cauldron as a baby, which is why he has permanent superhuman strength."
+  },
+  {
+   "id": "lib-142",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who created Mort & Phil (Mortadelo y Filemón)?",
+   "answers": [
+    "Quino",
+    "Francisco Ibáñez",
+    "Hergé",
+    "Jan"
+   ],
+   "correct": 1,
+   "explanation": "Francisco Ibáñez created them in 1958 and drew their adventures for more than 60 years."
+  },
+  {
+   "id": "lib-143",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which direction are Japanese manga traditionally read?",
+   "answers": [
+    "Right to left",
+    "Left to right",
+    "Bottom to top",
+    "Diagonally"
+   ],
+   "correct": 0,
+   "explanation": "Pages and panels are read from right to left, like traditional Japanese writing."
+  },
+  {
+   "id": "lib-144",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which book is considered the most translated and printed in history?",
+   "answers": [
+    "The Bible",
+    "Don Quixote",
+    "The Little Prince",
+    "Harry Potter"
+   ],
+   "correct": 0,
+   "explanation": "The Bible has been translated, in whole or in part, into more than 3,000 languages."
+  },
+  {
+   "id": "lib-145",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is an audiobook?",
+   "answers": [
+    "A book with music",
+    "A book recorded to be listened to",
+    "A colouring book",
+    "A book with animal sounds"
+   ],
+   "correct": 1,
+   "explanation": "Audiobooks let you \"read\" while walking, driving or cooking."
+  }
+ ]
+}

@@ -40,7 +40,7 @@ export const FRAMES = [
   { id: 'ember', name: 'frame.ember', css: 'conic-gradient(from 90deg, #f97316, #ef4444, #e6c27a, #f97316)', level: 18, cost: 1600 },
   // Exclusive frames: only from completing a weekly event.
   ...[['geography', '#60a5fa', '#1e3a8a'], ['sports', '#34d399', '#065f46'], ['film', '#f472b6', '#831843'], ['science', '#22d3ee', '#164e63'],
-    ['history', '#e6c27a', '#78350f'], ['music', '#c084fc', '#4c1d95'], ['math', '#fb923c', '#7c2d12'], ['general', '#a3e635', '#365314']]
+    ['history', '#e6c27a', '#78350f'], ['music', '#c084fc', '#4c1d95'], ['math', '#fb923c', '#7c2d12'], ['general', '#a3e635', '#365314'], ['books', '#f87171', '#7f1d1d']]
     .map(([cat, a, b]) => ({ id: `event-${cat}`, name: `frame.event`, cat, event: true, css: `conic-gradient(from 45deg, ${a}, #fff8, ${b}, ${a}, #fff8, ${b}, ${a})`, level: 1, cost: null })),
 ];
 

@@ -93,3 +93,11 @@
 - Modo en línea en tiempo real (salas con código y enlace, mismas preguntas a la vez, se ve quién ha respondido, revancha). Usa Firebase Realtime Database (plan gratuito, sin tarjeta) por REST, sin librerías.
 - Oculto hasta que se configure la dirección de la base de datos en `js/online/config.js`. Pasos en `docs/ONLINE.md`.
 - Arreglado el tamaño de los avatares en las tarjetas de enfrentamiento.
+
+## Versión 1.9 — muchas más preguntas y categoría «Lectura y libros»
+
+- Nueva categoría «Lectura y libros» (catalán: «Lectura i llibres»; inglés: «Reading & books»): 145 preguntas sobre sagas, autores, personajes, primeras frases, cómics, librerías y cultura lectora. Icono de libro, color propio, mundo 9 del modo historia, medallas, estadísticas y marco del evento semanal.
+- +418 preguntas en las otras 8 categorías. Total: 1.348 preguntas en cada idioma (antes 785).
+- Antes de añadirlas se comprobó que no repiten preguntas existentes de ninguna categoría.
+- `tools/add-questions3.py` acepta `--prefix` (categoría nueva) y `--also` (buscar duplicados en otras categorías).
+- La última tarjeta de la pantalla de categorías ocupa todo el ancho cuando queda sola.

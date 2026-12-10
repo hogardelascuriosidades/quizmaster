@@ -40,6 +40,7 @@
   background: var(--s1); border: 1px solid var(--line); text-align: left;
 }
 .cat-tile:active { transform: scale(.97); }
+.grid-2 > .cat-tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .cat-icon { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: var(--s2); color: var(--c, var(--acc-2)); }
 .cat-icon svg { width: 21px; height: 21px; }
 .cat-tile b { font: 600 14.5px var(--f-display); }

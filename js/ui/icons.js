@@ -62,6 +62,7 @@ const PATHS = {
   music: '<path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.6"/><circle cx="17.5" cy="16" r="2.6"/>',
   math: '<path d="M4 7h16M9 7v12M16 7v9a3 3 0 0 0 3 3"/>',
   general: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9V16h7v-2.1A6 6 0 0 0 12 3z"/>',
+  books: '<path d="M12 6.5C9.5 4.8 6.5 4.3 3 5v13.5c3.5-.7 6.5-.2 9 1.5 2.5-1.7 5.5-2.2 9-1.5V5c-3.5-.7-6.5-.2-9 1.5z"/><path d="M12 6.5V20"/>',
 };
 
 export function icon(name, cls = '') {

@@ -12,6 +12,7 @@ export const CATEGORIES = [
   { id: 'music', icon: 'music', color: '#c084fc' },
   { id: 'math', icon: 'math', color: '#fb923c' },
   { id: 'general', icon: 'general', color: '#a3e635' },
+  { id: 'books', icon: 'books', color: '#f87171' },
 ];
 
 export const CATEGORY_IDS = CATEGORIES.map((c) => c.id);
