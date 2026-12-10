@@ -1,0 +1,40 @@
+# Registro de progreso
+
+Última actualización: 10 de diciembre de 2026.
+
+## Fases
+
+| Fase | Estado | Notas |
+| --- | --- | --- |
+| 1. Arquitectura y GitHub | Completada | Repositorio público `quizmaster`, app de Claude instalada |
+| 2. Diseño y estructura visual | Completada | Tema oscuro violeta y dorado, fuentes Sora y Manrope incluidas, 12 pantallas |
+| 3. Motor de preguntas | Completada | Selección sin repeticiones recientes, respuestas barajadas, temporizador, puntuación por acierto, rapidez y racha |
+| 4. Banco de preguntas | Completada | 400 preguntas (50 por categoría: 17 fáciles, 18 medias, 15 difíciles), todas con explicación |
+| 5. Modos de juego | Completada | Los 8 modos funcionan de principio a fin |
+| 6. Progresión y recompensas | Completada | XP, niveles, monedas, 28 logros, medallas, rachas, protección contra abusos |
+| 7. Perfil y estadísticas | Completada | Perfil, estadísticas por categoría y modo, clasificación local, personalización, ajustes |
+| 8. PWA, publicación y pruebas | En curso | Offline e instalación listos y probados; falta activar GitHub Pages y probar en un iPhone real |
+
+## Pruebas realizadas
+
+- 44 pruebas automáticas (`npm test`): banco de preguntas, motor, los 8 modos, temporizador, vidas, contrarreloj, desafío diario, recompensas, rachas, logros, guardado, traducciones y lista de archivos offline.
+- Recorrido completo en Chrome simulando un iPhone (393 × 852): bienvenida, partida clásica con tiempo agotado, partida perfecta, supervivencia, contrarreloj, salir de una partida, desafío diario, categorías con dificultad, todas las pantallas, ajustes, personalización, recarga con progreso guardado y funcionamiento sin conexión. Sin errores.
+
+## Pendiente
+
+- Activar GitHub Pages (requiere aprobación).
+- Probar en el iPhone de Joan: instalación desde Safari, sonido y modo sin conexión.
+- Traducciones al catalán y al inglés (la estructura ya está preparada).
+
+## Problemas encontrados
+
+- Ninguno abierto.
+
+## Reglas de recompensas
+
+- XP y monedas solo por respuestas correctas (fácil 10 XP / 3 monedas, media 15 / 4, difícil 20 / 5).
+- Bonificación por terminar con al menos la mitad de aciertos: +20 XP y +10 monedas. Partida perfecta: +25 monedas.
+- Experto multiplica puntos y recompensas por 1,5.
+- Desafío diario: +100 XP y +150 monedas una sola vez al día.
+- A partir de 20 partidas en un día las recompensas bajan a la mitad, y a partir de 40, a una quinta parte.
+- Las partidas abandonadas no dan recompensas.
