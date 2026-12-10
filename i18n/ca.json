@@ -191,7 +191,9 @@
     "challengeWin": "Has guanyat el repte!",
     "challengeLose": "{name} guanya aquesta vegada",
     "challengeTie": "Empat!",
-    "challengeReturn": "Tornar el repte"
+    "challengeReturn": "Tornar el repte",
+    "eventGoal": "Objectiu de l'esdeveniment complert: {goal}",
+    "eventFrame": "Esdeveniment completat! Marc exclusiu desbloquejat"
   },
   "daily": {
     "title": "Repte diari",
@@ -373,7 +375,9 @@
     "buyBody": "Costa {n} monedes. En tens {have}.",
     "notEnough": "Et falten {n} monedes",
     "needLevel": "Disponible al nivell {n}",
-    "unlocked": "{name} desbloquejat"
+    "unlocked": "{name} desbloquejat",
+    "eventOnly": "Esdeveniment",
+    "eventOnlyLong": "Aquest marc només s'aconsegueix completant el seu esdeveniment setmanal."
   },
   "avatar": {
     "planet": "Planeta",
@@ -394,7 +398,8 @@
     "silver": "Plata",
     "gold": "Or",
     "aurora": "Aurora",
-    "ember": "Brasa"
+    "ember": "Brasa",
+    "event": "Marc {cat}"
   },
   "theme": {
     "violet": "Violeta",
@@ -470,5 +475,27 @@
     "shareText": "Et repto a QuizMaster! He fet {score} punts ({correct}/10). Pots superar-ho?",
     "copied": "Enllaç copiat. Enganxa'l a WhatsApp o en un missatge.",
     "invalid": "Aquest enllaç de repte no és vàlid."
+  },
+  "event": {
+    "title": "Esdeveniment setmanal",
+    "kicker": "Esdeveniment de la setmana",
+    "name": "Setmana de {cat}",
+    "desc": "Compleix els tres objectius abans de diumenge per guanyar monedes i el marc exclusiu de {cat}.",
+    "endsIn": "S'acaba d'aquí a {d} d {h} h",
+    "goals": {
+      "games": "Acaba {n} partides de {cat}",
+      "correct": "Encerta {n} preguntes de {cat}",
+      "streak": "Ratxa de {n} en una partida de {cat}"
+    },
+    "goalsShort": {
+      "games": "partides",
+      "correct": "encerts",
+      "streak": "ratxa"
+    },
+    "bonus": "Premi final: aquest marc exclusiu de {cat} i {n} monedes extra.",
+    "complete": "Esdeveniment completat! El marc ja és teu: posa-te'l a Personalització.",
+    "completeShort": "Completat!",
+    "progress": "{a} de {b} objectius",
+    "play": "Jugar a {cat}"
   }
 }

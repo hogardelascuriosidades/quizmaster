@@ -17,6 +17,7 @@ export const CATALOG = { avatars: AVATARS, frames: FRAMES, themes: THEMES };
 export function itemStatus(kind, item, state, level) {
   if (item.cost === 0 && level >= item.level) return 'owned';
   if (state.progress.owned[kind]?.includes(item.id)) return 'owned';
+  if (item.event) return 'event';
   if (level < item.level) return 'level';
   return 'buyable';
 }

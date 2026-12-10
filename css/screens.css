@@ -273,3 +273,17 @@
 /* Shop: power-ups row */
 .shop-item .pu-ico { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: rgba(230,194,122,.12); color: var(--gold); }
 .shop-item .pu-ico svg { width: 24px; height: 24px; }
+
+/* v1.3: weekly event */
+.event-hero { background: linear-gradient(160deg, color-mix(in srgb, var(--c) 30%, transparent), var(--s1) 70%); border-color: color-mix(in srgb, var(--c) 45%, var(--line)); }
+.event-ico { width: 64px; height: 64px; border-radius: 20px; display: grid; place-items: center; background: color-mix(in srgb, var(--c) 22%, transparent); color: var(--c); }
+.event-ico svg { width: 34px; height: 34px; }
+.goal .goal-check { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--s2); color: var(--mut); flex: none; }
+.goal .goal-check svg { width: 16px; height: 16px; }
+.goal.done { border-color: color-mix(in srgb, var(--ok) 50%, var(--line)); }
+.goal.done .goal-check { background: var(--ok); color: #fff; }
+.event-card { display: flex; align-items: center; gap: 12px; text-align: left; width: 100%; border-color: color-mix(in srgb, var(--c) 45%, var(--line)); background: linear-gradient(120deg, color-mix(in srgb, var(--c) 20%, var(--s1)), var(--s1) 70%); }
+.event-card .event-ico { width: 48px; height: 48px; border-radius: 15px; flex: none; }
+.event-card .event-ico svg { width: 26px; height: 26px; }
+.event-card .bar { margin-top: 6px; }
+.event-card > svg:last-child { width: 20px; height: 20px; color: var(--mut); flex: none; }

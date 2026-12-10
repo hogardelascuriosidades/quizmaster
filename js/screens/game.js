@@ -11,7 +11,7 @@ import { CATEGORIES, selectQuestions } from '../engine/questions.js';
 import { seeded, hashString } from '../engine/rng.js';
 import { getMode } from '../modes/index.js';
 import { recordGame, seenSet } from '../progression/record.js';
-import { confirmDialog, play, toast } from '../ui/feedback.js';
+import { confirmDialog, play, toast, buzz } from '../ui/feedback.js';
 import { POWERUPS, stock, consume } from '../progression/powerups.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -173,6 +173,8 @@ export default {
         if (idx === r.picked && r.correct) b.classList.add('pick');
       });
       play(r.correct ? 'ok' : 'bad');
+      buzz(r.correct ? 15 : [40, 60, 40]);
+      if (r.correct && session.streak >= 3 && session.streak % 3 === 0) setTimeout(() => play('streak', session.streak), 220);
       $('#score', view).textContent = fmt(session.score);
       $('#streak', view).textContent = session.streak >= 2 ? t('game.streak', { n: session.streak }) : '';
       const lives = view.querySelector('.lives');
@@ -244,7 +246,7 @@ export default {
       const el = $('#cd', view);
       if (!el) { clearInterval(cdTimer); return; }
       if (n > 0) { el.textContent = n; el.style.animation = 'none'; void el.offsetWidth; el.style.animation = ''; play('tick'); }
-      else if (n === 0) { el.textContent = t('game.go'); el.classList.add('go'); play('ok'); }
+      else if (n === 0) { el.textContent = t('game.go'); el.classList.add('go'); play('go'); }
       else { clearInterval(cdTimer); begin(); }
     }, 650);
 
@@ -265,7 +267,7 @@ export default {
         consume(id);
         draw();
       }
-      play('tap');
+      play('power');
       const bar = $('#powerups', view);
       if (bar) bar.outerHTML = powerupsMarkup();
     }

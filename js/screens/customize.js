@@ -14,6 +14,8 @@ import { confirmDialog, toast, play } from '../ui/feedback.js';
 import { applyTheme } from '../theme.js';
 import { POWERUPS, MAX_STOCK, buy } from '../progression/powerups.js';
 
+const itemName = (item) => t(item.name, { cat: item.cat ? t(`categories.${item.cat}`) : '' });
+
 const FIELD = { avatars: 'avatar', frames: 'frame', themes: 'accent' };
 
 function preview(kind, item, st) {
@@ -37,11 +39,12 @@ export default {
             const foot = on ? t('common.inUse')
               : status === 'owned' ? t('common.use')
               : status === 'level' ? t('common.unlockAtLevel', { n: item.level })
+              : status === 'event' ? t('customize.eventOnly')
               : '';
             return `<button class="shop-item ${on ? 'on' : ''} ${status !== 'owned' ? 'locked' : ''}" data-action="item" data-kind="${kind}" data-id="${item.id}" aria-pressed="${on}">
               ${status !== 'owned' ? icon('lock', 'lock') : ''}
               ${preview(kind, item, st)}
-              <span>${esc(t(item.name))}</span>
+              <span>${esc(itemName(item))}</span>
               ${status === 'buyable' ? `<span class="cost">${coin(12)}${fmt(item.cost)}</span>` : `<span class="tiny">${esc(foot)}</span>`}
             </button>`;
           }).join('')}
@@ -84,7 +87,7 @@ export default {
         if (res === 'coins') return toast(t('customize.notEnough', { n: fmt(p.cost - getState().progress.coins) }), 'info');
         if (res === 'full') return toast(t('powerups.full', { n: MAX_STOCK }), 'info');
         toast(`${t('powerups.bought')}: ${t(`powerups.${id}`)}`, p.icon);
-        play('win');
+        play('coin');
         draw();
       },
       badge: (el) => {
@@ -99,10 +102,11 @@ export default {
         const item = CATALOG[kind].find((x) => x.id === id);
         const status = itemStatus(kind, item, st, lv);
         if (status === 'level') return toast(t('customize.needLevel', { n: item.level }), 'lock');
+        if (status === 'event') return toast(t('customize.eventOnlyLong'), 'calendar');
         if (status === 'buyable') {
           if (st.progress.coins < item.cost) return toast(t('customize.notEnough', { n: fmt(item.cost - st.progress.coins) }), 'info');
           const ok = await confirmDialog(
-            t('customize.buyTitle', { name: t(item.name) }),
+            t('customize.buyTitle', { name: itemName(item) }),
             t('customize.buyBody', { n: fmt(item.cost), have: fmt(st.progress.coins) }),
             t('common.buy'),
           );
@@ -117,7 +121,7 @@ export default {
             }
           });
           if (!bought) return;
-          toast(t('customize.unlocked', { name: t(item.name) }), 'sparkle');
+          toast(t('customize.unlocked', { name: itemName(item) }), 'sparkle');
           play('win');
         }
         update((s) => { s.profile[FIELD[kind]] = id; });

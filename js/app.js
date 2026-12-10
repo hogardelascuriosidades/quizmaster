@@ -22,8 +22,9 @@ import customize from './screens/customize.js';
 import settings from './screens/settings.js';
 import duel from './screens/duel.js';
 import challenge from './screens/challenge.js';
+import event from './screens/event.js';
 
-const SCREENS = { welcome, home, modes, categories, game, results, daily, leaderboard, achievements, profile, customize, settings, duel, challenge };
+const SCREENS = { welcome, home, modes, categories, game, results, daily, leaderboard, achievements, profile, customize, settings, duel, challenge, event };
 
 const TABS = [
   { id: 'home', route: 'home', icon: 'home' },

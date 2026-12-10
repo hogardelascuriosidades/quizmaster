@@ -55,3 +55,8 @@
 - Los retos por enlace funcionan entre idiomas: las preguntas son las mismas.
 - Prueba `tests/catalan.test.mjs`: mismas claves y marcadores que el español y misma respuesta correcta en cada pregunta.
 - Arreglado el tamaño de los avatares en la pantalla de bienvenida.
+
+## Versión 1.3 — sonidos y eventos semanales
+
+- Sonidos nuevos (síntesis Web Audio, sin archivos): acierto, fallo, racha, «¡Ya!», comodín, monedas, logro y subida de nivel. Vibración donde el navegador la permite (no en iPhone).
+- Evento semanal: cada lunes una categoría protagonista con tres objetivos (partidas, aciertos, racha) que dan monedas; completarlos desbloquea un marco exclusivo de esa categoría.

@@ -9,6 +9,23 @@ import { playerRow, streakPill } from '../ui/parts.js';
 import { MODES } from '../modes/index.js';
 import { DAILY_BONUS } from '../progression/rewards.js';
 import { levelInfo } from '../progression/levels.js';
+import { CATEGORIES } from '../engine/questions.js';
+import { currentEvent, eventProgress, EVENT_GOALS } from '../progression/events.js';
+
+function eventCard(st) {
+  const ev = currentEvent();
+  const p = eventProgress(st);
+  const cat = CATEGORIES.find((c) => c.id === ev.category);
+  const done = EVENT_GOALS.filter((g) => p.done[g.id]).length;
+  return `<button class="card event-card" data-action="go" data-to="event" style="--c:${cat.color}">
+    <span class="event-ico">${icon(cat.icon)}</span>
+    <div style="flex:1"><span class="kicker">${esc(t('event.kicker'))}</span><br>
+      <b>${esc(t('event.name', { cat: t(`categories.${ev.category}`) }))}</b>
+      <div class="tiny">${esc(p.complete ? t('event.completeShort') : t('event.progress', { a: done, b: EVENT_GOALS.length }))}</div>
+      <div class="bar thin"><i style="width:${((done / EVENT_GOALS.length) * 100).toFixed(0)}%"></i></div></div>
+    ${icon('chevron')}
+  </button>`;
+}
 
 function tile(id, st, extra = '') {
   const m = MODES[id];
@@ -33,6 +50,7 @@ export default {
         <p class="small">${esc(done ? t('home.dailyDone', { score: fmt(st.daily.challenge.score) }) : t('home.dailyReward', { coins: DAILY_BONUS.coins, xp: DAILY_BONUS.xp }))}</p>
         <button class="btn ${done ? 'ghost' : ''}" data-action="daily" style="margin-top:6px">${esc(done ? t('home.dailyView') : t('home.dailyCta'))}</button>
       </section>
+      ${eventCard(st)}
       <section class="friends">
         <h2 class="h3">${icon('users')}${esc(t('home.friendsTitle'))}</h2>
         <button data-action="go" data-to="duel">${icon('swords')}${esc(t('home.friendsDuel'))}</button>

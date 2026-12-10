@@ -39,6 +39,7 @@ export function defaultState() {
     rewardsToday: { day: null, games: 0 },
     leaderboard: {},
     seen: {},
+    events: null,
   };
 }
 

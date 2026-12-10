@@ -57,6 +57,9 @@ export default {
         <span class="pill">${coin(15)}+${fmt(r.rewards.coins)}</span>
       </div>
       ${r.bonusItem ? `<p class="small gold">${esc(t('results.bonusItem', { name: t(`powerups.${r.bonusItem}`) }))}</p>` : ''}
+      ${(r.event?.goals || []).map((g) => `<p class="small gold">${esc(t('results.eventGoal', { goal: t(`event.goalsShort.${g}`) }))}</p>`).join('')}
+      ${r.event?.coins ? `<span class="pill">${coin(15)}+${fmt(r.event.coins)} · ${esc(t('event.title'))}</span>` : ''}
+      ${r.event?.frame ? `<div class="card hero"><b class="h3">${esc(t('results.eventFrame'))}</b></div>` : ''}
       ${challengeBlock(s, params)}
       ${r.levelAfter > r.levelBefore ? `<div class="card hero"><b class="h3">${esc(t('results.levelUp', { n: r.levelAfter }))}</b></div>` : ''}
       ${r.dailyFirst ? `<p class="small gold">${esc(t('results.dailyBonus'))}</p>` : ''}
@@ -79,8 +82,9 @@ export default {
 
     if (r.levelAfter > r.levelBefore) setTimeout(() => play('level'), 400);
     const rivalLost = s.mode === 'challenge' && params.from && s.score > Number(params.fs);
-    if (v.title === 'perfect' || v.title === 'great' || r.levelAfter > r.levelBefore || r.newRecord || rivalLost) setTimeout(() => confetti(), 300);
-    r.achievements.forEach((a, i) => setTimeout(() => toast(t('results.achievement', { name: t(`achievements.${a.id}.name`) }), a.icon), 600 + i * 900));
+    if (v.title === 'perfect' || v.title === 'great' || r.event?.frame || r.levelAfter > r.levelBefore || r.newRecord || rivalLost) setTimeout(() => confetti(), 300);
+    r.achievements.forEach((a, i) => setTimeout(() => { play('achievement'); toast(t('results.achievement', { name: t(`achievements.${a.id}.name`) }), a.icon); }, 900 + i * 900));
+    if (r.rewards.coins > 0) setTimeout(() => play('coin'), 650);
 
     return onAction(view, {
       again: () => {

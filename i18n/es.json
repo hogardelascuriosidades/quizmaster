@@ -191,7 +191,9 @@
     "challengeWin": "¡Has ganado el reto!",
     "challengeLose": "{name} gana esta vez",
     "challengeTie": "¡Empate!",
-    "challengeReturn": "Devolver el reto"
+    "challengeReturn": "Devolver el reto",
+    "eventGoal": "Objetivo del evento cumplido: {goal}",
+    "eventFrame": "¡Evento completado! Marco exclusivo desbloqueado"
   },
   "daily": {
     "title": "Desafío diario",
@@ -373,7 +375,9 @@
     "buyBody": "Cuesta {n} monedas. Tienes {have}.",
     "notEnough": "Te faltan {n} monedas",
     "needLevel": "Disponible en el nivel {n}",
-    "unlocked": "{name} desbloqueado"
+    "unlocked": "{name} desbloqueado",
+    "eventOnly": "Evento",
+    "eventOnlyLong": "Este marco solo se consigue completando su evento semanal."
   },
   "avatar": {
     "planet": "Planeta",
@@ -394,7 +398,8 @@
     "silver": "Plata",
     "gold": "Oro",
     "aurora": "Aurora",
-    "ember": "Brasa"
+    "ember": "Brasa",
+    "event": "Marco {cat}"
   },
   "theme": {
     "violet": "Violeta",
@@ -470,5 +475,27 @@
     "shareText": "¡Te reto en QuizMaster! Hice {score} puntos ({correct}/10). ¿Puedes superarlo?",
     "copied": "Enlace copiado. Pégalo en WhatsApp o en un mensaje.",
     "invalid": "Este enlace de reto no es válido."
+  },
+  "event": {
+    "title": "Evento semanal",
+    "kicker": "Evento de la semana",
+    "name": "Semana de {cat}",
+    "desc": "Cumple los tres objetivos antes del domingo para ganar monedas y el marco exclusivo de {cat}.",
+    "endsIn": "Termina en {d} d {h} h",
+    "goals": {
+      "games": "Termina {n} partidas de {cat}",
+      "correct": "Acierta {n} preguntas de {cat}",
+      "streak": "Racha de {n} en una partida de {cat}"
+    },
+    "goalsShort": {
+      "games": "partidas",
+      "correct": "aciertos",
+      "streak": "racha"
+    },
+    "bonus": "Premio final: este marco exclusivo de {cat} y {n} monedas extra.",
+    "complete": "¡Evento completado! El marco ya es tuyo: póntelo en Personalización.",
+    "completeShort": "¡Completado!",
+    "progress": "{a} de {b} objetivos",
+    "play": "Jugar a {cat}"
   }
 }

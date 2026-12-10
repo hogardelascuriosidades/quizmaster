@@ -6,6 +6,7 @@ import { getMode } from '../modes/index.js';
 import { computeRewards } from './rewards.js';
 import { levelInfo } from './levels.js';
 import { findNewAchievements } from './achievements.js';
+import { trackEvent } from './events.js';
 
 const SEEN_KEEP = 25;
 const BOARD_KEEP = 10;
@@ -16,7 +17,7 @@ export const boardKey = (summary) => (summary.mode === 'category' && summary.cat
 export function recordGame(summary, { now = new Date() } = {}) {
   const day = today(now);
   const mode = getMode(summary.mode);
-  const out = { rewards: { xp: 0, coins: 0, parts: [] }, levelBefore: 0, levelAfter: 0, achievements: [], newRecord: false, dailyFirst: false, rank: null };
+  const out = { event: { goals: [], frame: null, coins: 0 }, rewards: { xp: 0, coins: 0, parts: [] }, levelBefore: 0, levelAfter: 0, achievements: [], newRecord: false, dailyFirst: false, rank: null };
 
   update((st) => {
     out.levelBefore = levelInfo(st.progress.xp).level;
@@ -88,6 +89,9 @@ export function recordGame(summary, { now = new Date() } = {}) {
     st.rewardsToday.games += 1;
     st.progress.xp += out.rewards.xp;
     st.progress.coins += out.rewards.coins;
+
+    // Weekly event
+    out.event = trackEvent(st, summary, now);
 
     // Local leaderboard
     const board = (st.leaderboard[mk] ||= []);

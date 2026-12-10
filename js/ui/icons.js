@@ -49,6 +49,7 @@ const PATHS = {
   copy: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/>',
   fifty: '<circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M6.5 9.5h3M6.5 14.5h3M8 8v3"/><path d="M14.5 12h3"/>',
   skip: '<path d="M5 5l9 7-9 7zM18 5v14"/>',
+  chevron: '<path d="m9 5 7 7-7 7"/>',
   swords: '<path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2M9.5 14.5 3 21M3 18l3 3M14.5 6.5 18 3h3v3l-3.5 3.5"/>',
 
   // Category icons
