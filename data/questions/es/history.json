@@ -1,0 +1,757 @@
+{
+ "category": "history",
+ "lang": "es",
+ "version": 1,
+ "questions": [
+  {
+   "id": "his-001",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué año llegó Cristóbal Colón a América?",
+   "answers": [
+    "1500",
+    "1492",
+    "1488",
+    "1519"
+   ],
+   "correct": 1,
+   "explanation": "Colón desembarcó el 12 de octubre de 1492 en una isla de las Bahamas que llamó San Salvador."
+  },
+  {
+   "id": "his-002",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué civilización construyó las pirámides de Guiza?",
+   "answers": [
+    "La egipcia",
+    "La maya",
+    "La romana",
+    "La persa"
+   ],
+   "correct": 0,
+   "explanation": "Las pirámides de Guiza se levantaron hace unos 4.500 años como tumbas de los faraones Keops, Kefrén y Micerino."
+  },
+  {
+   "id": "his-003",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué año cayó el Muro de Berlín?",
+   "answers": [
+    "1989",
+    "1991",
+    "1985",
+    "1975"
+   ],
+   "correct": 0,
+   "explanation": "El Muro cayó el 9 de noviembre de 1989. Alemania se reunificó menos de un año después, en octubre de 1990."
+  },
+  {
+   "id": "his-004",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién fue el primer ser humano en pisar la Luna?",
+   "answers": [
+    "Buzz Aldrin",
+    "Yuri Gagarin",
+    "Michael Collins",
+    "Neil Armstrong"
+   ],
+   "correct": 3,
+   "explanation": "Neil Armstrong pisó la Luna el 20 de julio de 1969 durante la misión Apolo 11. Gagarin fue el primer humano en el espacio."
+  },
+  {
+   "id": "his-005",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llamaban los reyes del antiguo Egipto?",
+   "answers": [
+    "Zares",
+    "Sultanes",
+    "Faraones",
+    "Shogunes"
+   ],
+   "correct": 2,
+   "explanation": "Los faraones eran considerados intermediarios entre los dioses y el pueblo egipcio."
+  },
+  {
+   "id": "his-006",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué año terminó la Segunda Guerra Mundial?",
+   "answers": [
+    "1945",
+    "1944",
+    "1939",
+    "1950"
+   ],
+   "correct": 0,
+   "explanation": "La guerra terminó en 1945: Alemania se rindió en mayo y Japón, en septiembre."
+  },
+  {
+   "id": "his-007",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué pueblo construyó la ciudadela de Machu Picchu?",
+   "answers": [
+    "Los incas",
+    "Los aztecas",
+    "Los mayas",
+    "Los olmecas"
+   ],
+   "correct": 0,
+   "explanation": "Machu Picchu fue construida por los incas en el siglo XV en los Andes de Perú."
+  },
+  {
+   "id": "his-008",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué año comenzó la Revolución francesa?",
+   "answers": [
+    "1776",
+    "1815",
+    "1789",
+    "1848"
+   ],
+   "correct": 2,
+   "explanation": "La toma de la Bastilla, el 14 de julio de 1789, es el símbolo del inicio de la Revolución francesa."
+  },
+  {
+   "id": "his-009",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué famoso transatlántico se hundió en 1912 tras chocar con un iceberg?",
+   "answers": [
+    "Lusitania",
+    "Bismarck",
+    "Mayflower",
+    "Titanic"
+   ],
+   "correct": 3,
+   "explanation": "El Titanic se hundió en su viaje inaugural, entre Southampton y Nueva York. Murieron más de 1.500 personas."
+  },
+  {
+   "id": "his-010",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país regaló la Estatua de la Libertad a Estados Unidos?",
+   "answers": [
+    "Francia",
+    "Reino Unido",
+    "España",
+    "Italia"
+   ],
+   "correct": 0,
+   "explanation": "Francia la regaló para conmemorar el centenario de la independencia estadounidense. Se inauguró en Nueva York en 1886."
+  },
+  {
+   "id": "his-011",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué pueblo nórdico navegaba en barcos llamados drakkars?",
+   "answers": [
+    "Los celtas",
+    "Los vikingos",
+    "Los visigodos",
+    "Los hunos"
+   ],
+   "correct": 1,
+   "explanation": "Los vikingos de Escandinavia llegaron con sus barcos a lugares tan lejanos como Groenlandia y Norteamérica."
+  },
+  {
+   "id": "his-012",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué gran construcción se levantó en China para protegerse de los pueblos del norte?",
+   "answers": [
+    "La Gran Muralla",
+    "El Muro de Adriano",
+    "La Ciudad Prohibida",
+    "El Gran Canal"
+   ],
+   "correct": 0,
+   "explanation": "La Gran Muralla se construyó y reconstruyó durante siglos; la mayor parte de lo que se conserva es de la dinastía Ming."
+  },
+  {
+   "id": "his-013",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué año empezó la Guerra Civil española?",
+   "answers": [
+    "1936",
+    "1931",
+    "1939",
+    "1923"
+   ],
+   "correct": 0,
+   "explanation": "La Guerra Civil comenzó en julio de 1936 con un golpe militar contra la Segunda República y terminó en 1939."
+  },
+  {
+   "id": "his-014",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué líder indio defendió la resistencia no violenta contra el dominio británico?",
+   "answers": [
+    "Mahatma Gandhi",
+    "Jawaharlal Nehru",
+    "Nelson Mandela",
+    "Simón Bolívar"
+   ],
+   "correct": 0,
+   "explanation": "Gandhi encabezó campañas pacíficas como la Marcha de la Sal (1930). La India se independizó en 1947."
+  },
+  {
+   "id": "his-015",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué ciudad de la antigua Grecia nació la democracia?",
+   "answers": [
+    "Esparta",
+    "Atenas",
+    "Corinto",
+    "Tebas"
+   ],
+   "correct": 1,
+   "explanation": "En Atenas, hacia el año 508 a. C., las reformas de Clístenes dieron voz a los ciudadanos en la asamblea."
+  },
+  {
+   "id": "his-016",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién fue el primer presidente de Estados Unidos?",
+   "answers": [
+    "Abraham Lincoln",
+    "Thomas Jefferson",
+    "George Washington",
+    "John Adams"
+   ],
+   "correct": 2,
+   "explanation": "George Washington gobernó entre 1789 y 1797. La capital del país lleva su nombre."
+  },
+  {
+   "id": "his-017",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué ocurrió el 11 de septiembre de 2001 en Nueva York?",
+   "answers": [
+    "La caída del Muro de Berlín",
+    "La llegada del ser humano a la Luna",
+    "El fin de la Guerra Fría",
+    "Los atentados contra las Torres Gemelas"
+   ],
+   "correct": 3,
+   "explanation": "Ese día, varios atentados con aviones secuestrados destruyeron las Torres Gemelas del World Trade Center."
+  },
+  {
+   "id": "his-018",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién fue el primer emperador de Roma?",
+   "answers": [
+    "Julio César",
+    "Nerón",
+    "Calígula",
+    "Augusto"
+   ],
+   "correct": 3,
+   "explanation": "Octavio recibió el título de Augusto en el 27 a. C. Julio César fue dictador, pero nunca emperador."
+  },
+  {
+   "id": "his-019",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué monarcas completaron la conquista del reino de Granada en 1492?",
+   "answers": [
+    "Carlos I y Felipe II",
+    "Alfonso X el Sabio",
+    "Los Reyes Católicos",
+    "Jaime I y Pedro III"
+   ],
+   "correct": 2,
+   "explanation": "Isabel de Castilla y Fernando de Aragón entraron en Granada el 2 de enero de 1492, poniendo fin al último reino musulmán de la península."
+  },
+  {
+   "id": "his-020",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué navegante completó en 1522 la primera vuelta al mundo tras la muerte de Magallanes?",
+   "answers": [
+    "Juan Sebastián Elcano",
+    "Vasco da Gama",
+    "Américo Vespucio",
+    "Francis Drake"
+   ],
+   "correct": 0,
+   "explanation": "Elcano regresó a Sanlúcar de Barrameda con la nave Victoria y solo 18 supervivientes de la expedición."
+  },
+  {
+   "id": "his-021",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué año se aprobó la Constitución española actual?",
+   "answers": [
+    "1975",
+    "1982",
+    "1931",
+    "1978"
+   ],
+   "correct": 3,
+   "explanation": "La Constitución se aprobó en referéndum el 6 de diciembre de 1978, fecha que hoy es festivo nacional."
+  },
+  {
+   "id": "his-022",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué batalla naval de 1805 enfrentó a la flota británica con la franco-española?",
+   "answers": [
+    "Lepanto",
+    "Trafalgar",
+    "Waterloo",
+    "Austerlitz"
+   ],
+   "correct": 1,
+   "explanation": "En Trafalgar, frente a Cádiz, la flota británica del almirante Nelson venció, aunque él murió en el combate."
+  },
+  {
+   "id": "his-023",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué batalla fue derrotado definitivamente Napoleón en 1815?",
+   "answers": [
+    "Austerlitz",
+    "Trafalgar",
+    "Waterloo",
+    "Leipzig"
+   ],
+   "correct": 2,
+   "explanation": "Tras Waterloo, en la actual Bélgica, Napoleón fue desterrado a la isla de Santa Elena, donde murió en 1821."
+  },
+  {
+   "id": "his-024",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué pueblo fundó la ciudad de Tenochtitlan, sobre la que se levanta Ciudad de México?",
+   "answers": [
+    "Los mayas",
+    "Los incas",
+    "Los toltecas",
+    "Los mexicas (aztecas)"
+   ],
+   "correct": 3,
+   "explanation": "Los mexicas fundaron Tenochtitlan en 1325 en un islote del lago de Texcoco."
+  },
+  {
+   "id": "his-025",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién dirigía la Unión Soviética durante la Segunda Guerra Mundial?",
+   "answers": [
+    "Vladímir Lenin",
+    "Nikita Jruschov",
+    "León Trotski",
+    "Iósif Stalin"
+   ],
+   "correct": 3,
+   "explanation": "Stalin gobernó la URSS desde finales de los años veinte hasta su muerte en 1953. Lenin había muerto en 1924."
+  },
+  {
+   "id": "his-026",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué año se proclamó la independencia de Estados Unidos?",
+   "answers": [
+    "1789",
+    "1783",
+    "1812",
+    "1776"
+   ],
+   "correct": 3,
+   "explanation": "La Declaración de Independencia se aprobó el 4 de julio de 1776, hoy fiesta nacional en Estados Unidos."
+  },
+  {
+   "id": "his-027",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué rey de Francia fue guillotinado en 1793?",
+   "answers": [
+    "Luis XIV",
+    "Luis XV",
+    "Carlos X",
+    "Luis XVI"
+   ],
+   "correct": 3,
+   "explanation": "Luis XVI fue ejecutado en enero de 1793; su esposa, María Antonieta, lo fue en octubre del mismo año."
+  },
+  {
+   "id": "his-028",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién fundó el Imperio mongol a principios del siglo XIII?",
+   "answers": [
+    "Kublai Kan",
+    "Tamerlán",
+    "Atila",
+    "Gengis Kan"
+   ],
+   "correct": 3,
+   "explanation": "Gengis Kan unificó las tribus mongolas en 1206. Sus sucesores extendieron el imperio de Corea a Europa oriental."
+  },
+  {
+   "id": "his-029",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué pueblo entró en la península ibérica en el año 711?",
+   "answers": [
+    "Los musulmanes",
+    "Los visigodos",
+    "Los vikingos",
+    "Los cartagineses"
+   ],
+   "correct": 0,
+   "explanation": "Tropas musulmanas cruzaron el estrecho en 711 y en pocos años dominaron casi toda la península: comenzaba al-Ándalus."
+  },
+  {
+   "id": "his-030",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llamó la rivalidad entre Estados Unidos y la URSS tras la Segunda Guerra Mundial?",
+   "answers": [
+    "Guerra de Corea",
+    "Guerra de los Seis Días",
+    "Guerra Fría",
+    "Guerra de Vietnam"
+   ],
+   "correct": 2,
+   "explanation": "La Guerra Fría duró desde 1947 hasta la disolución de la URSS en 1991, sin un enfrentamiento militar directo entre ambas potencias."
+  },
+  {
+   "id": "his-031",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién fue el primer presidente negro de Sudáfrica?",
+   "answers": [
+    "Desmond Tutu",
+    "Thabo Mbeki",
+    "Nelson Mandela",
+    "Jacob Zuma"
+   ],
+   "correct": 2,
+   "explanation": "Nelson Mandela pasó 27 años en prisión y fue elegido presidente en 1994, tras el fin del apartheid."
+  },
+  {
+   "id": "his-032",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué invento de Johannes Gutenberg, hacia 1450, revolucionó la difusión del conocimiento?",
+   "answers": [
+    "El telescopio",
+    "La brújula",
+    "La imprenta de tipos móviles",
+    "El papel"
+   ],
+   "correct": 2,
+   "explanation": "La imprenta de Gutenberg permitió producir libros mucho más rápido y barato que copiándolos a mano."
+  },
+  {
+   "id": "his-033",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál fue la capital del Imperio bizantino?",
+   "answers": [
+    "Roma",
+    "Constantinopla",
+    "Atenas",
+    "Alejandría"
+   ],
+   "correct": 1,
+   "explanation": "Constantinopla, hoy Estambul, fue fundada por el emperador Constantino en el año 330 sobre la antigua Bizancio."
+  },
+  {
+   "id": "his-034",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué año conquistaron los otomanos Constantinopla?",
+   "answers": [
+    "1492",
+    "1204",
+    "1517",
+    "1453"
+   ],
+   "correct": 3,
+   "explanation": "La caída de Constantinopla en 1453 puso fin al Imperio bizantino y se usa a menudo como final de la Edad Media."
+  },
+  {
+   "id": "his-035",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué faraón se descubrió en 1922 una tumba casi intacta en el Valle de los Reyes?",
+   "answers": [
+    "Ramsés II",
+    "Keops",
+    "Tutankamón",
+    "Akenatón"
+   ],
+   "correct": 2,
+   "explanation": "Howard Carter descubrió la tumba de Tutankamón, con miles de objetos, entre ellos su famosa máscara de oro."
+  },
+  {
+   "id": "his-036",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué tratado de 1494 repartió entre Castilla y Portugal las tierras por descubrir?",
+   "answers": [
+    "Tratado de Tordesillas",
+    "Tratado de Utrecht",
+    "Paz de Westfalia",
+    "Tratado de Versalles"
+   ],
+   "correct": 0,
+   "explanation": "El Tratado de Tordesillas fijó una línea a 370 leguas al oeste de Cabo Verde. Por eso en Brasil se habla portugués."
+  },
+  {
+   "id": "his-037",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué rey de Castilla fue conocido como «el Sabio»?",
+   "answers": [
+    "Fernando III",
+    "Alfonso X",
+    "Sancho IV",
+    "Pedro I"
+   ],
+   "correct": 1,
+   "explanation": "Alfonso X impulsó la Escuela de Traductores de Toledo y obras como las Siete Partidas y las Cantigas de Santa María."
+  },
+  {
+   "id": "his-038",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué año se libró la batalla de Lepanto?",
+   "answers": [
+    "1571",
+    "1588",
+    "1492",
+    "1648"
+   ],
+   "correct": 0,
+   "explanation": "En Lepanto, la Liga Santa derrotó a la flota otomana. Miguel de Cervantes participó y quedó herido en la mano izquierda."
+  },
+  {
+   "id": "his-039",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué tratado firmado en 1919 puso fin a la guerra entre los aliados y Alemania tras la Primera Guerra Mundial?",
+   "answers": [
+    "Tratado de Tordesillas",
+    "Tratado de Versalles",
+    "Tratado de Utrecht",
+    "Paz de Westfalia"
+   ],
+   "correct": 1,
+   "explanation": "El Tratado de Versalles impuso a Alemania duras condiciones, como pérdidas territoriales y el pago de reparaciones."
+  },
+  {
+   "id": "his-040",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quién fue el último zar de Rusia?",
+   "answers": [
+    "Nicolás II",
+    "Alejandro III",
+    "Pedro el Grande",
+    "Iván el Terrible"
+   ],
+   "correct": 0,
+   "explanation": "Nicolás II abdicó en 1917 durante la Revolución rusa y fue ejecutado con su familia en 1918."
+  },
+  {
+   "id": "his-041",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué civilización desarrolló la escritura cuneiforme?",
+   "answers": [
+    "La sumeria",
+    "La egipcia",
+    "La fenicia",
+    "La griega"
+   ],
+   "correct": 0,
+   "explanation": "Los sumerios de Mesopotamia escribían hace más de 5.000 años con un punzón sobre tablillas de arcilla."
+  },
+  {
+   "id": "his-042",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué general cartaginés cruzó los Alpes con elefantes para atacar Roma?",
+   "answers": [
+    "Amílcar Barca",
+    "Aníbal",
+    "Asdrúbal",
+    "Escipión"
+   ],
+   "correct": 1,
+   "explanation": "Aníbal cruzó los Alpes en el 218 a. C., durante la Segunda Guerra Púnica. Escipión fue el general romano que acabó derrotándolo."
+  },
+  {
+   "id": "his-043",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué año fue asesinado Julio César?",
+   "answers": [
+    "44 a. C.",
+    "27 a. C.",
+    "14 d. C.",
+    "79 d. C."
+   ],
+   "correct": 0,
+   "explanation": "Julio César fue apuñalado en el Senado durante los idus de marzo, el 15 de marzo del 44 a. C."
+  },
+  {
+   "id": "his-044",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué guerra enfrentó a Inglaterra y Francia entre 1337 y 1453?",
+   "answers": [
+    "Guerra de los Treinta Años",
+    "Guerra de los Siete Años",
+    "Guerra de las Dos Rosas",
+    "Guerra de los Cien Años"
+   ],
+   "correct": 3,
+   "explanation": "A pesar de su nombre, la guerra de los Cien Años duró 116 años. En ella destacó Juana de Arco."
+  },
+  {
+   "id": "his-045",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué presidente de Estados Unidos firmó la Proclamación de Emancipación en 1863?",
+   "answers": [
+    "Abraham Lincoln",
+    "George Washington",
+    "Ulysses S. Grant",
+    "Thomas Jefferson"
+   ],
+   "correct": 0,
+   "explanation": "Lincoln firmó la proclamación durante la guerra de Secesión. La esclavitud se abolió en todo el país con la Decimotercera Enmienda, en 1865."
+  },
+  {
+   "id": "his-046",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál fue la capital del reino nazarí, el último reino musulmán de la península?",
+   "answers": [
+    "Córdoba",
+    "Sevilla",
+    "Granada",
+    "Toledo"
+   ],
+   "correct": 2,
+   "explanation": "Los nazaríes gobernaron Granada entre 1238 y 1492 y construyeron la mayor parte de la Alhambra."
+  },
+  {
+   "id": "his-047",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué ciudad mesopotámica fue famosa por sus legendarios jardines colgantes?",
+   "answers": [
+    "Nínive",
+    "Ur",
+    "Babilonia",
+    "Persépolis"
+   ],
+   "correct": 2,
+   "explanation": "Los jardines colgantes de Babilonia son una de las siete maravillas del mundo antiguo, aunque no se han hallado restos que lo confirmen."
+  },
+  {
+   "id": "his-048",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué conquistador español derrotó al Imperio inca?",
+   "answers": [
+    "Hernán Cortés",
+    "Francisco Pizarro",
+    "Diego de Almagro",
+    "Pedro de Valdivia"
+   ],
+   "correct": 1,
+   "explanation": "Pizarro capturó al emperador inca Atahualpa en Cajamarca en 1532. Hernán Cortés conquistó el Imperio azteca."
+  },
+  {
+   "id": "his-049",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país fue el primero en conceder a las mujeres el voto en elecciones nacionales, en 1893?",
+   "answers": [
+    "Finlandia",
+    "Reino Unido",
+    "Nueva Zelanda",
+    "Estados Unidos"
+   ],
+   "correct": 2,
+   "explanation": "Nueva Zelanda aprobó el sufragio femenino en 1893. En España las mujeres votaron por primera vez en 1933."
+  },
+  {
+   "id": "his-050",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quién fue el último rey visigodo antes de la llegada de los musulmanes en 711?",
+   "answers": [
+    "Recaredo",
+    "Rodrigo",
+    "Leovigildo",
+    "Wamba"
+   ],
+   "correct": 1,
+   "explanation": "Don Rodrigo murió o desapareció en la batalla de Guadalete, en el año 711."
+  }
+ ]
+}

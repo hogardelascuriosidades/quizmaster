@@ -1,0 +1,757 @@
+{
+ "category": "science",
+ "lang": "es",
+ "version": 1,
+ "questions": [
+  {
+   "id": "cie-001",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el planeta más cercano al Sol?",
+   "answers": [
+    "Venus",
+    "Mercurio",
+    "Marte",
+    "La Tierra"
+   ],
+   "correct": 1,
+   "explanation": "Mercurio es el planeta más pequeño del sistema solar y el que está más cerca del Sol."
+  },
+  {
+   "id": "cie-002",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la fórmula química del agua?",
+   "answers": [
+    "H₂O",
+    "CO₂",
+    "O₂",
+    "H₂O₂"
+   ],
+   "correct": 0,
+   "explanation": "Cada molécula de agua tiene dos átomos de hidrógeno y uno de oxígeno. H₂O₂ es el agua oxigenada."
+  },
+  {
+   "id": "cie-003",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el planeta más grande del sistema solar?",
+   "answers": [
+    "Júpiter",
+    "Saturno",
+    "Neptuno",
+    "La Tierra"
+   ],
+   "correct": 0,
+   "explanation": "Júpiter es un gigante gaseoso con una masa mayor que la de todos los demás planetas juntos."
+  },
+  {
+   "id": "cie-004",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué gas toman las plantas del aire para hacer la fotosíntesis?",
+   "answers": [
+    "Oxígeno",
+    "Nitrógeno",
+    "Dióxido de carbono",
+    "Helio"
+   ],
+   "correct": 2,
+   "explanation": "Con la luz del sol, las plantas transforman el dióxido de carbono y el agua en azúcares y liberan oxígeno."
+  },
+  {
+   "id": "cie-005",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántas patas tiene un insecto adulto?",
+   "answers": [
+    "8",
+    "4",
+    "10",
+    "6"
+   ],
+   "correct": 3,
+   "explanation": "Los insectos tienen seis patas. Las arañas, con ocho, no son insectos sino arácnidos."
+  },
+  {
+   "id": "cie-006",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué órgano bombea la sangre por todo el cuerpo?",
+   "answers": [
+    "El hígado",
+    "Los pulmones",
+    "Los riñones",
+    "El corazón"
+   ],
+   "correct": 3,
+   "explanation": "El corazón late unas 100.000 veces al día y bombea la sangre a través de las arterias."
+  },
+  {
+   "id": "cie-007",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿A qué temperatura hierve el agua al nivel del mar?",
+   "answers": [
+    "90 °C",
+    "100 °C",
+    "80 °C",
+    "120 °C"
+   ],
+   "correct": 1,
+   "explanation": "A nivel del mar el agua hierve a 100 °C. En la montaña, con menos presión, hierve a temperaturas más bajas."
+  },
+  {
+   "id": "cie-008",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el satélite natural de la Tierra?",
+   "answers": [
+    "Fobos",
+    "Europa",
+    "Titán",
+    "La Luna"
+   ],
+   "correct": 3,
+   "explanation": "La Luna es el único satélite natural de la Tierra. Fobos es una luna de Marte; Europa, de Júpiter; y Titán, de Saturno."
+  },
+  {
+   "id": "cie-009",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál de estos animales es un mamífero?",
+   "answers": [
+    "El tiburón",
+    "La ballena",
+    "El pingüino",
+    "El cocodrilo"
+   ],
+   "correct": 1,
+   "explanation": "La ballena respira aire con pulmones y amamanta a sus crías, como todos los mamíferos."
+  },
+  {
+   "id": "cie-010",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué planeta es conocido como «el planeta rojo»?",
+   "answers": [
+    "Venus",
+    "Júpiter",
+    "Mercurio",
+    "Marte"
+   ],
+   "correct": 3,
+   "explanation": "El color rojizo de Marte se debe al óxido de hierro que cubre su superficie."
+  },
+  {
+   "id": "cie-011",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos huesos tiene aproximadamente el cuerpo de una persona adulta?",
+   "answers": [
+    "156",
+    "256",
+    "306",
+    "206"
+   ],
+   "correct": 3,
+   "explanation": "Un adulto tiene unos 206 huesos. Los bebés nacen con más, pero algunos se fusionan durante el crecimiento."
+  },
+  {
+   "id": "cie-012",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué estado de la materia se encuentra el hielo?",
+   "answers": [
+    "Líquido",
+    "Sólido",
+    "Gaseoso",
+    "Plasma"
+   ],
+   "correct": 1,
+   "explanation": "El hielo es agua en estado sólido. Se forma cuando el agua se enfría por debajo de 0 °C."
+  },
+  {
+   "id": "cie-013",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué científico formuló la ley de la gravitación universal?",
+   "answers": [
+    "Galileo Galilei",
+    "Albert Einstein",
+    "Isaac Newton",
+    "Johannes Kepler"
+   ],
+   "correct": 2,
+   "explanation": "Isaac Newton publicó la ley de la gravitación universal en 1687, en su obra «Principia»."
+  },
+  {
+   "id": "cie-014",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué parte de la planta absorbe el agua del suelo?",
+   "answers": [
+    "La raíz",
+    "La hoja",
+    "La flor",
+    "El tallo"
+   ],
+   "correct": 0,
+   "explanation": "Las raíces absorben el agua y las sales minerales del suelo, que después suben por el tallo hasta las hojas."
+  },
+  {
+   "id": "cie-015",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la estrella más cercana a la Tierra?",
+   "answers": [
+    "Próxima Centauri",
+    "Sirio",
+    "El Sol",
+    "Betelgeuse"
+   ],
+   "correct": 2,
+   "explanation": "El Sol es una estrella. La siguiente más cercana, Próxima Centauri, está a unos 4,2 años luz."
+  },
+  {
+   "id": "cie-016",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el símbolo químico del oro?",
+   "answers": [
+    "Ag",
+    "Or",
+    "Go",
+    "Au"
+   ],
+   "correct": 3,
+   "explanation": "El símbolo Au viene del latín «aurum». Ag es el símbolo de la plata (argentum)."
+  },
+  {
+   "id": "cie-017",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el órgano más grande del cuerpo humano?",
+   "answers": [
+    "La piel",
+    "El hígado",
+    "El cerebro",
+    "El intestino"
+   ],
+   "correct": 0,
+   "explanation": "La piel cubre unos 2 m² en un adulto y nos protege del exterior. El hígado es el órgano interno más grande."
+  },
+  {
+   "id": "cie-018",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el elemento químico más abundante en el universo?",
+   "answers": [
+    "Helio",
+    "Oxígeno",
+    "Hidrógeno",
+    "Carbono"
+   ],
+   "correct": 2,
+   "explanation": "El hidrógeno supone alrededor de las tres cuartas partes de la materia ordinaria del universo."
+  },
+  {
+   "id": "cie-019",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué gas es el más abundante en la atmósfera terrestre?",
+   "answers": [
+    "Oxígeno",
+    "Nitrógeno",
+    "Argón",
+    "Dióxido de carbono"
+   ],
+   "correct": 1,
+   "explanation": "El aire es aproximadamente un 78 % nitrógeno y un 21 % oxígeno."
+  },
+  {
+   "id": "cie-020",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿A qué velocidad aproximada viaja la luz en el vacío?",
+   "answers": [
+    "300.000 km/s",
+    "30.000 km/s",
+    "3.000.000 km/s",
+    "150.000 km/s"
+   ],
+   "correct": 0,
+   "explanation": "La luz recorre unos 299.792 km por segundo en el vacío. Nada con masa puede viajar tan rápido."
+  },
+  {
+   "id": "cie-021",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué científica ganó premios Nobel en dos ciencias distintas?",
+   "answers": [
+    "Rosalind Franklin",
+    "Lise Meitner",
+    "Ada Lovelace",
+    "Marie Curie"
+   ],
+   "correct": 3,
+   "explanation": "Marie Curie ganó el Nobel de Física en 1903 y el de Química en 1911."
+  },
+  {
+   "id": "cie-022",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué parte de la célula produce la mayor parte de su energía?",
+   "answers": [
+    "El ribosoma",
+    "El núcleo",
+    "La mitocondria",
+    "El aparato de Golgi"
+   ],
+   "correct": 2,
+   "explanation": "Las mitocondrias obtienen energía a partir de los nutrientes mediante la respiración celular."
+  },
+  {
+   "id": "cie-023",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el hueso más largo del cuerpo humano?",
+   "answers": [
+    "La tibia",
+    "El fémur",
+    "El húmero",
+    "El peroné"
+   ],
+   "correct": 1,
+   "explanation": "El fémur, el hueso del muslo, es el más largo y uno de los más resistentes del cuerpo."
+  },
+  {
+   "id": "cie-024",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos cromosomas tiene normalmente una célula humana que no es sexual?",
+   "answers": [
+    "23",
+    "44",
+    "48",
+    "46"
+   ],
+   "correct": 3,
+   "explanation": "Las células humanas tienen 46 cromosomas organizados en 23 pares. Óvulos y espermatozoides tienen 23."
+  },
+  {
+   "id": "cie-025",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién propuso la teoría de la evolución por selección natural en «El origen de las especies»?",
+   "answers": [
+    "Charles Darwin",
+    "Jean-Baptiste Lamarck",
+    "Gregor Mendel",
+    "Louis Pasteur"
+   ],
+   "correct": 0,
+   "explanation": "Charles Darwin publicó «El origen de las especies» en 1859. Alfred Russel Wallace llegó a ideas parecidas por su cuenta."
+  },
+  {
+   "id": "cie-026",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué pH tiene el agua pura a 25 °C?",
+   "answers": [
+    "0",
+    "14",
+    "7",
+    "5"
+   ],
+   "correct": 2,
+   "explanation": "El agua pura es neutra, con pH 7. Por debajo de 7 una sustancia es ácida y por encima, básica."
+  },
+  {
+   "id": "cie-027",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué grupo sanguíneo se considera donante universal de glóbulos rojos?",
+   "answers": [
+    "0 negativo",
+    "AB positivo",
+    "A positivo",
+    "B negativo"
+   ],
+   "correct": 0,
+   "explanation": "Los glóbulos rojos del grupo 0 negativo no tienen antígenos A, B ni Rh, por lo que casi cualquier persona puede recibirlos."
+  },
+  {
+   "id": "cie-028",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué científico formuló la teoría de la relatividad?",
+   "answers": [
+    "Max Planck",
+    "Albert Einstein",
+    "Niels Bohr",
+    "Stephen Hawking"
+   ],
+   "correct": 1,
+   "explanation": "Einstein publicó la relatividad especial en 1905 y la relatividad general en 1915."
+  },
+  {
+   "id": "cie-029",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos planetas tiene el sistema solar?",
+   "answers": [
+    "8",
+    "9",
+    "7",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "Desde 2006 el sistema solar tiene ocho planetas: ese año Plutón pasó a considerarse un planeta enano."
+  },
+  {
+   "id": "cie-030",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué partícula del átomo tiene carga eléctrica negativa?",
+   "answers": [
+    "El protón",
+    "El electrón",
+    "El neutrón",
+    "El fotón"
+   ],
+   "correct": 1,
+   "explanation": "Los electrones tienen carga negativa, los protones positiva y los neutrones no tienen carga."
+  },
+  {
+   "id": "cie-031",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué vitamina produce nuestra piel cuando recibe luz solar?",
+   "answers": [
+    "Vitamina C",
+    "Vitamina A",
+    "Vitamina D",
+    "Vitamina B12"
+   ],
+   "correct": 2,
+   "explanation": "La radiación ultravioleta permite a la piel fabricar vitamina D, necesaria para absorber el calcio."
+  },
+  {
+   "id": "cie-032",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el paso de un líquido a gas?",
+   "answers": [
+    "Condensación",
+    "Sublimación",
+    "Vaporización",
+    "Fusión"
+   ],
+   "correct": 2,
+   "explanation": "La vaporización puede ocurrir por evaporación, en la superficie, o por ebullición, en todo el líquido."
+  },
+  {
+   "id": "cie-033",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién descubrió la penicilina en 1928?",
+   "answers": [
+    "Alexander Fleming",
+    "Louis Pasteur",
+    "Robert Koch",
+    "Edward Jenner"
+   ],
+   "correct": 0,
+   "explanation": "Alexander Fleming observó que un moho, Penicillium, impedía el crecimiento de bacterias en sus cultivos."
+  },
+  {
+   "id": "cie-034",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el símbolo químico del hierro?",
+   "answers": [
+    "Hi",
+    "Ir",
+    "Fe",
+    "F"
+   ],
+   "correct": 2,
+   "explanation": "El símbolo Fe viene del latín «ferrum». Ir es el iridio y F, el flúor."
+  },
+  {
+   "id": "cie-035",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué capa de la atmósfera se encuentra la capa de ozono?",
+   "answers": [
+    "Troposfera",
+    "Mesosfera",
+    "Estratosfera",
+    "Termosfera"
+   ],
+   "correct": 2,
+   "explanation": "La capa de ozono está en la estratosfera, entre unos 15 y 35 km de altitud, y filtra gran parte de la radiación ultravioleta."
+  },
+  {
+   "id": "cie-036",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es el número atómico del carbono?",
+   "answers": [
+    "12",
+    "8",
+    "6",
+    "14"
+   ],
+   "correct": 2,
+   "explanation": "El carbono tiene 6 protones. El 12 es la masa del isótopo más común, el carbono-12."
+  },
+  {
+   "id": "cie-037",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué científico propuso en 1913 un modelo atómico con los electrones en órbitas fijas?",
+   "answers": [
+    "Ernest Rutherford",
+    "J. J. Thomson",
+    "John Dalton",
+    "Niels Bohr"
+   ],
+   "correct": 3,
+   "explanation": "Niels Bohr mejoró el modelo de Rutherford proponiendo que los electrones solo pueden ocupar ciertas órbitas."
+  },
+  {
+   "id": "cie-038",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuánto tarda aproximadamente la luz del Sol en llegar a la Tierra?",
+   "answers": [
+    "Unos 8 segundos",
+    "Unos 80 minutos",
+    "Unos 8 minutos",
+    "Unas 8 horas"
+   ],
+   "correct": 2,
+   "explanation": "La luz recorre los unos 150 millones de km que nos separan del Sol en aproximadamente 8 minutos y 20 segundos."
+  },
+  {
+   "id": "cie-039",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quiénes publicaron en 1953 el modelo de doble hélice del ADN?",
+   "answers": [
+    "Mendel y Morgan",
+    "Pasteur y Koch",
+    "Watson y Crick",
+    "Pierre y Marie Curie"
+   ],
+   "correct": 2,
+   "explanation": "James Watson y Francis Crick publicaron el modelo apoyándose en imágenes de difracción de rayos X obtenidas por Rosalind Franklin."
+  },
+  {
+   "id": "cie-040",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué metal es líquido a temperatura ambiente?",
+   "answers": [
+    "Mercurio",
+    "Estaño",
+    "Plomo",
+    "Aluminio"
+   ],
+   "correct": 0,
+   "explanation": "El mercurio funde a −39 °C, por eso se mantiene líquido a temperatura ambiente."
+  },
+  {
+   "id": "cie-041",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la unidad de resistencia eléctrica en el Sistema Internacional?",
+   "answers": [
+    "Voltio",
+    "Amperio",
+    "Ohmio",
+    "Vatio"
+   ],
+   "correct": 2,
+   "explanation": "El ohmio debe su nombre a Georg Ohm. El voltio mide tensión; el amperio, intensidad; y el vatio, potencia."
+  },
+  {
+   "id": "cie-042",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es el gas noble más ligero?",
+   "answers": [
+    "Neón",
+    "Helio",
+    "Argón",
+    "Kriptón"
+   ],
+   "correct": 1,
+   "explanation": "El helio es el gas noble más ligero y el segundo elemento más ligero, después del hidrógeno."
+  },
+  {
+   "id": "cie-043",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la luna más grande del sistema solar?",
+   "answers": [
+    "Titán",
+    "Ganímedes",
+    "Calisto",
+    "Ío"
+   ],
+   "correct": 1,
+   "explanation": "Ganímedes, satélite de Júpiter, es incluso más grande que el planeta Mercurio."
+  },
+  {
+   "id": "cie-044",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué astrónomo enunció las tres leyes del movimiento de los planetas?",
+   "answers": [
+    "Nicolás Copérnico",
+    "Galileo Galilei",
+    "Johannes Kepler",
+    "Tycho Brahe"
+   ],
+   "correct": 2,
+   "explanation": "Kepler publicó sus leyes a principios del siglo XVII usando las observaciones de Tycho Brahe; la primera dice que las órbitas son elipses."
+  },
+  {
+   "id": "cie-045",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántos corazones tiene un pulpo?",
+   "answers": [
+    "1",
+    "2",
+    "8",
+    "3"
+   ],
+   "correct": 3,
+   "explanation": "El pulpo tiene un corazón principal y dos más que bombean la sangre hacia las branquias."
+  },
+  {
+   "id": "cie-046",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cómo se llaman las células que no tienen un núcleo definido?",
+   "answers": [
+    "Eucariotas",
+    "Procariotas",
+    "Animales",
+    "Vegetales"
+   ],
+   "correct": 1,
+   "explanation": "Las bacterias son células procariotas: su material genético no está encerrado en un núcleo."
+  },
+  {
+   "id": "cie-047",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿A qué temperatura en grados Celsius corresponde el cero absoluto?",
+   "answers": [
+    "−100 °C",
+    "−273,15 °C",
+    "−459,67 °C",
+    "−373,15 °C"
+   ],
+   "correct": 1,
+   "explanation": "El cero absoluto, 0 kelvin, equivale a −273,15 °C. La cifra −459,67 corresponde a grados Fahrenheit."
+  },
+  {
+   "id": "cie-048",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quién publicó en 1869 la tabla periódica de los elementos que dejaba huecos para elementos aún no descubiertos?",
+   "answers": [
+    "Antoine Lavoisier",
+    "Dmitri Mendeléiev",
+    "John Dalton",
+    "Niels Bohr"
+   ],
+   "correct": 1,
+   "explanation": "Mendeléiev ordenó los elementos por su masa y propiedades y predijo correctamente elementos como el galio y el germanio."
+  },
+  {
+   "id": "cie-049",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué planeta del sistema solar tiene la mayor densidad media?",
+   "answers": [
+    "Júpiter",
+    "La Tierra",
+    "Mercurio",
+    "Saturno"
+   ],
+   "correct": 1,
+   "explanation": "La Tierra tiene una densidad media de unos 5,5 g/cm³, ligeramente superior a la de Mercurio. Saturno es el menos denso."
+  },
+  {
+   "id": "cie-050",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la glándula más grande del cuerpo humano?",
+   "answers": [
+    "El hígado",
+    "El páncreas",
+    "La tiroides",
+    "La hipófisis"
+   ],
+   "correct": 0,
+   "explanation": "El hígado pesa alrededor de 1,5 kg en un adulto y produce la bilis, además de cumplir cientos de funciones."
+  }
+ ]
+}

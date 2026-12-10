@@ -1,0 +1,757 @@
+{
+ "category": "film",
+ "lang": "es",
+ "version": 1,
+ "questions": [
+  {
+   "id": "cin-001",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién dirigió la película «Parque Jurásico» (1993)?",
+   "answers": [
+    "James Cameron",
+    "George Lucas",
+    "Steven Spielberg",
+    "Ridley Scott"
+   ],
+   "correct": 2,
+   "explanation": "Steven Spielberg adaptó la novela de Michael Crichton y revolucionó los efectos especiales con dinosaurios creados por ordenador."
+  },
+  {
+   "id": "cin-002",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el joven mago protagonista de la saga escrita por J. K. Rowling?",
+   "answers": [
+    "Percy Jackson",
+    "Harry Potter",
+    "Frodo Bolsón",
+    "Eragon"
+   ],
+   "correct": 1,
+   "explanation": "Harry Potter protagoniza siete novelas y ocho películas estrenadas entre 2001 y 2011."
+  },
+  {
+   "id": "cin-003",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué película de 1997 narra el hundimiento de un famoso transatlántico?",
+   "answers": [
+    "Poseidón",
+    "Titanic",
+    "El abismo",
+    "Waterworld"
+   ],
+   "correct": 1,
+   "explanation": "«Titanic», de James Cameron, se inspira en el naufragio real de 1912 y fue durante años la película más taquillera de la historia."
+  },
+  {
+   "id": "cin-004",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el vaquero de juguete protagonista de «Toy Story»?",
+   "answers": [
+    "Buzz Lightyear",
+    "Woody",
+    "Jessie",
+    "Andy"
+   ],
+   "correct": 1,
+   "explanation": "Woody es el vaquero favorito de Andy. Buzz Lightyear es el astronauta que llega para hacerle la competencia."
+  },
+  {
+   "id": "cin-005",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué ciudad se celebra la ceremonia de entrega de los Óscar?",
+   "answers": [
+    "Los Ángeles",
+    "Nueva York",
+    "Cannes",
+    "Venecia"
+   ],
+   "correct": 0,
+   "explanation": "Los Óscar se entregan en Los Ángeles, en el barrio de Hollywood, sede tradicional de la industria del cine estadounidense."
+  },
+  {
+   "id": "cin-006",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿A qué saga cinematográfica pertenece Darth Vader?",
+   "answers": [
+    "Star Trek",
+    "Alien",
+    "Dune",
+    "Star Wars"
+   ],
+   "correct": 3,
+   "explanation": "Darth Vader es el gran villano de la trilogía original de Star Wars, iniciada por George Lucas en 1977."
+  },
+  {
+   "id": "cin-007",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué animal es Simba, el protagonista de «El rey león»?",
+   "answers": [
+    "Un león",
+    "Un tigre",
+    "Un guepardo",
+    "Un leopardo"
+   ],
+   "correct": 0,
+   "explanation": "Simba es un cachorro de león que debe recuperar el trono de la sabana tras la muerte de su padre, Mufasa."
+  },
+  {
+   "id": "cin-008",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama la familia amarilla de la serie de animación creada por Matt Groening?",
+   "answers": [
+    "Los Simpson",
+    "Los Griffin",
+    "Los Picapiedra",
+    "Los Supersónicos"
+   ],
+   "correct": 0,
+   "explanation": "«Los Simpson» se emite desde 1989 y es la serie de animación estadounidense con más temporadas."
+  },
+  {
+   "id": "cin-009",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué superhéroe es en realidad el millonario Bruce Wayne?",
+   "answers": [
+    "Batman",
+    "Superman",
+    "Iron Man",
+    "Spider-Man"
+   ],
+   "correct": 0,
+   "explanation": "Bruce Wayne se convierte en Batman tras el asesinato de sus padres. Iron Man es Tony Stark."
+  },
+  {
+   "id": "cin-010",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué actor interpretó al capitán Jack Sparrow en «Piratas del Caribe»?",
+   "answers": [
+    "Orlando Bloom",
+    "Johnny Depp",
+    "Brad Pitt",
+    "Leonardo DiCaprio"
+   ],
+   "correct": 1,
+   "explanation": "Johnny Depp fue nominado al Óscar por su papel de Jack Sparrow en la primera película de la saga, de 2003."
+  },
+  {
+   "id": "cin-011",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "En «Matrix», ¿de qué color es la pastilla que toma Neo para conocer la verdad?",
+   "answers": [
+    "Azul",
+    "Verde",
+    "Blanca",
+    "Roja"
+   ],
+   "correct": 3,
+   "explanation": "Morfeo ofrece a Neo una pastilla azul para seguir en la ilusión o una roja para descubrir la realidad. Neo elige la roja."
+  },
+  {
+   "id": "cin-012",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué país nació el director de cine Pedro Almodóvar?",
+   "answers": [
+    "España",
+    "México",
+    "Argentina",
+    "Italia"
+   ],
+   "correct": 0,
+   "explanation": "Pedro Almodóvar nació en Calzada de Calatrava (Ciudad Real) y ha ganado dos premios Óscar."
+  },
+  {
+   "id": "cin-013",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el ogro verde que vive en un pantano en la película de DreamWorks de 2001?",
+   "answers": [
+    "Grinch",
+    "Shrek",
+    "Hulk",
+    "Yoda"
+   ],
+   "correct": 1,
+   "explanation": "«Shrek» ganó el primer Óscar a la mejor película de animación, que se entregó por primera vez en 2002."
+  },
+  {
+   "id": "cin-014",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el pequeño robot de Pixar que limpia una Tierra abandonada?",
+   "answers": [
+    "EVA",
+    "WALL·E",
+    "R2-D2",
+    "Baymax"
+   ],
+   "correct": 1,
+   "explanation": "WALL·E es un robot compactador de basura que se enamora de EVA, una robot exploradora, en la película de 2008."
+  },
+  {
+   "id": "cin-015",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué famoso detective de ficción vive en el 221B de Baker Street, en Londres?",
+   "answers": [
+    "Hércules Poirot",
+    "Philip Marlowe",
+    "Sherlock Holmes",
+    "Miss Marple"
+   ],
+   "correct": 2,
+   "explanation": "Sherlock Holmes, creado por Arthur Conan Doyle, es uno de los personajes más adaptados al cine y la televisión."
+  },
+  {
+   "id": "cin-016",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué película de Disney son protagonistas las hermanas Elsa y Anna?",
+   "answers": [
+    "Enredados",
+    "Frozen",
+    "Brave",
+    "Vaiana"
+   ],
+   "correct": 1,
+   "explanation": "«Frozen» (2013) se inspira libremente en el cuento «La reina de las nieves», de Hans Christian Andersen."
+  },
+  {
+   "id": "cin-017",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué agente secreto británico se identifica con el número 007?",
+   "answers": [
+    "Jason Bourne",
+    "Ethan Hunt",
+    "Jack Ryan",
+    "James Bond"
+   ],
+   "correct": 3,
+   "explanation": "James Bond fue creado por el escritor Ian Fleming en 1953 y llegó al cine en 1962 con «Agente 007 contra el Dr. No»."
+  },
+  {
+   "id": "cin-018",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos premios Óscar ganó la película «Titanic»?",
+   "answers": [
+    "9",
+    "11",
+    "12",
+    "14"
+   ],
+   "correct": 1,
+   "explanation": "«Titanic» ganó 11 Óscar, un récord que comparte con «Ben-Hur» y «El señor de los anillos: el retorno del rey»."
+  },
+  {
+   "id": "cin-019",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién dirigió la película «Pulp Fiction» (1994)?",
+   "answers": [
+    "Martin Scorsese",
+    "Quentin Tarantino",
+    "Guy Ritchie",
+    "Robert Rodriguez"
+   ],
+   "correct": 1,
+   "explanation": "«Pulp Fiction» ganó la Palma de Oro en Cannes y el Óscar al mejor guion original."
+  },
+  {
+   "id": "cin-020",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué serie de televisión transcurre en los Siete Reinos de Poniente?",
+   "answers": [
+    "Juego de tronos",
+    "The Witcher",
+    "Vikingos",
+    "Los anillos de poder"
+   ],
+   "correct": 0,
+   "explanation": "«Juego de tronos», basada en las novelas de George R. R. Martin, se emitió en HBO entre 2011 y 2019."
+  },
+  {
+   "id": "cin-021",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué actor interpretó a Vito Corleone en «El padrino» (1972)?",
+   "answers": [
+    "Marlon Brando",
+    "Al Pacino",
+    "Robert De Niro",
+    "James Caan"
+   ],
+   "correct": 0,
+   "explanation": "Marlon Brando ganó el Óscar por ese papel. Robert De Niro interpretó al joven Vito en «El padrino II»."
+  },
+  {
+   "id": "cin-022",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué ciudad transcurre la serie «Friends»?",
+   "answers": [
+    "Los Ángeles",
+    "Chicago",
+    "Boston",
+    "Nueva York"
+   ],
+   "correct": 3,
+   "explanation": "Los seis amigos viven en Manhattan y se reúnen en la cafetería Central Perk. La serie se emitió entre 1994 y 2004."
+  },
+  {
+   "id": "cin-023",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el profesor de química que protagoniza «Breaking Bad»?",
+   "answers": [
+    "Jesse Pinkman",
+    "Saul Goodman",
+    "Walter White",
+    "Hank Schrader"
+   ],
+   "correct": 2,
+   "explanation": "Bryan Cranston interpretó a Walter White, un profesor que se convierte en fabricante de metanfetamina."
+  },
+  {
+   "id": "cin-024",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué director español ganó el Óscar a la mejor película de habla no inglesa con «Mar adentro»?",
+   "answers": [
+    "Alejandro Amenábar",
+    "Pedro Almodóvar",
+    "Fernando Trueba",
+    "J. A. Bayona"
+   ],
+   "correct": 0,
+   "explanation": "«Mar adentro» (2004), protagonizada por Javier Bardem, ganó el Óscar en la ceremonia de 2005."
+  },
+  {
+   "id": "cin-025",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué saga cinematográfica es protagonista el hobbit Frodo Bolsón?",
+   "answers": [
+    "El señor de los anillos",
+    "Las crónicas de Narnia",
+    "Harry Potter",
+    "La historia interminable"
+   ],
+   "correct": 0,
+   "explanation": "Peter Jackson dirigió la trilogía de «El señor de los anillos», basada en la obra de J. R. R. Tolkien, entre 2001 y 2003."
+  },
+  {
+   "id": "cin-026",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién dirigió «Psicosis» (1960)?",
+   "answers": [
+    "Alfred Hitchcock",
+    "Stanley Kubrick",
+    "Orson Welles",
+    "Billy Wilder"
+   ],
+   "correct": 0,
+   "explanation": "Alfred Hitchcock, apodado «el mago del suspense», rodó en «Psicosis» la famosa escena de la ducha."
+  },
+  {
+   "id": "cin-027",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué película de 1939 viajan Dorothy y su perro Totó por un camino de baldosas amarillas?",
+   "answers": [
+    "Lo que el viento se llevó",
+    "Alicia en el país de las maravillas",
+    "El mago de Oz",
+    "Peter Pan"
+   ],
+   "correct": 2,
+   "explanation": "«El mago de Oz», protagonizada por Judy Garland, es uno de los grandes clásicos del cine musical."
+  },
+  {
+   "id": "cin-028",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál fue el primer largometraje de animación de Walt Disney?",
+   "answers": [
+    "Pinocho",
+    "Fantasía",
+    "Bambi",
+    "Blancanieves y los siete enanitos"
+   ],
+   "correct": 3,
+   "explanation": "«Blancanieves y los siete enanitos» se estrenó en 1937 y fue el primer largometraje animado de Disney."
+  },
+  {
+   "id": "cin-029",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué actriz interpretó a Holly Golightly en «Desayuno con diamantes»?",
+   "answers": [
+    "Marilyn Monroe",
+    "Audrey Hepburn",
+    "Grace Kelly",
+    "Elizabeth Taylor"
+   ],
+   "correct": 1,
+   "explanation": "Audrey Hepburn protagonizó esta película de 1961, basada en una novela corta de Truman Capote."
+  },
+  {
+   "id": "cin-030",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué año se estrenó la primera película de «Star Wars»?",
+   "answers": [
+    "1980",
+    "1977",
+    "1975",
+    "1983"
+   ],
+   "correct": 1,
+   "explanation": "«La guerra de las galaxias» se estrenó en 1977. Más tarde se tituló «Episodio IV: Una nueva esperanza»."
+  },
+  {
+   "id": "cin-031",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué compositor creó la música de «Tiburón» y de «Star Wars»?",
+   "answers": [
+    "Hans Zimmer",
+    "Ennio Morricone",
+    "John Williams",
+    "Howard Shore"
+   ],
+   "correct": 2,
+   "explanation": "John Williams es una de las personas con más nominaciones al Óscar de la historia."
+  },
+  {
+   "id": "cin-032",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el pequeño pez payaso al que busca su padre en una película de Pixar de 2003?",
+   "answers": [
+    "Dory",
+    "Nemo",
+    "Marlin",
+    "Gill"
+   ],
+   "correct": 1,
+   "explanation": "En «Buscando a Nemo», Marlin cruza el océano para encontrar a su hijo Nemo con la ayuda de Dory."
+  },
+  {
+   "id": "cin-033",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué serie de HBO sigue la vida del mafioso Tony y su familia en Nueva Jersey?",
+   "answers": [
+    "Los Soprano",
+    "Boardwalk Empire",
+    "The Wire",
+    "Peaky Blinders"
+   ],
+   "correct": 0,
+   "explanation": "«Los Soprano» se emitió entre 1999 y 2007 y está considerada una de las mejores series de la historia."
+  },
+  {
+   "id": "cin-034",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué actor protagonizó «Forrest Gump» (1994)?",
+   "answers": [
+    "Kevin Costner",
+    "Robin Williams",
+    "Tom Hanks",
+    "Tom Cruise"
+   ],
+   "correct": 2,
+   "explanation": "Tom Hanks ganó con «Forrest Gump» su segundo Óscar consecutivo al mejor actor, tras «Philadelphia»."
+  },
+  {
+   "id": "cin-035",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué festival de cine entrega la Palma de Oro?",
+   "answers": [
+    "Festival de Venecia",
+    "Festival de Cannes",
+    "Festival de Berlín",
+    "Festival de San Sebastián"
+   ],
+   "correct": 1,
+   "explanation": "La Palma de Oro es el premio principal de Cannes. Venecia entrega el León de Oro, Berlín el Oso de Oro y San Sebastián la Concha de Oro."
+  },
+  {
+   "id": "cin-036",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué película ganó el primer Óscar a la mejor película, en la ceremonia de 1929?",
+   "answers": [
+    "Amanecer",
+    "El cantor de jazz",
+    "Alas",
+    "Metrópolis"
+   ],
+   "correct": 2,
+   "explanation": "«Alas» («Wings», 1927), una película sobre pilotos de la Primera Guerra Mundial, fue la primera ganadora del premio principal."
+  },
+  {
+   "id": "cin-037",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué película de Orson Welles gira en torno al misterio de la palabra «Rosebud»?",
+   "answers": [
+    "El tercer hombre",
+    "Ciudadano Kane",
+    "Sed de mal",
+    "La dama de Shanghái"
+   ],
+   "correct": 1,
+   "explanation": "«Ciudadano Kane» (1941) fue el primer largometraje de Welles y aparece a menudo en las listas de mejores películas de la historia."
+  },
+  {
+   "id": "cin-038",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué director japonés dirigió «Los siete samuráis» (1954)?",
+   "answers": [
+    "Akira Kurosawa",
+    "Yasujirō Ozu",
+    "Hayao Miyazaki",
+    "Kenji Mizoguchi"
+   ],
+   "correct": 0,
+   "explanation": "Akira Kurosawa influyó en el cine occidental: «Los siete samuráis» inspiró el wéstern «Los siete magníficos»."
+  },
+  {
+   "id": "cin-039",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué película del Studio Ghibli ganó el Óscar a la mejor película de animación en 2003?",
+   "answers": [
+    "La princesa Mononoke",
+    "Mi vecino Totoro",
+    "El viaje de Chihiro",
+    "El castillo ambulante"
+   ],
+   "correct": 2,
+   "explanation": "«El viaje de Chihiro», de Hayao Miyazaki, también ganó el Oso de Oro de Berlín en 2002."
+  },
+  {
+   "id": "cin-040",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué película de Luis Buñuel ganó el Óscar a la mejor película de habla no inglesa en 1973?",
+   "answers": [
+    "Viridiana",
+    "Belle de jour",
+    "El discreto encanto de la burguesía",
+    "Un perro andaluz"
+   ],
+   "correct": 2,
+   "explanation": "Buñuel rodó esta sátira en Francia, que la presentó a los Óscar. «Viridiana» había ganado la Palma de Oro en 1961."
+  },
+  {
+   "id": "cin-041",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quién fue la primera mujer en ganar el Óscar a la mejor dirección?",
+   "answers": [
+    "Jane Campion",
+    "Kathryn Bigelow",
+    "Sofia Coppola",
+    "Chloé Zhao"
+   ],
+   "correct": 1,
+   "explanation": "Kathryn Bigelow lo ganó en 2010 por «En tierra hostil», una película sobre artificieros en la guerra de Irak."
+  },
+  {
+   "id": "cin-042",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cómo se llama el hotel donde transcurre «El resplandor» (1980)?",
+   "answers": [
+    "Hotel Overlook",
+    "Motel Bates",
+    "Hotel Cecil",
+    "Gran Hotel Budapest"
+   ],
+   "correct": 0,
+   "explanation": "En la película de Stanley Kubrick, basada en la novela de Stephen King, Jack Torrance cuida el aislado Hotel Overlook en invierno."
+  },
+  {
+   "id": "cin-043",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué actor español ganó el Óscar al mejor actor de reparto por «No es país para viejos»?",
+   "answers": [
+    "Antonio Banderas",
+    "Javier Bardem",
+    "Eduardo Noriega",
+    "Jordi Mollà"
+   ],
+   "correct": 1,
+   "explanation": "Javier Bardem interpretó al inquietante Anton Chigurh y fue el primer actor español en ganar un Óscar de interpretación, en 2008."
+  },
+  {
+   "id": "cin-044",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué película muda de 1927, dirigida por Fritz Lang, muestra una ciudad futurista y un robot?",
+   "answers": [
+    "Nosferatu",
+    "El gabinete del doctor Caligari",
+    "Metrópolis",
+    "M, el vampiro de Düsseldorf"
+   ],
+   "correct": 2,
+   "explanation": "«Metrópolis» es una obra maestra del expresionismo alemán y una de las primeras grandes películas de ciencia ficción."
+  },
+  {
+   "id": "cin-045",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué serie británica, estrenada en 1963, sigue a un viajero del tiempo que usa una cabina de policía azul?",
+   "answers": [
+    "Black Mirror",
+    "Red Dwarf",
+    "Star Trek",
+    "Doctor Who"
+   ],
+   "correct": 3,
+   "explanation": "«Doctor Who» es una de las series de ciencia ficción más longevas. La nave del Doctor se llama TARDIS."
+  },
+  {
+   "id": "cin-046",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué actriz ganó cuatro Óscar a la mejor actriz principal entre 1934 y 1982?",
+   "answers": [
+    "Meryl Streep",
+    "Katharine Hepburn",
+    "Bette Davis",
+    "Ingrid Bergman"
+   ],
+   "correct": 1,
+   "explanation": "Katharine Hepburn ganó por «Gloria de un día», «Adivina quién viene esta noche», «El león en invierno» y «En el estanque dorado»."
+  },
+  {
+   "id": "cin-047",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué película de Christopher Nolan transcurre en gran parte dentro de los sueños?",
+   "answers": [
+    "Interstellar",
+    "Origen",
+    "Memento",
+    "Tenet"
+   ],
+   "correct": 1,
+   "explanation": "En «Origen» (2010) un equipo de ladrones se infiltra en los sueños para robar o implantar ideas."
+  },
+  {
+   "id": "cin-048",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué película de Stanley Kubrick aparece el ordenador HAL 9000?",
+   "answers": [
+    "La naranja mecánica",
+    "2001: una odisea del espacio",
+    "El resplandor",
+    "Teléfono rojo, volamos hacia Moscú"
+   ],
+   "correct": 1,
+   "explanation": "HAL 9000 controla la nave Discovery One en «2001: una odisea del espacio» (1968)."
+  },
+  {
+   "id": "cin-049",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué hizo pionera a «Toy Story» (1995)?",
+   "answers": [
+    "Fue la primera película de animación en color",
+    "Fue el primer largometraje creado íntegramente por ordenador",
+    "Fue la primera película sonora de Disney",
+    "Fue la primera película en 3D estereoscópico"
+   ],
+   "correct": 1,
+   "explanation": "Pixar tardó unos cuatro años en completar «Toy Story», el primer largometraje animado totalmente por ordenador."
+  },
+  {
+   "id": "cin-050",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué película de Guillermo del Toro ganó el Óscar a la mejor película en 2018?",
+   "answers": [
+    "El laberinto del fauno",
+    "Pinocho",
+    "El callejón de las almas perdidas",
+    "La forma del agua"
+   ],
+   "correct": 3,
+   "explanation": "«La forma del agua» ganó cuatro Óscar, incluidos mejor película y mejor dirección."
+  }
+ ]
+}

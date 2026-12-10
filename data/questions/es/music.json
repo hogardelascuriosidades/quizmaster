@@ -1,0 +1,757 @@
+{
+ "category": "music",
+ "lang": "es",
+ "version": 1,
+ "questions": [
+  {
+   "id": "mus-001",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué grupo británico formaban John, Paul, George y Ringo?",
+   "answers": [
+    "The Rolling Stones",
+    "Queen",
+    "The Who",
+    "The Beatles"
+   ],
+   "correct": 3,
+   "explanation": "The Beatles, de Liverpool, se separaron en 1970 y siguen siendo uno de los grupos más vendidos de la historia."
+  },
+  {
+   "id": "mus-002",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántas cuerdas tiene una guitarra española clásica?",
+   "answers": [
+    "4",
+    "5",
+    "6",
+    "12"
+   ],
+   "correct": 2,
+   "explanation": "La guitarra clásica tiene seis cuerdas. Existen guitarras de doce cuerdas, pero son otro tipo de instrumento."
+  },
+  {
+   "id": "mus-003",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué compositor alemán siguió componiendo obras maestras después de quedarse sordo?",
+   "answers": [
+    "Johann Sebastian Bach",
+    "Johannes Brahms",
+    "Ludwig van Beethoven",
+    "Richard Wagner"
+   ],
+   "correct": 2,
+   "explanation": "Beethoven estaba prácticamente sordo cuando compuso su Novena sinfonía, estrenada en 1824."
+  },
+  {
+   "id": "mus-004",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién es conocido como «el Rey del Rock and Roll»?",
+   "answers": [
+    "Chuck Berry",
+    "Elvis Presley",
+    "Little Richard",
+    "Jerry Lee Lewis"
+   ],
+   "correct": 1,
+   "explanation": "Elvis Presley popularizó el rock and roll en los años cincuenta con canciones como «Jailhouse Rock»."
+  },
+  {
+   "id": "mus-005",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿A qué familia de instrumentos pertenece el violín?",
+   "answers": [
+    "Viento madera",
+    "Cuerda",
+    "Viento metal",
+    "Percusión"
+   ],
+   "correct": 1,
+   "explanation": "El violín es un instrumento de cuerda frotada, como la viola, el violonchelo y el contrabajo."
+  },
+  {
+   "id": "mus-006",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién era el cantante principal de Queen?",
+   "answers": [
+    "Brian May",
+    "Mick Jagger",
+    "Freddie Mercury",
+    "David Bowie"
+   ],
+   "correct": 2,
+   "explanation": "Freddie Mercury fue la voz de Queen y escribió canciones como «Bohemian Rhapsody». Brian May era el guitarrista."
+  },
+  {
+   "id": "mus-007",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántas notas tiene la escala musical do, re, mi, fa, sol, la, si?",
+   "answers": [
+    "5",
+    "7",
+    "8",
+    "12"
+   ],
+   "correct": 1,
+   "explanation": "La escala diatónica tiene siete notas; después se repite el do una octava más aguda."
+  },
+  {
+   "id": "mus-008",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué cantante es conocido como «el Rey del Pop»?",
+   "answers": [
+    "Prince",
+    "Michael Jackson",
+    "Elton John",
+    "Justin Timberlake"
+   ],
+   "correct": 1,
+   "explanation": "Michael Jackson triunfó con álbumes como «Thriller» y popularizó el famoso paso de baile llamado moonwalk."
+  },
+  {
+   "id": "mus-009",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué país nació el flamenco?",
+   "answers": [
+    "Portugal",
+    "México",
+    "Argentina",
+    "España"
+   ],
+   "correct": 3,
+   "explanation": "El flamenco nació en Andalucía y en 2010 la UNESCO lo declaró Patrimonio Cultural Inmaterial de la Humanidad."
+  },
+  {
+   "id": "mus-010",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué país nació el tango?",
+   "answers": [
+    "Argentina",
+    "Cuba",
+    "España",
+    "Brasil"
+   ],
+   "correct": 0,
+   "explanation": "El tango surgió a finales del siglo XIX en la región del Río de la Plata, en Buenos Aires y Montevideo."
+  },
+  {
+   "id": "mus-011",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué instrumento tiene teclas blancas y negras?",
+   "answers": [
+    "El arpa",
+    "El violonchelo",
+    "La flauta",
+    "El piano"
+   ],
+   "correct": 3,
+   "explanation": "En el piano, las teclas blancas corresponden a las notas naturales y las negras, a los sostenidos y bemoles."
+  },
+  {
+   "id": "mus-012",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué grupo sueco ganó Eurovisión en 1974 con la canción «Waterloo»?",
+   "answers": [
+    "Roxette",
+    "Ace of Base",
+    "Europe",
+    "ABBA"
+   ],
+   "correct": 3,
+   "explanation": "ABBA se lanzó a la fama mundial con «Waterloo» y después triunfó con canciones como «Dancing Queen»."
+  },
+  {
+   "id": "mus-013",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el conjunto de tambores y platillos que toca un solo músico en un grupo de rock?",
+   "answers": [
+    "Timbal",
+    "Batería",
+    "Xilófono",
+    "Pandereta"
+   ],
+   "correct": 1,
+   "explanation": "La batería suele incluir bombo, caja, toms y platillos, y marca el ritmo del grupo."
+  },
+  {
+   "id": "mus-014",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la voz femenina más aguda?",
+   "answers": [
+    "Contralto",
+    "Mezzosoprano",
+    "Tenor",
+    "Soprano"
+   ],
+   "correct": 3,
+   "explanation": "De más aguda a más grave, las voces femeninas son soprano, mezzosoprano y contralto. El tenor es una voz masculina."
+  },
+  {
+   "id": "mus-015",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué cantante colombiana interpreta «Hips Don't Lie»?",
+   "answers": [
+    "Karol G",
+    "Thalía",
+    "Shakira",
+    "Jennifer Lopez"
+   ],
+   "correct": 2,
+   "explanation": "Shakira, nacida en Barranquilla, publicó «Hips Don't Lie» en 2006 junto a Wyclef Jean."
+  },
+  {
+   "id": "mus-016",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué compositor escribió «Las cuatro estaciones»?",
+   "answers": [
+    "Antonio Vivaldi",
+    "Johann Sebastian Bach",
+    "Wolfgang Amadeus Mozart",
+    "Georg Friedrich Händel"
+   ],
+   "correct": 0,
+   "explanation": "Vivaldi, compositor veneciano del Barroco, publicó estos cuatro conciertos para violín en 1725."
+  },
+  {
+   "id": "mus-017",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué instrumento tradicional comparten Escocia y Galicia?",
+   "answers": [
+    "El arpa",
+    "El acordeón",
+    "El violín",
+    "La gaita"
+   ],
+   "correct": 3,
+   "explanation": "La gaita, con su bolsa de aire y sus tubos, es un símbolo musical tanto de Escocia como de Galicia y Asturias."
+  },
+  {
+   "id": "mus-018",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántas teclas tiene un piano moderno estándar?",
+   "answers": [
+    "88",
+    "76",
+    "85",
+    "96"
+   ],
+   "correct": 0,
+   "explanation": "Un piano estándar tiene 88 teclas: 52 blancas y 36 negras, que cubren algo más de siete octavas."
+  },
+  {
+   "id": "mus-019",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué ciudad nació Wolfgang Amadeus Mozart?",
+   "answers": [
+    "Viena",
+    "Bonn",
+    "Praga",
+    "Salzburgo"
+   ],
+   "correct": 3,
+   "explanation": "Mozart nació en Salzburgo en 1756 y murió en Viena en 1791. Bonn es la ciudad natal de Beethoven."
+  },
+  {
+   "id": "mus-020",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el álbum más vendido de Michael Jackson?",
+   "answers": [
+    "Bad",
+    "Off the Wall",
+    "Dangerous",
+    "Thriller"
+   ],
+   "correct": 3,
+   "explanation": "«Thriller» (1982) está considerado el álbum más vendido de la historia de la música."
+  },
+  {
+   "id": "mus-021",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué ópera de Georges Bizet transcurre en Sevilla?",
+   "answers": [
+    "Aida",
+    "La traviata",
+    "Carmen",
+    "Tosca"
+   ],
+   "correct": 2,
+   "explanation": "«Carmen» (1875) cuenta la historia de una cigarrera sevillana y contiene la famosa habanera «L'amour est un oiseau rebelle»."
+  },
+  {
+   "id": "mus-022",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué compositor español creó el «Concierto de Aranjuez»?",
+   "answers": [
+    "Manuel de Falla",
+    "Isaac Albéniz",
+    "Joaquín Rodrigo",
+    "Enrique Granados"
+   ],
+   "correct": 2,
+   "explanation": "Joaquín Rodrigo compuso este concierto para guitarra y orquesta en 1939. Su segundo movimiento es mundialmente famoso."
+  },
+  {
+   "id": "mus-023",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué banda grabó el álbum «The Dark Side of the Moon» (1973)?",
+   "answers": [
+    "Led Zeppelin",
+    "The Doors",
+    "Pink Floyd",
+    "Genesis"
+   ],
+   "correct": 2,
+   "explanation": "El álbum de Pink Floyd permaneció más de 900 semanas en la lista Billboard 200 de Estados Unidos."
+  },
+  {
+   "id": "mus-024",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué instrumento tocaba Paco de Lucía?",
+   "answers": [
+    "La guitarra",
+    "El piano",
+    "La bandurria",
+    "El violín"
+   ],
+   "correct": 0,
+   "explanation": "Paco de Lucía revolucionó la guitarra flamenca. Su rumba «Entre dos aguas» (1973) fue un gran éxito."
+  },
+  {
+   "id": "mus-025",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántas líneas tiene un pentagrama?",
+   "answers": [
+    "4",
+    "6",
+    "5",
+    "7"
+   ],
+   "correct": 2,
+   "explanation": "El pentagrama, del griego «penta» (cinco), tiene cinco líneas y cuatro espacios donde se escriben las notas."
+  },
+  {
+   "id": "mus-026",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué músico de jazz era conocido como «Satchmo»?",
+   "answers": [
+    "Miles Davis",
+    "Louis Armstrong",
+    "Duke Ellington",
+    "Dizzy Gillespie"
+   ],
+   "correct": 1,
+   "explanation": "Louis Armstrong, trompetista y cantante de Nueva Orleans, grabó éxitos como «What a Wonderful World»."
+  },
+  {
+   "id": "mus-027",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es el grupo U2?",
+   "answers": [
+    "Irlanda",
+    "Reino Unido",
+    "Australia",
+    "Estados Unidos"
+   ],
+   "correct": 0,
+   "explanation": "U2 se formó en Dublín en 1976. Su cantante, Bono, también es conocido por su activismo."
+  },
+  {
+   "id": "mus-028",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué compositor escribió el ballet «El lago de los cisnes»?",
+   "answers": [
+    "Piotr Chaikovski",
+    "Nikolái Rimski-Kórsakov",
+    "Serguéi Prokófiev",
+    "Ígor Stravinski"
+   ],
+   "correct": 0,
+   "explanation": "Chaikovski estrenó «El lago de los cisnes» en 1877. También compuso «El cascanueces» y «La bella durmiente»."
+  },
+  {
+   "id": "mus-029",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué género musical popularizó Bob Marley en todo el mundo?",
+   "answers": [
+    "Salsa",
+    "Reggae",
+    "Calipso",
+    "Bossa nova"
+   ],
+   "correct": 1,
+   "explanation": "El reggae nació en Jamaica a finales de los años sesenta. Bob Marley lo llevó al público internacional."
+  },
+  {
+   "id": "mus-030",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué indica la palabra «forte» en una partitura?",
+   "answers": [
+    "Que se toque suave",
+    "Que se toque rápido",
+    "Que se toque despacio",
+    "Que se toque fuerte"
+   ],
+   "correct": 3,
+   "explanation": "«Forte» (f) significa fuerte en italiano. Su contrario es «piano» (p), que significa suave."
+  },
+  {
+   "id": "mus-031",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué cantante británica publicó el álbum «21», con «Rolling in the Deep»?",
+   "answers": [
+    "Amy Winehouse",
+    "Duffy",
+    "Florence Welch",
+    "Adele"
+   ],
+   "correct": 3,
+   "explanation": "«21» (2011) de Adele ganó el Grammy al álbum del año y fue uno de los discos más vendidos de su década."
+  },
+  {
+   "id": "mus-032",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué instrumento tocaba Jimi Hendrix?",
+   "answers": [
+    "La guitarra eléctrica",
+    "El bajo",
+    "La batería",
+    "El teclado"
+   ],
+   "correct": 0,
+   "explanation": "Jimi Hendrix está considerado uno de los guitarristas más influyentes del rock. Tocaba con una guitarra para diestros invertida."
+  },
+  {
+   "id": "mus-033",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué compositor escribió «La Pasión según san Mateo»?",
+   "answers": [
+    "Georg Friedrich Händel",
+    "Georg Philipp Telemann",
+    "Ludwig van Beethoven",
+    "Johann Sebastian Bach"
+   ],
+   "correct": 3,
+   "explanation": "Bach compuso esta obra para la iglesia de Santo Tomás de Leipzig. Mendelssohn la recuperó en 1829, casi un siglo después."
+  },
+  {
+   "id": "mus-034",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la voz masculina más grave?",
+   "answers": [
+    "Barítono",
+    "Tenor",
+    "Bajo",
+    "Contratenor"
+   ],
+   "correct": 2,
+   "explanation": "De más aguda a más grave, las voces masculinas principales son tenor, barítono y bajo."
+  },
+  {
+   "id": "mus-035",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué grupo de rock es cantante Mick Jagger?",
+   "answers": [
+    "The Beatles",
+    "The Kinks",
+    "The Who",
+    "The Rolling Stones"
+   ],
+   "correct": 3,
+   "explanation": "The Rolling Stones se formaron en Londres en 1962 y son uno de los grupos de rock más longevos."
+  },
+  {
+   "id": "mus-036",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántas sinfonías completó Beethoven?",
+   "answers": [
+    "7",
+    "9",
+    "10",
+    "41"
+   ],
+   "correct": 1,
+   "explanation": "Beethoven completó nueve sinfonías. La Novena incluye el «Himno de la alegría», hoy himno de la Unión Europea. Mozart compuso 41."
+  },
+  {
+   "id": "mus-037",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué compositor gaditano escribió «El amor brujo»?",
+   "answers": [
+    "Isaac Albéniz",
+    "Enrique Granados",
+    "Manuel de Falla",
+    "Joaquín Turina"
+   ],
+   "correct": 2,
+   "explanation": "Manuel de Falla, nacido en Cádiz, compuso «El amor brujo», que incluye la famosa «Danza ritual del fuego»."
+  },
+  {
+   "id": "mus-038",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué compositor ruso escribió «La consagración de la primavera»?",
+   "answers": [
+    "Piotr Chaikovski",
+    "Serguéi Rachmáninov",
+    "Dmitri Shostakóvich",
+    "Ígor Stravinski"
+   ],
+   "correct": 3,
+   "explanation": "Su estreno en París en 1913 provocó un enorme escándalo por su ritmo y su coreografía rompedores."
+  },
+  {
+   "id": "mus-039",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué instrumentos forman un cuarteto de cuerda clásico?",
+   "answers": [
+    "Violín, viola, violonchelo y contrabajo",
+    "Dos violines y dos violonchelos",
+    "Violín, guitarra, viola y arpa",
+    "Dos violines, viola y violonchelo"
+   ],
+   "correct": 3,
+   "explanation": "El cuarteto de cuerda, con dos violines, viola y violonchelo, se consolidó con Haydn en el siglo XVIII."
+  },
+  {
+   "id": "mus-040",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quién compuso la ópera «La flauta mágica»?",
+   "answers": [
+    "Giuseppe Verdi",
+    "Richard Wagner",
+    "Wolfgang Amadeus Mozart",
+    "Gioachino Rossini"
+   ],
+   "correct": 2,
+   "explanation": "Mozart la estrenó en Viena en 1791, pocas semanas antes de morir. Incluye el aria de la Reina de la Noche."
+  },
+  {
+   "id": "mus-041",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué año se celebró el festival de Woodstock?",
+   "answers": [
+    "1969",
+    "1967",
+    "1971",
+    "1965"
+   ],
+   "correct": 0,
+   "explanation": "Woodstock reunió a cientos de miles de personas en agosto de 1969, con artistas como Jimi Hendrix y Janis Joplin."
+  },
+  {
+   "id": "mus-042",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué intervalo hay entre las notas do y sol ascendente?",
+   "answers": [
+    "Una cuarta justa",
+    "Una tercera mayor",
+    "Una quinta justa",
+    "Una sexta mayor"
+   ],
+   "correct": 2,
+   "explanation": "De do a sol hay cinco notas contando ambas (do, re, mi, fa, sol), así que el intervalo es una quinta."
+  },
+  {
+   "id": "mus-043",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué instrumento inventó el belga Adolphe Sax hacia 1840?",
+   "answers": [
+    "El clarinete",
+    "La tuba",
+    "El fagot",
+    "El saxofón"
+   ],
+   "correct": 3,
+   "explanation": "Adolphe Sax patentó el saxofón en 1846. Aunque es de metal, pertenece a la familia de viento madera por su lengüeta."
+  },
+  {
+   "id": "mus-044",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué compositor italiano escribió las óperas «Aida» y «La traviata»?",
+   "answers": [
+    "Giuseppe Verdi",
+    "Giacomo Puccini",
+    "Gioachino Rossini",
+    "Gaetano Donizetti"
+   ],
+   "correct": 0,
+   "explanation": "Giuseppe Verdi es uno de los grandes autores de ópera del siglo XIX. «Aida» se estrenó en El Cairo en 1871."
+  },
+  {
+   "id": "mus-045",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál era el nombre real de Freddie Mercury?",
+   "answers": [
+    "Reginald Dwight",
+    "David Jones",
+    "Farrokh Bulsara",
+    "Gordon Sumner"
+   ],
+   "correct": 2,
+   "explanation": "Freddie Mercury nació en Zanzíbar como Farrokh Bulsara. Los otros nombres son los reales de Elton John, David Bowie y Sting."
+  },
+  {
+   "id": "mus-046",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quién compuso el «Bolero» (1928)?",
+   "answers": [
+    "Claude Debussy",
+    "Erik Satie",
+    "Maurice Ravel",
+    "Georges Bizet"
+   ],
+   "correct": 2,
+   "explanation": "El «Bolero» de Ravel repite la misma melodía con un crescendo continuo durante unos 15 minutos."
+  },
+  {
+   "id": "mus-047",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué significa cantar «a cappella»?",
+   "answers": [
+    "Sin acompañamiento instrumental",
+    "Con acompañamiento de órgano",
+    "En voz muy baja",
+    "A dos voces"
+   ],
+   "correct": 0,
+   "explanation": "La expresión italiana significa «a la manera de la capilla», donde tradicionalmente se cantaba sin instrumentos."
+  },
+  {
+   "id": "mus-048",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántos tiempos tiene cada compás en una pieza escrita en 3/4?",
+   "answers": [
+    "4",
+    "2",
+    "3",
+    "6"
+   ],
+   "correct": 2,
+   "explanation": "En 3/4 cada compás tiene tres tiempos de negra. Es el compás típico del vals."
+  },
+  {
+   "id": "mus-049",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué grupo español publicó la canción «Entre dos tierras» en 1990?",
+   "answers": [
+    "Mecano",
+    "Los Secretos",
+    "Héroes del Silencio",
+    "Radio Futura"
+   ],
+   "correct": 2,
+   "explanation": "Héroes del Silencio, de Zaragoza, incluyó «Entre dos tierras» en su álbum «Senderos de traición»."
+  },
+  {
+   "id": "mus-050",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué cantautor publicó el álbum «Mediterráneo» en 1971?",
+   "answers": [
+    "Lluís Llach",
+    "Joaquín Sabina",
+    "Raimon",
+    "Joan Manuel Serrat"
+   ],
+   "correct": 3,
+   "explanation": "«Mediterráneo» es una de las canciones más conocidas de Joan Manuel Serrat, cantautor nacido en Barcelona en 1943."
+  }
+ ]
+}

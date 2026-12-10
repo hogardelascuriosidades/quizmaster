@@ -1,0 +1,757 @@
+{
+ "category": "geography",
+ "lang": "es",
+ "version": 1,
+ "questions": [
+  {
+   "id": "geo-001",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Australia?",
+   "answers": [
+    "Sídney",
+    "Melbourne",
+    "Canberra",
+    "Perth"
+   ],
+   "correct": 2,
+   "explanation": "Canberra se eligió como capital en 1908 como solución intermedia entre Sídney y Melbourne, que rivalizaban por serlo."
+  },
+  {
+   "id": "geo-002",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el río más largo de la península ibérica?",
+   "answers": [
+    "Ebro",
+    "Tajo",
+    "Duero",
+    "Guadalquivir"
+   ],
+   "correct": 1,
+   "explanation": "El Tajo recorre unos 1.000 km desde la sierra de Albarracín hasta Lisboa, donde desemboca en el océano Atlántico."
+  },
+  {
+   "id": "geo-003",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el océano más grande de la Tierra?",
+   "answers": [
+    "Atlántico",
+    "Índico",
+    "Pacífico",
+    "Ártico"
+   ],
+   "correct": 2,
+   "explanation": "El Pacífico cubre aproximadamente un tercio de la superficie del planeta, más que todas las tierras emergidas juntas."
+  },
+  {
+   "id": "geo-004",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Canadá?",
+   "answers": [
+    "Ottawa",
+    "Toronto",
+    "Montreal",
+    "Vancouver"
+   ],
+   "correct": 0,
+   "explanation": "Ottawa es la capital de Canadá desde 1857, aunque Toronto es la ciudad más poblada del país."
+  },
+  {
+   "id": "geo-005",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué continente se encuentra la mayor parte de Egipto?",
+   "answers": [
+    "África",
+    "Asia",
+    "Europa",
+    "Oceanía"
+   ],
+   "correct": 0,
+   "explanation": "Casi todo Egipto está en África; solo la península del Sinaí, al otro lado del canal de Suez, pertenece a Asia."
+  },
+  {
+   "id": "geo-006",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país tiene forma de bota en el mapa?",
+   "answers": [
+    "Italia",
+    "Grecia",
+    "Portugal",
+    "Croacia"
+   ],
+   "correct": 0,
+   "explanation": "La península itálica recuerda a una bota que parece dar una patada a la isla de Sicilia."
+  },
+  {
+   "id": "geo-007",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
+   "answers": [
+    "K2",
+    "Everest",
+    "Kangchenjunga",
+    "Aconcagua"
+   ],
+   "correct": 1,
+   "explanation": "El Everest, en la frontera entre Nepal y China, mide 8.849 metros según la medición conjunta publicada en 2020."
+  },
+  {
+   "id": "geo-008",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Japón?",
+   "answers": [
+    "Kioto",
+    "Tokio",
+    "Osaka",
+    "Hiroshima"
+   ],
+   "correct": 1,
+   "explanation": "Tokio es la capital de Japón desde 1868; antes la sede imperial estaba en Kioto."
+  },
+  {
+   "id": "geo-009",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el desierto cálido más grande del mundo?",
+   "answers": [
+    "Gobi",
+    "Kalahari",
+    "Atacama",
+    "Sáhara"
+   ],
+   "correct": 3,
+   "explanation": "El Sáhara ocupa unos 9 millones de km² en el norte de África. Si se cuentan los desiertos fríos, el mayor es la Antártida."
+  },
+  {
+   "id": "geo-010",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Portugal?",
+   "answers": [
+    "Oporto",
+    "Lisboa",
+    "Coímbra",
+    "Braga"
+   ],
+   "correct": 1,
+   "explanation": "Lisboa, a orillas del estuario del Tajo, es una de las capitales más antiguas de Europa occidental."
+  },
+  {
+   "id": "geo-011",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el país más extenso del mundo?",
+   "answers": [
+    "Canadá",
+    "China",
+    "Rusia",
+    "Estados Unidos"
+   ],
+   "correct": 2,
+   "explanation": "Rusia supera los 17 millones de km², casi el doble que Canadá, el segundo país más extenso."
+  },
+  {
+   "id": "geo-012",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país lleva una hoja de arce roja en su bandera?",
+   "answers": [
+    "Canadá",
+    "Suiza",
+    "Austria",
+    "Noruega"
+   ],
+   "correct": 0,
+   "explanation": "La hoja de arce es símbolo de Canadá y aparece en su bandera desde 1965."
+  },
+  {
+   "id": "geo-013",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué ciudad se encuentra la Torre Eiffel?",
+   "answers": [
+    "Lyon",
+    "Marsella",
+    "París",
+    "Bruselas"
+   ],
+   "correct": 2,
+   "explanation": "La Torre Eiffel se construyó en París para la Exposición Universal de 1889."
+  },
+  {
+   "id": "geo-014",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué río atraviesa la ciudad de Londres?",
+   "answers": [
+    "Sena",
+    "Danubio",
+    "Rin",
+    "Támesis"
+   ],
+   "correct": 3,
+   "explanation": "El Támesis cruza Londres y desemboca en el mar del Norte. El Sena es el río de París."
+  },
+  {
+   "id": "geo-015",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Argentina?",
+   "answers": [
+    "Buenos Aires",
+    "Córdoba",
+    "Rosario",
+    "Montevideo"
+   ],
+   "correct": 0,
+   "explanation": "Buenos Aires está a orillas del Río de la Plata. Montevideo, en la otra orilla, es la capital de Uruguay."
+  },
+  {
+   "id": "geo-016",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué dos océanos une el canal de Panamá?",
+   "answers": [
+    "El Atlántico y el Índico",
+    "El Pacífico y el Índico",
+    "El Atlántico y el Pacífico",
+    "El Ártico y el Atlántico"
+   ],
+   "correct": 2,
+   "explanation": "El canal de Panamá, inaugurado en 1914, permite a los barcos pasar del Atlántico al Pacífico sin rodear Sudamérica."
+  },
+  {
+   "id": "geo-017",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Marruecos?",
+   "answers": [
+    "Rabat",
+    "Casablanca",
+    "Marrakech",
+    "Fez"
+   ],
+   "correct": 0,
+   "explanation": "Rabat es la capital política de Marruecos, aunque Casablanca es su ciudad más grande y su centro económico."
+  },
+  {
+   "id": "geo-018",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Turquía?",
+   "answers": [
+    "Estambul",
+    "Ankara",
+    "Esmirna",
+    "Antalya"
+   ],
+   "correct": 1,
+   "explanation": "Ankara es la capital de Turquía desde 1923. Estambul es la ciudad más poblada, pero no la capital."
+  },
+  {
+   "id": "geo-019",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué estrecho separa España de Marruecos?",
+   "answers": [
+    "Estrecho del Bósforo",
+    "Estrecho de Magallanes",
+    "Estrecho de Gibraltar",
+    "Estrecho de Ormuz"
+   ],
+   "correct": 2,
+   "explanation": "El estrecho de Gibraltar une el Mediterráneo con el Atlántico y en su punto más estrecho mide unos 14 km."
+  },
+  {
+   "id": "geo-020",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el lago más profundo del mundo?",
+   "answers": [
+    "Tanganica",
+    "Baikal",
+    "Superior",
+    "Titicaca"
+   ],
+   "correct": 1,
+   "explanation": "El lago Baikal, en Siberia, alcanza unos 1.640 metros de profundidad y guarda cerca de una quinta parte del agua dulce superficial del planeta."
+  },
+  {
+   "id": "geo-021",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Nueva Zelanda?",
+   "answers": [
+    "Auckland",
+    "Christchurch",
+    "Queenstown",
+    "Wellington"
+   ],
+   "correct": 3,
+   "explanation": "Wellington, en el extremo sur de la Isla Norte, es la capital desde 1865. Auckland es la ciudad más poblada."
+  },
+  {
+   "id": "geo-022",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué mar desemboca el río Danubio?",
+   "answers": [
+    "Mar Báltico",
+    "Mar Adriático",
+    "Mar del Norte",
+    "Mar Negro"
+   ],
+   "correct": 3,
+   "explanation": "El Danubio nace en la Selva Negra alemana y desemboca en el mar Negro formando un gran delta entre Rumanía y Ucrania."
+  },
+  {
+   "id": "geo-023",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué cordillera separa la península ibérica del resto de Europa?",
+   "answers": [
+    "Alpes",
+    "Cordillera Cantábrica",
+    "Sistema Central",
+    "Pirineos"
+   ],
+   "correct": 3,
+   "explanation": "Los Pirineos se extienden unos 430 km entre el mar Cantábrico y el Mediterráneo, a lo largo de la frontera entre España y Francia."
+  },
+  {
+   "id": "geo-024",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el país más pequeño del mundo?",
+   "answers": [
+    "Mónaco",
+    "San Marino",
+    "Ciudad del Vaticano",
+    "Liechtenstein"
+   ],
+   "correct": 2,
+   "explanation": "La Ciudad del Vaticano, dentro de Roma, mide unos 0,44 km². Mónaco es el segundo más pequeño."
+  },
+  {
+   "id": "geo-025",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Brasil?",
+   "answers": [
+    "Río de Janeiro",
+    "Brasilia",
+    "São Paulo",
+    "Salvador"
+   ],
+   "correct": 1,
+   "explanation": "Brasilia se construyó en el interior del país y se inauguró como capital en 1960, sustituyendo a Río de Janeiro."
+  },
+  {
+   "id": "geo-026",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál de estos países no tiene salida al mar?",
+   "answers": [
+    "Chile",
+    "Perú",
+    "Bolivia",
+    "Ecuador"
+   ],
+   "correct": 2,
+   "explanation": "Bolivia perdió su costa en la guerra del Pacífico (1879-1884) y desde entonces no tiene salida al mar."
+  },
+  {
+   "id": "geo-027",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la isla más grande del mundo?",
+   "answers": [
+    "Groenlandia",
+    "Nueva Guinea",
+    "Borneo",
+    "Madagascar"
+   ],
+   "correct": 0,
+   "explanation": "Groenlandia tiene unos 2,1 millones de km². Australia es mayor, pero se considera un continente."
+  },
+  {
+   "id": "geo-028",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el río más caudaloso del mundo?",
+   "answers": [
+    "Amazonas",
+    "Nilo",
+    "Yangtsé",
+    "Misisipi"
+   ],
+   "correct": 0,
+   "explanation": "El Amazonas vierte al océano más agua que los siguientes siete ríos más caudalosos juntos."
+  },
+  {
+   "id": "geo-029",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué ciudad tienen su sede el Gobierno y el Parlamento de Suiza?",
+   "answers": [
+    "Zúrich",
+    "Ginebra",
+    "Basilea",
+    "Berna"
+   ],
+   "correct": 3,
+   "explanation": "Berna es la «ciudad federal» de Suiza, donde se reúnen el Gobierno y el Parlamento, aunque Zúrich es la ciudad más grande."
+  },
+  {
+   "id": "geo-030",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene un cedro en el centro de su bandera?",
+   "answers": [
+    "Líbano",
+    "Siria",
+    "Jordania",
+    "Chipre"
+   ],
+   "correct": 0,
+   "explanation": "El cedro del Líbano simboliza la longevidad y la fortaleza, y aparece entre dos franjas rojas en la bandera libanesa."
+  },
+  {
+   "id": "geo-031",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene la única bandera nacional que no tiene forma de cuadrilátero?",
+   "answers": [
+    "Suiza",
+    "Nepal",
+    "Bután",
+    "Ciudad del Vaticano"
+   ],
+   "correct": 1,
+   "explanation": "La bandera de Nepal está formada por dos triángulos superpuestos que representan las cumbres del Himalaya."
+  },
+  {
+   "id": "geo-032",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué dos países comparten la frontera terrestre más larga del mundo?",
+   "answers": [
+    "Rusia y China",
+    "Canadá y Estados Unidos",
+    "Rusia y Kazajistán",
+    "Chile y Argentina"
+   ],
+   "correct": 1,
+   "explanation": "La frontera entre Canadá y Estados Unidos mide casi 9.000 km si se incluye la de Alaska."
+  },
+  {
+   "id": "geo-033",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Kenia?",
+   "answers": [
+    "Mombasa",
+    "Kampala",
+    "Adís Abeba",
+    "Nairobi"
+   ],
+   "correct": 3,
+   "explanation": "Nairobi es la capital de Kenia. Kampala es la capital de Uganda y Adís Abeba la de Etiopía."
+  },
+  {
+   "id": "geo-034",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país sudamericano toma su nombre de la línea imaginaria que lo atraviesa?",
+   "answers": [
+    "Colombia",
+    "Perú",
+    "Ecuador",
+    "Venezuela"
+   ],
+   "correct": 2,
+   "explanation": "La línea del ecuador cruza el país muy cerca de Quito, su capital, y le dio nombre en 1830."
+  },
+  {
+   "id": "geo-035",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué continente se encuentra el desierto de Atacama?",
+   "answers": [
+    "África",
+    "América del Sur",
+    "Asia",
+    "Oceanía"
+   ],
+   "correct": 1,
+   "explanation": "El desierto de Atacama, en el norte de Chile, es el desierto no polar más seco del mundo."
+  },
+  {
+   "id": "geo-036",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Kazajistán?",
+   "answers": [
+    "Astaná",
+    "Almaty",
+    "Taskent",
+    "Biskek"
+   ],
+   "correct": 0,
+   "explanation": "Astaná es la capital desde 1997, cuando sustituyó a Almaty. Entre 2019 y 2022 se llamó Nursultán."
+  },
+  {
+   "id": "geo-037",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la montaña más alta de África?",
+   "answers": [
+    "Monte Kenia",
+    "Monte Stanley",
+    "Kilimanjaro",
+    "Toubkal"
+   ],
+   "correct": 2,
+   "explanation": "El Kilimanjaro, en Tanzania, es un volcán de 5.895 metros y la cumbre más alta del continente africano."
+  },
+  {
+   "id": "geo-038",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Myanmar (Birmania)?",
+   "answers": [
+    "Rangún",
+    "Naipyidó",
+    "Mandalay",
+    "Bangkok"
+   ],
+   "correct": 1,
+   "explanation": "Naipyidó sustituyó a Rangún como capital entre 2005 y 2006. Bangkok es la capital de Tailandia."
+  },
+  {
+   "id": "geo-039",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país abarca más husos horarios contando sus territorios de ultramar?",
+   "answers": [
+    "Francia",
+    "Rusia",
+    "Estados Unidos",
+    "Reino Unido"
+   ],
+   "correct": 0,
+   "explanation": "Gracias a territorios como la Polinesia Francesa o Nueva Caledonia, Francia abarca 12 husos horarios; Rusia tiene 11."
+  },
+  {
+   "id": "geo-040",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Bután?",
+   "answers": [
+    "Katmandú",
+    "Timbu",
+    "Daca",
+    "Paro"
+   ],
+   "correct": 1,
+   "explanation": "Timbu es la capital de Bután. Katmandú es la capital de Nepal y Daca la de Bangladés."
+  },
+  {
+   "id": "geo-041",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué río forma buena parte de la frontera entre Estados Unidos y México?",
+   "answers": [
+    "Río Bravo",
+    "Río Colorado",
+    "Río Misisipi",
+    "Río Pecos"
+   ],
+   "correct": 0,
+   "explanation": "El río Bravo, llamado Río Grande en Estados Unidos, marca unos 2.000 km de la frontera entre ambos países."
+  },
+  {
+   "id": "geo-042",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es el lago más grande de África?",
+   "answers": [
+    "Lago Tanganica",
+    "Lago Victoria",
+    "Lago Malaui",
+    "Lago Chad"
+   ],
+   "correct": 1,
+   "explanation": "El lago Victoria, compartido por Uganda, Kenia y Tanzania, tiene unos 68.000 km² y es una de las fuentes del Nilo."
+  },
+  {
+   "id": "geo-043",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Mongolia?",
+   "answers": [
+    "Astaná",
+    "Biskek",
+    "Hohhot",
+    "Ulán Bator"
+   ],
+   "correct": 3,
+   "explanation": "Ulán Bator concentra casi la mitad de la población de Mongolia y es una de las capitales más frías del mundo."
+  },
+  {
+   "id": "geo-044",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país está completamente rodeado por Sudáfrica?",
+   "answers": [
+    "Lesoto",
+    "Esuatini",
+    "Botsuana",
+    "Namibia"
+   ],
+   "correct": 0,
+   "explanation": "Lesoto es un enclave rodeado por completo por Sudáfrica. Esuatini, en cambio, también limita con Mozambique."
+  },
+  {
+   "id": "geo-045",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué país se encuentra el salar de Uyuni, el mayor desierto de sal del mundo?",
+   "answers": [
+    "Chile",
+    "Argentina",
+    "Perú",
+    "Bolivia"
+   ],
+   "correct": 3,
+   "explanation": "El salar de Uyuni, en el altiplano boliviano, ocupa más de 10.000 km² a unos 3.650 metros de altitud."
+  },
+  {
+   "id": "geo-046",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué estrecho separa Asia de América?",
+   "answers": [
+    "Estrecho de Magallanes",
+    "Estrecho de Malaca",
+    "Estrecho de Ormuz",
+    "Estrecho de Bering"
+   ],
+   "correct": 3,
+   "explanation": "El estrecho de Bering separa Rusia de Alaska; en su punto más estrecho mide unos 82 km."
+  },
+  {
+   "id": "geo-047",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es el río más largo de Europa?",
+   "answers": [
+    "Danubio",
+    "Dniéper",
+    "Volga",
+    "Rin"
+   ],
+   "correct": 2,
+   "explanation": "El Volga recorre unos 3.500 km por Rusia y desemboca en el mar Caspio."
+  },
+  {
+   "id": "geo-048",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿De qué país es capital Uagadugú?",
+   "answers": [
+    "Malí",
+    "Burkina Faso",
+    "Níger",
+    "Senegal"
+   ],
+   "correct": 1,
+   "explanation": "Uagadugú es la capital de Burkina Faso. Las capitales de Malí, Níger y Senegal son Bamako, Niamey y Dakar."
+  },
+  {
+   "id": "geo-049",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es el segundo país más extenso de América del Sur?",
+   "answers": [
+    "Perú",
+    "Colombia",
+    "Bolivia",
+    "Argentina"
+   ],
+   "correct": 3,
+   "explanation": "Argentina, con unos 2,8 millones de km², es el segundo país más grande de Sudamérica, después de Brasil."
+  },
+  {
+   "id": "geo-050",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país muestra un fusil en su bandera?",
+   "answers": [
+    "Angola",
+    "Mozambique",
+    "Zimbabue",
+    "Zambia"
+   ],
+   "correct": 1,
+   "explanation": "La bandera de Mozambique muestra un fusil AK-47 cruzado con una azada sobre un libro, símbolos de defensa, trabajo y educación."
+  }
+ ]
+}

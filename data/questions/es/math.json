@@ -1,0 +1,757 @@
+{
+ "category": "math",
+ "lang": "es",
+ "version": 1,
+ "questions": [
+  {
+   "id": "mat-001",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuánto es 7 × 8?",
+   "answers": [
+    "56",
+    "54",
+    "48",
+    "64"
+   ],
+   "correct": 0,
+   "explanation": "7 × 8 = 56. Un truco: 5, 6, 7, 8 → 56 = 7 × 8."
+  },
+  {
+   "id": "mat-002",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la raíz cuadrada de 81?",
+   "answers": [
+    "9",
+    "8",
+    "7",
+    "18"
+   ],
+   "correct": 0,
+   "explanation": "La raíz cuadrada de 81 es 9, porque 9 × 9 = 81."
+  },
+  {
+   "id": "mat-003",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos lados tiene un hexágono?",
+   "answers": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 1,
+   "explanation": "El prefijo griego «hexa» significa seis. Las celdas de los panales de abejas tienen forma hexagonal."
+  },
+  {
+   "id": "mat-004",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuánto es el 50 % de 120?",
+   "answers": [
+    "50",
+    "70",
+    "60",
+    "24"
+   ],
+   "correct": 2,
+   "explanation": "El 50 % es la mitad: 120 ÷ 2 = 60."
+  },
+  {
+   "id": "mat-005",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué número sigue en la serie 2, 4, 6, 8…?",
+   "answers": [
+    "12",
+    "10",
+    "9",
+    "16"
+   ],
+   "correct": 1,
+   "explanation": "Es la serie de los números pares: cada número suma 2 al anterior, así que después de 8 viene 10."
+  },
+  {
+   "id": "mat-006",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos grados suman los ángulos interiores de un triángulo?",
+   "answers": [
+    "90°",
+    "360°",
+    "270°",
+    "180°"
+   ],
+   "correct": 3,
+   "explanation": "En cualquier triángulo plano, los tres ángulos interiores suman siempre 180°."
+  },
+  {
+   "id": "mat-007",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos minutos hay en dos horas y media?",
+   "answers": [
+    "130",
+    "120",
+    "150",
+    "250"
+   ],
+   "correct": 2,
+   "explanation": "Dos horas son 120 minutos y media hora son 30: en total, 150 minutos."
+  },
+  {
+   "id": "mat-008",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el número primo más pequeño?",
+   "answers": [
+    "1",
+    "3",
+    "2",
+    "0"
+   ],
+   "correct": 2,
+   "explanation": "El 2 es el primer número primo y el único primo par. El 1 no se considera primo porque solo tiene un divisor."
+  },
+  {
+   "id": "mat-009",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuánto es 15 + 27?",
+   "answers": [
+    "32",
+    "42",
+    "43",
+    "52"
+   ],
+   "correct": 1,
+   "explanation": "15 + 27 = 42: 15 + 25 = 40 y se suman los 2 que faltan."
+  },
+  {
+   "id": "mat-010",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos centímetros tiene un metro?",
+   "answers": [
+    "10",
+    "1.000",
+    "50",
+    "100"
+   ],
+   "correct": 3,
+   "explanation": "Un metro tiene 100 centímetros y 1.000 milímetros."
+  },
+  {
+   "id": "mat-011",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "Si tienes tres docenas de huevos, ¿cuántos huevos tienes?",
+   "answers": [
+    "30",
+    "36",
+    "33",
+    "24"
+   ],
+   "correct": 1,
+   "explanation": "Una docena son 12 unidades, así que tres docenas son 3 × 12 = 36."
+  },
+  {
+   "id": "mat-012",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué número representa la letra X en números romanos?",
+   "answers": [
+    "5",
+    "10",
+    "50",
+    "100"
+   ],
+   "correct": 1,
+   "explanation": "En números romanos, X vale 10, V vale 5, L vale 50 y C vale 100."
+  },
+  {
+   "id": "mat-013",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuánto es 100 dividido entre 4?",
+   "answers": [
+    "20",
+    "40",
+    "24",
+    "25"
+   ],
+   "correct": 3,
+   "explanation": "100 ÷ 4 = 25, porque 4 × 25 = 100. Dividir entre 4 es lo mismo que calcular la mitad de la mitad."
+  },
+  {
+   "id": "mat-014",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama un polígono de ocho lados?",
+   "answers": [
+    "Hexágono",
+    "Heptágono",
+    "Decágono",
+    "Octógono"
+   ],
+   "correct": 3,
+   "explanation": "El octógono tiene ocho lados, como las señales de stop. El heptágono tiene siete y el decágono, diez."
+  },
+  {
+   "id": "mat-015",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "Si hoy es lunes, ¿qué día será dentro de tres días?",
+   "answers": [
+    "Miércoles",
+    "Viernes",
+    "Jueves",
+    "Martes"
+   ],
+   "correct": 2,
+   "explanation": "Contando desde el lunes: martes (1), miércoles (2) y jueves (3)."
+  },
+  {
+   "id": "mat-016",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuánto es 9 al cuadrado?",
+   "answers": [
+    "18",
+    "81",
+    "72",
+    "99"
+   ],
+   "correct": 1,
+   "explanation": "Elevar al cuadrado es multiplicar un número por sí mismo: 9 × 9 = 81."
+  },
+  {
+   "id": "mat-017",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el resultado de 3 + 4 × 2?",
+   "answers": [
+    "14",
+    "10",
+    "24",
+    "11"
+   ],
+   "correct": 3,
+   "explanation": "La multiplicación se hace antes que la suma: 4 × 2 = 8 y luego 3 + 8 = 11."
+  },
+  {
+   "id": "mat-018",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué número sigue en la serie 1, 1, 2, 3, 5, 8…?",
+   "answers": [
+    "13",
+    "11",
+    "12",
+    "16"
+   ],
+   "correct": 0,
+   "explanation": "Es la sucesión de Fibonacci: cada número es la suma de los dos anteriores, así que 5 + 8 = 13."
+  },
+  {
+   "id": "mat-019",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuánto es el 15 % de 200?",
+   "answers": [
+    "15",
+    "20",
+    "35",
+    "30"
+   ],
+   "correct": 3,
+   "explanation": "El 10 % de 200 es 20 y el 5 % es 10; juntos, el 15 % es 30."
+  },
+  {
+   "id": "mat-020",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "Un tren recorre 240 km en 3 horas. ¿Cuál es su velocidad media?",
+   "answers": [
+    "60 km/h",
+    "80 km/h",
+    "90 km/h",
+    "72 km/h"
+   ],
+   "correct": 1,
+   "explanation": "La velocidad media es la distancia dividida entre el tiempo: 240 ÷ 3 = 80 km/h."
+  },
+  {
+   "id": "mat-021",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el valor del número pi redondeado a dos decimales?",
+   "answers": [
+    "3,41",
+    "3,14",
+    "3,16",
+    "2,72"
+   ],
+   "correct": 1,
+   "explanation": "Pi es la relación entre la circunferencia y el diámetro de un círculo: 3,14159… El 2,72 es el número e redondeado."
+  },
+  {
+   "id": "mat-022",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántas diagonales tiene un pentágono?",
+   "answers": [
+    "10",
+    "5",
+    "3",
+    "4"
+   ],
+   "correct": 1,
+   "explanation": "Un polígono de n lados tiene n × (n − 3) ÷ 2 diagonales: 5 × 2 ÷ 2 = 5. Juntas forman una estrella de cinco puntas."
+  },
+  {
+   "id": "mat-023",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué número sigue en la serie 2, 6, 18, 54…?",
+   "answers": [
+    "108",
+    "72",
+    "162",
+    "216"
+   ],
+   "correct": 2,
+   "explanation": "Cada número se multiplica por 3: 54 × 3 = 162."
+  },
+  {
+   "id": "mat-024",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuánto es 2 elevado a 10?",
+   "answers": [
+    "1.000",
+    "512",
+    "2.048",
+    "1.024"
+   ],
+   "correct": 3,
+   "explanation": "2¹⁰ = 1.024. Por eso en informática un kilobyte se ha usado a menudo como 1.024 bytes."
+  },
+  {
+   "id": "mat-025",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el mínimo común múltiplo de 4 y 6?",
+   "answers": [
+    "24",
+    "2",
+    "10",
+    "12"
+   ],
+   "correct": 3,
+   "explanation": "Los múltiplos de 4 son 4, 8, 12… y los de 6 son 6, 12… El primero que comparten es el 12."
+  },
+  {
+   "id": "mat-026",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "Un producto cuesta 80 € y tiene un 25 % de descuento. ¿Cuánto pagas?",
+   "answers": [
+    "55 €",
+    "60 €",
+    "65 €",
+    "75 €"
+   ],
+   "correct": 1,
+   "explanation": "El 25 % de 80 es 20, así que pagas 80 − 20 = 60 €."
+  },
+  {
+   "id": "mat-027",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos segundos tiene una hora?",
+   "answers": [
+    "360",
+    "3.600",
+    "6.000",
+    "1.800"
+   ],
+   "correct": 1,
+   "explanation": "Una hora tiene 60 minutos de 60 segundos cada uno: 60 × 60 = 3.600 segundos."
+  },
+  {
+   "id": "mat-028",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué año representa el número romano MCMXCIX?",
+   "answers": [
+    "1899",
+    "1999",
+    "1949",
+    "2001"
+   ],
+   "correct": 1,
+   "explanation": "M = 1.000, CM = 900, XC = 90 e IX = 9. En total, 1.999."
+  },
+  {
+   "id": "mat-029",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el área de un rectángulo de 7 cm por 5 cm?",
+   "answers": [
+    "35 cm²",
+    "24 cm²",
+    "12 cm²",
+    "30 cm²"
+   ],
+   "correct": 0,
+   "explanation": "El área de un rectángulo es base por altura: 7 × 5 = 35 cm². El 24 sería su perímetro, en centímetros."
+  },
+  {
+   "id": "mat-030",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "Si 5 máquinas hacen 5 piezas en 5 minutos, ¿cuánto tardan 100 máquinas en hacer 100 piezas?",
+   "answers": [
+    "100 minutos",
+    "5 minutos",
+    "20 minutos",
+    "1 minuto"
+   ],
+   "correct": 1,
+   "explanation": "Cada máquina tarda 5 minutos en hacer una pieza. Con 100 máquinas trabajando a la vez, hacen 100 piezas en esos mismos 5 minutos."
+  },
+  {
+   "id": "mat-031",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el doble de la mitad de 30?",
+   "answers": [
+    "15",
+    "60",
+    "45",
+    "30"
+   ],
+   "correct": 3,
+   "explanation": "La mitad de 30 es 15 y el doble de 15 vuelve a ser 30."
+  },
+  {
+   "id": "mat-032",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos números primos hay entre 1 y 20?",
+   "answers": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "Son 2, 3, 5, 7, 11, 13, 17 y 19: ocho números primos."
+  },
+  {
+   "id": "mat-033",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "Un padre tiene 40 años y su hijo 10. ¿Dentro de cuántos años el padre tendrá el doble de edad que su hijo?",
+   "answers": [
+    "10",
+    "20",
+    "15",
+    "30"
+   ],
+   "correct": 1,
+   "explanation": "Dentro de 20 años el padre tendrá 60 y el hijo 30, justo la mitad. La diferencia de edad, 30 años, nunca cambia."
+  },
+  {
+   "id": "mat-034",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuánto suman los ángulos interiores de un cuadrilátero?",
+   "answers": [
+    "180°",
+    "540°",
+    "360°",
+    "270°"
+   ],
+   "correct": 2,
+   "explanation": "Un cuadrilátero se puede dividir en dos triángulos con una diagonal: 2 × 180° = 360°."
+  },
+  {
+   "id": "mat-035",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuánto es la mitad de un cuarto?",
+   "answers": [
+    "Un octavo",
+    "Un medio",
+    "Un sexto",
+    "Dos cuartos"
+   ],
+   "correct": 0,
+   "explanation": "La mitad de 1/4 es 1/4 ÷ 2 = 1/8."
+  },
+  {
+   "id": "mat-036",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "Un bate y una pelota cuestan 1,10 € en total. El bate cuesta 1 € más que la pelota. ¿Cuánto cuesta la pelota?",
+   "answers": [
+    "0,05 €",
+    "0,10 €",
+    "0,01 €",
+    "0,15 €"
+   ],
+   "correct": 0,
+   "explanation": "Si la pelota costara 0,10 €, el bate costaría 1,10 € y el total sería 1,20 €. Con 0,05 €, el bate cuesta 1,05 € y el total, 1,10 €."
+  },
+  {
+   "id": "mat-037",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántos ceros tiene un billón en español?",
+   "answers": [
+    "9",
+    "6",
+    "12",
+    "15"
+   ],
+   "correct": 2,
+   "explanation": "En español un billón es un millón de millones (12 ceros). El «billion» inglés equivale a mil millones (9 ceros)."
+  },
+  {
+   "id": "mat-038",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuánto suman todos los números enteros del 1 al 100?",
+   "answers": [
+    "5.000",
+    "5.050",
+    "10.100",
+    "4.950"
+   ],
+   "correct": 1,
+   "explanation": "Se pueden emparejar 1 + 100, 2 + 99… : son 50 parejas que suman 101, y 50 × 101 = 5.050."
+  },
+  {
+   "id": "mat-039",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántas aristas tiene un cubo?",
+   "answers": [
+    "8",
+    "6",
+    "12",
+    "24"
+   ],
+   "correct": 2,
+   "explanation": "Un cubo tiene 6 caras, 8 vértices y 12 aristas."
+  },
+  {
+   "id": "mat-040",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué número sigue en la serie 1, 4, 9, 16, 25…?",
+   "answers": [
+    "30",
+    "49",
+    "35",
+    "36"
+   ],
+   "correct": 3,
+   "explanation": "Son los cuadrados perfectos: 1², 2², 3², 4², 5²… El siguiente es 6² = 36."
+  },
+  {
+   "id": "mat-041",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "Un nenúfar duplica su tamaño cada día y tarda 30 días en cubrir un lago entero. ¿Qué día cubría la mitad del lago?",
+   "answers": [
+    "El día 15",
+    "El día 29",
+    "El día 20",
+    "El día 28"
+   ],
+   "correct": 1,
+   "explanation": "Como se duplica cada día, si el día 30 cubre todo el lago, el día anterior cubría exactamente la mitad."
+  },
+  {
+   "id": "mat-042",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es el primer número primo mayor que 31?",
+   "answers": [
+    "33",
+    "37",
+    "35",
+    "39"
+   ],
+   "correct": 1,
+   "explanation": "33 = 3 × 11, 35 = 5 × 7 y 39 = 3 × 13. El 37 solo es divisible por 1 y por sí mismo."
+  },
+  {
+   "id": "mat-043",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿De cuántas formas distintas se pueden ordenar 4 libros diferentes en una estantería?",
+   "answers": [
+    "24",
+    "16",
+    "12",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "Hay 4 opciones para el primer hueco, 3 para el segundo, 2 para el tercero y 1 para el último: 4 × 3 × 2 × 1 = 24."
+  },
+  {
+   "id": "mat-044",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "Al lanzar dos dados normales, ¿qué suma es la más probable?",
+   "answers": [
+    "6",
+    "8",
+    "12",
+    "7"
+   ],
+   "correct": 3,
+   "explanation": "El 7 se puede obtener de 6 maneras (1+6, 2+5, 3+4, 4+3, 5+2, 6+1) de las 36 posibles, más que cualquier otra suma."
+  },
+  {
+   "id": "mat-045",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué probabilidad hay de sacar cara dos veces seguidas al lanzar una moneda?",
+   "answers": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "1/8"
+   ],
+   "correct": 2,
+   "explanation": "Cada lanzamiento tiene probabilidad 1/2 de salir cara. Para dos seguidas: 1/2 × 1/2 = 1/4."
+  },
+  {
+   "id": "mat-046",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "En una carrera adelantas al corredor que va segundo. ¿En qué posición vas ahora?",
+   "answers": [
+    "Primero",
+    "Tercero",
+    "Segundo",
+    "Último"
+   ],
+   "correct": 2,
+   "explanation": "Si adelantas al segundo, ocupas su lugar: vas segundo. Para ir primero tendrías que adelantar al primero."
+  },
+  {
+   "id": "mat-047",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuánto es 0,1 + 0,2 × 10?",
+   "answers": [
+    "3",
+    "1,2",
+    "0,3",
+    "2,1"
+   ],
+   "correct": 3,
+   "explanation": "Primero se multiplica: 0,2 × 10 = 2. Después se suma: 0,1 + 2 = 2,1."
+  },
+  {
+   "id": "mat-048",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué número sigue en la serie 3, 7, 15, 31…?",
+   "answers": [
+    "47",
+    "63",
+    "62",
+    "64"
+   ],
+   "correct": 1,
+   "explanation": "Cada número es el doble del anterior más uno: 31 × 2 + 1 = 63."
+  },
+  {
+   "id": "mat-049",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué ángulo forman las agujas de un reloj a las 3:30?",
+   "answers": [
+    "75°",
+    "90°",
+    "60°",
+    "105°"
+   ],
+   "correct": 0,
+   "explanation": "El minutero está en el 6 (180°). La aguja horaria está a medio camino entre el 3 y el 4 (105°). La diferencia es 75°."
+  },
+  {
+   "id": "mat-050",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántos cuadrados de cualquier tamaño hay en un tablero de ajedrez de 8 × 8?",
+   "answers": [
+    "64",
+    "204",
+    "100",
+    "196"
+   ],
+   "correct": 1,
+   "explanation": "Hay 64 cuadrados de 1 × 1, 49 de 2 × 2, 36 de 3 × 3… hasta 1 de 8 × 8. La suma de 1² a 8² es 204."
+  }
+ ]
+}

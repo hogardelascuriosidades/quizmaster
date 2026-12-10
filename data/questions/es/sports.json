@@ -1,0 +1,757 @@
+{
+ "category": "sports",
+ "lang": "es",
+ "version": 1,
+ "questions": [
+  {
+   "id": "dep-001",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos jugadores tiene cada equipo de fútbol en el campo al empezar un partido?",
+   "answers": [
+    "10",
+    "9",
+    "12",
+    "11"
+   ],
+   "correct": 3,
+   "explanation": "Cada equipo alinea 11 jugadores, uno de ellos portero. Si un equipo se queda con menos de 7, el partido no puede continuar."
+  },
+  {
+   "id": "dep-002",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cada cuántos años se celebran normalmente los Juegos Olímpicos de verano?",
+   "answers": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "correct": 1,
+   "explanation": "Se celebran cada cuatro años. Por la pandemia, los Juegos de Tokio 2020 se disputaron excepcionalmente en 2021."
+  },
+  {
+   "id": "dep-003",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué deporte se golpea un volante con una raqueta?",
+   "answers": [
+    "Bádminton",
+    "Tenis",
+    "Squash",
+    "Pádel"
+   ],
+   "correct": 0,
+   "explanation": "En el bádminton se juega con un volante de plumas o de material sintético que no debe tocar el suelo."
+  },
+  {
+   "id": "dep-004",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos jugadores de cada equipo hay en la pista en un partido de baloncesto?",
+   "answers": [
+    "6",
+    "5",
+    "7",
+    "4"
+   ],
+   "correct": 1,
+   "explanation": "En baloncesto cada equipo tiene cinco jugadores en la pista y puede hacer cambios ilimitados."
+  },
+  {
+   "id": "dep-005",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué selección ganó el Mundial de fútbol de 2010?",
+   "answers": [
+    "Países Bajos",
+    "España",
+    "Alemania",
+    "Brasil"
+   ],
+   "correct": 1,
+   "explanation": "España ganó su primer Mundial en Sudáfrica 2010 al vencer 1-0 a Países Bajos con un gol de Andrés Iniesta en la prórroga."
+  },
+  {
+   "id": "dep-006",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos puntos vale en baloncesto una canasta lanzada desde detrás de la línea de triple?",
+   "answers": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "correct": 2,
+   "explanation": "El triple vale tres puntos; una canasta desde dentro de la línea vale dos y cada tiro libre, uno."
+  },
+  {
+   "id": "dep-007",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué torneo de Grand Slam de tenis se juega sobre tierra batida en París?",
+   "answers": [
+    "Wimbledon",
+    "US Open",
+    "Open de Australia",
+    "Roland Garros"
+   ],
+   "correct": 3,
+   "explanation": "Roland Garros es el único Grand Slam que se disputa sobre tierra batida. Wimbledon se juega sobre hierba."
+  },
+  {
+   "id": "dep-008",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué deporte se consigue un «home run»?",
+   "answers": [
+    "Críquet",
+    "Béisbol",
+    "Rugby",
+    "Hockey"
+   ],
+   "correct": 1,
+   "explanation": "En el béisbol, un home run se logra cuando el bateador golpea la bola y recorre las cuatro bases en la misma jugada."
+  },
+  {
+   "id": "dep-009",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos anillos aparecen en la bandera olímpica?",
+   "answers": [
+    "5",
+    "4",
+    "6",
+    "7"
+   ],
+   "correct": 0,
+   "explanation": "Los cinco anillos entrelazados, diseñados por Pierre de Coubertin, representan la unión de los continentes."
+  },
+  {
+   "id": "dep-010",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la distancia oficial de una maratón?",
+   "answers": [
+    "42,195 km",
+    "40 km",
+    "41,5 km",
+    "43,2 km"
+   ],
+   "correct": 0,
+   "explanation": "La distancia de 42,195 km se fijó oficialmente en 1921, tomando como referencia el recorrido de los Juegos de Londres 1908."
+  },
+  {
+   "id": "dep-011",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿A qué deporte pertenece el Tour de Francia?",
+   "answers": [
+    "Ciclismo",
+    "Atletismo",
+    "Automovilismo",
+    "Triatlón"
+   ],
+   "correct": 0,
+   "explanation": "El Tour de Francia es la carrera ciclista por etapas más famosa del mundo. Se disputa desde 1903."
+  },
+  {
+   "id": "dep-012",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué color es el maillot que lleva el líder del Tour de Francia?",
+   "answers": [
+    "Rosa",
+    "Amarillo",
+    "Verde",
+    "Rojo"
+   ],
+   "correct": 1,
+   "explanation": "El líder del Tour viste el maillot amarillo. En el Giro de Italia el líder lleva la maglia rosa y en la Vuelta a España, el maillot rojo."
+  },
+  {
+   "id": "dep-013",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos sets hay que ganar para vencer en un partido masculino de individuales de Grand Slam?",
+   "answers": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "correct": 0,
+   "explanation": "Los partidos masculinos de Grand Slam se juegan al mejor de cinco sets, así que gana quien se lleva tres."
+  },
+  {
+   "id": "dep-014",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué deporte se hizo mundialmente famoso Michael Jordan?",
+   "answers": [
+    "Béisbol",
+    "Golf",
+    "Fútbol americano",
+    "Baloncesto"
+   ],
+   "correct": 3,
+   "explanation": "Michael Jordan ganó seis anillos de la NBA con los Chicago Bulls en los años noventa."
+  },
+  {
+   "id": "dep-015",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos metros de largo mide una piscina olímpica?",
+   "answers": [
+    "25",
+    "100",
+    "50",
+    "33"
+   ],
+   "correct": 2,
+   "explanation": "Una piscina olímpica mide 50 metros de largo. Las de 25 metros se llaman de piscina corta."
+  },
+  {
+   "id": "dep-016",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿A qué deporte se dedicó profesionalmente Rafa Nadal?",
+   "answers": [
+    "Pádel",
+    "Golf",
+    "Tenis",
+    "Fútbol"
+   ],
+   "correct": 2,
+   "explanation": "Rafael Nadal ganó 22 títulos de Grand Slam en individuales antes de retirarse en 2024."
+  },
+  {
+   "id": "dep-017",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos jugadores de cada equipo hay en la pista en un partido de voleibol?",
+   "answers": [
+    "6",
+    "5",
+    "7",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "En voleibol cada equipo tiene seis jugadores en pista y rotan de posición cada vez que recuperan el saque."
+  },
+  {
+   "id": "dep-018",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué ciudad organizó los Juegos Olímpicos de verano de 1992?",
+   "answers": [
+    "Atlanta",
+    "Barcelona",
+    "Seúl",
+    "Sídney"
+   ],
+   "correct": 1,
+   "explanation": "Barcelona 1992 se considera uno de los Juegos más exitosos y transformó la ciudad, sobre todo su frente marítimo."
+  },
+  {
+   "id": "dep-019",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué tenista ha ganado más veces el torneo de Roland Garros?",
+   "answers": [
+    "Rafael Nadal",
+    "Björn Borg",
+    "Novak Djokovic",
+    "Roger Federer"
+   ],
+   "correct": 0,
+   "explanation": "Rafael Nadal ganó Roland Garros 14 veces entre 2005 y 2022, un récord sin precedentes en un mismo Grand Slam."
+  },
+  {
+   "id": "dep-020",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos puntos vale un ensayo en rugby union (rugby a XV)?",
+   "answers": [
+    "3",
+    "5",
+    "6",
+    "7"
+   ],
+   "correct": 1,
+   "explanation": "Un ensayo vale cinco puntos y da derecho a una transformación que suma dos puntos más."
+  },
+  {
+   "id": "dep-021",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos hoyos tiene un recorrido completo de golf estándar?",
+   "answers": [
+    "18",
+    "9",
+    "12",
+    "21"
+   ],
+   "correct": 0,
+   "explanation": "Los recorridos de golf estándar tienen 18 hoyos, una norma que se consolidó a partir del campo de St Andrews, en Escocia."
+  },
+  {
+   "id": "dep-022",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué país nació el judo?",
+   "answers": [
+    "China",
+    "Corea del Sur",
+    "Tailandia",
+    "Japón"
+   ],
+   "correct": 3,
+   "explanation": "El judo fue creado en Japón por Jigoro Kano en 1882 y es deporte olímpico desde Tokio 1964."
+  },
+  {
+   "id": "dep-023",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuánto dura el tiempo reglamentario de un partido de baloncesto con reglas FIBA?",
+   "answers": [
+    "48 minutos",
+    "60 minutos",
+    "36 minutos",
+    "40 minutos"
+   ],
+   "correct": 3,
+   "explanation": "Con reglas FIBA se juegan cuatro cuartos de 10 minutos. En la NBA los cuartos son de 12 minutos, 48 en total."
+  },
+  {
+   "id": "dep-024",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué piloto español fue campeón del mundo de Fórmula 1 en 2005 y 2006?",
+   "answers": [
+    "Carlos Sainz",
+    "Pedro de la Rosa",
+    "Fernando Alonso",
+    "Marc Gené"
+   ],
+   "correct": 2,
+   "explanation": "Fernando Alonso ganó sus dos títulos mundiales con el equipo Renault y fue entonces el campeón más joven de la historia."
+  },
+  {
+   "id": "dep-025",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué deporte se disputa la Copa Davis?",
+   "answers": [
+    "Golf",
+    "Vela",
+    "Tenis",
+    "Ciclismo"
+   ],
+   "correct": 2,
+   "explanation": "La Copa Davis es la gran competición de tenis por selecciones nacionales masculinas y se disputa desde 1900."
+  },
+  {
+   "id": "dep-026",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos minutos dura un partido de fútbol sin contar descuento ni prórroga?",
+   "answers": [
+    "80",
+    "100",
+    "120",
+    "90"
+   ],
+   "correct": 3,
+   "explanation": "Un partido de fútbol tiene dos partes de 45 minutos. La prórroga, cuando la hay, añade dos partes de 15."
+  },
+  {
+   "id": "dep-027",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué deporte se coloca la bola sobre un «tee» antes del golpe de salida?",
+   "answers": [
+    "Críquet",
+    "Golf",
+    "Polo",
+    "Hockey"
+   ],
+   "correct": 1,
+   "explanation": "En golf, el tee es un pequeño soporte que eleva la bola en el golpe de salida de cada hoyo."
+  },
+  {
+   "id": "dep-028",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué ciudad organizó los Juegos Olímpicos de verano de 2012?",
+   "answers": [
+    "Pekín",
+    "Río de Janeiro",
+    "Madrid",
+    "Londres"
+   ],
+   "correct": 3,
+   "explanation": "Londres 2012 fue la tercera vez que la ciudad organizaba los Juegos, tras 1908 y 1948."
+  },
+  {
+   "id": "dep-029",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué atleta estableció en 2009 el récord mundial de los 100 metros lisos con 9,58 segundos?",
+   "answers": [
+    "Carl Lewis",
+    "Yohan Blake",
+    "Asafa Powell",
+    "Usain Bolt"
+   ],
+   "correct": 3,
+   "explanation": "El jamaicano Usain Bolt logró esa marca en el Mundial de Berlín 2009, donde también batió el récord de 200 metros."
+  },
+  {
+   "id": "dep-030",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el campeonato de Fórmula 1 que se disputa entre equipos?",
+   "answers": [
+    "Copa de Fabricantes",
+    "Trofeo de Escuderías",
+    "Mundial de Constructores",
+    "Gran Premio de Equipos"
+   ],
+   "correct": 2,
+   "explanation": "El Mundial de Constructores suma los puntos de los dos coches de cada equipo y se disputa desde 1958."
+  },
+  {
+   "id": "dep-031",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "En tenis, ¿cómo se llama el marcador cuando ambos jugadores tienen 40 puntos?",
+   "answers": [
+    "Iguales",
+    "Ventaja",
+    "Break",
+    "Tie-break"
+   ],
+   "correct": 0,
+   "explanation": "Con 40-40 se dice «iguales» (deuce en inglés) y hay que ganar dos puntos seguidos para llevarse el juego."
+  },
+  {
+   "id": "dep-032",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué deporte se deslizan piedras de granito sobre el hielo hacia una diana?",
+   "answers": [
+    "Biatlón",
+    "Bobsleigh",
+    "Hockey sobre hielo",
+    "Curling"
+   ],
+   "correct": 3,
+   "explanation": "En el curling los jugadores barren el hielo delante de la piedra para controlar su velocidad y dirección."
+  },
+  {
+   "id": "dep-033",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos jugadores tiene cada equipo de waterpolo en el agua, portero incluido?",
+   "answers": [
+    "6",
+    "7",
+    "8",
+    "11"
+   ],
+   "correct": 1,
+   "explanation": "Cada equipo de waterpolo juega con seis jugadores de campo y un portero."
+  },
+  {
+   "id": "dep-034",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué club ha ganado más veces la Copa de Europa o Liga de Campeones de fútbol?",
+   "answers": [
+    "AC Milan",
+    "FC Barcelona",
+    "Real Madrid",
+    "Bayern de Múnich"
+   ],
+   "correct": 2,
+   "explanation": "El Real Madrid es el club con más títulos de la competición, muy por delante del AC Milan, el segundo de la lista."
+  },
+  {
+   "id": "dep-035",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué deporte se disputa la Ryder Cup?",
+   "answers": [
+    "Tenis",
+    "Vela",
+    "Golf",
+    "Polo"
+   ],
+   "correct": 2,
+   "explanation": "La Ryder Cup enfrenta cada dos años a los mejores golfistas de Europa y de Estados Unidos."
+  },
+  {
+   "id": "dep-036",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué selección ganó el primer Mundial de fútbol, en 1930?",
+   "answers": [
+    "Argentina",
+    "Brasil",
+    "Italia",
+    "Uruguay"
+   ],
+   "correct": 3,
+   "explanation": "Uruguay organizó y ganó el primer Mundial al vencer 4-2 a Argentina en la final de Montevideo."
+  },
+  {
+   "id": "dep-037",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuánto pesa la bola que se usa en el lanzamiento de peso masculino?",
+   "answers": [
+    "5 kg",
+    "7,26 kg",
+    "6,5 kg",
+    "8 kg"
+   ],
+   "correct": 1,
+   "explanation": "La bola masculina pesa 7,26 kg (16 libras); la femenina, 4 kg."
+  },
+  {
+   "id": "dep-038",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué año se celebraron los primeros Juegos Olímpicos de la era moderna?",
+   "answers": [
+    "1900",
+    "1888",
+    "1896",
+    "1912"
+   ],
+   "correct": 2,
+   "explanation": "Los primeros Juegos modernos se celebraron en Atenas en 1896, impulsados por Pierre de Coubertin."
+  },
+  {
+   "id": "dep-039",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quién fue la primera gimnasta en obtener un 10 perfecto en unos Juegos Olímpicos?",
+   "answers": [
+    "Olga Kórbut",
+    "Simone Biles",
+    "Larisa Latýnina",
+    "Nadia Comăneci"
+   ],
+   "correct": 3,
+   "explanation": "La rumana Nadia Comăneci logró el primer 10 olímpico en Montreal 1976, con solo 14 años."
+  },
+  {
+   "id": "dep-040",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿A qué altura está el aro en una canasta de baloncesto reglamentaria?",
+   "answers": [
+    "3,05 m",
+    "2,90 m",
+    "3,20 m",
+    "3,50 m"
+   ],
+   "correct": 0,
+   "explanation": "El aro está a 3,05 metros del suelo, es decir, a 10 pies, la medida que usó James Naismith al inventar el baloncesto."
+  },
+  {
+   "id": "dep-041",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántos jugadores forman un equipo de críquet en el campo?",
+   "answers": [
+    "9",
+    "11",
+    "13",
+    "15"
+   ],
+   "correct": 1,
+   "explanation": "Un equipo de críquet juega con 11 jugadores, igual que en el fútbol."
+  },
+  {
+   "id": "dep-042",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué país se encuentra el circuito de Spa-Francorchamps?",
+   "answers": [
+    "Francia",
+    "Países Bajos",
+    "Luxemburgo",
+    "Bélgica"
+   ],
+   "correct": 3,
+   "explanation": "Spa-Francorchamps está en las Ardenas belgas y acoge el Gran Premio de Bélgica de Fórmula 1."
+  },
+  {
+   "id": "dep-043",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué jugador anotó 100 puntos en un solo partido de la NBA en 1962?",
+   "answers": [
+    "Bill Russell",
+    "Kareem Abdul-Jabbar",
+    "Kobe Bryant",
+    "Wilt Chamberlain"
+   ],
+   "correct": 3,
+   "explanation": "Wilt Chamberlain anotó 100 puntos con los Philadelphia Warriors frente a los New York Knicks, un récord que sigue vigente."
+  },
+  {
+   "id": "dep-044",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué prueba atlética se utiliza la técnica conocida como «Fosbury»?",
+   "answers": [
+    "Salto con pértiga",
+    "Salto de altura",
+    "Triple salto",
+    "Salto de longitud"
+   ],
+   "correct": 1,
+   "explanation": "Dick Fosbury ganó el oro en México 1968 saltando de espaldas al listón, una técnica que hoy usan casi todos los saltadores."
+  },
+  {
+   "id": "dep-045",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué distancia se nada en un triatlón de distancia olímpica?",
+   "answers": [
+    "750 m",
+    "3,8 km",
+    "1 km",
+    "1,5 km"
+   ],
+   "correct": 3,
+   "explanation": "El triatlón olímpico combina 1,5 km de natación, 40 km de ciclismo y 10 km de carrera a pie."
+  },
+  {
+   "id": "dep-046",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué selección ha participado en todas las ediciones del Mundial de fútbol masculino?",
+   "answers": [
+    "Alemania",
+    "Argentina",
+    "Italia",
+    "Brasil"
+   ],
+   "correct": 3,
+   "explanation": "Brasil es la única selección que se ha clasificado para todas las fases finales del Mundial desde 1930."
+  },
+  {
+   "id": "dep-047",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la puntuación máxima posible en una partida de bolos de diez bolos?",
+   "answers": [
+    "200",
+    "250",
+    "360",
+    "300"
+   ],
+   "correct": 3,
+   "explanation": "Una partida perfecta consiste en 12 plenos seguidos y suma 300 puntos."
+  },
+  {
+   "id": "dep-048",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué ciclista ganó cinco Tours de Francia consecutivos entre 1991 y 1995?",
+   "answers": [
+    "Eddy Merckx",
+    "Miguel Induráin",
+    "Bernard Hinault",
+    "Jacques Anquetil"
+   ],
+   "correct": 1,
+   "explanation": "El navarro Miguel Induráin fue el primer ciclista en ganar cinco Tours seguidos."
+  },
+  {
+   "id": "dep-049",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuánto dura cada asalto en el boxeo profesional masculino?",
+   "answers": [
+    "2 minutos",
+    "4 minutos",
+    "3 minutos",
+    "5 minutos"
+   ],
+   "correct": 2,
+   "explanation": "En el boxeo profesional masculino cada asalto dura tres minutos, con un minuto de descanso entre asaltos."
+  },
+  {
+   "id": "dep-050",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país organizó el Mundial de fútbol de 1982?",
+   "answers": [
+    "Italia",
+    "Argentina",
+    "México",
+    "España"
+   ],
+   "correct": 3,
+   "explanation": "España organizó el Mundial de 1982, que ganó Italia al vencer 3-1 a Alemania Federal en la final del Santiago Bernabéu."
+  }
+ ]
+}

@@ -1,0 +1,757 @@
+{
+ "category": "general",
+ "lang": "es",
+ "version": 1,
+ "questions": [
+  {
+   "id": "cul-001",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos días tiene un año bisiesto?",
+   "answers": [
+    "365",
+    "364",
+    "367",
+    "366"
+   ],
+   "correct": 3,
+   "explanation": "Los años bisiestos añaden el 29 de febrero para compensar que la Tierra tarda unos 365,25 días en dar la vuelta al Sol."
+  },
+  {
+   "id": "cul-002",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién pintó «La Gioconda»?",
+   "answers": [
+    "Miguel Ángel",
+    "Leonardo da Vinci",
+    "Rafael",
+    "Sandro Botticelli"
+   ],
+   "correct": 1,
+   "explanation": "Leonardo da Vinci la pintó a principios del siglo XVI. Hoy se expone en el Museo del Louvre de París."
+  },
+  {
+   "id": "cul-003",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién escribió «Don Quijote de la Mancha»?",
+   "answers": [
+    "Lope de Vega",
+    "Francisco de Quevedo",
+    "Miguel de Cervantes",
+    "Luis de Góngora"
+   ],
+   "correct": 2,
+   "explanation": "Cervantes publicó la primera parte del Quijote en 1605 y la segunda en 1615."
+  },
+  {
+   "id": "cul-004",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos colores se distinguen tradicionalmente en el arcoíris?",
+   "answers": [
+    "5",
+    "6",
+    "8",
+    "7"
+   ],
+   "correct": 3,
+   "explanation": "Tradicionalmente se distinguen siete: rojo, naranja, amarillo, verde, azul, añil y violeta. La división viene de Isaac Newton."
+  },
+  {
+   "id": "cul-005",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué idioma tiene más hablantes nativos en el mundo?",
+   "answers": [
+    "Español",
+    "Inglés",
+    "Hindi",
+    "Chino mandarín"
+   ],
+   "correct": 3,
+   "explanation": "El chino mandarín es el idioma con más hablantes nativos. El español ocupa el segundo puesto."
+  },
+  {
+   "id": "cul-006",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la moneda de Japón?",
+   "answers": [
+    "El yen",
+    "El yuan",
+    "El won",
+    "La rupia"
+   ],
+   "correct": 0,
+   "explanation": "El yen es la moneda de Japón. El yuan es la de China y el won, la de Corea del Sur."
+  },
+  {
+   "id": "cul-007",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos meses del año tienen 31 días?",
+   "answers": [
+    "7",
+    "6",
+    "5",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "Tienen 31 días enero, marzo, mayo, julio, agosto, octubre y diciembre."
+  },
+  {
+   "id": "cul-008",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el animal más grande que existe?",
+   "answers": [
+    "El elefante africano",
+    "La ballena azul",
+    "El tiburón ballena",
+    "La jirafa"
+   ],
+   "correct": 1,
+   "explanation": "La ballena azul puede superar los 30 metros de largo y es el animal más grande que se conoce, incluidos los dinosaurios."
+  },
+  {
+   "id": "cul-009",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué museo se expone «Las meninas», de Velázquez?",
+   "answers": [
+    "Museo del Prado",
+    "Museo del Louvre",
+    "Museo Reina Sofía",
+    "Museo Thyssen-Bornemisza"
+   ],
+   "correct": 0,
+   "explanation": "«Las meninas» (1656) es una de las obras más famosas del Museo del Prado, en Madrid."
+  },
+  {
+   "id": "cul-010",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué planta es uno de los símbolos de Irlanda?",
+   "answers": [
+    "La rosa",
+    "El trébol",
+    "El cardo",
+    "El narciso"
+   ],
+   "correct": 1,
+   "explanation": "El trébol se asocia a san Patricio, patrón de Irlanda. El cardo es símbolo de Escocia y la rosa, de Inglaterra."
+  },
+  {
+   "id": "cul-011",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el animal terrestre más rápido?",
+   "answers": [
+    "El león",
+    "El guepardo",
+    "El antílope",
+    "El caballo"
+   ],
+   "correct": 1,
+   "explanation": "El guepardo puede alcanzar unos 100 km/h en carreras cortas."
+  },
+  {
+   "id": "cul-012",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién escribió «Romeo y Julieta»?",
+   "answers": [
+    "William Shakespeare",
+    "Miguel de Cervantes",
+    "Molière",
+    "Charles Dickens"
+   ],
+   "correct": 0,
+   "explanation": "Shakespeare escribió esta tragedia hacia 1595. Transcurre en la ciudad italiana de Verona."
+  },
+  {
+   "id": "cul-013",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué color se obtiene al mezclar pintura azul y amarilla?",
+   "answers": [
+    "Verde",
+    "Morado",
+    "Naranja",
+    "Marrón"
+   ],
+   "correct": 0,
+   "explanation": "Azul y amarillo dan verde. El morado sale de azul y rojo, y el naranja, de rojo y amarillo."
+  },
+  {
+   "id": "cul-014",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué país se encuentra el Taj Mahal?",
+   "answers": [
+    "Pakistán",
+    "Irán",
+    "Egipto",
+    "India"
+   ],
+   "correct": 3,
+   "explanation": "El Taj Mahal, en Agra, es un mausoleo de mármol blanco que el emperador Shah Jahan mandó construir para su esposa."
+  },
+  {
+   "id": "cul-015",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué instrumento se usa para medir la temperatura?",
+   "answers": [
+    "El barómetro",
+    "El higrómetro",
+    "El anemómetro",
+    "El termómetro"
+   ],
+   "correct": 3,
+   "explanation": "El termómetro mide la temperatura; el barómetro, la presión; el higrómetro, la humedad; y el anemómetro, la velocidad del viento."
+  },
+  {
+   "id": "cul-016",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el idioma oficial de Brasil?",
+   "answers": [
+    "Portugués",
+    "Español",
+    "Inglés",
+    "Francés"
+   ],
+   "correct": 0,
+   "explanation": "Brasil fue colonia portuguesa y es el país con más hablantes de portugués del mundo."
+  },
+  {
+   "id": "cul-017",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué ave se usa tradicionalmente como símbolo de la paz?",
+   "answers": [
+    "El águila",
+    "El cisne",
+    "La paloma blanca",
+    "El búho"
+   ],
+   "correct": 2,
+   "explanation": "La paloma blanca con una rama de olivo es un símbolo de paz muy antiguo. Picasso la popularizó en un famoso cartel de 1949."
+  },
+  {
+   "id": "cul-018",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuánto suman siempre las caras opuestas de un dado normal de seis caras?",
+   "answers": [
+    "6",
+    "8",
+    "7",
+    "12"
+   ],
+   "correct": 2,
+   "explanation": "En un dado estándar, el 1 está frente al 6, el 2 frente al 5 y el 3 frente al 4: siempre suman 7."
+  },
+  {
+   "id": "cul-019",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué mamífero pone huevos?",
+   "answers": [
+    "El murciélago",
+    "El canguro",
+    "El ornitorrinco",
+    "El delfín"
+   ],
+   "correct": 2,
+   "explanation": "El ornitorrinco, de Australia, es uno de los pocos mamíferos que ponen huevos, junto con los equidnas."
+  },
+  {
+   "id": "cul-020",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién pintó el «Guernica»?",
+   "answers": [
+    "Salvador Dalí",
+    "Joan Miró",
+    "Pablo Picasso",
+    "Francisco de Goya"
+   ],
+   "correct": 2,
+   "explanation": "Picasso lo pintó en 1937 tras el bombardeo de Guernica. Hoy se expone en el Museo Reina Sofía de Madrid."
+  },
+  {
+   "id": "cul-021",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «Cien años de soledad»?",
+   "answers": [
+    "Mario Vargas Llosa",
+    "Gabriel García Márquez",
+    "Julio Cortázar",
+    "Jorge Luis Borges"
+   ],
+   "correct": 1,
+   "explanation": "El colombiano García Márquez publicó la novela en 1967 y ganó el Nobel de Literatura en 1982."
+  },
+  {
+   "id": "cul-022",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Con cuántas piezas empieza cada jugador una partida de ajedrez?",
+   "answers": [
+    "12",
+    "18",
+    "20",
+    "16"
+   ],
+   "correct": 3,
+   "explanation": "Cada jugador tiene 16 piezas: 8 peones, 2 torres, 2 caballos, 2 alfiles, 1 dama y 1 rey."
+  },
+  {
+   "id": "cul-023",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué arquitecto diseñó la Sagrada Familia de Barcelona?",
+   "answers": [
+    "Santiago Calatrava",
+    "Antoni Gaudí",
+    "Lluís Domènech i Montaner",
+    "Josep Puig i Cadafalch"
+   ],
+   "correct": 1,
+   "explanation": "Gaudí dedicó a la Sagrada Familia más de 40 años, hasta su muerte en 1926. El templo sigue en construcción."
+  },
+  {
+   "id": "cul-024",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el único mamífero capaz de volar de verdad?",
+   "answers": [
+    "La ardilla voladora",
+    "El murciélago",
+    "El petauro del azúcar",
+    "El colugo"
+   ],
+   "correct": 1,
+   "explanation": "Los murciélagos baten sus alas para volar. La ardilla voladora, el petauro y el colugo solo planean."
+  },
+  {
+   "id": "cul-025",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué país se inventó el papel?",
+   "answers": [
+    "China",
+    "Egipto",
+    "India",
+    "Grecia"
+   ],
+   "correct": 0,
+   "explanation": "Según la tradición, Cai Lun perfeccionó la fabricación de papel en China hacia el año 105. El papiro egipcio es un material distinto."
+  },
+  {
+   "id": "cul-026",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritor español ganó el Premio Nobel de Literatura en 1989?",
+   "answers": [
+    "Camilo José Cela",
+    "Vicente Aleixandre",
+    "Juan Ramón Jiménez",
+    "Jacinto Benavente"
+   ],
+   "correct": 0,
+   "explanation": "Camilo José Cela, autor de «La familia de Pascual Duarte», ganó el Nobel en 1989. Aleixandre lo había ganado en 1977."
+  },
+  {
+   "id": "cul-027",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos años son un lustro?",
+   "answers": [
+    "10",
+    "5",
+    "4",
+    "15"
+   ],
+   "correct": 1,
+   "explanation": "Un lustro son cinco años; una década, diez; y un siglo, cien."
+  },
+  {
+   "id": "cul-028",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llaman las bodas que celebran 50 años de matrimonio?",
+   "answers": [
+    "Bodas de plata",
+    "Bodas de diamante",
+    "Bodas de oro",
+    "Bodas de rubí"
+   ],
+   "correct": 2,
+   "explanation": "Las bodas de plata celebran 25 años, las de rubí 40, las de oro 50 y las de diamante 60."
+  },
+  {
+   "id": "cul-029",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué pintor se cortó parte de una oreja en 1888?",
+   "answers": [
+    "Paul Gauguin",
+    "Claude Monet",
+    "Salvador Dalí",
+    "Vincent van Gogh"
+   ],
+   "correct": 3,
+   "explanation": "Van Gogh se hirió la oreja en Arlés tras una discusión con Paul Gauguin y después se pintó con la cabeza vendada."
+  },
+  {
+   "id": "cul-030",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué museo de París tiene una gran pirámide de cristal en su entrada?",
+   "answers": [
+    "El Louvre",
+    "El Museo de Orsay",
+    "El Centro Pompidou",
+    "El Museo Rodin"
+   ],
+   "correct": 0,
+   "explanation": "La pirámide del Louvre, diseñada por el arquitecto I. M. Pei, se inauguró en 1989."
+  },
+  {
+   "id": "cul-031",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué significan las siglas ONU?",
+   "answers": [
+    "Organización de las Naciones Unidas",
+    "Oficina de Naciones Unificadas",
+    "Organización de Naciones Universales",
+    "Orden de las Naciones Unidas"
+   ],
+   "correct": 0,
+   "explanation": "La ONU se fundó en 1945, tras la Segunda Guerra Mundial. Su sede está en Nueva York."
+  },
+  {
+   "id": "cul-032",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué juego de mesa se puede dar «jaque mate»?",
+   "answers": [
+    "Damas",
+    "Go",
+    "Ajedrez",
+    "Parchís"
+   ],
+   "correct": 2,
+   "explanation": "Jaque mate significa que el rey está atacado y no puede escapar: la partida termina."
+  },
+  {
+   "id": "cul-033",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué animal aparece en el logotipo de la organización ecologista WWF?",
+   "answers": [
+    "El koala",
+    "El oso polar",
+    "El tigre",
+    "El panda gigante"
+   ],
+   "correct": 3,
+   "explanation": "El panda gigante es el símbolo de WWF desde su fundación en 1961."
+  },
+  {
+   "id": "cul-034",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritora creó al detective Hércules Poirot?",
+   "answers": [
+    "Agatha Christie",
+    "Arthur Conan Doyle",
+    "Georges Simenon",
+    "Raymond Chandler"
+   ],
+   "correct": 0,
+   "explanation": "Agatha Christie presentó a Poirot en 1920 y lo hizo protagonista de más de 30 novelas."
+  },
+  {
+   "id": "cul-035",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la materia prima principal del vidrio?",
+   "answers": [
+    "Arena de sílice",
+    "Arcilla",
+    "Sal",
+    "Carbón"
+   ],
+   "correct": 0,
+   "explanation": "El vidrio se fabrica fundiendo arena rica en sílice a altas temperaturas, normalmente con sosa y cal."
+  },
+  {
+   "id": "cul-036",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué año abrió sus puertas el Museo del Prado?",
+   "answers": [
+    "1785",
+    "1868",
+    "1900",
+    "1819"
+   ],
+   "correct": 3,
+   "explanation": "El Prado se inauguró el 19 de noviembre de 1819. El edificio de Juan de Villanueva se había proyectado en 1785 como gabinete de ciencias."
+  },
+  {
+   "id": "cul-037",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué escritor portugués ganó el Premio Nobel de Literatura en 1998?",
+   "answers": [
+    "José Saramago",
+    "Fernando Pessoa",
+    "António Lobo Antunes",
+    "Eça de Queirós"
+   ],
+   "correct": 0,
+   "explanation": "José Saramago, autor de «Ensayo sobre la ceguera», es el único escritor en lengua portuguesa que ha ganado el Nobel de Literatura."
+  },
+  {
+   "id": "cul-038",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cómo se llama el miedo intenso a las arañas?",
+   "answers": [
+    "Agorafobia",
+    "Aracnofobia",
+    "Acrofobia",
+    "Claustrofobia"
+   ],
+   "correct": 1,
+   "explanation": "La aracnofobia es una de las fobias más comunes. La acrofobia es el miedo a las alturas y la claustrofobia, a los espacios cerrados."
+  },
+  {
+   "id": "cul-039",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué pintor creó «La persistencia de la memoria», el cuadro de los relojes blandos?",
+   "answers": [
+    "Joan Miró",
+    "Pablo Picasso",
+    "Salvador Dalí",
+    "René Magritte"
+   ],
+   "correct": 2,
+   "explanation": "Dalí lo pintó en 1931. Es una de las obras más famosas del surrealismo y está en el MoMA de Nueva York."
+  },
+  {
+   "id": "cul-040",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué alfabeto se usa para escribir el idioma ruso?",
+   "answers": [
+    "Griego",
+    "Latino",
+    "Cirílico",
+    "Árabe"
+   ],
+   "correct": 2,
+   "explanation": "El alfabeto cirílico se desarrolló en el siglo IX y lo usan también el búlgaro, el serbio y el ucraniano, entre otros."
+  },
+  {
+   "id": "cul-041",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué significa la expresión latina «carpe diem»?",
+   "answers": [
+    "Conócete a ti mismo",
+    "La suerte está echada",
+    "Divide y vencerás",
+    "Aprovecha el día"
+   ],
+   "correct": 3,
+   "explanation": "«Carpe diem» procede de un poema del autor romano Horacio y anima a disfrutar del presente."
+  },
+  {
+   "id": "cul-042",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué es un palíndromo?",
+   "answers": [
+    "Una palabra que contiene todas las vocales",
+    "Una palabra o frase que se lee igual al revés",
+    "Una palabra con dos significados",
+    "Una palabra de origen griego"
+   ],
+   "correct": 1,
+   "explanation": "«Reconocer» y «Anita lava la tina» son palíndromos: se leen igual de izquierda a derecha que al revés."
+  },
+  {
+   "id": "cul-043",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la obra más famosa de Dante Alighieri?",
+   "answers": [
+    "El Decamerón",
+    "El Cancionero",
+    "La Divina Comedia",
+    "El príncipe"
+   ],
+   "correct": 2,
+   "explanation": "La Divina Comedia narra un viaje por el Infierno, el Purgatorio y el Paraíso. El Decamerón es de Boccaccio y El príncipe, de Maquiavelo."
+  },
+  {
+   "id": "cul-044",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué escultor creó «El pensador»?",
+   "answers": [
+    "Miguel Ángel",
+    "Gian Lorenzo Bernini",
+    "Auguste Rodin",
+    "Antonio Canova"
+   ],
+   "correct": 2,
+   "explanation": "Rodin concibió «El pensador» como parte de «La puerta del Infierno», inspirada en la Divina Comedia."
+  },
+  {
+   "id": "cul-045",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es el plural correcto de «régimen»?",
+   "answers": [
+    "Regimenes",
+    "Regímenes",
+    "Régimens",
+    "Régimenes"
+   ],
+   "correct": 1,
+   "explanation": "El plural es «regímenes»: el acento se desplaza a la sílaba «gí» porque la palabra pasa a ser esdrújula."
+  },
+  {
+   "id": "cul-046",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué pintor creó «El jardín de las delicias», que se expone en el Prado?",
+   "answers": [
+    "El Bosco",
+    "Pieter Brueghel el Viejo",
+    "Alberto Durero",
+    "Jan van Eyck"
+   ],
+   "correct": 0,
+   "explanation": "El Bosco, pintor flamenco, lo pintó hacia 1500. Felipe II fue un gran admirador de su obra."
+  },
+  {
+   "id": "cul-047",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál de estas palabras es aguda?",
+   "answers": [
+    "Camión",
+    "Árbol",
+    "Lápiz",
+    "Música"
+   ],
+   "correct": 0,
+   "explanation": "Las palabras agudas llevan el acento en la última sílaba: ca-MIÓN. Árbol y lápiz son llanas y música es esdrújula."
+  },
+  {
+   "id": "cul-048",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quién escribió la novela «Frankenstein» (1818)?",
+   "answers": [
+    "Jane Austen",
+    "Emily Brontë",
+    "Mary Shelley",
+    "Virginia Woolf"
+   ],
+   "correct": 2,
+   "explanation": "Mary Shelley empezó a escribirla con solo 18 años durante un verano en Suiza, en un reto para escribir historias de terror."
+  },
+  {
+   "id": "cul-049",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué filósofo griego fue maestro de Alejandro Magno?",
+   "answers": [
+    "Platón",
+    "Aristóteles",
+    "Sócrates",
+    "Pitágoras"
+   ],
+   "correct": 1,
+   "explanation": "Aristóteles, discípulo de Platón, fue tutor del joven Alejandro en Macedonia."
+  },
+  {
+   "id": "cul-050",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué escritor argentino escribió «El Aleph»?",
+   "answers": [
+    "Jorge Luis Borges",
+    "Julio Cortázar",
+    "Ernesto Sabato",
+    "Adolfo Bioy Casares"
+   ],
+   "correct": 0,
+   "explanation": "«El Aleph» (1949) es un libro de cuentos de Borges. Su relato principal trata de un punto que contiene todos los puntos del universo."
+  }
+ ]
+}
