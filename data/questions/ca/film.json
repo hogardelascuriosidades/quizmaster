@@ -752,6 +752,591 @@
    ],
    "correct": 3,
    "explanation": "«La forma de l'aigua» va guanyar quatre Oscar, inclosos millor pel·lícula i millor direcció."
+  },
+  {
+   "id": "cin-051",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el ninot de neu de «Frozen»?",
+   "answers": [
+    "Sven",
+    "Olaf",
+    "Kristoff",
+    "Hans"
+   ],
+   "correct": 1,
+   "explanation": "L'Olaf és el ninot de neu que somia amb l'estiu. Sven és el ren d'en Kristoff."
+  },
+  {
+   "id": "cin-052",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin superheroi porta un escut amb una estrella?",
+   "answers": [
+    "Thor",
+    "Iron Man",
+    "El Capità Amèrica",
+    "Hulk"
+   ],
+   "correct": 2,
+   "explanation": "L'escut del Capità Amèrica és de vibrani, un metall fictici de l'univers Marvel."
+  },
+  {
+   "id": "cin-053",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin animal és Dumbo?",
+   "answers": [
+    "Un elefant",
+    "Un ratolí",
+    "Un cérvol",
+    "Un gos"
+   ],
+   "correct": 0,
+   "explanation": "Dumbo és un elefant nadó amb unes orelles enormes que aprèn a volar. Disney el va estrenar el 1941."
+  },
+  {
+   "id": "cin-054",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin personatge de Disney perd una sabata de vidre?",
+   "answers": [
+    "La Blancaneu",
+    "La Ventafocs",
+    "L'Aurora",
+    "L'Ariel"
+   ],
+   "correct": 1,
+   "explanation": "La Ventafocs perd la sabata quan fuig del ball a mitjanit, i el príncep la busca amb ella."
+  },
+  {
+   "id": "cin-055",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu l'amic extraterrestre de l'Elliott a la pel·lícula d'Spielberg del 1982?",
+   "answers": [
+    "Alf",
+    "Yoda",
+    "Stitch",
+    "E.T."
+   ],
+   "correct": 3,
+   "explanation": "«E.T., l'extraterrestre» és famosa per l'escena de la bicicleta volant davant de la Lluna."
+  },
+  {
+   "id": "cin-056",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina ciutat protegeix Batman?",
+   "answers": [
+    "Metropolis",
+    "Nova York",
+    "Star City",
+    "Gotham"
+   ],
+   "correct": 3,
+   "explanation": "Batman vigila Gotham City. Metropolis és la ciutat de Superman."
+  },
+  {
+   "id": "cin-057",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quina sèrie d'animació apareix Bob Esponja?",
+   "answers": [
+    "Bob Esponja",
+    "Hora d'aventures",
+    "Pokémon",
+    "Doraemon"
+   ],
+   "correct": 0,
+   "explanation": "Bob Esponja viu en una pinya sota el mar, a Fons de Bikini, amb el seu cargol Gary."
+  },
+  {
+   "id": "cin-058",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin gat blau del futur ajuda en Nobita?",
+   "answers": [
+    "Doraemon",
+    "Garfield",
+    "Tom",
+    "Silvestre"
+   ],
+   "correct": 0,
+   "explanation": "Doraemon és un gat robot que viatja des del segle XXII i treu invents de la seva butxaca màgica."
+  },
+  {
+   "id": "cin-059",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina princesa de Disney té una cua de sirena?",
+   "answers": [
+    "Ariel",
+    "Bella",
+    "Mulan",
+    "Jasmine"
+   ],
+   "correct": 0,
+   "explanation": "L'Ariel protagonitza «La sireneta» (1989), basada en un conte de Hans Christian Andersen."
+  },
+  {
+   "id": "cin-060",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quins personatges grocs amb ulleres treballen per a en Gru?",
+   "answers": [
+    "Els Barrufets",
+    "Els Minions",
+    "Els Teletubbies",
+    "Els Fraggle"
+   ],
+   "correct": 1,
+   "explanation": "Els Minions van aparèixer a «Gru, el meu dolent preferit» (2010) i després van tenir les seves pròpies pel·lícules."
+  },
+  {
+   "id": "cin-061",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin actor va interpretar el Jack de «Titanic»?",
+   "answers": [
+    "Leonardo DiCaprio",
+    "Brad Pitt",
+    "Matt Damon",
+    "Tom Cruise"
+   ],
+   "correct": 0,
+   "explanation": "Leonardo DiCaprio va protagonitzar «Titanic» amb Kate Winslet. Va guanyar el seu primer Oscar el 2016 per «The Revenant»."
+  },
+  {
+   "id": "cin-062",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com es diu el dolent principal de «Harry Potter»?",
+   "answers": [
+    "Lord Voldemort",
+    "Draco Malfoy",
+    "Severus Snape",
+    "Sauron"
+   ],
+   "correct": 0,
+   "explanation": "Voldemort, «el que no s'ha d'anomenar», es deia de jove Tom Riddle."
+  },
+  {
+   "id": "cin-063",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quina sèrie de Netflix uns nens s'enfronten al «Món del Revés»?",
+   "answers": [
+    "La casa de papel",
+    "Stranger Things",
+    "Élite",
+    "The Crown"
+   ],
+   "correct": 1,
+   "explanation": "«Stranger Things» està ambientada als anys vuitanta al poble fictici de Hawkins, Indiana."
+  },
+  {
+   "id": "cin-064",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina sèrie espanyola segueix un grup d'atracadors amb màscares de Dalí?",
+   "answers": [
+    "Élite",
+    "Vis a vis",
+    "La casa de papel",
+    "El Ministerio del Tiempo"
+   ],
+   "correct": 2,
+   "explanation": "«La casa de papel» es va convertir en una de les sèries de parla no anglesa més vistes de Netflix."
+  },
+  {
+   "id": "cin-065",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va dirigir «Titanic» i «Avatar»?",
+   "answers": [
+    "Steven Spielberg",
+    "James Cameron",
+    "Peter Jackson",
+    "Ridley Scott"
+   ],
+   "correct": 1,
+   "explanation": "James Cameron va dirigir dues de les pel·lícules més taquilleres de la història: «Avatar» (2009) i «Titanic» (1997)."
+  },
+  {
+   "id": "cin-066",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin actor va interpretar el Joker a «El cavaller fosc» (2008)?",
+   "answers": [
+    "Joaquin Phoenix",
+    "Jack Nicholson",
+    "Jared Leto",
+    "Heath Ledger"
+   ],
+   "correct": 3,
+   "explanation": "Heath Ledger va guanyar un Oscar pòstum per aquest paper. Joaquin Phoenix el va guanyar el 2020 amb «Joker»."
+  },
+  {
+   "id": "cin-067",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina pel·lícula sud-coreana va guanyar l'Oscar a la millor pel·lícula el 2020?",
+   "answers": [
+    "Old Boy",
+    "Train to Busan",
+    "Minari",
+    "Paràsits"
+   ],
+   "correct": 3,
+   "explanation": "«Paràsits», de Bong Joon-ho, va ser la primera pel·lícula de parla no anglesa a guanyar l'Oscar a la millor pel·lícula."
+  },
+  {
+   "id": "cin-068",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quina saga apareix el personatge de Katniss Everdeen?",
+   "answers": [
+    "Divergent",
+    "Crepuscle",
+    "El corredor del laberint",
+    "Els jocs de la fam"
+   ],
+   "correct": 3,
+   "explanation": "Jennifer Lawrence va interpretar Katniss a les pel·lícules basades en les novel·les de Suzanne Collins."
+  },
+  {
+   "id": "cin-069",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin famós duo d'humor formaven Stan Laurel i Oliver Hardy?",
+   "answers": [
+    "Els germans Marx",
+    "Tip i Coll",
+    "Abbott i Costello",
+    "El Gras i el Prim"
+   ],
+   "correct": 3,
+   "explanation": "Laurel i Hardy van rodar més de 100 pel·lícules junts entre els anys vint i els cinquanta."
+  },
+  {
+   "id": "cin-070",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin còmic del cinema mut va crear el personatge de Charlot?",
+   "answers": [
+    "Buster Keaton",
+    "Charles Chaplin",
+    "Harold Lloyd",
+    "Groucho Marx"
+   ],
+   "correct": 1,
+   "explanation": "Charlot, el vagabund amb barret fort i bastó, va aparèixer per primera vegada el 1914."
+  },
+  {
+   "id": "cin-071",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quina pel·lícula del 1985 Marty McFly viatja en el temps amb un DeLorean?",
+   "answers": [
+    "Terminator",
+    "Els Goonies",
+    "Gremlins",
+    "Retorn al futur"
+   ],
+   "correct": 3,
+   "explanation": "A «Retorn al futur», en Marty viatja al 1955 amb la màquina del temps inventada pel Doc Brown."
+  },
+  {
+   "id": "cin-072",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina actriu va protagonitzar «Pretty Woman» (1990)?",
+   "answers": [
+    "Meg Ryan",
+    "Julia Roberts",
+    "Sandra Bullock",
+    "Michelle Pfeiffer"
+   ],
+   "correct": 1,
+   "explanation": "Julia Roberts va compartir protagonisme amb Richard Gere i va ser nominada a l'Oscar per aquest paper."
+  },
+  {
+   "id": "cin-073",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu l'escola de màgia de Harry Potter?",
+   "answers": [
+    "Beauxbatons",
+    "Durmstrang",
+    "Hogwarts",
+    "Nàrnia"
+   ],
+   "correct": 2,
+   "explanation": "Hogwarts té quatre cases: Gryffindor, Hufflepuff, Ravenclaw i Slytherin."
+  },
+  {
+   "id": "cin-074",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina pel·lícula de Pixar transcorre dins la ment d'una nena anomenada Riley?",
+   "answers": [
+    "Coco",
+    "Soul",
+    "Del revés (Inside Out)",
+    "Up"
+   ],
+   "correct": 2,
+   "explanation": "A «Del revés» les emocions Alegria, Tristesa, Por, Ràbia i Fàstic dirigeixen la ment de la Riley."
+  },
+  {
+   "id": "cin-075",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina pel·lícula de Pixar s'inspira en el Dia de Morts mexicà?",
+   "answers": [
+    "Encanto",
+    "Coco",
+    "Luca",
+    "Ratatouille"
+   ],
+   "correct": 1,
+   "explanation": "«Coco» (2017) explica la història del Miguel, un nen que somia ser músic. Va guanyar dos Oscar."
+  },
+  {
+   "id": "cin-076",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin director català va dirigir «Lo imposible» (2012), sobre el tsunami del 2004?",
+   "answers": [
+    "Alejandro Amenábar",
+    "Álex de la Iglesia",
+    "J. A. Bayona",
+    "Fernando León de Aranoa"
+   ],
+   "correct": 2,
+   "explanation": "Juan Antonio Bayona també va dirigir «El orfanato» i «La sociedad de la nieve»."
+  },
+  {
+   "id": "cin-077",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina sèrie britànica segueix la família Crawley i els seus servents a principis del segle XX?",
+   "answers": [
+    "Downton Abbey",
+    "The Crown",
+    "Peaky Blinders",
+    "Bridgerton"
+   ],
+   "correct": 0,
+   "explanation": "«Downton Abbey» es va emetre entre el 2010 i el 2015 i després va tenir diverses pel·lícules."
+  },
+  {
+   "id": "cin-078",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina pel·lícula del 1994 explica l'amistat de dos presos a la presó de Shawshank?",
+   "answers": [
+    "La milla verda",
+    "Fuga d'Alcatraz",
+    "Cadena perpètua",
+    "L'exprés de mitjanit"
+   ],
+   "correct": 2,
+   "explanation": "«Cadena perpètua», basada en un relat de Stephen King, encapçala moltes llistes de pel·lícules preferides del públic."
+  },
+  {
+   "id": "cin-079",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin actor ha guanyat tres Oscar al millor actor principal?",
+   "answers": [
+    "Jack Nicholson",
+    "Tom Hanks",
+    "Daniel Day-Lewis",
+    "Marlon Brando"
+   ],
+   "correct": 2,
+   "explanation": "Daniel Day-Lewis els va guanyar per «El meu peu esquerre», «Pous d'ambició» i «Lincoln»."
+  },
+  {
+   "id": "cin-080",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina pel·lícula de Federico Fellini mostra el famós bany a la Fontana di Trevi?",
+   "answers": [
+    "Vuit i mig",
+    "Amarcord",
+    "La strada",
+    "La dolce vita"
+   ],
+   "correct": 3,
+   "explanation": "A «La dolce vita» (1960), Anita Ekberg es fica a la Fontana di Trevi amb Marcello Mastroianni."
+  },
+  {
+   "id": "cin-081",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin cineasta va dirigir «Lawrence d'Aràbia» (1962)?",
+   "answers": [
+    "John Ford",
+    "Stanley Kubrick",
+    "Akira Kurosawa",
+    "David Lean"
+   ],
+   "correct": 3,
+   "explanation": "David Lean va guanyar l'Oscar a la millor direcció per «Lawrence d'Aràbia», rodada en part a Almeria."
+  },
+  {
+   "id": "cin-082",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina pel·lícula de Pedro Almodóvar va guanyar l'Oscar al millor guió original el 2003?",
+   "answers": [
+    "Todo sobre mi madre",
+    "Volver",
+    "Dolor y gloria",
+    "Hable con ella"
+   ],
+   "correct": 3,
+   "explanation": "«Hable con ella» li va donar l'Oscar al guió. «Todo sobre mi madre» havia guanyat el de pel·lícula estrangera el 2000."
+  },
+  {
+   "id": "cin-083",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quins germans francesos van organitzar la primera projecció pública de cinema de pagament el 1895?",
+   "answers": [
+    "Els germans Pathé",
+    "Els germans Méliès",
+    "Els germans Lumière",
+    "Els germans Warner"
+   ],
+   "correct": 2,
+   "explanation": "Els Lumière van projectar les seves pel·lícules al Saló Indi del Grand Café de París el 28 de desembre de 1895."
+  },
+  {
+   "id": "cin-084",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin director de cinema francès va fer «Viatge a la Lluna» (1902)?",
+   "answers": [
+    "Louis Lumière",
+    "Jean Renoir",
+    "Georges Méliès",
+    "Abel Gance"
+   ],
+   "correct": 2,
+   "explanation": "Méliès va ser pioner dels efectes especials. La imatge de la càpsula clavada a l'ull de la Lluna és icònica."
+  },
+  {
+   "id": "cin-085",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina pel·lícula va ser el primer llargmetratge sonor amb diàlegs sincronitzats, el 1927?",
+   "answers": [
+    "Metròpolis",
+    "El cantant de jazz",
+    "Aurora",
+    "Ales"
+   ],
+   "correct": 1,
+   "explanation": "«El cantant de jazz», amb Al Jolson, va marcar l'inici del cinema sonor, tot i que la major part del film continuava sent muda."
+  },
+  {
+   "id": "cin-086",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina actriu té el rècord de nominacions als Oscar d'interpretació?",
+   "answers": [
+    "Katharine Hepburn",
+    "Bette Davis",
+    "Meryl Streep",
+    "Cate Blanchett"
+   ],
+   "correct": 2,
+   "explanation": "Meryl Streep acumula 21 nominacions i ha guanyat tres Oscar."
+  },
+  {
+   "id": "cin-087",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina pel·lícula de Disney va ser un fracàs inicial i avui és un clàssic que uneix música clàssica i animació?",
+   "answers": [
+    "Bambi",
+    "Fantasia",
+    "Pinotxo",
+    "Dumbo"
+   ],
+   "correct": 1,
+   "explanation": "«Fantasia» es va estrenar el 1940; combina peces de música clàssica amb animació i al principi va ser poc rendible."
+  },
+  {
+   "id": "cin-088",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin director nord-americà va rodar «Taxi Driver» i «Un dels nostres»?",
+   "answers": [
+    "Francis Ford Coppola",
+    "Brian De Palma",
+    "Sidney Lumet",
+    "Martin Scorsese"
+   ],
+   "correct": 3,
+   "explanation": "Scorsese hi va col·laborar amb Robert De Niro en totes dues. Va guanyar l'Oscar a la millor direcció per «Infiltrats» (2006)."
+  },
+  {
+   "id": "cin-089",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina pel·lícula argentina va guanyar l'Oscar a la millor pel·lícula estrangera el 2010?",
+   "answers": [
+    "Relatos salvajes",
+    "Nueve reinas",
+    "La historia oficial",
+    "El secreto de sus ojos"
+   ],
+   "correct": 3,
+   "explanation": "La pel·lícula de Juan José Campanella va ser el segon Oscar per a l'Argentina, després de «La historia oficial» (1986)."
   }
  ]
 }

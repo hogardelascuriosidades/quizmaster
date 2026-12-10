@@ -1600,6 +1600,591 @@
    "correct": 1,
    "explanation": "Ucraïna és el país més extens situat del tot a Europa. A baix es veu la península de Crimea.",
    "image": "assets/q/maps/ua.svg"
+  },
+  {
+   "id": "geo-104",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital d'Itàlia?",
+   "answers": [
+    "Roma",
+    "Milà",
+    "Venècia",
+    "Nàpols"
+   ],
+   "correct": 0,
+   "explanation": "Roma és la capital d'Itàlia des del 1871. Dins de la ciutat hi ha la Ciutat del Vaticà."
+  },
+  {
+   "id": "geo-105",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital d'Alemanya?",
+   "answers": [
+    "Munic",
+    "Berlín",
+    "Hamburg",
+    "Frankfurt"
+   ],
+   "correct": 1,
+   "explanation": "Berlín va tornar a ser la capital de l'Alemanya reunificada el 1990."
+  },
+  {
+   "id": "geo-106",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin continent és Kenya?",
+   "answers": [
+    "Àsia",
+    "Oceania",
+    "Àfrica",
+    "Amèrica del Sud"
+   ],
+   "correct": 2,
+   "explanation": "Kenya és a l'est de l'Àfrica i la travessa la línia de l'equador."
+  },
+  {
+   "id": "geo-107",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin riu passa per Sevilla?",
+   "answers": [
+    "Ebre",
+    "Tajo",
+    "Guadalquivir",
+    "Guadiana"
+   ],
+   "correct": 2,
+   "explanation": "El Guadalquivir és navegable fins a Sevilla, cosa que la va convertir en gran port del comerç amb Amèrica."
+  },
+  {
+   "id": "geo-108",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital de França?",
+   "answers": [
+    "Lió",
+    "París",
+    "Marsella",
+    "Bordeus"
+   ],
+   "correct": 1,
+   "explanation": "París, a la vora del Sena, és la capital de França i una de les ciutats més visitades del món."
+  },
+  {
+   "id": "geo-109",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin oceà separa Europa d'Amèrica?",
+   "answers": [
+    "Pacífic",
+    "Índic",
+    "Atlàntic",
+    "Àrtic"
+   ],
+   "correct": 2,
+   "explanation": "L'Atlàntic és el segon oceà més gran i separa Amèrica d'Europa i de l'Àfrica."
+  },
+  {
+   "id": "geo-110",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin país és la ciutat d'Amsterdam?",
+   "answers": [
+    "Països Baixos",
+    "Bèlgica",
+    "Dinamarca",
+    "Alemanya"
+   ],
+   "correct": 0,
+   "explanation": "Amsterdam és la capital dels Països Baixos, tot i que el Govern té la seu a la Haia."
+  },
+  {
+   "id": "geo-111",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital de Mèxic?",
+   "answers": [
+    "Guadalajara",
+    "Monterrey",
+    "Ciutat de Mèxic",
+    "Cancún"
+   ],
+   "correct": 2,
+   "explanation": "Ciutat de Mèxic s'aixeca sobre l'antiga Tenochtitlan, a uns 2.240 metres d'altitud."
+  },
+  {
+   "id": "geo-112",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quines illes espanyoles són a l'oceà Atlàntic, davant de l'Àfrica?",
+   "answers": [
+    "Les Balears",
+    "Les Columbretes",
+    "Les Medes",
+    "Les Canàries"
+   ],
+   "correct": 3,
+   "explanation": "Les Canàries són set illes principals d'origen volcànic. El Teide, a Tenerife, és el cim més alt d'Espanya."
+  },
+  {
+   "id": "geo-113",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital del Regne Unit?",
+   "answers": [
+    "Londres",
+    "Manchester",
+    "Edimburg",
+    "Liverpool"
+   ],
+   "correct": 0,
+   "explanation": "Londres, a la vora del Tàmesi, és la capital del Regne Unit i d'Anglaterra. Edimburg és la capital d'Escòcia."
+  },
+  {
+   "id": "geo-114",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina és la capital de Grècia?",
+   "answers": [
+    "Salònica",
+    "Atenes",
+    "Esparta",
+    "Corint"
+   ],
+   "correct": 1,
+   "explanation": "Atenes és una de les ciutats més antigues del món, habitada des de fa més de 3.000 anys."
+  },
+  {
+   "id": "geo-115",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin és el cim més alt d'Espanya?",
+   "answers": [
+    "El Mulhacén",
+    "El Teide",
+    "L'Aneto",
+    "El Veleta"
+   ],
+   "correct": 1,
+   "explanation": "El Teide, a Tenerife, fa 3.715 metres. El Mulhacén és el més alt de la península."
+  },
+  {
+   "id": "geo-116",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin país es troba la ciutat de Nova York?",
+   "answers": [
+    "Estats Units",
+    "Canadà",
+    "Regne Unit",
+    "Austràlia"
+   ],
+   "correct": 0,
+   "explanation": "Nova York és la ciutat més poblada dels Estats Units, tot i que la capital és Washington D. C."
+  },
+  {
+   "id": "geo-117",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina serralada recorre l'oest d'Amèrica del Sud?",
+   "answers": [
+    "Els Andes",
+    "Les Rocalloses",
+    "Els Alps",
+    "L'Himàlaia"
+   ],
+   "correct": 0,
+   "explanation": "Els Andes són la serralada continental més llarga del món, amb uns 7.000 km."
+  },
+  {
+   "id": "geo-118",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital de Noruega?",
+   "answers": [
+    "Bergen",
+    "Estocolm",
+    "Oslo",
+    "Copenhaguen"
+   ],
+   "correct": 2,
+   "explanation": "Oslo és al fons d'un fiord. Estocolm és la capital de Suècia i Copenhaguen, la de Dinamarca."
+  },
+  {
+   "id": "geo-119",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital del Perú?",
+   "answers": [
+    "Cuzco",
+    "Arequipa",
+    "Lima",
+    "Quito"
+   ],
+   "correct": 2,
+   "explanation": "Lima la va fundar Francisco Pizarro el 1535. Quito és la capital de l'Equador."
+  },
+  {
+   "id": "geo-120",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té més habitants del món?",
+   "answers": [
+    "Índia",
+    "Xina",
+    "Estats Units",
+    "Indonèsia"
+   ],
+   "correct": 0,
+   "explanation": "Segons les Nacions Unides, l'Índia va superar la Xina en població el 2023, amb més de 1.400 milions d'habitants."
+  },
+  {
+   "id": "geo-121",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin mar banya la costa de Barcelona?",
+   "answers": [
+    "Mar Cantàbric",
+    "Mar Adriàtic",
+    "Mar Mediterrània",
+    "Mar Tirrena"
+   ],
+   "correct": 2,
+   "explanation": "Barcelona és a la costa mediterrània, entre els rius Llobregat i Besòs."
+  },
+  {
+   "id": "geo-122",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país està format per més de 17.000 illes?",
+   "answers": [
+    "Indonèsia",
+    "Japó",
+    "Filipines",
+    "Grècia"
+   ],
+   "correct": 0,
+   "explanation": "Indonèsia és l'arxipèlag més gran del món; les Filipines tenen més de 7.000 illes."
+  },
+  {
+   "id": "geo-123",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital d'Egipte?",
+   "answers": [
+    "Alexandria",
+    "Luxor",
+    "Assuan",
+    "El Caire"
+   ],
+   "correct": 3,
+   "explanation": "El Caire, a la vora del Nil, és una de les ciutats més grans de l'Àfrica. Molt a prop hi ha les piràmides de Gizeh."
+  },
+  {
+   "id": "geo-124",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té la capital a Antananarivo?",
+   "answers": [
+    "Moçambic",
+    "Maurici",
+    "Comores",
+    "Madagascar"
+   ],
+   "correct": 3,
+   "explanation": "Antananarivo és a les terres altes del centre de Madagascar."
+  },
+  {
+   "id": "geo-125",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina ciutat és la capital d'Escòcia?",
+   "answers": [
+    "Edimburg",
+    "Glasgow",
+    "Aberdeen",
+    "Dundee"
+   ],
+   "correct": 0,
+   "explanation": "Edimburg és la capital d'Escòcia; Glasgow és la ciutat més poblada."
+  },
+  {
+   "id": "geo-126",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin riu travessa Saragossa?",
+   "answers": [
+    "Ebre",
+    "Duero",
+    "Tajo",
+    "Xúquer"
+   ],
+   "correct": 0,
+   "explanation": "L'Ebre és el riu més cabalós d'Espanya i desemboca a la Mediterrània formant un delta."
+  },
+  {
+   "id": "geo-127",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin país es troben les cascades d'Iguaçu, juntament amb el Brasil?",
+   "answers": [
+    "Paraguai",
+    "Uruguai",
+    "Argentina",
+    "Bolívia"
+   ],
+   "correct": 2,
+   "explanation": "Les cascades d'Iguaçu són a la frontera entre l'Argentina i el Brasil, a prop del Paraguai."
+  },
+  {
+   "id": "geo-128",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital d'Irlanda?",
+   "answers": [
+    "Cork",
+    "Dublín",
+    "Belfast",
+    "Galway"
+   ],
+   "correct": 1,
+   "explanation": "Dublín és la capital de la República d'Irlanda. Belfast és la capital d'Irlanda del Nord, al Regne Unit."
+  },
+  {
+   "id": "geo-129",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina serralada separa Europa de l'Àsia a Rússia?",
+   "answers": [
+    "El Caucas",
+    "Els Urals",
+    "Els Carpats",
+    "L'Altai"
+   ],
+   "correct": 1,
+   "explanation": "Els Urals recorren Rússia de nord a sud i marquen tradicionalment el límit entre Europa i l'Àsia."
+  },
+  {
+   "id": "geo-130",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital de Suècia?",
+   "answers": [
+    "Estocolm",
+    "Göteborg",
+    "Oslo",
+    "Hèlsinki"
+   ],
+   "correct": 0,
+   "explanation": "Estocolm està construïda sobre catorze illes entre el llac Mälaren i el mar Bàltic."
+  },
+  {
+   "id": "geo-131",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la capital d'Austràlia Occidental?",
+   "answers": [
+    "Adelaide",
+    "Darwin",
+    "Brisbane",
+    "Perth"
+   ],
+   "correct": 3,
+   "explanation": "Perth és una de les ciutats més aïllades del món: la gran ciutat més propera, Adelaide, és a més de 2.000 km."
+  },
+  {
+   "id": "geo-132",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la capital d'Islàndia?",
+   "answers": [
+    "Akureyri",
+    "Tórshavn",
+    "Nuuk",
+    "Reykjavík"
+   ],
+   "correct": 3,
+   "explanation": "Reykjavík és la capital més septentrional d'un estat sobirà. Nuuk és la capital de Groenlàndia."
+  },
+  {
+   "id": "geo-133",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin riu és el més llarg de l'Àfrica?",
+   "answers": [
+    "Nil",
+    "Congo",
+    "Níger",
+    "Zambezi"
+   ],
+   "correct": 0,
+   "explanation": "El Nil fa uns 6.650 km i desemboca a la Mediterrània. El Congo és el més cabalós de l'Àfrica."
+  },
+  {
+   "id": "geo-134",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la capital del Vietnam?",
+   "answers": [
+    "Ciutat Ho Chi Minh",
+    "Hue",
+    "Da Nang",
+    "Hanoi"
+   ],
+   "correct": 3,
+   "explanation": "Hanoi és la capital; l'antiga Saigon, avui Ciutat Ho Chi Minh, és la ciutat més poblada."
+  },
+  {
+   "id": "geo-135",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país té com a capital Ljubljana?",
+   "answers": [
+    "Eslovènia",
+    "Eslovàquia",
+    "Croàcia",
+    "Sèrbia"
+   ],
+   "correct": 0,
+   "explanation": "Ljubljana és la capital d'Eslovènia. Bratislava és la d'Eslovàquia i Zagreb, la de Croàcia."
+  },
+  {
+   "id": "geo-136",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin estret separa Europa de l'Àsia a Istanbul?",
+   "answers": [
+    "Els Dardanels",
+    "Gibraltar",
+    "El Bòsfor",
+    "Ormuz"
+   ],
+   "correct": 2,
+   "explanation": "El Bòsfor uneix el mar Negre amb el mar de Màrmara i divideix Istanbul entre Europa i l'Àsia."
+  },
+  {
+   "id": "geo-137",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quin país és el mont Fuji?",
+   "answers": [
+    "Xina",
+    "Japó",
+    "Corea del Sud",
+    "Indonèsia"
+   ],
+   "correct": 1,
+   "explanation": "El Fuji és un volcà de 3.776 metres, el cim més alt del Japó. La seva última erupció va ser el 1707."
+  },
+  {
+   "id": "geo-138",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la capital de Nigèria?",
+   "answers": [
+    "Lagos",
+    "Kano",
+    "Ibadan",
+    "Abuja"
+   ],
+   "correct": 3,
+   "explanation": "Abuja va substituir Lagos com a capital el 1991. Lagos continua sent la ciutat més poblada."
+  },
+  {
+   "id": "geo-139",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país té més volcans actius?",
+   "answers": [
+    "Itàlia",
+    "Islàndia",
+    "Xile",
+    "Indonèsia"
+   ],
+   "correct": 3,
+   "explanation": "Indonèsia, al Cinturó de Foc del Pacífic, té més de 120 volcans actius."
+  },
+  {
+   "id": "geo-140",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la capital d'Andorra?",
+   "answers": [
+    "Escaldes-Engordany",
+    "Sant Julià de Lòria",
+    "La Massana",
+    "Andorra la Vella"
+   ],
+   "correct": 3,
+   "explanation": "Andorra la Vella, a 1.023 metres, és la capital d'Europa a més altitud."
+  },
+  {
+   "id": "geo-141",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quin oceà és l'illa de Madagascar?",
+   "answers": [
+    "Atlàntic",
+    "Índic",
+    "Pacífic",
+    "Antàrtic"
+   ],
+   "correct": 1,
+   "explanation": "Madagascar és a l'oceà Índic, separada de l'Àfrica pel canal de Moçambic."
+  },
+  {
+   "id": "geo-142",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina d'aquestes ciutats és la més poblada del Canadà?",
+   "answers": [
+    "Mont-real",
+    "Toronto",
+    "Vancouver",
+    "Ottawa"
+   ],
+   "correct": 1,
+   "explanation": "Toronto és la ciutat més poblada del Canadà. La capital, Ottawa, és força més petita."
   }
  ]
 }

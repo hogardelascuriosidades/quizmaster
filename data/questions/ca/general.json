@@ -752,6 +752,606 @@
    ],
    "correct": 0,
    "explanation": "«El Aleph» (1949) és un llibre de contes de Borges. El relat principal tracta d'un punt que conté tots els punts de l'univers."
+  },
+  {
+   "id": "cul-051",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quantes hores té un dia?",
+   "answers": [
+    "24",
+    "12",
+    "48",
+    "20"
+   ],
+   "correct": 0,
+   "explanation": "Un dia té 24 hores, el temps que triga la Terra a fer una volta sobre si mateixa respecte al Sol."
+  },
+  {
+   "id": "cul-052",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin animal és conegut com «el rei de la selva»?",
+   "answers": [
+    "El lleó",
+    "El tigre",
+    "L'elefant",
+    "El goril·la"
+   ],
+   "correct": 0,
+   "explanation": "Tot i que se l'anomena així, el lleó viu sobretot a la sabana, no a la selva."
+  },
+  {
+   "id": "cul-053",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants continents se solen comptar tradicionalment a Espanya?",
+   "answers": [
+    "5",
+    "6",
+    "7",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "Tradicionalment se n'ensenyen cinc: Europa, Àsia, Àfrica, Amèrica i Oceania. Altres models en compten sis o set."
+  },
+  {
+   "id": "cul-054",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina fruita seca s'obté en deshidratar raïm?",
+   "answers": [
+    "Prunes seques",
+    "Orellanes",
+    "Panses",
+    "Dàtils"
+   ],
+   "correct": 2,
+   "explanation": "Les panses són raïm sec. Les orellanes són albercocs secs i les prunes seques, prunes."
+  },
+  {
+   "id": "cul-055",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin color resulta de barrejar vermell i blanc?",
+   "answers": [
+    "Taronja",
+    "Morat",
+    "Rosa",
+    "Marró"
+   ],
+   "correct": 2,
+   "explanation": "Afegir blanc a un color l'aclareix: el vermell amb blanc dona rosa."
+  },
+  {
+   "id": "cul-056",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants costats té un senyal de stop?",
+   "answers": [
+    "6",
+    "5",
+    "8",
+    "4"
+   ],
+   "correct": 2,
+   "explanation": "El senyal de stop és un octàgon vermell, una forma que es reconeix fins i tot per darrere o amb neu."
+  },
+  {
+   "id": "cul-057",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Què se celebra el 23 d'abril a Catalunya, amb llibres i roses?",
+   "answers": [
+    "Sant Jordi",
+    "La Mercè",
+    "Sant Joan",
+    "La Diada"
+   ],
+   "correct": 0,
+   "explanation": "Per Sant Jordi és tradició regalar llibres i roses. Aquell dia també és el Dia Internacional del Llibre."
+  },
+  {
+   "id": "cul-058",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin animal produeix la mel?",
+   "answers": [
+    "La vespa",
+    "L'abella",
+    "La formiga",
+    "La papallona"
+   ],
+   "correct": 1,
+   "explanation": "Les abelles fabriquen la mel a partir del nèctar de les flors i la guarden en bresques de cera."
+  },
+  {
+   "id": "cul-059",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin personatge de conte té un nas que creix quan diu mentides?",
+   "answers": [
+    "Peter Pan",
+    "La Caputxeta",
+    "En Patufet",
+    "Pinotxo"
+   ],
+   "correct": 3,
+   "explanation": "Pinotxo és un ninot de fusta creat per l'escriptor italià Carlo Collodi el 1883."
+  },
+  {
+   "id": "cul-060",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants jugadors participen en una partida d'escacs?",
+   "answers": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "correct": 1,
+   "explanation": "Els escacs es juguen entre dues persones, una amb peces blanques i l'altra amb negres. Sempre comencen les blanques."
+  },
+  {
+   "id": "cul-061",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quina estació de l'any cauen les fulles de molts arbres?",
+   "answers": [
+    "Primavera",
+    "Estiu",
+    "Tardor",
+    "Hivern"
+   ],
+   "correct": 2,
+   "explanation": "A la tardor molts arbres de fulla caduca perden les fulles per estalviar aigua i energia a l'hivern."
+  },
+  {
+   "id": "cul-062",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina llengua es parla oficialment a Àustria?",
+   "answers": [
+    "Austríac",
+    "Francès",
+    "Alemany",
+    "Hongarès"
+   ],
+   "correct": 2,
+   "explanation": "L'alemany és la llengua oficial d'Àustria, amb algunes paraules i expressions pròpies."
+  },
+  {
+   "id": "cul-063",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin objecte es fa servir per veure l'hora al canell?",
+   "answers": [
+    "La brúixola",
+    "El termòmetre",
+    "El rellotge de polsera",
+    "El calendari"
+   ],
+   "correct": 2,
+   "explanation": "Els rellotges de polsera es van popularitzar a principis del segle XX, sobretot entre els soldats."
+  },
+  {
+   "id": "cul-064",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin número es fa servir a Espanya per trucar a emergències?",
+   "answers": [
+    "091",
+    "911",
+    "061",
+    "112"
+   ],
+   "correct": 3,
+   "explanation": "El 112 és el número únic d'emergències a tota la Unió Europea, gratuït des de qualsevol telèfon."
+  },
+  {
+   "id": "cul-065",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin escriptor va crear el Don Juan Tenorio del teatre romàntic espanyol?",
+   "answers": [
+    "Gustavo Adolfo Bécquer",
+    "Benito Pérez Galdós",
+    "Tirso de Molina",
+    "José Zorrilla"
+   ],
+   "correct": 3,
+   "explanation": "Zorrilla va estrenar «Don Juan Tenorio» el 1844. Tirso de Molina havia creat abans «El burlador de Sevilla»."
+  },
+  {
+   "id": "cul-066",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin escriptor és l'autor de «Tirant lo Blanc»?",
+   "answers": [
+    "Ramon Llull",
+    "Ausiàs March",
+    "Jacint Verdaguer",
+    "Joanot Martorell"
+   ],
+   "correct": 3,
+   "explanation": "Joanot Martorell, valencià del segle XV, va escriure aquesta novel·la de cavalleries que Cervantes elogia al Quixot."
+  },
+  {
+   "id": "cul-067",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin pintor català és famós per les seves estrelles, llunes i colors primaris?",
+   "answers": [
+    "Joan Miró",
+    "Salvador Dalí",
+    "Antoni Tàpies",
+    "Ramon Casas"
+   ],
+   "correct": 0,
+   "explanation": "Joan Miró va crear un llenguatge propi de signes i colors. La seva fundació és a la muntanya de Montjuïc."
+  },
+  {
+   "id": "cul-068",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Qui va escriure «La casa de Bernarda Alba»?",
+   "answers": [
+    "Antonio Machado",
+    "Federico García Lorca",
+    "Ramón del Valle-Inclán",
+    "Miguel de Unamuno"
+   ],
+   "correct": 1,
+   "explanation": "García Lorca va acabar l'obra el 1936, poc abans de ser assassinat a l'inici de la Guerra Civil."
+  },
+  {
+   "id": "cul-069",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin famós escriptor rus va escriure «Guerra i pau»?",
+   "answers": [
+    "Fiódor Dostoievski",
+    "Anton Txékhov",
+    "Lev Tolstoi",
+    "Nikolai Gógol"
+   ],
+   "correct": 2,
+   "explanation": "Tolstoi va publicar «Guerra i pau» entre el 1865 i el 1869; narra la invasió napoleònica de Rússia."
+  },
+  {
+   "id": "cul-070",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina ciutat italiana és famosa pels seus canals i góndoles?",
+   "answers": [
+    "Florència",
+    "Nàpols",
+    "Venècia",
+    "Gènova"
+   ],
+   "correct": 2,
+   "explanation": "Venècia es va construir sobre més de cent illes d'una llacuna, unides per uns 400 ponts."
+  },
+  {
+   "id": "cul-071",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quantes cartes té una baralla espanyola completa?",
+   "answers": [
+    "48",
+    "40",
+    "52",
+    "54"
+   ],
+   "correct": 0,
+   "explanation": "La baralla espanyola completa té 48 cartes en quatre pals: ors, copes, espases i bastos. Molts jocs només en fan servir 40."
+  },
+  {
+   "id": "cul-072",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin arquitecte va dissenyar el Museu Guggenheim de Bilbao?",
+   "answers": [
+    "Frank Gehry",
+    "Santiago Calatrava",
+    "Norman Foster",
+    "Zaha Hadid"
+   ],
+   "correct": 0,
+   "explanation": "El museu, recobert de titani, es va inaugurar el 1997 i va transformar la ciutat."
+  },
+  {
+   "id": "cul-073",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina famosa novel·la de George Orwell descriu una societat vigilada pel Gran Germà?",
+   "answers": [
+    "La revolta dels animals",
+    "Un món feliç",
+    "Fahrenheit 451",
+    "1984"
+   ],
+   "correct": 3,
+   "explanation": "«1984» es va publicar el 1949. «Un món feliç» és d'Aldous Huxley i «Fahrenheit 451», de Ray Bradbury."
+  },
+  {
+   "id": "cul-074",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què és un haiku?",
+   "answers": [
+    "Un plat coreà",
+    "Un poema japonès breu",
+    "Un art marcial",
+    "Un tipus d'origami"
+   ],
+   "correct": 1,
+   "explanation": "L'haiku clàssic té tres versos de 5, 7 i 5 síl·labes i sol parlar de la natura."
+  },
+  {
+   "id": "cul-075",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és la capital del País Valencià?",
+   "answers": [
+    "Alacant",
+    "Castelló de la Plana",
+    "Elx",
+    "València"
+   ],
+   "correct": 3,
+   "explanation": "València és la tercera ciutat més poblada d'Espanya, després de Madrid i Barcelona."
+  },
+  {
+   "id": "cul-076",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin animal és el símbol de l'editorial Penguin?",
+   "answers": [
+    "Un mussol",
+    "Un pelicà",
+    "Un lloro",
+    "Un pingüí"
+   ],
+   "correct": 3,
+   "explanation": "Penguin Books es va fundar el 1935 i va popularitzar els llibres de butxaca barats."
+  },
+  {
+   "id": "cul-077",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin escultor renaixentista va crear el «David» de marbre de Florència?",
+   "answers": [
+    "Donatello",
+    "Miquel Àngel",
+    "Bernini",
+    "Rodin"
+   ],
+   "correct": 1,
+   "explanation": "Miquel Àngel el va esculpir entre el 1501 i el 1504 a partir d'un únic bloc de marbre. Fa més de 5 metres."
+  },
+  {
+   "id": "cul-078",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin famós personatge va crear el belga Hergé amb el seu gos Milú?",
+   "answers": [
+    "Astèrix",
+    "Tintín",
+    "Spirou",
+    "Lucky Luke"
+   ],
+   "correct": 1,
+   "explanation": "Tintín és un jove reporter; va aparèixer el 1929 i va viure 24 aventures."
+  },
+  {
+   "id": "cul-079",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin escriptor colombià va escriure «L'amor en els temps del còlera»?",
+   "answers": [
+    "Gabriel García Márquez",
+    "Álvaro Mutis",
+    "Fernando Vallejo",
+    "Jorge Isaacs"
+   ],
+   "correct": 0,
+   "explanation": "García Márquez va publicar aquesta novel·la el 1985, tres anys després de rebre el Nobel."
+  },
+  {
+   "id": "cul-080",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin poeta català va escriure «L'Atlàntida» i «Canigó»?",
+   "answers": [
+    "Joan Maragall",
+    "Salvador Espriu",
+    "Jacint Verdaguer",
+    "Josep Carner"
+   ],
+   "correct": 2,
+   "explanation": "Mossèn Cinto Verdaguer és una figura clau de la Renaixença, el renaixement literari català del segle XIX."
+  },
+  {
+   "id": "cul-081",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina escriptora xilena va escriure «La casa dels esperits»?",
+   "answers": [
+    "Gabriela Mistral",
+    "Marcela Serrano",
+    "Isabel Allende",
+    "María Luisa Bombal"
+   ],
+   "correct": 2,
+   "explanation": "Isabel Allende va publicar la seva primera novel·la el 1982. Gabriela Mistral va ser la primera llatinoamericana a guanyar el Nobel de Literatura."
+  },
+  {
+   "id": "cul-082",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin arquitecte va dissenyar el Palau de la Música Catalana?",
+   "answers": [
+    "Antoni Gaudí",
+    "Josep Puig i Cadafalch",
+    "Lluís Domènech i Montaner",
+    "Josep Maria Jujol"
+   ],
+   "correct": 2,
+   "explanation": "El Palau, inaugurat el 1908, és una joia del modernisme i Patrimoni de la Humanitat."
+  },
+  {
+   "id": "cul-083",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin filòsof va escriure «Penso, per tant existeixo»?",
+   "answers": [
+    "René Descartes",
+    "Immanuel Kant",
+    "Baruch Spinoza",
+    "Blaise Pascal"
+   ],
+   "correct": 0,
+   "explanation": "Descartes ho va escriure al «Discurs del mètode» (1637); en llatí es coneix com «cogito, ergo sum»."
+  },
+  {
+   "id": "cul-084",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin pintor holandès va pintar «La noia de la perla»?",
+   "answers": [
+    "Rembrandt",
+    "Frans Hals",
+    "Johannes Vermeer",
+    "Vincent van Gogh"
+   ],
+   "correct": 2,
+   "explanation": "Vermeer la va pintar cap al 1665. Es conserva al museu Mauritshuis de la Haia."
+  },
+  {
+   "id": "cul-085",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin escriptor espanyol va escriure «Luces de bohemia» i va crear l'esperpent?",
+   "answers": [
+    "Pío Baroja",
+    "Azorín",
+    "Ramón del Valle-Inclán",
+    "Miguel de Unamuno"
+   ],
+   "correct": 2,
+   "explanation": "A «Luces de bohemia» (1920), Valle-Inclán defineix l'esperpent com una deformació grotesca de la realitat."
+  },
+  {
+   "id": "cul-086",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina escriptora catalana va escriure «La plaça del Diamant»?",
+   "answers": [
+    "Montserrat Roig",
+    "Maria Aurèlia Capmany",
+    "Mercè Rodoreda",
+    "Caterina Albert"
+   ],
+   "correct": 2,
+   "explanation": "La novel·la, publicada el 1962, segueix la Natàlia, «la Colometa», a la Barcelona de la República i la guerra."
+  },
+  {
+   "id": "cul-087",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Què vol dir l'abreviatura llatina «i. e.» en un text?",
+   "answers": [
+    "Per exemple",
+    "I altres",
+    "Vegeu",
+    "És a dir"
+   ],
+   "correct": 3,
+   "explanation": "«I. e.» ve de «id est», «és a dir». «Per exemple» és «e. g.» (exempli gratia)."
+  },
+  {
+   "id": "cul-088",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin pintor espanyol va pintar «Els afusellaments del 3 de maig»?",
+   "answers": [
+    "Diego Velázquez",
+    "El Greco",
+    "Francisco de Goya",
+    "Joaquín Sorolla"
+   ],
+   "correct": 2,
+   "explanation": "Goya el va pintar el 1814 per recordar la repressió francesa a Madrid després de l'aixecament del 1808."
+  },
+  {
+   "id": "cul-089",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la llengua més parlada del món sumant parlants nadius i no nadius?",
+   "answers": [
+    "Xinès mandarí",
+    "Anglès",
+    "Castellà",
+    "Hindi"
+   ],
+   "correct": 1,
+   "explanation": "Comptant-hi els qui l'aprenen com a segona llengua, l'anglès supera els 1.500 milions de parlants."
+  },
+  {
+   "id": "cul-090",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin poeta sevillà va escriure les «Rimas» i les «Leyendas»?",
+   "answers": [
+    "Antonio Machado",
+    "Luis Cernuda",
+    "Gustavo Adolfo Bécquer",
+    "Vicente Aleixandre"
+   ],
+   "correct": 2,
+   "explanation": "Bécquer és el gran poeta del postromanticisme espanyol. Les seves «Rimas» es van publicar després de la seva mort, el 1871."
   }
  ]
 }

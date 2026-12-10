@@ -752,6 +752,636 @@
    ],
    "correct": 0,
    "explanation": "El hígado pesa alrededor de 1,5 kg en un adulto y produce la bilis, además de cumplir cientos de funciones."
+  },
+  {
+   "id": "cie-051",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué planeta tiene los anillos más visibles del sistema solar?",
+   "answers": [
+    "Júpiter",
+    "Urano",
+    "Neptuno",
+    "Saturno"
+   ],
+   "correct": 3,
+   "explanation": "Todos los gigantes gaseosos tienen anillos, pero los de Saturno, de hielo y roca, son los más grandes y brillantes."
+  },
+  {
+   "id": "cie-052",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué órgano usamos para respirar?",
+   "answers": [
+    "El estómago",
+    "Los riñones",
+    "Los pulmones",
+    "El hígado"
+   ],
+   "correct": 2,
+   "explanation": "En los pulmones el oxígeno del aire pasa a la sangre y el dióxido de carbono sale del cuerpo."
+  },
+  {
+   "id": "cie-053",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el proceso por el que una oruga se convierte en mariposa?",
+   "answers": [
+    "Fotosíntesis",
+    "Mitosis",
+    "Hibernación",
+    "Metamorfosis"
+   ],
+   "correct": 3,
+   "explanation": "Durante la metamorfosis, la oruga forma una crisálida y dentro se transforma en mariposa."
+  },
+  {
+   "id": "cie-054",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué fuerza hace que los objetos caigan al suelo?",
+   "answers": [
+    "La gravedad",
+    "El magnetismo",
+    "La fricción",
+    "La electricidad"
+   ],
+   "correct": 0,
+   "explanation": "La gravedad es la atracción entre masas. La de la Tierra atrae los objetos hacia su centro."
+  },
+  {
+   "id": "cie-055",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué animal es el más alto del mundo?",
+   "answers": [
+    "La jirafa",
+    "El elefante",
+    "El avestruz",
+    "El camello"
+   ],
+   "correct": 0,
+   "explanation": "Una jirafa adulta puede superar los 5 metros de altura gracias a su largo cuello."
+  },
+  {
+   "id": "cie-056",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué tipo de animal es la rana?",
+   "answers": [
+    "Un reptil",
+    "Un pez",
+    "Un anfibio",
+    "Un mamífero"
+   ],
+   "correct": 2,
+   "explanation": "Los anfibios, como las ranas, suelen nacer en el agua como renacuajos y de adultos viven también en tierra."
+  },
+  {
+   "id": "cie-057",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué parte del ojo le da su color?",
+   "answers": [
+    "La pupila",
+    "La córnea",
+    "La retina",
+    "El iris"
+   ],
+   "correct": 3,
+   "explanation": "El iris es el anillo de color que rodea la pupila y regula cuánta luz entra en el ojo."
+  },
+  {
+   "id": "cie-058",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué gas necesitamos respirar para vivir?",
+   "answers": [
+    "Nitrógeno",
+    "Oxígeno",
+    "Dióxido de carbono",
+    "Helio"
+   ],
+   "correct": 1,
+   "explanation": "Las células usan el oxígeno para obtener energía de los alimentos."
+  },
+  {
+   "id": "cie-059",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos dientes tiene normalmente una persona adulta?",
+   "answers": [
+    "28",
+    "32",
+    "24",
+    "36"
+   ],
+   "correct": 1,
+   "explanation": "Un adulto tiene 32 dientes contando las cuatro muelas del juicio; los niños tienen 20 dientes de leche."
+  },
+  {
+   "id": "cie-060",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿A qué temperatura se congela el agua pura a nivel del mar?",
+   "answers": [
+    "−10 °C",
+    "4 °C",
+    "0 °C",
+    "32 °C"
+   ],
+   "correct": 2,
+   "explanation": "El agua pura se congela a 0 °C, que equivalen a 32 °F."
+  },
+  {
+   "id": "cie-061",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué planeta es el más caliente del sistema solar?",
+   "answers": [
+    "Mercurio",
+    "Venus",
+    "Marte",
+    "Júpiter"
+   ],
+   "correct": 1,
+   "explanation": "Aunque Mercurio está más cerca del Sol, la densa atmósfera de Venus atrapa el calor y supera los 460 °C."
+  },
+  {
+   "id": "cie-062",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué animal es conocido por cambiar de color para camuflarse?",
+   "answers": [
+    "La tortuga",
+    "El camaleón",
+    "El cocodrilo",
+    "La serpiente"
+   ],
+   "correct": 1,
+   "explanation": "El camaleón cambia de color gracias a unas células especiales de su piel, sobre todo para comunicarse y regular su temperatura."
+  },
+  {
+   "id": "cie-063",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué instrumento se usa para observar objetos muy pequeños?",
+   "answers": [
+    "El telescopio",
+    "El periscopio",
+    "El microscopio",
+    "El estetoscopio"
+   ],
+   "correct": 2,
+   "explanation": "El microscopio amplía objetos diminutos como células o bacterias. El telescopio sirve para ver objetos lejanos."
+  },
+  {
+   "id": "cie-064",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué come principalmente un animal herbívoro?",
+   "answers": [
+    "Plantas",
+    "Carne",
+    "Insectos",
+    "Pescado"
+   ],
+   "correct": 0,
+   "explanation": "Los herbívoros, como las vacas o los conejos, se alimentan de plantas. Los carnívoros comen carne y los omnívoros, de todo."
+  },
+  {
+   "id": "cie-065",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué científico descubrió que la luz blanca se descompone en colores con un prisma?",
+   "answers": [
+    "Galileo Galilei",
+    "Isaac Newton",
+    "Michael Faraday",
+    "Thomas Edison"
+   ],
+   "correct": 1,
+   "explanation": "Newton demostró hacia 1666 que la luz blanca es una mezcla de colores que un prisma puede separar."
+  },
+  {
+   "id": "cie-066",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el símbolo químico de la plata?",
+   "answers": [
+    "Pt",
+    "Pl",
+    "Ag",
+    "Au"
+   ],
+   "correct": 2,
+   "explanation": "Ag viene del latín «argentum». Au es el oro y Pt, el platino."
+  },
+  {
+   "id": "cie-067",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué órgano produce la insulina?",
+   "answers": [
+    "El hígado",
+    "El páncreas",
+    "Los riñones",
+    "El bazo"
+   ],
+   "correct": 1,
+   "explanation": "El páncreas produce insulina, la hormona que ayuda a que el azúcar de la sangre entre en las células."
+  },
+  {
+   "id": "cie-068",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el paso directo de sólido a gas?",
+   "answers": [
+    "Evaporación",
+    "Condensación",
+    "Sublimación",
+    "Solidificación"
+   ],
+   "correct": 2,
+   "explanation": "En la sublimación un sólido pasa a gas sin fundirse, como el hielo seco (dióxido de carbono sólido)."
+  },
+  {
+   "id": "cie-069",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué científico es considerado el padre de la genética por sus experimentos con guisantes?",
+   "answers": [
+    "Charles Darwin",
+    "Louis Pasteur",
+    "Carl Linneo",
+    "Gregor Mendel"
+   ],
+   "correct": 3,
+   "explanation": "Mendel, un monje agustino, publicó en 1866 las leyes de la herencia tras cruzar miles de plantas de guisante."
+  },
+  {
+   "id": "cie-070",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué unidad mide la frecuencia?",
+   "answers": [
+    "Julio",
+    "Newton",
+    "Hercio",
+    "Pascal"
+   ],
+   "correct": 2,
+   "explanation": "Un hercio es una vibración por segundo. El julio mide energía; el newton, fuerza; y el pascal, presión."
+  },
+  {
+   "id": "cie-071",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué tipo de roca se forma al enfriarse el magma?",
+   "answers": [
+    "Ígnea",
+    "Sedimentaria",
+    "Metamórfica",
+    "Caliza"
+   ],
+   "correct": 0,
+   "explanation": "Las rocas ígneas, como el granito o el basalto, nacen del magma o la lava al solidificarse."
+  },
+  {
+   "id": "cie-072",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué planeta gira «tumbado», con su eje casi horizontal?",
+   "answers": [
+    "Neptuno",
+    "Saturno",
+    "Urano",
+    "Marte"
+   ],
+   "correct": 2,
+   "explanation": "El eje de Urano está inclinado unos 98°, probablemente por un gran impacto en su pasado."
+  },
+  {
+   "id": "cie-073",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué vitamina abunda en las naranjas y ayuda a prevenir el escorbuto?",
+   "answers": [
+    "Vitamina D",
+    "Vitamina K",
+    "Vitamina C",
+    "Vitamina B1"
+   ],
+   "correct": 2,
+   "explanation": "La falta de vitamina C causa escorbuto, una enfermedad que sufrían los marineros en los viajes largos."
+  },
+  {
+   "id": "cie-074",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué partícula del átomo no tiene carga eléctrica?",
+   "answers": [
+    "El protón",
+    "El neutrón",
+    "El electrón",
+    "El ion"
+   ],
+   "correct": 1,
+   "explanation": "Los neutrones, junto con los protones, forman el núcleo del átomo."
+  },
+  {
+   "id": "cie-075",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué gas forma la mayor parte del Sol?",
+   "answers": [
+    "Hidrógeno",
+    "Helio",
+    "Oxígeno",
+    "Carbono"
+   ],
+   "correct": 0,
+   "explanation": "El Sol es aproximadamente un 73 % hidrógeno y un 25 % helio. En su núcleo, el hidrógeno se fusiona para formar helio."
+  },
+  {
+   "id": "cie-076",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué sentido está más relacionado con el órgano llamado cóclea?",
+   "answers": [
+    "La vista",
+    "El oído",
+    "El olfato",
+    "El gusto"
+   ],
+   "correct": 1,
+   "explanation": "La cóclea, en el oído interno, tiene forma de caracol y convierte las vibraciones del sonido en señales nerviosas."
+  },
+  {
+   "id": "cie-077",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el metal más abundante en la corteza terrestre?",
+   "answers": [
+    "Aluminio",
+    "Hierro",
+    "Cobre",
+    "Oro"
+   ],
+   "correct": 0,
+   "explanation": "El aluminio supone alrededor del 8 % de la corteza terrestre; el hierro es el segundo metal más abundante."
+  },
+  {
+   "id": "cie-078",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué ley dice que a toda acción le corresponde una reacción igual y opuesta?",
+   "answers": [
+    "La primera ley de Newton",
+    "La tercera ley de Newton",
+    "La ley de Ohm",
+    "La ley de Hooke"
+   ],
+   "correct": 1,
+   "explanation": "Es la tercera ley de Newton: por eso un cohete avanza al expulsar gases hacia atrás."
+  },
+  {
+   "id": "cie-079",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué científico inventó la pila eléctrica en 1800?",
+   "answers": [
+    "Alessandro Volta",
+    "Benjamin Franklin",
+    "Nikola Tesla",
+    "André-Marie Ampère"
+   ],
+   "correct": 0,
+   "explanation": "Volta apiló discos de cinc y cobre separados por cartón empapado en salmuera. El voltio lleva su nombre."
+  },
+  {
+   "id": "cie-080",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es el planeta con más lunas conocidas?",
+   "answers": [
+    "Júpiter",
+    "Urano",
+    "Saturno",
+    "La Tierra"
+   ],
+   "correct": 2,
+   "explanation": "Saturno tiene más de 270 lunas confirmadas tras los descubrimientos de 2025, muy por delante de Júpiter."
+  },
+  {
+   "id": "cie-081",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es el elemento químico con número atómico 1?",
+   "answers": [
+    "Hidrógeno",
+    "Helio",
+    "Litio",
+    "Carbono"
+   ],
+   "correct": 0,
+   "explanation": "El hidrógeno tiene un solo protón. Es el elemento más ligero y el primero de la tabla periódica."
+  },
+  {
+   "id": "cie-082",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué científico descubrió el electrón en 1897?",
+   "answers": [
+    "Ernest Rutherford",
+    "J. J. Thomson",
+    "Niels Bohr",
+    "James Chadwick"
+   ],
+   "correct": 1,
+   "explanation": "Thomson lo descubrió estudiando los rayos catódicos. Chadwick descubrió el neutrón en 1932."
+  },
+  {
+   "id": "cie-083",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué constante física se representa con la letra c?",
+   "answers": [
+    "La constante de Planck",
+    "La carga del electrón",
+    "La gravedad terrestre",
+    "La velocidad de la luz"
+   ],
+   "correct": 3,
+   "explanation": "En E = mc², la c es la velocidad de la luz en el vacío, unos 299.792 km/s."
+  },
+  {
+   "id": "cie-084",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué científica descubrió los púlsares en 1967?",
+   "answers": [
+    "Jocelyn Bell Burnell",
+    "Vera Rubin",
+    "Henrietta Leavitt",
+    "Cecilia Payne"
+   ],
+   "correct": 0,
+   "explanation": "Jocelyn Bell Burnell detectó las señales regulares de los púlsares cuando era estudiante de doctorado en Cambridge."
+  },
+  {
+   "id": "cie-085",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué partícula transporta la fuerza electromagnética?",
+   "answers": [
+    "El gluon",
+    "El bosón de Higgs",
+    "El neutrino",
+    "El fotón"
+   ],
+   "correct": 3,
+   "explanation": "El fotón, la partícula de la luz, transmite la fuerza electromagnética. El gluon transmite la fuerza nuclear fuerte."
+  },
+  {
+   "id": "cie-086",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué hueso del cuerpo humano es el más pequeño?",
+   "answers": [
+    "El martillo",
+    "El yunque",
+    "El estribo",
+    "La rótula"
+   ],
+   "correct": 2,
+   "explanation": "El estribo, en el oído medio, mide unos 3 milímetros. Junto al martillo y el yunque transmite el sonido."
+  },
+  {
+   "id": "cie-087",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cómo se llama el límite alrededor de un agujero negro del que nada puede escapar?",
+   "answers": [
+    "Cinturón de Kuiper",
+    "Heliopausa",
+    "Horizonte de sucesos",
+    "Límite de Roche"
+   ],
+   "correct": 2,
+   "explanation": "Una vez cruzado el horizonte de sucesos, ni siquiera la luz puede salir del agujero negro."
+  },
+  {
+   "id": "cie-088",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué gas noble se usa en los letreros luminosos rojos?",
+   "answers": [
+    "Argón",
+    "Neón",
+    "Xenón",
+    "Radón"
+   ],
+   "correct": 1,
+   "explanation": "El neón emite una luz rojo anaranjada al pasar corriente eléctrica; otros colores usan otros gases o recubrimientos."
+  },
+  {
+   "id": "cie-089",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la fórmula química de la sal común?",
+   "answers": [
+    "KCl",
+    "NaOH",
+    "NaCl",
+    "CaCO₃"
+   ],
+   "correct": 2,
+   "explanation": "La sal de mesa es cloruro de sodio: un átomo de sodio por cada uno de cloro. CaCO₃ es el carbonato de calcio."
+  },
+  {
+   "id": "cie-090",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué científico propuso el principio de incertidumbre en 1927?",
+   "answers": [
+    "Werner Heisenberg",
+    "Erwin Schrödinger",
+    "Paul Dirac",
+    "Max Born"
+   ],
+   "correct": 0,
+   "explanation": "Heisenberg mostró que no se pueden conocer a la vez con precisión total la posición y la velocidad de una partícula."
+  },
+  {
+   "id": "cie-091",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué tipo de sangre circula por las venas pulmonares?",
+   "answers": [
+    "Sangre pobre en oxígeno",
+    "Solo plasma",
+    "Sangre rica en oxígeno",
+    "Linfa"
+   ],
+   "correct": 2,
+   "explanation": "Es una excepción: las venas pulmonares llevan sangre oxigenada desde los pulmones hasta el corazón."
+  },
+  {
+   "id": "cie-092",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué año se detectaron por primera vez directamente las ondas gravitacionales?",
+   "answers": [
+    "1999",
+    "2015",
+    "2005",
+    "2019"
+   ],
+   "correct": 1,
+   "explanation": "El observatorio LIGO las detectó en septiembre de 2015, procedentes del choque de dos agujeros negros."
   }
  ]
 }

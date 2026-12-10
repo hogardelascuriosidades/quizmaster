@@ -752,6 +752,606 @@
    ],
    "correct": 0,
    "explanation": "«El Aleph» (1949) es un libro de cuentos de Borges. Su relato principal trata de un punto que contiene todos los puntos del universo."
+  },
+  {
+   "id": "cul-051",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántas horas tiene un día?",
+   "answers": [
+    "24",
+    "12",
+    "48",
+    "20"
+   ],
+   "correct": 0,
+   "explanation": "Un día tiene 24 horas, el tiempo que tarda la Tierra en dar una vuelta sobre sí misma respecto al Sol."
+  },
+  {
+   "id": "cul-052",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué animal es conocido como «el rey de la selva»?",
+   "answers": [
+    "El león",
+    "El tigre",
+    "El elefante",
+    "El gorila"
+   ],
+   "correct": 0,
+   "explanation": "Aunque se le llama así, el león vive sobre todo en la sabana, no en la selva."
+  },
+  {
+   "id": "cul-053",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos continentes se suelen contar tradicionalmente en España?",
+   "answers": [
+    "5",
+    "6",
+    "7",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "Tradicionalmente se enseñan cinco: Europa, Asia, África, América y Oceanía. Otros modelos cuentan seis o siete."
+  },
+  {
+   "id": "cul-054",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué fruta seca se obtiene al deshidratar uvas?",
+   "answers": [
+    "Ciruelas pasas",
+    "Orejones",
+    "Pasas",
+    "Dátiles"
+   ],
+   "correct": 2,
+   "explanation": "Las pasas son uvas secas. Los orejones son albaricoques secos y las ciruelas pasas, ciruelas."
+  },
+  {
+   "id": "cul-055",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué color resulta de mezclar rojo y blanco?",
+   "answers": [
+    "Naranja",
+    "Morado",
+    "Rosa",
+    "Marrón"
+   ],
+   "correct": 2,
+   "explanation": "Añadir blanco a un color lo aclara: el rojo con blanco da rosa."
+  },
+  {
+   "id": "cul-056",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos lados tiene una señal de stop?",
+   "answers": [
+    "6",
+    "5",
+    "8",
+    "4"
+   ],
+   "correct": 2,
+   "explanation": "La señal de stop es un octógono rojo, una forma que se reconoce incluso por detrás o con nieve."
+  },
+  {
+   "id": "cul-057",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué se celebra el 23 de abril en Cataluña, con libros y rosas?",
+   "answers": [
+    "Sant Jordi",
+    "La Mercè",
+    "Sant Joan",
+    "La Diada"
+   ],
+   "correct": 0,
+   "explanation": "Por Sant Jordi es tradición regalar libros y rosas. Ese día también es el Día Internacional del Libro."
+  },
+  {
+   "id": "cul-058",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué animal produce la miel?",
+   "answers": [
+    "La avispa",
+    "La abeja",
+    "La hormiga",
+    "La mariposa"
+   ],
+   "correct": 1,
+   "explanation": "Las abejas fabrican la miel a partir del néctar de las flores y la guardan en panales de cera."
+  },
+  {
+   "id": "cul-059",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué personaje de cuento tiene una nariz que crece cuando miente?",
+   "answers": [
+    "Peter Pan",
+    "Caperucita",
+    "Pulgarcito",
+    "Pinocho"
+   ],
+   "correct": 3,
+   "explanation": "Pinocho es un muñeco de madera creado por el escritor italiano Carlo Collodi en 1883."
+  },
+  {
+   "id": "cul-060",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos jugadores participan en una partida de ajedrez?",
+   "answers": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "correct": 1,
+   "explanation": "El ajedrez se juega entre dos personas, una con piezas blancas y otra con negras. Siempre empiezan las blancas."
+  },
+  {
+   "id": "cul-061",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué estación del año caen las hojas de muchos árboles?",
+   "answers": [
+    "Primavera",
+    "Verano",
+    "Otoño",
+    "Invierno"
+   ],
+   "correct": 2,
+   "explanation": "En otoño muchos árboles de hoja caduca pierden sus hojas para ahorrar agua y energía en invierno."
+  },
+  {
+   "id": "cul-062",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué idioma se habla oficialmente en Austria?",
+   "answers": [
+    "Austriaco",
+    "Francés",
+    "Alemán",
+    "Húngaro"
+   ],
+   "correct": 2,
+   "explanation": "El alemán es la lengua oficial de Austria, con algunas palabras y expresiones propias."
+  },
+  {
+   "id": "cul-063",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué objeto se usa para ver la hora en la muñeca?",
+   "answers": [
+    "La brújula",
+    "El termómetro",
+    "El reloj de pulsera",
+    "El calendario"
+   ],
+   "correct": 2,
+   "explanation": "Los relojes de pulsera se popularizaron a principios del siglo XX, sobre todo entre los soldados."
+  },
+  {
+   "id": "cul-064",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué número se usa en España para llamar a emergencias?",
+   "answers": [
+    "091",
+    "911",
+    "061",
+    "112"
+   ],
+   "correct": 3,
+   "explanation": "El 112 es el número único de emergencias en toda la Unión Europea, gratuito desde cualquier teléfono."
+  },
+  {
+   "id": "cul-065",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritor creó el personaje de Don Juan Tenorio en el teatro romántico español?",
+   "answers": [
+    "Gustavo Adolfo Bécquer",
+    "Benito Pérez Galdós",
+    "Tirso de Molina",
+    "José Zorrilla"
+   ],
+   "correct": 3,
+   "explanation": "Zorrilla estrenó «Don Juan Tenorio» en 1844. Tirso de Molina había creado antes «El burlador de Sevilla»."
+  },
+  {
+   "id": "cul-066",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escritor catalán es autor de «Tirant lo Blanc»?",
+   "answers": [
+    "Ramon Llull",
+    "Ausiàs March",
+    "Jacint Verdaguer",
+    "Joanot Martorell"
+   ],
+   "correct": 3,
+   "explanation": "Joanot Martorell, valenciano del siglo XV, escribió esta novela de caballerías que Cervantes elogia en el Quijote."
+  },
+  {
+   "id": "cul-067",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué pintor catalán es famoso por sus estrellas, lunas y colores primarios?",
+   "answers": [
+    "Joan Miró",
+    "Salvador Dalí",
+    "Antoni Tàpies",
+    "Ramon Casas"
+   ],
+   "correct": 0,
+   "explanation": "Joan Miró creó un lenguaje propio de signos y colores. Su fundación está en la montaña de Montjuïc."
+  },
+  {
+   "id": "cul-068",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién escribió «La casa de Bernarda Alba»?",
+   "answers": [
+    "Antonio Machado",
+    "Federico García Lorca",
+    "Ramón del Valle-Inclán",
+    "Miguel de Unamuno"
+   ],
+   "correct": 1,
+   "explanation": "García Lorca terminó la obra en 1936, poco antes de ser asesinado al inicio de la Guerra Civil."
+  },
+  {
+   "id": "cul-069",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué famoso escritor ruso escribió «Guerra y paz»?",
+   "answers": [
+    "Fiódor Dostoievski",
+    "Antón Chéjov",
+    "León Tolstói",
+    "Nikolái Gógol"
+   ],
+   "correct": 2,
+   "explanation": "Tolstói publicó «Guerra y paz» entre 1865 y 1869; narra la invasión napoleónica de Rusia."
+  },
+  {
+   "id": "cul-070",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué ciudad italiana es famosa por sus canales y góndolas?",
+   "answers": [
+    "Florencia",
+    "Nápoles",
+    "Venecia",
+    "Génova"
+   ],
+   "correct": 2,
+   "explanation": "Venecia se construyó sobre más de cien islas de una laguna, unidas por unos 400 puentes."
+  },
+  {
+   "id": "cul-071",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántas cartas tiene una baraja española completa?",
+   "answers": [
+    "48",
+    "40",
+    "52",
+    "54"
+   ],
+   "correct": 0,
+   "explanation": "La baraja española completa tiene 48 cartas en cuatro palos: oros, copas, espadas y bastos. Muchos juegos usan solo 40."
+  },
+  {
+   "id": "cul-072",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué arquitecto diseñó el Museo Guggenheim de Bilbao?",
+   "answers": [
+    "Frank Gehry",
+    "Santiago Calatrava",
+    "Norman Foster",
+    "Zaha Hadid"
+   ],
+   "correct": 0,
+   "explanation": "El museo, recubierto de titanio, se inauguró en 1997 y transformó la ciudad."
+  },
+  {
+   "id": "cul-073",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué famosa novela de George Orwell describe una sociedad vigilada por el Gran Hermano?",
+   "answers": [
+    "Rebelión en la granja",
+    "Un mundo feliz",
+    "Fahrenheit 451",
+    "1984"
+   ],
+   "correct": 3,
+   "explanation": "«1984» se publicó en 1949. «Un mundo feliz» es de Aldous Huxley y «Fahrenheit 451», de Ray Bradbury."
+  },
+  {
+   "id": "cul-074",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué es un haiku?",
+   "answers": [
+    "Un plato coreano",
+    "Un poema japonés breve",
+    "Un arte marcial",
+    "Un tipo de origami"
+   ],
+   "correct": 1,
+   "explanation": "El haiku clásico tiene tres versos de 5, 7 y 5 sílabas y suele hablar de la naturaleza."
+  },
+  {
+   "id": "cul-075",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la capital de la Comunidad Valenciana?",
+   "answers": [
+    "Alicante",
+    "Castellón de la Plana",
+    "Elche",
+    "Valencia"
+   ],
+   "correct": 3,
+   "explanation": "Valencia es la tercera ciudad más poblada de España, tras Madrid y Barcelona."
+  },
+  {
+   "id": "cul-076",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué animal es el símbolo de la editorial Penguin?",
+   "answers": [
+    "Un búho",
+    "Un pelícano",
+    "Un loro",
+    "Un pingüino"
+   ],
+   "correct": 3,
+   "explanation": "Penguin Books se fundó en 1935 y popularizó los libros de bolsillo baratos."
+  },
+  {
+   "id": "cul-077",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué escultor renacentista creó el «David» de mármol de Florencia?",
+   "answers": [
+    "Donatello",
+    "Miguel Ángel",
+    "Bernini",
+    "Rodin"
+   ],
+   "correct": 1,
+   "explanation": "Miguel Ángel lo esculpió entre 1501 y 1504 a partir de un único bloque de mármol. Mide más de 5 metros."
+  },
+  {
+   "id": "cul-078",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué famoso personaje creó el belga Hergé, siempre acompañado de su perro Milú?",
+   "answers": [
+    "Astérix",
+    "Tintín",
+    "Spirou",
+    "Lucky Luke"
+   ],
+   "correct": 1,
+   "explanation": "Tintín es un joven reportero; apareció en 1929 y vivió 24 aventuras."
+  },
+  {
+   "id": "cul-079",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué escritor colombiano escribió «El amor en los tiempos del cólera»?",
+   "answers": [
+    "Gabriel García Márquez",
+    "Álvaro Mutis",
+    "Fernando Vallejo",
+    "Jorge Isaacs"
+   ],
+   "correct": 0,
+   "explanation": "García Márquez publicó esta novela en 1985, tres años después de recibir el Nobel."
+  },
+  {
+   "id": "cul-080",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué poeta catalán escribió «L'Atlàntida» y «Canigó»?",
+   "answers": [
+    "Joan Maragall",
+    "Salvador Espriu",
+    "Jacint Verdaguer",
+    "Josep Carner"
+   ],
+   "correct": 2,
+   "explanation": "Mossèn Cinto Verdaguer es una figura clave de la Renaixença, el renacimiento literario catalán del siglo XIX."
+  },
+  {
+   "id": "cul-081",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué escritora chilena escribió «La casa de los espíritus»?",
+   "answers": [
+    "Gabriela Mistral",
+    "Marcela Serrano",
+    "Isabel Allende",
+    "María Luisa Bombal"
+   ],
+   "correct": 2,
+   "explanation": "Isabel Allende publicó su primera novela en 1982. Gabriela Mistral fue la primera latinoamericana en ganar el Nobel de Literatura."
+  },
+  {
+   "id": "cul-082",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué arquitecto diseñó el Palau de la Música Catalana?",
+   "answers": [
+    "Antoni Gaudí",
+    "Josep Puig i Cadafalch",
+    "Lluís Domènech i Montaner",
+    "Josep Maria Jujol"
+   ],
+   "correct": 2,
+   "explanation": "El Palau, inaugurado en 1908, es una joya del modernismo y Patrimonio de la Humanidad."
+  },
+  {
+   "id": "cul-083",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué filósofo escribió «Pienso, luego existo»?",
+   "answers": [
+    "René Descartes",
+    "Immanuel Kant",
+    "Baruch Spinoza",
+    "Blaise Pascal"
+   ],
+   "correct": 0,
+   "explanation": "Descartes lo escribió en el «Discurso del método» (1637); en latín se conoce como «cogito, ergo sum»."
+  },
+  {
+   "id": "cul-084",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué pintor holandés pintó «La joven de la perla»?",
+   "answers": [
+    "Rembrandt",
+    "Frans Hals",
+    "Johannes Vermeer",
+    "Vincent van Gogh"
+   ],
+   "correct": 2,
+   "explanation": "Vermeer la pintó hacia 1665. Se conserva en el museo Mauritshuis de La Haya."
+  },
+  {
+   "id": "cul-085",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué escritor español escribió «Luces de bohemia» y creó el esperpento?",
+   "answers": [
+    "Pío Baroja",
+    "Azorín",
+    "Ramón del Valle-Inclán",
+    "Miguel de Unamuno"
+   ],
+   "correct": 2,
+   "explanation": "En «Luces de bohemia» (1920), Valle-Inclán define el esperpento como una deformación grotesca de la realidad."
+  },
+  {
+   "id": "cul-086",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué escritora catalana escribió «La plaça del Diamant»?",
+   "answers": [
+    "Montserrat Roig",
+    "Maria Aurèlia Capmany",
+    "Mercè Rodoreda",
+    "Caterina Albert"
+   ],
+   "correct": 2,
+   "explanation": "La novela, publicada en 1962, sigue a Natàlia, «la Colometa», en la Barcelona de la República y la guerra."
+  },
+  {
+   "id": "cul-087",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué significa la abreviatura latina «i. e.» en un texto?",
+   "answers": [
+    "Por ejemplo",
+    "Y otros",
+    "Véase",
+    "Es decir"
+   ],
+   "correct": 3,
+   "explanation": "«I. e.» viene de «id est», «es decir». «Por ejemplo» es «e. g.» (exempli gratia)."
+  },
+  {
+   "id": "cul-088",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué pintor español pintó «Los fusilamientos del 3 de mayo»?",
+   "answers": [
+    "Diego Velázquez",
+    "El Greco",
+    "Francisco de Goya",
+    "Joaquín Sorolla"
+   ],
+   "correct": 2,
+   "explanation": "Goya la pintó en 1814 para recordar la represión francesa en Madrid tras el levantamiento de 1808."
+  },
+  {
+   "id": "cul-089",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la lengua más hablada del mundo sumando hablantes nativos y no nativos?",
+   "answers": [
+    "Chino mandarín",
+    "Inglés",
+    "Español",
+    "Hindi"
+   ],
+   "correct": 1,
+   "explanation": "Contando quienes la aprenden como segunda lengua, el inglés supera los 1.500 millones de hablantes."
+  },
+  {
+   "id": "cul-090",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué poeta sevillano escribió las «Rimas» y las «Leyendas»?",
+   "answers": [
+    "Antonio Machado",
+    "Luis Cernuda",
+    "Gustavo Adolfo Bécquer",
+    "Vicente Aleixandre"
+   ],
+   "correct": 2,
+   "explanation": "Bécquer es el gran poeta del posromanticismo español. Sus «Rimas» se publicaron tras su muerte, en 1871."
   }
  ]
 }

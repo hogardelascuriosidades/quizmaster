@@ -752,6 +752,636 @@
    ],
    "correct": 0,
    "explanation": "El fetge pesa al voltant d'1,5 kg en un adult i produeix la bilis, a més de complir centenars de funcions."
+  },
+  {
+   "id": "cie-051",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin planeta té els anells més visibles del sistema solar?",
+   "answers": [
+    "Júpiter",
+    "Urà",
+    "Neptú",
+    "Saturn"
+   ],
+   "correct": 3,
+   "explanation": "Tots els gegants gasosos tenen anells, però els de Saturn, de gel i roca, són els més grans i brillants."
+  },
+  {
+   "id": "cie-052",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin òrgan fem servir per respirar?",
+   "answers": [
+    "L'estómac",
+    "Els ronyons",
+    "Els pulmons",
+    "El fetge"
+   ],
+   "correct": 2,
+   "explanation": "Als pulmons l'oxigen de l'aire passa a la sang i el diòxid de carboni surt del cos."
+  },
+  {
+   "id": "cie-053",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena el procés pel qual una eruga es converteix en papallona?",
+   "answers": [
+    "Fotosíntesi",
+    "Mitosi",
+    "Hibernació",
+    "Metamorfosi"
+   ],
+   "correct": 3,
+   "explanation": "Durant la metamorfosi, l'eruga forma una crisàlide i a dins es transforma en papallona."
+  },
+  {
+   "id": "cie-054",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina força fa que els objectes caiguin a terra?",
+   "answers": [
+    "La gravetat",
+    "El magnetisme",
+    "La fricció",
+    "L'electricitat"
+   ],
+   "correct": 0,
+   "explanation": "La gravetat és l'atracció entre masses. La de la Terra atreu els objectes cap al seu centre."
+  },
+  {
+   "id": "cie-055",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin animal és el més alt del món?",
+   "answers": [
+    "La girafa",
+    "L'elefant",
+    "L'estruç",
+    "El camell"
+   ],
+   "correct": 0,
+   "explanation": "Una girafa adulta pot superar els 5 metres d'alçada gràcies al seu llarg coll."
+  },
+  {
+   "id": "cie-056",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin tipus d'animal és la granota?",
+   "answers": [
+    "Un rèptil",
+    "Un peix",
+    "Un amfibi",
+    "Un mamífer"
+   ],
+   "correct": 2,
+   "explanation": "Els amfibis, com les granotes, solen néixer a l'aigua com a capgrossos i d'adults també viuen a terra."
+  },
+  {
+   "id": "cie-057",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina part de l'ull li dona el color?",
+   "answers": [
+    "La pupil·la",
+    "La còrnia",
+    "La retina",
+    "L'iris"
+   ],
+   "correct": 3,
+   "explanation": "L'iris és l'anell de color que envolta la pupil·la i regula quanta llum entra a l'ull."
+  },
+  {
+   "id": "cie-058",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin gas necessitem respirar per viure?",
+   "answers": [
+    "Nitrogen",
+    "Oxigen",
+    "Diòxid de carboni",
+    "Heli"
+   ],
+   "correct": 1,
+   "explanation": "Les cèl·lules fan servir l'oxigen per obtenir energia dels aliments."
+  },
+  {
+   "id": "cie-059",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quantes dents té normalment una persona adulta?",
+   "answers": [
+    "28",
+    "32",
+    "24",
+    "36"
+   ],
+   "correct": 1,
+   "explanation": "Un adult té 32 dents comptant els quatre queixals del seny; els nens tenen 20 dents de llet."
+  },
+  {
+   "id": "cie-060",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina temperatura es congela l'aigua pura al nivell del mar?",
+   "answers": [
+    "−10 °C",
+    "4 °C",
+    "0 °C",
+    "32 °C"
+   ],
+   "correct": 2,
+   "explanation": "L'aigua pura es congela a 0 °C, que equivalen a 32 °F."
+  },
+  {
+   "id": "cie-061",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin planeta és el més calent del sistema solar?",
+   "answers": [
+    "Mercuri",
+    "Venus",
+    "Mart",
+    "Júpiter"
+   ],
+   "correct": 1,
+   "explanation": "Tot i que Mercuri és més a prop del Sol, la densa atmosfera de Venus atrapa la calor i supera els 460 °C."
+  },
+  {
+   "id": "cie-062",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin animal és conegut per canviar de color per camuflar-se?",
+   "answers": [
+    "La tortuga",
+    "El camaleó",
+    "El cocodril",
+    "La serp"
+   ],
+   "correct": 1,
+   "explanation": "El camaleó canvia de color gràcies a unes cèl·lules especials de la pell, sobretot per comunicar-se i regular la temperatura."
+  },
+  {
+   "id": "cie-063",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin instrument es fa servir per observar objectes molt petits?",
+   "answers": [
+    "El telescopi",
+    "El periscopi",
+    "El microscopi",
+    "L'estetoscopi"
+   ],
+   "correct": 2,
+   "explanation": "El microscopi amplia objectes diminuts com cèl·lules o bacteris. El telescopi serveix per veure objectes llunyans."
+  },
+  {
+   "id": "cie-064",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Què menja principalment un animal herbívor?",
+   "answers": [
+    "Plantes",
+    "Carn",
+    "Insectes",
+    "Peix"
+   ],
+   "correct": 0,
+   "explanation": "Els herbívors, com les vaques o els conills, s'alimenten de plantes. Els carnívors mengen carn i els omnívors, de tot."
+  },
+  {
+   "id": "cie-065",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin científic va descobrir que la llum blanca es descompon en colors amb un prisma?",
+   "answers": [
+    "Galileo Galilei",
+    "Isaac Newton",
+    "Michael Faraday",
+    "Thomas Edison"
+   ],
+   "correct": 1,
+   "explanation": "Newton va demostrar cap al 1666 que la llum blanca és una barreja de colors que un prisma pot separar."
+  },
+  {
+   "id": "cie-066",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el símbol químic de la plata?",
+   "answers": [
+    "Pt",
+    "Pl",
+    "Ag",
+    "Au"
+   ],
+   "correct": 2,
+   "explanation": "Ag ve del llatí «argentum». Au és l'or i Pt, el platí."
+  },
+  {
+   "id": "cie-067",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin òrgan produeix la insulina?",
+   "answers": [
+    "El fetge",
+    "El pàncrees",
+    "Els ronyons",
+    "La melsa"
+   ],
+   "correct": 1,
+   "explanation": "El pàncrees produeix insulina, l'hormona que ajuda que el sucre de la sang entri a les cèl·lules."
+  },
+  {
+   "id": "cie-068",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com s'anomena el pas directe de sòlid a gas?",
+   "answers": [
+    "Evaporació",
+    "Condensació",
+    "Sublimació",
+    "Solidificació"
+   ],
+   "correct": 2,
+   "explanation": "En la sublimació un sòlid passa a gas sense fondre's, com el gel sec (diòxid de carboni sòlid)."
+  },
+  {
+   "id": "cie-069",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin científic es considera el pare de la genètica pels seus experiments amb pèsols?",
+   "answers": [
+    "Charles Darwin",
+    "Louis Pasteur",
+    "Carl Linnaeus",
+    "Gregor Mendel"
+   ],
+   "correct": 3,
+   "explanation": "Mendel, un monjo agustinià, va publicar el 1866 les lleis de l'herència després de creuar milers de plantes de pèsol."
+  },
+  {
+   "id": "cie-070",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina unitat mesura la freqüència?",
+   "answers": [
+    "Joule",
+    "Newton",
+    "Hertz",
+    "Pascal"
+   ],
+   "correct": 2,
+   "explanation": "Un hertz és una vibració per segon. El joule mesura energia; el newton, força; i el pascal, pressió."
+  },
+  {
+   "id": "cie-071",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin tipus de roca es forma quan es refreda el magma?",
+   "answers": [
+    "Ígnia",
+    "Sedimentària",
+    "Metamòrfica",
+    "Calcària"
+   ],
+   "correct": 0,
+   "explanation": "Les roques ígnies, com el granit o el basalt, neixen del magma o la lava en solidificar-se."
+  },
+  {
+   "id": "cie-072",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin planeta gira «ajagut», amb l'eix gairebé horitzontal?",
+   "answers": [
+    "Neptú",
+    "Saturn",
+    "Urà",
+    "Mart"
+   ],
+   "correct": 2,
+   "explanation": "L'eix d'Urà està inclinat uns 98°, probablement per un gran impacte en el passat."
+  },
+  {
+   "id": "cie-073",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina vitamina abunda a les taronges i ajuda a prevenir l'escorbut?",
+   "answers": [
+    "Vitamina D",
+    "Vitamina K",
+    "Vitamina C",
+    "Vitamina B1"
+   ],
+   "correct": 2,
+   "explanation": "La manca de vitamina C causa escorbut, una malaltia que patien els mariners en els viatges llargs."
+  },
+  {
+   "id": "cie-074",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina partícula de l'àtom no té càrrega elèctrica?",
+   "answers": [
+    "El protó",
+    "El neutró",
+    "L'electró",
+    "L'ió"
+   ],
+   "correct": 1,
+   "explanation": "Els neutrons, juntament amb els protons, formen el nucli de l'àtom."
+  },
+  {
+   "id": "cie-075",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin gas forma la major part del Sol?",
+   "answers": [
+    "Hidrogen",
+    "Heli",
+    "Oxigen",
+    "Carboni"
+   ],
+   "correct": 0,
+   "explanation": "El Sol és aproximadament un 73 % hidrogen i un 25 % heli. Al nucli, l'hidrogen es fusiona per formar heli."
+  },
+  {
+   "id": "cie-076",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin sentit està més relacionat amb l'òrgan anomenat còclea?",
+   "answers": [
+    "La vista",
+    "L'oïda",
+    "L'olfacte",
+    "El gust"
+   ],
+   "correct": 1,
+   "explanation": "La còclea, a l'orella interna, té forma de cargol i converteix les vibracions del so en senyals nervioses."
+  },
+  {
+   "id": "cie-077",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el metall més abundant a l'escorça terrestre?",
+   "answers": [
+    "Alumini",
+    "Ferro",
+    "Coure",
+    "Or"
+   ],
+   "correct": 0,
+   "explanation": "L'alumini suposa al voltant del 8 % de l'escorça terrestre; el ferro és el segon metall més abundant."
+  },
+  {
+   "id": "cie-078",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina llei diu que a tota acció li correspon una reacció igual i oposada?",
+   "answers": [
+    "La primera llei de Newton",
+    "La tercera llei de Newton",
+    "La llei d'Ohm",
+    "La llei de Hooke"
+   ],
+   "correct": 1,
+   "explanation": "És la tercera llei de Newton: per això un coet avança en expulsar gasos cap enrere."
+  },
+  {
+   "id": "cie-079",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin científic va inventar la pila elèctrica el 1800?",
+   "answers": [
+    "Alessandro Volta",
+    "Benjamin Franklin",
+    "Nikola Tesla",
+    "André-Marie Ampère"
+   ],
+   "correct": 0,
+   "explanation": "Volta va apilar discs de zinc i coure separats per cartró amarat de salmorra. El volt porta el seu nom."
+  },
+  {
+   "id": "cie-080",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el planeta amb més llunes conegudes?",
+   "answers": [
+    "Júpiter",
+    "Urà",
+    "Saturn",
+    "La Terra"
+   ],
+   "correct": 2,
+   "explanation": "Saturn té més de 270 llunes confirmades després dels descobriments del 2025, molt per davant de Júpiter."
+  },
+  {
+   "id": "cie-081",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin és l'element químic amb nombre atòmic 1?",
+   "answers": [
+    "Hidrogen",
+    "Heli",
+    "Liti",
+    "Carboni"
+   ],
+   "correct": 0,
+   "explanation": "L'hidrogen té un sol protó. És l'element més lleuger i el primer de la taula periòdica."
+  },
+  {
+   "id": "cie-082",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin científic va descobrir l'electró el 1897?",
+   "answers": [
+    "Ernest Rutherford",
+    "J. J. Thomson",
+    "Niels Bohr",
+    "James Chadwick"
+   ],
+   "correct": 1,
+   "explanation": "Thomson el va descobrir estudiant els raigs catòdics. Chadwick va descobrir el neutró el 1932."
+  },
+  {
+   "id": "cie-083",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina constant física es representa amb la lletra c?",
+   "answers": [
+    "La constant de Planck",
+    "La càrrega de l'electró",
+    "La gravetat terrestre",
+    "La velocitat de la llum"
+   ],
+   "correct": 3,
+   "explanation": "A E = mc², la c és la velocitat de la llum en el buit, uns 299.792 km/s."
+  },
+  {
+   "id": "cie-084",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina científica va descobrir els púlsars el 1967?",
+   "answers": [
+    "Jocelyn Bell Burnell",
+    "Vera Rubin",
+    "Henrietta Leavitt",
+    "Cecilia Payne"
+   ],
+   "correct": 0,
+   "explanation": "Jocelyn Bell Burnell va detectar els senyals regulars dels púlsars quan era estudiant de doctorat a Cambridge."
+  },
+  {
+   "id": "cie-085",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina partícula transporta la força electromagnètica?",
+   "answers": [
+    "El gluó",
+    "El bosó de Higgs",
+    "El neutrí",
+    "El fotó"
+   ],
+   "correct": 3,
+   "explanation": "El fotó, la partícula de la llum, transmet la força electromagnètica. El gluó transmet la força nuclear forta."
+  },
+  {
+   "id": "cie-086",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin os del cos humà és el més petit?",
+   "answers": [
+    "El martell",
+    "L'enclusa",
+    "L'estrep",
+    "La ròtula"
+   ],
+   "correct": 2,
+   "explanation": "L'estrep, a l'orella mitjana, fa uns 3 mil·límetres. Juntament amb el martell i l'enclusa transmet el so."
+  },
+  {
+   "id": "cie-087",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Com s'anomena el límit al voltant d'un forat negre del qual res no pot escapar?",
+   "answers": [
+    "Cinturó de Kuiper",
+    "Heliopausa",
+    "Horitzó d'esdeveniments",
+    "Límit de Roche"
+   ],
+   "correct": 2,
+   "explanation": "Un cop creuat l'horitzó d'esdeveniments, ni tan sols la llum pot sortir del forat negre."
+  },
+  {
+   "id": "cie-088",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin gas noble es fa servir als rètols lluminosos vermells?",
+   "answers": [
+    "Argó",
+    "Neó",
+    "Xenó",
+    "Radó"
+   ],
+   "correct": 1,
+   "explanation": "El neó emet una llum vermella ataronjada quan hi passa corrent elèctric; altres colors fan servir altres gasos o recobriments."
+  },
+  {
+   "id": "cie-089",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la fórmula química de la sal comuna?",
+   "answers": [
+    "KCl",
+    "NaOH",
+    "NaCl",
+    "CaCO₃"
+   ],
+   "correct": 2,
+   "explanation": "La sal de cuina és clorur de sodi: un àtom de sodi per cada un de clor. CaCO₃ és el carbonat de calci."
+  },
+  {
+   "id": "cie-090",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin científic va proposar el principi d'incertesa el 1927?",
+   "answers": [
+    "Werner Heisenberg",
+    "Erwin Schrödinger",
+    "Paul Dirac",
+    "Max Born"
+   ],
+   "correct": 0,
+   "explanation": "Heisenberg va mostrar que no es poden conèixer alhora amb precisió total la posició i la velocitat d'una partícula."
+  },
+  {
+   "id": "cie-091",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin tipus de sang circula per les venes pulmonars?",
+   "answers": [
+    "Sang pobra en oxigen",
+    "Només plasma",
+    "Sang rica en oxigen",
+    "Limfa"
+   ],
+   "correct": 2,
+   "explanation": "És una excepció: les venes pulmonars porten sang oxigenada des dels pulmons fins al cor."
+  },
+  {
+   "id": "cie-092",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quin any es van detectar per primera vegada directament les ones gravitacionals?",
+   "answers": [
+    "1999",
+    "2015",
+    "2005",
+    "2019"
+   ],
+   "correct": 1,
+   "explanation": "L'observatori LIGO les va detectar el setembre del 2015, procedents del xoc de dos forats negres."
   }
  ]
 }

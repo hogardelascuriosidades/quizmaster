@@ -1600,6 +1600,591 @@
    "correct": 1,
    "explanation": "Ucrania es el país más extenso situado por completo en Europa. Abajo se ve la península de Crimea.",
    "image": "assets/q/maps/ua.svg"
+  },
+  {
+   "id": "geo-104",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Italia?",
+   "answers": [
+    "Roma",
+    "Milán",
+    "Venecia",
+    "Nápoles"
+   ],
+   "correct": 0,
+   "explanation": "Roma es la capital de Italia desde 1871. Dentro de la ciudad se encuentra la Ciudad del Vaticano."
+  },
+  {
+   "id": "geo-105",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Alemania?",
+   "answers": [
+    "Múnich",
+    "Berlín",
+    "Hamburgo",
+    "Fráncfort"
+   ],
+   "correct": 1,
+   "explanation": "Berlín volvió a ser la capital de la Alemania reunificada en 1990."
+  },
+  {
+   "id": "geo-106",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué continente está Kenia?",
+   "answers": [
+    "Asia",
+    "Oceanía",
+    "África",
+    "América del Sur"
+   ],
+   "correct": 2,
+   "explanation": "Kenia está en el este de África y la cruza la línea del ecuador."
+  },
+  {
+   "id": "geo-107",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué río pasa por Sevilla?",
+   "answers": [
+    "Ebro",
+    "Tajo",
+    "Guadalquivir",
+    "Guadiana"
+   ],
+   "correct": 2,
+   "explanation": "El Guadalquivir es navegable hasta Sevilla, lo que la convirtió en gran puerto del comercio con América."
+  },
+  {
+   "id": "geo-108",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Francia?",
+   "answers": [
+    "Lyon",
+    "París",
+    "Marsella",
+    "Burdeos"
+   ],
+   "correct": 1,
+   "explanation": "París, a orillas del Sena, es la capital de Francia y una de las ciudades más visitadas del mundo."
+  },
+  {
+   "id": "geo-109",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué océano separa Europa de América?",
+   "answers": [
+    "Pacífico",
+    "Índico",
+    "Atlántico",
+    "Ártico"
+   ],
+   "correct": 2,
+   "explanation": "El Atlántico es el segundo océano más grande y separa América de Europa y África."
+  },
+  {
+   "id": "geo-110",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué país está la ciudad de Ámsterdam?",
+   "answers": [
+    "Países Bajos",
+    "Bélgica",
+    "Dinamarca",
+    "Alemania"
+   ],
+   "correct": 0,
+   "explanation": "Ámsterdam es la capital de los Países Bajos, aunque el Gobierno tiene su sede en La Haya."
+  },
+  {
+   "id": "geo-111",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la capital de México?",
+   "answers": [
+    "Guadalajara",
+    "Monterrey",
+    "Ciudad de México",
+    "Cancún"
+   ],
+   "correct": 2,
+   "explanation": "Ciudad de México se levanta sobre la antigua Tenochtitlan, a unos 2.240 metros de altitud."
+  },
+  {
+   "id": "geo-112",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué islas españolas están en el océano Atlántico, frente a África?",
+   "answers": [
+    "Las Baleares",
+    "Las Columbretes",
+    "Las Medas",
+    "Las Canarias"
+   ],
+   "correct": 3,
+   "explanation": "Las Canarias son siete islas principales de origen volcánico. El Teide, en Tenerife, es el pico más alto de España."
+  },
+  {
+   "id": "geo-113",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la capital del Reino Unido?",
+   "answers": [
+    "Londres",
+    "Mánchester",
+    "Edimburgo",
+    "Liverpool"
+   ],
+   "correct": 0,
+   "explanation": "Londres, a orillas del Támesis, es la capital del Reino Unido y de Inglaterra. Edimburgo es la capital de Escocia."
+  },
+  {
+   "id": "geo-114",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Grecia?",
+   "answers": [
+    "Salónica",
+    "Atenas",
+    "Esparta",
+    "Corinto"
+   ],
+   "correct": 1,
+   "explanation": "Atenas es una de las ciudades más antiguas del mundo, habitada desde hace más de 3.000 años."
+  },
+  {
+   "id": "geo-115",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuál es el pico más alto de España?",
+   "answers": [
+    "El Mulhacén",
+    "El Teide",
+    "El Aneto",
+    "El Veleta"
+   ],
+   "correct": 1,
+   "explanation": "El Teide, en Tenerife, mide 3.715 metros. El Mulhacén es el más alto de la península."
+  },
+  {
+   "id": "geo-116",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué país se encuentra la ciudad de Nueva York?",
+   "answers": [
+    "Estados Unidos",
+    "Canadá",
+    "Reino Unido",
+    "Australia"
+   ],
+   "correct": 0,
+   "explanation": "Nueva York es la ciudad más poblada de Estados Unidos, aunque la capital es Washington D. C."
+  },
+  {
+   "id": "geo-117",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué cordillera recorre el oeste de América del Sur?",
+   "answers": [
+    "Los Andes",
+    "Las Rocosas",
+    "Los Alpes",
+    "El Himalaya"
+   ],
+   "correct": 0,
+   "explanation": "Los Andes son la cordillera continental más larga del mundo, con unos 7.000 km."
+  },
+  {
+   "id": "geo-118",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Noruega?",
+   "answers": [
+    "Bergen",
+    "Estocolmo",
+    "Oslo",
+    "Copenhague"
+   ],
+   "correct": 2,
+   "explanation": "Oslo está al fondo de un fiordo. Estocolmo es la capital de Suecia y Copenhague, la de Dinamarca."
+  },
+  {
+   "id": "geo-119",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Perú?",
+   "answers": [
+    "Cuzco",
+    "Arequipa",
+    "Lima",
+    "Quito"
+   ],
+   "correct": 2,
+   "explanation": "Lima fue fundada por Francisco Pizarro en 1535. Quito es la capital de Ecuador."
+  },
+  {
+   "id": "geo-120",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene más habitantes del mundo?",
+   "answers": [
+    "India",
+    "China",
+    "Estados Unidos",
+    "Indonesia"
+   ],
+   "correct": 0,
+   "explanation": "Según las Naciones Unidas, India superó a China en población en 2023, con más de 1.400 millones de habitantes."
+  },
+  {
+   "id": "geo-121",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué mar baña la costa de Barcelona?",
+   "answers": [
+    "Mar Cantábrico",
+    "Mar Adriático",
+    "Mar Mediterráneo",
+    "Mar Tirreno"
+   ],
+   "correct": 2,
+   "explanation": "Barcelona está en la costa mediterránea, entre los ríos Llobregat y Besòs."
+  },
+  {
+   "id": "geo-122",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país está formado por más de 17.000 islas?",
+   "answers": [
+    "Indonesia",
+    "Japón",
+    "Filipinas",
+    "Grecia"
+   ],
+   "correct": 0,
+   "explanation": "Indonesia es el mayor archipiélago del mundo; Filipinas tiene más de 7.000 islas."
+  },
+  {
+   "id": "geo-123",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Egipto?",
+   "answers": [
+    "Alejandría",
+    "Luxor",
+    "Asuán",
+    "El Cairo"
+   ],
+   "correct": 3,
+   "explanation": "El Cairo, a orillas del Nilo, es una de las mayores ciudades de África. Muy cerca están las pirámides de Guiza."
+  },
+  {
+   "id": "geo-124",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene como capital Antananarivo?",
+   "answers": [
+    "Mozambique",
+    "Mauricio",
+    "Comoras",
+    "Madagascar"
+   ],
+   "correct": 3,
+   "explanation": "Antananarivo está en las tierras altas del centro de Madagascar."
+  },
+  {
+   "id": "geo-125",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué ciudad es la capital de Escocia?",
+   "answers": [
+    "Edimburgo",
+    "Glasgow",
+    "Aberdeen",
+    "Dundee"
+   ],
+   "correct": 0,
+   "explanation": "Edimburgo es la capital de Escocia; Glasgow es su ciudad más poblada."
+  },
+  {
+   "id": "geo-126",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué río atraviesa Zaragoza?",
+   "answers": [
+    "Ebro",
+    "Duero",
+    "Tajo",
+    "Júcar"
+   ],
+   "correct": 0,
+   "explanation": "El Ebro es el río más caudaloso de España y desemboca en el Mediterráneo formando un delta."
+  },
+  {
+   "id": "geo-127",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué país se encuentran las cataratas del Iguazú, junto a Brasil?",
+   "answers": [
+    "Paraguay",
+    "Uruguay",
+    "Argentina",
+    "Bolivia"
+   ],
+   "correct": 2,
+   "explanation": "Las cataratas del Iguazú están en la frontera entre Argentina y Brasil, cerca de Paraguay."
+  },
+  {
+   "id": "geo-128",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Irlanda?",
+   "answers": [
+    "Cork",
+    "Dublín",
+    "Belfast",
+    "Galway"
+   ],
+   "correct": 1,
+   "explanation": "Dublín es la capital de la República de Irlanda. Belfast es la capital de Irlanda del Norte, en el Reino Unido."
+  },
+  {
+   "id": "geo-129",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué cadena montañosa separa Europa de Asia en Rusia?",
+   "answers": [
+    "El Cáucaso",
+    "Los Urales",
+    "Los Cárpatos",
+    "El Altái"
+   ],
+   "correct": 1,
+   "explanation": "Los montes Urales recorren Rusia de norte a sur y marcan tradicionalmente el límite entre Europa y Asia."
+  },
+  {
+   "id": "geo-130",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Suecia?",
+   "answers": [
+    "Estocolmo",
+    "Gotemburgo",
+    "Oslo",
+    "Helsinki"
+   ],
+   "correct": 0,
+   "explanation": "Estocolmo está construida sobre catorce islas entre el lago Mälaren y el mar Báltico."
+  },
+  {
+   "id": "geo-131",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Australia Occidental?",
+   "answers": [
+    "Adelaida",
+    "Darwin",
+    "Brisbane",
+    "Perth"
+   ],
+   "correct": 3,
+   "explanation": "Perth es una de las ciudades más aisladas del mundo: la gran ciudad más cercana, Adelaida, está a más de 2.000 km."
+  },
+  {
+   "id": "geo-132",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Islandia?",
+   "answers": [
+    "Akureyri",
+    "Tórshavn",
+    "Nuuk",
+    "Reikiavik"
+   ],
+   "correct": 3,
+   "explanation": "Reikiavik es la capital más septentrional de un estado soberano. Nuuk es la capital de Groenlandia."
+  },
+  {
+   "id": "geo-133",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué río es el más largo de África?",
+   "answers": [
+    "Nilo",
+    "Congo",
+    "Níger",
+    "Zambeze"
+   ],
+   "correct": 0,
+   "explanation": "El Nilo mide unos 6.650 km y desemboca en el Mediterráneo. El Congo es el más caudaloso de África."
+  },
+  {
+   "id": "geo-134",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Vietnam?",
+   "answers": [
+    "Ciudad Ho Chi Minh",
+    "Hue",
+    "Da Nang",
+    "Hanói"
+   ],
+   "correct": 3,
+   "explanation": "Hanói es la capital; la antigua Saigón, hoy Ciudad Ho Chi Minh, es la ciudad más poblada."
+  },
+  {
+   "id": "geo-135",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país tiene como capital Liubliana?",
+   "answers": [
+    "Eslovenia",
+    "Eslovaquia",
+    "Croacia",
+    "Serbia"
+   ],
+   "correct": 0,
+   "explanation": "Liubliana es la capital de Eslovenia. Bratislava es la de Eslovaquia y Zagreb, la de Croacia."
+  },
+  {
+   "id": "geo-136",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué estrecho separa Europa de Asia en Estambul?",
+   "answers": [
+    "Los Dardanelos",
+    "Gibraltar",
+    "El Bósforo",
+    "Ormuz"
+   ],
+   "correct": 2,
+   "explanation": "El Bósforo une el mar Negro con el mar de Mármara y divide Estambul entre Europa y Asia."
+  },
+  {
+   "id": "geo-137",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué país está el monte Fuji?",
+   "answers": [
+    "China",
+    "Japón",
+    "Corea del Sur",
+    "Indonesia"
+   ],
+   "correct": 1,
+   "explanation": "El Fuji es un volcán de 3.776 metros, el pico más alto de Japón. Su última erupción fue en 1707."
+  },
+  {
+   "id": "geo-138",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Nigeria?",
+   "answers": [
+    "Lagos",
+    "Kano",
+    "Ibadán",
+    "Abuya"
+   ],
+   "correct": 3,
+   "explanation": "Abuya sustituyó a Lagos como capital en 1991. Lagos sigue siendo la ciudad más poblada."
+  },
+  {
+   "id": "geo-139",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país tiene más volcanes activos?",
+   "answers": [
+    "Italia",
+    "Islandia",
+    "Chile",
+    "Indonesia"
+   ],
+   "correct": 3,
+   "explanation": "Indonesia, en el Cinturón de Fuego del Pacífico, tiene más de 120 volcanes activos."
+  },
+  {
+   "id": "geo-140",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la capital de Andorra?",
+   "answers": [
+    "Escaldes-Engordany",
+    "Sant Julià de Lòria",
+    "La Massana",
+    "Andorra la Vella"
+   ],
+   "correct": 3,
+   "explanation": "Andorra la Vella, a 1.023 metros, es la capital de Europa a mayor altitud."
+  },
+  {
+   "id": "geo-141",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué océano está la isla de Madagascar?",
+   "answers": [
+    "Atlántico",
+    "Índico",
+    "Pacífico",
+    "Antártico"
+   ],
+   "correct": 1,
+   "explanation": "Madagascar está en el océano Índico, separada de África por el canal de Mozambique."
+  },
+  {
+   "id": "geo-142",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál de estas ciudades es la más poblada de Canadá?",
+   "answers": [
+    "Montreal",
+    "Toronto",
+    "Vancouver",
+    "Ottawa"
+   ],
+   "correct": 1,
+   "explanation": "Toronto es la ciudad más poblada de Canadá. La capital, Ottawa, es bastante más pequeña."
   }
  ]
 }

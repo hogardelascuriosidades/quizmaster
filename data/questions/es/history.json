@@ -752,6 +752,621 @@
    ],
    "correct": 1,
    "explanation": "Don Rodrigo murió o desapareció en la batalla de Guadalete, en el año 711."
+  },
+  {
+   "id": "his-051",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué civilización construyó el Coliseo de Roma?",
+   "answers": [
+    "La griega",
+    "La romana",
+    "La egipcia",
+    "La etrusca"
+   ],
+   "correct": 1,
+   "explanation": "El Coliseo se inauguró en el año 80 y podía acoger a unos 50.000 espectadores."
+  },
+  {
+   "id": "his-052",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Quién fue la reina de Egipto famosa por su relación con Julio César y Marco Antonio?",
+   "answers": [
+    "Nefertiti",
+    "Cleopatra",
+    "Hatshepsut",
+    "Isis"
+   ],
+   "correct": 1,
+   "explanation": "Cleopatra VII fue la última gobernante del Egipto ptolemaico. Murió en el año 30 a. C."
+  },
+  {
+   "id": "his-053",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué siglo vivió Napoleón Bonaparte?",
+   "answers": [
+    "En el siglo XVI",
+    "Entre los siglos XVIII y XIX",
+    "En el siglo XX",
+    "En el siglo XV"
+   ],
+   "correct": 1,
+   "explanation": "Napoleón nació en 1769 y murió en 1821, así que vivió a caballo entre los siglos XVIII y XIX."
+  },
+  {
+   "id": "his-054",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país lanzó el primer satélite artificial, el Sputnik, en 1957?",
+   "answers": [
+    "Estados Unidos",
+    "La Unión Soviética",
+    "Reino Unido",
+    "China"
+   ],
+   "correct": 1,
+   "explanation": "El Sputnik 1 inició la carrera espacial entre la URSS y Estados Unidos."
+  },
+  {
+   "id": "his-055",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué famosa líder francesa del siglo XV es conocida como «la doncella de Orleans»?",
+   "answers": [
+    "María Antonieta",
+    "Juana de Arco",
+    "Catalina de Médici",
+    "Leonor de Aquitania"
+   ],
+   "correct": 1,
+   "explanation": "Juana de Arco ayudó a levantar el asedio de Orleans en 1429, durante la guerra de los Cien Años."
+  },
+  {
+   "id": "his-056",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué gran guerra comenzó en 1914?",
+   "answers": [
+    "La Segunda Guerra Mundial",
+    "La Primera Guerra Mundial",
+    "La guerra de Crimea",
+    "La guerra de Corea"
+   ],
+   "correct": 1,
+   "explanation": "La Primera Guerra Mundial empezó tras el asesinato del archiduque Francisco Fernando en Sarajevo y terminó en 1918."
+  },
+  {
+   "id": "his-057",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llamaban los guerreros japoneses que seguían el código del bushido?",
+   "answers": [
+    "Ninjas",
+    "Samuráis",
+    "Shogunes",
+    "Geishas"
+   ],
+   "correct": 1,
+   "explanation": "Los samuráis eran la clase guerrera del Japón feudal; el shogun era el jefe militar supremo."
+  },
+  {
+   "id": "his-058",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué científico italiano fue juzgado por defender que la Tierra gira alrededor del Sol?",
+   "answers": [
+    "Leonardo da Vinci",
+    "Giordano Bruno",
+    "Galileo Galilei",
+    "Marco Polo"
+   ],
+   "correct": 2,
+   "explanation": "Galileo fue condenado por la Inquisición en 1633 y pasó sus últimos años bajo arresto domiciliario."
+  },
+  {
+   "id": "his-059",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué viajero veneciano describió su viaje a la China de Kublai Kan?",
+   "answers": [
+    "Cristóbal Colón",
+    "Ibn Battuta",
+    "Vasco da Gama",
+    "Marco Polo"
+   ],
+   "correct": 3,
+   "explanation": "El libro de Marco Polo, escrito hacia 1298, dio a conocer en Europa las riquezas de Asia."
+  },
+  {
+   "id": "his-060",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué ciudad se encuentra la Acrópolis con el Partenón?",
+   "answers": [
+    "Atenas",
+    "Roma",
+    "Esparta",
+    "Estambul"
+   ],
+   "correct": 0,
+   "explanation": "El Partenón se construyó en el siglo V a. C. en honor a la diosa Atenea."
+  },
+  {
+   "id": "his-061",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué líder estadounidense pronunció el discurso «I have a dream» en 1963?",
+   "answers": [
+    "Martin Luther King",
+    "Malcolm X",
+    "John F. Kennedy",
+    "Barack Obama"
+   ],
+   "correct": 0,
+   "explanation": "Martin Luther King lo pronunció en la Marcha sobre Washington, a favor de los derechos civiles."
+  },
+  {
+   "id": "his-062",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué presidente de Estados Unidos fue asesinado en Dallas en 1963?",
+   "answers": [
+    "Abraham Lincoln",
+    "Richard Nixon",
+    "John F. Kennedy",
+    "Franklin D. Roosevelt"
+   ],
+   "correct": 2,
+   "explanation": "John F. Kennedy fue asesinado el 22 de noviembre de 1963 mientras recorría la ciudad en un coche descapotable."
+  },
+  {
+   "id": "his-063",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué moneda empezó a circular en España en 2002?",
+   "answers": [
+    "La peseta",
+    "El euro",
+    "El ecu",
+    "El real"
+   ],
+   "correct": 1,
+   "explanation": "Los billetes y monedas de euro sustituyeron a la peseta el 1 de enero de 2002."
+  },
+  {
+   "id": "his-064",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué imperio tenía su capital en Cuzco?",
+   "answers": [
+    "El azteca",
+    "El maya",
+    "El otomano",
+    "El inca"
+   ],
+   "correct": 3,
+   "explanation": "Cuzco, en los Andes de Perú, fue la capital del Imperio inca, que llegó a extenderse desde Ecuador hasta Chile."
+  },
+  {
+   "id": "his-065",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué reina gobernó el Reino Unido durante más de 63 años en el siglo XIX?",
+   "answers": [
+    "Victoria",
+    "Isabel I",
+    "Ana",
+    "María II"
+   ],
+   "correct": 0,
+   "explanation": "Victoria reinó de 1837 a 1901. Su récord solo lo superó Isabel II, que reinó 70 años."
+  },
+  {
+   "id": "his-066",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué año desembarcaron los aliados en Normandía?",
+   "answers": [
+    "1942",
+    "1945",
+    "1940",
+    "1944"
+   ],
+   "correct": 3,
+   "explanation": "El Día D, el 6 de junio de 1944, fue la mayor operación anfibia de la historia."
+  },
+  {
+   "id": "his-067",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué rey de España abdicó en 2014 en favor de su hijo Felipe?",
+   "answers": [
+    "Alfonso XIII",
+    "Felipe V",
+    "Carlos IV",
+    "Juan Carlos I"
+   ],
+   "correct": 3,
+   "explanation": "Juan Carlos I reinó desde 1975 hasta su abdicación en junio de 2014."
+  },
+  {
+   "id": "his-068",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué ciudad fue destruida por la erupción del Vesubio en el año 79?",
+   "answers": [
+    "Pompeya",
+    "Roma",
+    "Cartago",
+    "Troya"
+   ],
+   "correct": 0,
+   "explanation": "La ceniza sepultó Pompeya y la conservó tan bien que hoy se pueden ver sus calles, casas y pinturas."
+  },
+  {
+   "id": "his-069",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué revolución comenzó en Gran Bretaña a finales del siglo XVIII con la máquina de vapor?",
+   "answers": [
+    "La Revolución Industrial",
+    "La Revolución francesa",
+    "La Revolución rusa",
+    "La Revolución gloriosa"
+   ],
+   "correct": 0,
+   "explanation": "La Revolución Industrial transformó la producción con fábricas, máquinas de vapor y ferrocarriles."
+  },
+  {
+   "id": "his-070",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué conquistador español derrotó al Imperio azteca?",
+   "answers": [
+    "Francisco Pizarro",
+    "Hernán Cortés",
+    "Vasco Núñez de Balboa",
+    "Hernando de Soto"
+   ],
+   "correct": 1,
+   "explanation": "Cortés tomó Tenochtitlan en 1521 con la ayuda de miles de aliados indígenas, como los tlaxcaltecas."
+  },
+  {
+   "id": "his-071",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué guerra enfrentó al norte y al sur de Estados Unidos entre 1861 y 1865?",
+   "answers": [
+    "La guerra de Independencia",
+    "La guerra de Secesión",
+    "La guerra de 1812",
+    "La guerra hispano-estadounidense"
+   ],
+   "correct": 1,
+   "explanation": "La victoria del norte acabó con la esclavitud en todo el país."
+  },
+  {
+   "id": "his-072",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué dinastía de faraones construyó las pirámides de Guiza?",
+   "answers": [
+    "La XVIII dinastía",
+    "La dinastía ptolemaica",
+    "La IV dinastía",
+    "La I dinastía"
+   ],
+   "correct": 2,
+   "explanation": "Keops, Kefrén y Micerino pertenecían a la IV dinastía, en el Imperio Antiguo, hace unos 4.500 años."
+  },
+  {
+   "id": "his-073",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué rey francés fue conocido como «el Rey Sol»?",
+   "answers": [
+    "Luis XVI",
+    "Francisco I",
+    "Enrique IV",
+    "Luis XIV"
+   ],
+   "correct": 3,
+   "explanation": "Luis XIV reinó 72 años, de 1643 a 1715, y mandó construir el palacio de Versalles."
+  },
+  {
+   "id": "his-074",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué emperador romano dividió el imperio y fundó Constantinopla?",
+   "answers": [
+    "Trajano",
+    "Adriano",
+    "Constantino",
+    "Diocleciano"
+   ],
+   "correct": 2,
+   "explanation": "Constantino refundó Bizancio como Constantinopla en el año 330. Fue también el primer emperador cristiano."
+  },
+  {
+   "id": "his-075",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué año llegó el ser humano a la Luna?",
+   "answers": [
+    "1965",
+    "1972",
+    "1961",
+    "1969"
+   ],
+   "correct": 3,
+   "explanation": "La misión Apolo 11 alunizó el 20 de julio de 1969. La última misión tripulada, el Apolo 17, fue en 1972."
+  },
+  {
+   "id": "his-076",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué pueblo antiguo construyó Stonehenge?",
+   "answers": [
+    "Los romanos",
+    "Pobladores neolíticos de Britania",
+    "Los vikingos",
+    "Los celtas de la Edad del Hierro"
+   ],
+   "correct": 1,
+   "explanation": "Stonehenge se levantó por fases entre aproximadamente el 3000 y el 1500 a. C., mucho antes de la llegada de los romanos."
+  },
+  {
+   "id": "his-077",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país fue gobernado por el emperador Hirohito durante la Segunda Guerra Mundial?",
+   "answers": [
+    "China",
+    "Alemania",
+    "Corea",
+    "Japón"
+   ],
+   "correct": 3,
+   "explanation": "Hirohito reinó de 1926 a 1989. Anunció por radio la rendición de Japón en agosto de 1945."
+  },
+  {
+   "id": "his-078",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué conde de Barcelona es considerado el fundador de la dinastía que unió Aragón y Cataluña?",
+   "answers": [
+    "Ramón Berenguer IV",
+    "Wifredo el Velloso",
+    "Jaime I",
+    "Pedro el Grande"
+   ],
+   "correct": 0,
+   "explanation": "Ramón Berenguer IV se casó con Petronila de Aragón; su hijo Alfonso II reinó en ambos territorios."
+  },
+  {
+   "id": "his-079",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué rey conquistó Mallorca en 1229?",
+   "answers": [
+    "Pedro III",
+    "Alfonso V",
+    "Jaime I",
+    "Fernando el Católico"
+   ],
+   "correct": 2,
+   "explanation": "Jaime I el Conquistador tomó Mallorca en 1229 y más tarde el reino de Valencia, en 1238."
+  },
+  {
+   "id": "his-080",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué tratado de 1713 puso fin a la guerra de Sucesión española?",
+   "answers": [
+    "Tratado de los Pirineos",
+    "Paz de Westfalia",
+    "Tratado de Utrecht",
+    "Tratado de Viena"
+   ],
+   "correct": 2,
+   "explanation": "Con el Tratado de Utrecht, Felipe V fue reconocido rey y España cedió Gibraltar y Menorca a Gran Bretaña."
+  },
+  {
+   "id": "his-081",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué fecha conmemora la Diada Nacional de Cataluña?",
+   "answers": [
+    "El 23 de abril de 1714",
+    "El 24 de junio de 1640",
+    "El 6 de octubre de 1934",
+    "El 11 de septiembre de 1714"
+   ],
+   "correct": 3,
+   "explanation": "La Diada recuerda la caída de Barcelona ante las tropas borbónicas el 11 de septiembre de 1714."
+  },
+  {
+   "id": "his-082",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué faraón impulsó el culto a un único dios, Atón?",
+   "answers": [
+    "Ramsés II",
+    "Tutankamón",
+    "Akenatón",
+    "Keops"
+   ],
+   "correct": 2,
+   "explanation": "Akenatón trasladó la capital a Amarna. Tras su muerte se restauraron los antiguos dioses."
+  },
+  {
+   "id": "his-083",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué código de leyes babilónico, de hacia 1750 a. C., es uno de los más antiguos conservados?",
+   "answers": [
+    "Las Doce Tablas",
+    "El Código de Justiniano",
+    "El Código de Hammurabi",
+    "El Código napoleónico"
+   ],
+   "correct": 2,
+   "explanation": "El Código de Hammurabi está grabado en una estela de basalto que hoy se expone en el Museo del Louvre."
+  },
+  {
+   "id": "his-084",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué batalla de 1212 fue decisiva en la Reconquista?",
+   "answers": [
+    "Covadonga",
+    "Las Navas de Tolosa",
+    "Guadalete",
+    "Sagrajas"
+   ],
+   "correct": 1,
+   "explanation": "En las Navas de Tolosa, los reinos cristianos de Castilla, Aragón y Navarra vencieron a los almohades."
+  },
+  {
+   "id": "his-085",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué canciller unificó Alemania en 1871?",
+   "answers": [
+    "Guillermo II",
+    "Klemens von Metternich",
+    "Otto von Bismarck",
+    "Federico el Grande"
+   ],
+   "correct": 2,
+   "explanation": "Bismarck, el «canciller de hierro», unificó los estados alemanes bajo el liderazgo de Prusia tras tres guerras."
+  },
+  {
+   "id": "his-086",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué civilización mesoamericana construyó Chichén Itzá?",
+   "answers": [
+    "La azteca",
+    "La maya",
+    "La olmeca",
+    "La inca"
+   ],
+   "correct": 1,
+   "explanation": "Chichén Itzá, en la península de Yucatán, fue una gran ciudad maya. Su pirámide de Kukulkán es famosa."
+  },
+  {
+   "id": "his-087",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué año se proclamó la Segunda República española?",
+   "answers": [
+    "1923",
+    "1936",
+    "1873",
+    "1931"
+   ],
+   "correct": 3,
+   "explanation": "La Segunda República se proclamó el 14 de abril de 1931. La Primera República fue en 1873."
+  },
+  {
+   "id": "his-088",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué explorador noruego llegó el primero al Polo Sur en 1911?",
+   "answers": [
+    "Roald Amundsen",
+    "Robert Scott",
+    "Ernest Shackleton",
+    "Fridtjof Nansen"
+   ],
+   "correct": 0,
+   "explanation": "Amundsen llegó el 14 de diciembre de 1911, unas cinco semanas antes que el británico Robert Scott."
+  },
+  {
+   "id": "his-089",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué reino peninsular se incorporó a la Corona de Castilla tras su conquista en 1512?",
+   "answers": [
+    "Portugal",
+    "Granada",
+    "León",
+    "Navarra"
+   ],
+   "correct": 3,
+   "explanation": "Fernando el Católico ocupó el reino de Navarra en 1512, y en 1515 quedó incorporado a la Corona de Castilla."
+  },
+  {
+   "id": "his-090",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué pueblo derrotó a Roma en la batalla de Adrianópolis en el año 378?",
+   "answers": [
+    "Los godos",
+    "Los persas",
+    "Los hunos",
+    "Los vándalos"
+   ],
+   "correct": 0,
+   "explanation": "En Adrianópolis los godos vencieron al ejército romano y mataron al emperador Valente."
+  },
+  {
+   "id": "his-091",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué ciudad nació la científica Marie Curie?",
+   "answers": [
+    "París",
+    "Varsovia",
+    "Cracovia",
+    "Viena"
+   ],
+   "correct": 1,
+   "explanation": "Marie Curie nació en Varsovia en 1867 como Maria Skłodowska y se trasladó a París para estudiar en la Sorbona."
   }
  ]
 }

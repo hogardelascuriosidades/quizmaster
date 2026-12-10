@@ -752,6 +752,621 @@
    ],
    "correct": 3,
    "explanation": "España organizó el Mundial de 1982, que ganó Italia al vencer 3-1 a Alemania Federal en la final del Santiago Bernabéu."
+  },
+  {
+   "id": "dep-051",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos jugadores forman un equipo de balonmano en la pista, portero incluido?",
+   "answers": [
+    "6",
+    "7",
+    "5",
+    "11"
+   ],
+   "correct": 1,
+   "explanation": "Cada equipo juega con seis jugadores de campo y un portero."
+  },
+  {
+   "id": "dep-052",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué deporte se usa un tablero con forma de diana y dardos?",
+   "answers": [
+    "Tiro con arco",
+    "Billar",
+    "Petanca",
+    "Dardos"
+   ],
+   "correct": 3,
+   "explanation": "En los dardos, el centro de la diana, la «bullseye», vale 50 puntos."
+  },
+  {
+   "id": "dep-053",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué deporte practica un jugador que lleva un stick y una bola o un disco?",
+   "answers": [
+    "Golf",
+    "Hockey",
+    "Béisbol",
+    "Pádel"
+   ],
+   "correct": 1,
+   "explanation": "El hockey hierba usa una bola; el hockey sobre hielo, un disco llamado puck."
+  },
+  {
+   "id": "dep-054",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué tarjeta muestra el árbitro de fútbol para expulsar a un jugador?",
+   "answers": [
+    "Amarilla",
+    "Verde",
+    "Azul",
+    "Roja"
+   ],
+   "correct": 3,
+   "explanation": "La tarjeta roja supone la expulsión. Dos amarillas en el mismo partido equivalen a una roja."
+  },
+  {
+   "id": "dep-055",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué deporte destacó Pau Gasol?",
+   "answers": [
+    "Tenis",
+    "Balonmano",
+    "Baloncesto",
+    "Fútbol"
+   ],
+   "correct": 2,
+   "explanation": "Pau Gasol ganó dos anillos de la NBA con Los Angeles Lakers y fue un pilar de la selección española."
+  },
+  {
+   "id": "dep-056",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cada cuántos años se celebra el Mundial de fútbol masculino?",
+   "answers": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "correct": 1,
+   "explanation": "El Mundial se celebra cada cuatro años desde 1930, salvo en 1942 y 1946 por la Segunda Guerra Mundial."
+  },
+  {
+   "id": "dep-057",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Sobre qué superficie se juega Wimbledon?",
+   "answers": [
+    "Tierra batida",
+    "Pista dura",
+    "Hierba",
+    "Moqueta"
+   ],
+   "correct": 2,
+   "explanation": "Wimbledon, en Londres, es el torneo de tenis más antiguo y el único Grand Slam sobre hierba."
+  },
+  {
+   "id": "dep-058",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué deporte se realiza un «mate»?",
+   "answers": [
+    "Voleibol",
+    "Tenis",
+    "Baloncesto",
+    "Rugby"
+   ],
+   "correct": 2,
+   "explanation": "Un mate consiste en meter el balón en la canasta empujándolo con fuerza desde arriba."
+  },
+  {
+   "id": "dep-059",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué deporte se juega en una pista con paredes de cristal y raquetas sin cuerdas?",
+   "answers": [
+    "Squash",
+    "Pádel",
+    "Tenis",
+    "Frontón"
+   ],
+   "correct": 1,
+   "explanation": "El pádel nació en México en 1969 y es muy popular en España y Argentina."
+  },
+  {
+   "id": "dep-060",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué medalla recibe quien queda segundo en unos Juegos Olímpicos?",
+   "answers": [
+    "Oro",
+    "Bronce",
+    "Cobre",
+    "Plata"
+   ],
+   "correct": 3,
+   "explanation": "El primero recibe el oro, el segundo la plata y el tercero el bronce."
+  },
+  {
+   "id": "dep-061",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué deporte se compite en la prueba de 110 metros vallas?",
+   "answers": [
+    "Natación",
+    "Atletismo",
+    "Ciclismo",
+    "Hípica"
+   ],
+   "correct": 1,
+   "explanation": "Los 110 metros vallas son una prueba masculina de atletismo; las mujeres corren los 100 metros vallas."
+  },
+  {
+   "id": "dep-062",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué deporte practica Alexia Putellas?",
+   "answers": [
+    "Baloncesto",
+    "Tenis",
+    "Fútbol",
+    "Natación"
+   ],
+   "correct": 2,
+   "explanation": "Alexia Putellas, jugadora del FC Barcelona, ganó el Balón de Oro en 2021 y 2022."
+  },
+  {
+   "id": "dep-063",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántas personas reman en una piragua K1?",
+   "answers": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "La K indica kayak y el número, los palistas: K1 es individual, K2 por parejas y K4 de cuatro."
+  },
+  {
+   "id": "dep-064",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué deporte se juega con un balón ovalado y en el que se marcan ensayos?",
+   "answers": [
+    "Fútbol",
+    "Rugby",
+    "Balonmano",
+    "Waterpolo"
+   ],
+   "correct": 1,
+   "explanation": "En el rugby el balón solo puede pasarse con la mano hacia atrás."
+  },
+  {
+   "id": "dep-065",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué jugador de tenis suizo ganó 8 veces Wimbledon?",
+   "answers": [
+    "Stan Wawrinka",
+    "Björn Borg",
+    "Pete Sampras",
+    "Roger Federer"
+   ],
+   "correct": 3,
+   "explanation": "Federer ganó Wimbledon ocho veces, un récord masculino. Sampras lo ganó siete."
+  },
+  {
+   "id": "dep-066",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país ha ganado más Mundiales de fútbol masculino?",
+   "answers": [
+    "Alemania",
+    "Brasil",
+    "Italia",
+    "Argentina"
+   ],
+   "correct": 1,
+   "explanation": "Brasil ha ganado cinco Mundiales: 1958, 1962, 1970, 1994 y 2002."
+  },
+  {
+   "id": "dep-067",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué deporte se usa la técnica del «crol»?",
+   "answers": [
+    "Remo",
+    "Esquí",
+    "Natación",
+    "Escalada"
+   ],
+   "correct": 2,
+   "explanation": "El crol es el estilo libre más rápido. Los otros estilos son espalda, braza y mariposa."
+  },
+  {
+   "id": "dep-068",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué nadador estadounidense ganó 23 medallas de oro olímpicas?",
+   "answers": [
+    "Mark Spitz",
+    "Ryan Lochte",
+    "Ian Thorpe",
+    "Michael Phelps"
+   ],
+   "correct": 3,
+   "explanation": "Michael Phelps ganó 28 medallas olímpicas, 23 de ellas de oro, entre 2004 y 2016."
+  },
+  {
+   "id": "dep-069",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué ciudad se celebraron los primeros Juegos Olímpicos de invierno, en 1924?",
+   "answers": [
+    "St. Moritz",
+    "Lake Placid",
+    "Oslo",
+    "Chamonix"
+   ],
+   "correct": 3,
+   "explanation": "Los primeros Juegos de invierno se celebraron en Chamonix, en los Alpes franceses."
+  },
+  {
+   "id": "dep-070",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos puntos vale un «touchdown» en fútbol americano?",
+   "answers": [
+    "6",
+    "3",
+    "7",
+    "2"
+   ],
+   "correct": 0,
+   "explanation": "Un touchdown vale 6 puntos y después se puede intentar un punto extra o una conversión de dos."
+  },
+  {
+   "id": "dep-071",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué piloto igualó en 2025 los siete títulos de Valentino Rossi en la categoría reina del motociclismo?",
+   "answers": [
+    "Jorge Lorenzo",
+    "Casey Stoner",
+    "Dani Pedrosa",
+    "Marc Márquez"
+   ],
+   "correct": 3,
+   "explanation": "Marc Márquez sumó en 2025 su séptimo título en la categoría reina e igualó a Valentino Rossi."
+  },
+  {
+   "id": "dep-072",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué selección ganó la Eurocopa de 2024?",
+   "answers": [
+    "Inglaterra",
+    "Francia",
+    "España",
+    "Italia"
+   ],
+   "correct": 2,
+   "explanation": "España venció 2-1 a Inglaterra en la final de Berlín y logró su cuarta Eurocopa, un récord."
+  },
+  {
+   "id": "dep-073",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué deporte compitió la gimnasta estadounidense Simone Biles?",
+   "answers": [
+    "Gimnasia rítmica",
+    "Gimnasia artística",
+    "Patinaje artístico",
+    "Natación sincronizada"
+   ],
+   "correct": 1,
+   "explanation": "Simone Biles es la gimnasta con más medallas de la historia entre Mundiales y Juegos Olímpicos."
+  },
+  {
+   "id": "dep-074",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos jugadores tiene un equipo de béisbol en el campo cuando defiende?",
+   "answers": [
+    "11",
+    "7",
+    "9",
+    "10"
+   ],
+   "correct": 2,
+   "explanation": "El equipo que defiende tiene nueve jugadores: lanzador, receptor, cuatro jugadores de cuadro y tres jardineros."
+  },
+  {
+   "id": "dep-075",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué distancia recorre la prueba de ciclismo en pista llamada «kilómetro»?",
+   "answers": [
+    "500 metros",
+    "4.000 metros",
+    "250 metros",
+    "1.000 metros"
+   ],
+   "correct": 3,
+   "explanation": "El kilómetro contrarreloj es una prueba de velocidad pura sobre 1.000 metros."
+  },
+  {
+   "id": "dep-076",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué deporte destacó Severiano Ballesteros?",
+   "answers": [
+    "Tenis",
+    "Ciclismo",
+    "Golf",
+    "Vela"
+   ],
+   "correct": 2,
+   "explanation": "Seve Ballesteros ganó cinco grandes, entre ellos tres Open Británicos y dos Masters de Augusta."
+  },
+  {
+   "id": "dep-077",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué país se celebraron los Juegos Olímpicos de 2016?",
+   "answers": [
+    "Japón",
+    "China",
+    "Reino Unido",
+    "Brasil"
+   ],
+   "correct": 3,
+   "explanation": "Río de Janeiro organizó los Juegos de 2016, los primeros celebrados en Sudamérica."
+  },
+  {
+   "id": "dep-078",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el golpe de tenis que se da antes de que la bola bote?",
+   "answers": [
+    "Revés",
+    "Dejada",
+    "Globo",
+    "Volea"
+   ],
+   "correct": 3,
+   "explanation": "La volea se golpea al aire, normalmente cerca de la red. La dejada es una bola corta que cae justo tras la red."
+  },
+  {
+   "id": "dep-079",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país ganó la primera Copa Mundial de Rugby, en 1987?",
+   "answers": [
+    "Australia",
+    "Sudáfrica",
+    "Nueva Zelanda",
+    "Inglaterra"
+   ],
+   "correct": 2,
+   "explanation": "Los All Blacks vencieron a Francia en la final de 1987, disputada en Auckland."
+  },
+  {
+   "id": "dep-080",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué jugador ha ganado más Balones de Oro?",
+   "answers": [
+    "Cristiano Ronaldo",
+    "Lionel Messi",
+    "Michel Platini",
+    "Johan Cruyff"
+   ],
+   "correct": 1,
+   "explanation": "Messi ha ganado ocho Balones de Oro, el último en 2023. Cristiano Ronaldo tiene cinco."
+  },
+  {
+   "id": "dep-081",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuál es la longitud de una calle de una pista de atletismo estándar al aire libre, por la calle 1?",
+   "answers": [
+    "400 metros",
+    "200 metros",
+    "300 metros",
+    "500 metros"
+   ],
+   "correct": 0,
+   "explanation": "Una vuelta por la calle interior de una pista estándar mide 400 metros. Las pistas cubiertas suelen medir 200."
+  },
+  {
+   "id": "dep-082",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Quién ganó el primer Mundial de Fórmula 1, en 1950?",
+   "answers": [
+    "Juan Manuel Fangio",
+    "Giuseppe Farina",
+    "Alberto Ascari",
+    "Stirling Moss"
+   ],
+   "correct": 1,
+   "explanation": "El italiano Giuseppe «Nino» Farina ganó con Alfa Romeo. Fangio sería campeón cinco veces en los años cincuenta."
+  },
+  {
+   "id": "dep-083",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué jugadora de tenis ganó 23 títulos de Grand Slam en individuales?",
+   "answers": [
+    "Steffi Graf",
+    "Martina Navratilova",
+    "Serena Williams",
+    "Chris Evert"
+   ],
+   "correct": 2,
+   "explanation": "Serena Williams ganó 23 grandes en la era abierta. Margaret Court tiene 24, la mayoría antes de 1968."
+  },
+  {
+   "id": "dep-084",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántos jugadores tiene un equipo de rugby a XV en el campo?",
+   "answers": [
+    "13",
+    "11",
+    "12",
+    "15"
+   ],
+   "correct": 3,
+   "explanation": "El rugby union se juega con 15 por equipo. El rugby league usa 13 y el rugby a siete, 7."
+  },
+  {
+   "id": "dep-085",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué atleta etíope ganó la maratón olímpica de Roma 1960 corriendo descalzo?",
+   "answers": [
+    "Haile Gebrselassie",
+    "Kenenisa Bekele",
+    "Abebe Bikila",
+    "Mamo Wolde"
+   ],
+   "correct": 2,
+   "explanation": "Abebe Bikila ganó descalzo en Roma y repitió el oro en Tokio 1964, ya con zapatillas."
+  },
+  {
+   "id": "dep-086",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué club de baloncesto español ha ganado más Euroligas?",
+   "answers": [
+    "FC Barcelona",
+    "Joventut de Badalona",
+    "Baskonia",
+    "Real Madrid"
+   ],
+   "correct": 3,
+   "explanation": "El Real Madrid ha ganado la Euroliga (antigua Copa de Europa) más de diez veces, más que ningún otro club."
+  },
+  {
+   "id": "dep-087",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué deporte combina esquí de fondo y tiro con carabina?",
+   "answers": [
+    "Combinada nórdica",
+    "Biatlón",
+    "Pentatlón moderno",
+    "Eslalon"
+   ],
+   "correct": 1,
+   "explanation": "En el biatlón los deportistas alternan tramos de esquí de fondo con series de tiro. La combinada nórdica mezcla fondo y saltos."
+  },
+  {
+   "id": "dep-088",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué ciclista belga, apodado «el Caníbal», ganó cinco Tours de Francia?",
+   "answers": [
+    "Eddy Merckx",
+    "Tom Boonen",
+    "Philippe Gilbert",
+    "Remco Evenepoel"
+   ],
+   "correct": 0,
+   "explanation": "Eddy Merckx ganó cinco Tours, cinco Giros y una Vuelta, y es considerado el mejor ciclista de la historia."
+  },
+  {
+   "id": "dep-089",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué año ganó España su primer Mundial de baloncesto masculino?",
+   "answers": [
+    "2006",
+    "2019",
+    "1984",
+    "2002"
+   ],
+   "correct": 0,
+   "explanation": "España ganó el Mundial de Japón 2006 venciendo a Grecia en la final; repitió título en China 2019."
+  },
+  {
+   "id": "dep-090",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántos kilómetros se recorren en bicicleta en un triatlón Ironman?",
+   "answers": [
+    "180",
+    "90",
+    "40",
+    "220"
+   ],
+   "correct": 0,
+   "explanation": "Un Ironman combina 3,8 km de natación, 180 km de ciclismo y una maratón de 42,195 km."
+  },
+  {
+   "id": "dep-091",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué piloto alemán ganó siete Mundiales de Fórmula 1?",
+   "answers": [
+    "Sebastian Vettel",
+    "Nico Rosberg",
+    "Ralf Schumacher",
+    "Michael Schumacher"
+   ],
+   "correct": 3,
+   "explanation": "Michael Schumacher ganó siete títulos (1994, 1995 y de 2000 a 2004), igualado después por Lewis Hamilton."
   }
  ]
 }

@@ -67,3 +67,7 @@
 - 17 figuras de lógica (relojes, fracciones, contar triángulos y cuadrados, series, dados, pirámide y cuadrado mágico) dibujadas con `tools/logic-figures.py`.
 - Desde ahora los JSON de `data/questions` son la fuente: las preguntas nuevas se añaden en español y catalán a la vez con `tools/append-questions.py`.
 - Banco: 470 preguntas.
+
+## Versión 1.5 — 785 preguntas
+
+- 315 preguntas nuevas en español y catalán repartidas por las ocho categorías (Geografía 142, Matemáticas 100, Ciencia 92, Historia 91, Deportes 91, Música 90, Cultura general 90, Cine 89).

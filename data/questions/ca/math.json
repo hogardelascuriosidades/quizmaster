@@ -1024,6 +1024,501 @@
    "correct": 2,
    "explanation": "El petit quadrat a la cantonada indica un angle recte, que fa 90°.",
    "image": "assets/q/logic/angle-90.svg"
+  },
+  {
+   "id": "mat-068",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quant fa 12 × 12?",
+   "answers": [
+    "124",
+    "122",
+    "154",
+    "144"
+   ],
+   "correct": 3,
+   "explanation": "12 × 12 = 144, que també s'anomena «una grossa» (dotze dotzenes)."
+  },
+  {
+   "id": "mat-069",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants dies té una setmana?",
+   "answers": [
+    "7",
+    "5",
+    "6",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "La setmana de set dies es remunta a l'antiga Babilònia."
+  },
+  {
+   "id": "mat-070",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quant és la meitat de 50?",
+   "answers": [
+    "25",
+    "20",
+    "30",
+    "15"
+   ],
+   "correct": 0,
+   "explanation": "La meitat de 50 és 50 ÷ 2 = 25."
+  },
+  {
+   "id": "mat-071",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants grams té un quilogram?",
+   "answers": [
+    "100",
+    "10",
+    "1.000",
+    "10.000"
+   ],
+   "correct": 2,
+   "explanation": "«Quilo» vol dir mil: un quilogram són 1.000 grams."
+  },
+  {
+   "id": "mat-072",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quant fa 1.000 − 1?",
+   "answers": [
+    "990",
+    "899",
+    "999",
+    "9.999"
+   ],
+   "correct": 2,
+   "explanation": "1.000 − 1 = 999, el nombre més gran de tres xifres."
+  },
+  {
+   "id": "mat-073",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants costats té un triangle?",
+   "answers": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 0,
+   "explanation": "«Tri» vol dir tres: el triangle té tres costats i tres angles."
+  },
+  {
+   "id": "mat-074",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin nombre és parell?",
+   "answers": [
+    "15",
+    "17",
+    "21",
+    "14"
+   ],
+   "correct": 3,
+   "explanation": "Un nombre és parell si es pot dividir entre 2 sense residu: 14 ÷ 2 = 7."
+  },
+  {
+   "id": "mat-075",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quant fa 6 + 6 × 0?",
+   "answers": [
+    "0",
+    "12",
+    "6",
+    "36"
+   ],
+   "correct": 2,
+   "explanation": "Primer es multiplica: 6 × 0 = 0. Després 6 + 0 = 6."
+  },
+  {
+   "id": "mat-076",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants mesos tenen 28 dies?",
+   "answers": [
+    "Un",
+    "Cap",
+    "Dos",
+    "Tots"
+   ],
+   "correct": 3,
+   "explanation": "És una pregunta trampa: tots els mesos tenen com a mínim 28 dies."
+  },
+  {
+   "id": "mat-077",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quant és el 10 % de 300?",
+   "answers": [
+    "3",
+    "10",
+    "300",
+    "30"
+   ],
+   "correct": 3,
+   "explanation": "Per calcular el 10 % es divideix entre 10: 300 ÷ 10 = 30."
+  },
+  {
+   "id": "mat-078",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin nombre romà representa el 50?",
+   "answers": [
+    "L",
+    "C",
+    "D",
+    "X"
+   ],
+   "correct": 0,
+   "explanation": "L val 50, C val 100, D val 500 i X val 10."
+  },
+  {
+   "id": "mat-079",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina és l'arrel quadrada de 144?",
+   "answers": [
+    "14",
+    "12",
+    "11",
+    "72"
+   ],
+   "correct": 1,
+   "explanation": "L'arrel quadrada de 144 és 12, perquè 12 × 12 = 144."
+  },
+  {
+   "id": "mat-080",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Si un pastís es talla en 8 trossos i te'n menges 2, quina fracció en queda?",
+   "answers": [
+    "1/4",
+    "2/8",
+    "3/4",
+    "6/10"
+   ],
+   "correct": 2,
+   "explanation": "En queden 6 de 8 trossos: 6/8, que simplificat és 3/4."
+  },
+  {
+   "id": "mat-081",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el màxim comú divisor de 12 i 18?",
+   "answers": [
+    "3",
+    "2",
+    "36",
+    "6"
+   ],
+   "correct": 3,
+   "explanation": "Els divisors comuns de 12 i 18 són 1, 2, 3 i 6. El més gran és 6."
+  },
+  {
+   "id": "mat-082",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quant fa (−3) × (−4)?",
+   "answers": [
+    "−12",
+    "−7",
+    "7",
+    "12"
+   ],
+   "correct": 3,
+   "explanation": "Menys per menys dona més: (−3) × (−4) = 12."
+  },
+  {
+   "id": "mat-083",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants graus té un angle pla?",
+   "answers": [
+    "90°",
+    "360°",
+    "270°",
+    "180°"
+   ],
+   "correct": 3,
+   "explanation": "Un angle pla forma una línia recta: 180°. Un angle recte fa 90° i un de complet, 360°."
+  },
+  {
+   "id": "mat-084",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Si x + 7 = 15, quant val x?",
+   "answers": [
+    "8",
+    "22",
+    "7",
+    "9"
+   ],
+   "correct": 0,
+   "explanation": "Restant 7 a tots dos costats: x = 15 − 7 = 8."
+  },
+  {
+   "id": "mat-085",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin és el perímetre d'un quadrat de 6 cm de costat?",
+   "answers": [
+    "36 cm",
+    "12 cm",
+    "30 cm",
+    "24 cm"
+   ],
+   "correct": 3,
+   "explanation": "El perímetre és la suma dels quatre costats: 4 × 6 = 24 cm. El 36 en seria l'àrea en cm²."
+  },
+  {
+   "id": "mat-086",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants minuts són 3/4 d'hora?",
+   "answers": [
+    "45",
+    "30",
+    "34",
+    "75"
+   ],
+   "correct": 0,
+   "explanation": "Una hora té 60 minuts: 60 × 3 ÷ 4 = 45 minuts."
+  },
+  {
+   "id": "mat-087",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quant fa 25 × 4 × 3?",
+   "answers": [
+    "100",
+    "75",
+    "300",
+    "400"
+   ],
+   "correct": 2,
+   "explanation": "25 × 4 = 100, i 100 × 3 = 300."
+  },
+  {
+   "id": "mat-088",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Una camisa costa 40 € i puja un 10 %. Quant costa ara?",
+   "answers": [
+    "44 €",
+    "50 €",
+    "41 €",
+    "36 €"
+   ],
+   "correct": 0,
+   "explanation": "El 10 % de 40 és 4, així que el preu nou és 40 + 4 = 44 €."
+  },
+  {
+   "id": "mat-089",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin nombre segueix a la sèrie 5, 10, 20, 40…?",
+   "answers": [
+    "60",
+    "45",
+    "50",
+    "80"
+   ],
+   "correct": 3,
+   "explanation": "Cada nombre és el doble de l'anterior: 40 × 2 = 80."
+  },
+  {
+   "id": "mat-090",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quantes cares té un dau normal?",
+   "answers": [
+    "4",
+    "8",
+    "12",
+    "6"
+   ],
+   "correct": 3,
+   "explanation": "Un dau normal és un cub amb 6 cares numerades de l'1 al 6."
+  },
+  {
+   "id": "mat-091",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quant fa 15²?",
+   "answers": [
+    "215",
+    "250",
+    "225",
+    "30"
+   ],
+   "correct": 2,
+   "explanation": "15² = 15 × 15 = 225. Un truc: 1 × 2 = 2 i s'hi afegeix 25 → 225."
+  },
+  {
+   "id": "mat-092",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és l'àrea d'un cercle de radi 10 cm, aproximadament?",
+   "answers": [
+    "31,4 cm²",
+    "314 cm²",
+    "62,8 cm²",
+    "100 cm²"
+   ],
+   "correct": 1,
+   "explanation": "L'àrea és π × r²: 3,14 × 100 ≈ 314 cm². El 62,8 seria la longitud de la circumferència en cm."
+  },
+  {
+   "id": "mat-093",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En una habitació hi ha 3 gats i cada gat veu 2 gats. Quants gats hi ha?",
+   "answers": [
+    "6",
+    "3",
+    "9",
+    "5"
+   ],
+   "correct": 1,
+   "explanation": "Cadascun dels 3 gats veu els altres 2: no cal que n'hi hagi més."
+  },
+  {
+   "id": "mat-094",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quants nombres de dues xifres hi ha (del 10 al 99)?",
+   "answers": [
+    "90",
+    "89",
+    "99",
+    "100"
+   ],
+   "correct": 0,
+   "explanation": "Del 10 al 99 hi ha 99 − 10 + 1 = 90 nombres."
+  },
+  {
+   "id": "mat-095",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Si una aixeta omple una banyera en 6 minuts i una altra en 3, quant triguen juntes?",
+   "answers": [
+    "4,5 minuts",
+    "2 minuts",
+    "9 minuts",
+    "3 minuts"
+   ],
+   "correct": 1,
+   "explanation": "En un minut omplen 1/6 + 1/3 = 1/2 de banyera, així que juntes triguen 2 minuts."
+  },
+  {
+   "id": "mat-096",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin és el nombre primer següent després del 97?",
+   "answers": [
+    "99",
+    "101",
+    "103",
+    "107"
+   ],
+   "correct": 1,
+   "explanation": "99 = 9 × 11 i 100 és parell. El 101 només és divisible per 1 i per si mateix."
+  },
+  {
+   "id": "mat-097",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quant sumen els angles interiors d'un hexàgon?",
+   "answers": [
+    "540°",
+    "360°",
+    "1.080°",
+    "720°"
+   ],
+   "correct": 3,
+   "explanation": "Un polígon de n costats suma (n − 2) × 180°: (6 − 2) × 180 = 720°."
+  },
+  {
+   "id": "mat-098",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Un cargol puja 3 metres de dia i rellisca 2 de nit en un pou de 10 m. Quin dia en surt?",
+   "answers": [
+    "El dia 10",
+    "El dia 8",
+    "El dia 7",
+    "El dia 5"
+   ],
+   "correct": 1,
+   "explanation": "Cada dia avança 1 m net. Després de 7 nits és a 7 m i el vuitè dia puja 3 m i surt sense relliscar."
+  },
+  {
+   "id": "mat-099",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin és el nombre que, elevat al cub, dona 64?",
+   "answers": [
+    "8",
+    "16",
+    "4",
+    "6"
+   ],
+   "correct": 2,
+   "explanation": "4³ = 4 × 4 × 4 = 64. 8² també dona 64, però això és al quadrat."
+  },
+  {
+   "id": "mat-100",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina fracció és més gran?",
+   "answers": [
+    "4/7",
+    "5/9",
+    "1/2",
+    "3/5"
+   ],
+   "correct": 3,
+   "explanation": "En decimals: 3/5 = 0,6; 4/7 ≈ 0,571; 5/9 ≈ 0,556; 1/2 = 0,5."
   }
  ]
 }

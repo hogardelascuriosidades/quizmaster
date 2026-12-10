@@ -752,6 +752,621 @@
    ],
    "correct": 1,
    "explanation": "Roderic va morir o desaparèixer a la batalla de Guadalete, l'any 711."
+  },
+  {
+   "id": "his-051",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina civilització va construir el Colosseu de Roma?",
+   "answers": [
+    "La grega",
+    "La romana",
+    "L'egípcia",
+    "L'etrusca"
+   ],
+   "correct": 1,
+   "explanation": "El Colosseu es va inaugurar l'any 80 i podia acollir uns 50.000 espectadors."
+  },
+  {
+   "id": "his-052",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Qui va ser la reina d'Egipte famosa per la seva relació amb Juli Cèsar i Marc Antoni?",
+   "answers": [
+    "Nefertiti",
+    "Cleòpatra",
+    "Hatxepsut",
+    "Isis"
+   ],
+   "correct": 1,
+   "explanation": "Cleòpatra VII va ser l'última governant de l'Egipte ptolemaic. Va morir l'any 30 aC."
+  },
+  {
+   "id": "his-053",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin segle va viure Napoleó Bonaparte?",
+   "answers": [
+    "Al segle XVI",
+    "Entre els segles XVIII i XIX",
+    "Al segle XX",
+    "Al segle XV"
+   ],
+   "correct": 1,
+   "explanation": "Napoleó va néixer el 1769 i va morir el 1821, així que va viure entre els segles XVIII i XIX."
+  },
+  {
+   "id": "his-054",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país va llançar el primer satèl·lit artificial, l'Sputnik, el 1957?",
+   "answers": [
+    "Estats Units",
+    "La Unió Soviètica",
+    "Regne Unit",
+    "Xina"
+   ],
+   "correct": 1,
+   "explanation": "L'Sputnik 1 va iniciar la cursa espacial entre l'URSS i els Estats Units."
+  },
+  {
+   "id": "his-055",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina famosa líder francesa del segle XV és coneguda com «la donzella d'Orleans»?",
+   "answers": [
+    "Maria Antonieta",
+    "Joana d'Arc",
+    "Caterina de Mèdici",
+    "Elionor d'Aquitània"
+   ],
+   "correct": 1,
+   "explanation": "Joana d'Arc va ajudar a aixecar el setge d'Orleans el 1429, durant la guerra dels Cent Anys."
+  },
+  {
+   "id": "his-056",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina gran guerra va començar el 1914?",
+   "answers": [
+    "La Segona Guerra Mundial",
+    "La Primera Guerra Mundial",
+    "La guerra de Crimea",
+    "La guerra de Corea"
+   ],
+   "correct": 1,
+   "explanation": "La Primera Guerra Mundial va començar després de l'assassinat de l'arxiduc Francesc Ferran a Sarajevo i va acabar el 1918."
+  },
+  {
+   "id": "his-057",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomenaven els guerrers japonesos que seguien el codi del bushido?",
+   "answers": [
+    "Ninges",
+    "Samurais",
+    "Xoguns",
+    "Geishes"
+   ],
+   "correct": 1,
+   "explanation": "Els samurais eren la classe guerrera del Japó feudal; el xogun era el cap militar suprem."
+  },
+  {
+   "id": "his-058",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin científic italià va ser jutjat per defensar que la Terra gira al voltant del Sol?",
+   "answers": [
+    "Leonardo da Vinci",
+    "Giordano Bruno",
+    "Galileo Galilei",
+    "Marco Polo"
+   ],
+   "correct": 2,
+   "explanation": "Galileo va ser condemnat per la Inquisició el 1633 i va passar els últims anys en arrest domiciliari."
+  },
+  {
+   "id": "his-059",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin viatger venecià va descriure el seu viatge a la Xina de Kublai Khan?",
+   "answers": [
+    "Cristòfor Colom",
+    "Ibn Battuta",
+    "Vasco da Gama",
+    "Marco Polo"
+   ],
+   "correct": 3,
+   "explanation": "El llibre de Marco Polo, escrit cap al 1298, va donar a conèixer a Europa les riqueses de l'Àsia."
+  },
+  {
+   "id": "his-060",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "A quina ciutat es troba l'Acròpoli amb el Partenó?",
+   "answers": [
+    "Atenes",
+    "Roma",
+    "Esparta",
+    "Istanbul"
+   ],
+   "correct": 0,
+   "explanation": "El Partenó es va construir al segle V aC en honor de la deessa Atena."
+  },
+  {
+   "id": "his-061",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin líder nord-americà va pronunciar el discurs «I have a dream» el 1963?",
+   "answers": [
+    "Martin Luther King",
+    "Malcolm X",
+    "John F. Kennedy",
+    "Barack Obama"
+   ],
+   "correct": 0,
+   "explanation": "Martin Luther King el va pronunciar a la Marxa sobre Washington, a favor dels drets civils."
+  },
+  {
+   "id": "his-062",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin president dels Estats Units va ser assassinat a Dallas el 1963?",
+   "answers": [
+    "Abraham Lincoln",
+    "Richard Nixon",
+    "John F. Kennedy",
+    "Franklin D. Roosevelt"
+   ],
+   "correct": 2,
+   "explanation": "John F. Kennedy va ser assassinat el 22 de novembre de 1963 mentre recorria la ciutat en un cotxe descapotable."
+  },
+  {
+   "id": "his-063",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina moneda va començar a circular a Espanya el 2002?",
+   "answers": [
+    "La pesseta",
+    "L'euro",
+    "L'ecu",
+    "El ral"
+   ],
+   "correct": 1,
+   "explanation": "Els bitllets i les monedes d'euro van substituir la pesseta l'1 de gener de 2002."
+  },
+  {
+   "id": "his-064",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin imperi tenia la capital a Cuzco?",
+   "answers": [
+    "L'asteca",
+    "El maia",
+    "L'otomà",
+    "L'inca"
+   ],
+   "correct": 3,
+   "explanation": "Cuzco, als Andes del Perú, va ser la capital de l'Imperi inca, que va arribar a estendre's des de l'Equador fins a Xile."
+  },
+  {
+   "id": "his-065",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina reina va governar el Regne Unit durant més de 63 anys al segle XIX?",
+   "answers": [
+    "Victòria",
+    "Elisabet I",
+    "Anna",
+    "Maria II"
+   ],
+   "correct": 0,
+   "explanation": "Victòria va regnar del 1837 al 1901. El seu rècord només el va superar Elisabet II, que va regnar 70 anys."
+  },
+  {
+   "id": "his-066",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin any van desembarcar els aliats a Normandia?",
+   "answers": [
+    "1942",
+    "1945",
+    "1940",
+    "1944"
+   ],
+   "correct": 3,
+   "explanation": "El dia D, el 6 de juny de 1944, va ser l'operació amfíbia més gran de la història."
+  },
+  {
+   "id": "his-067",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin rei d'Espanya va abdicar el 2014 en favor del seu fill Felip?",
+   "answers": [
+    "Alfons XIII",
+    "Felip V",
+    "Carles IV",
+    "Joan Carles I"
+   ],
+   "correct": 3,
+   "explanation": "Joan Carles I va regnar des del 1975 fins a la seva abdicació el juny del 2014."
+  },
+  {
+   "id": "his-068",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina ciutat va ser destruïda per l'erupció del Vesuvi l'any 79?",
+   "answers": [
+    "Pompeia",
+    "Roma",
+    "Cartago",
+    "Troia"
+   ],
+   "correct": 0,
+   "explanation": "La cendra va sepultar Pompeia i la va conservar tan bé que avui se'n poden veure els carrers, les cases i les pintures."
+  },
+  {
+   "id": "his-069",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina revolució va començar a la Gran Bretanya a finals del segle XVIII amb la màquina de vapor?",
+   "answers": [
+    "La Revolució Industrial",
+    "La Revolució Francesa",
+    "La Revolució Russa",
+    "La Revolució Gloriosa"
+   ],
+   "correct": 0,
+   "explanation": "La Revolució Industrial va transformar la producció amb fàbriques, màquines de vapor i ferrocarrils."
+  },
+  {
+   "id": "his-070",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin conqueridor espanyol va derrotar l'Imperi asteca?",
+   "answers": [
+    "Francisco Pizarro",
+    "Hernán Cortés",
+    "Vasco Núñez de Balboa",
+    "Hernando de Soto"
+   ],
+   "correct": 1,
+   "explanation": "Cortés va prendre Tenochtitlan el 1521 amb l'ajuda de milers d'aliats indígenes, com els tlaxcaltecs."
+  },
+  {
+   "id": "his-071",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina guerra va enfrontar el nord i el sud dels Estats Units entre el 1861 i el 1865?",
+   "answers": [
+    "La guerra d'Independència",
+    "La guerra de Secessió",
+    "La guerra del 1812",
+    "La guerra hispano-nord-americana"
+   ],
+   "correct": 1,
+   "explanation": "La victòria del nord va acabar amb l'esclavitud a tot el país."
+  },
+  {
+   "id": "his-072",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina dinastia de faraons va construir les piràmides de Gizeh?",
+   "answers": [
+    "La XVIII dinastia",
+    "La dinastia ptolemaica",
+    "La IV dinastia",
+    "La I dinastia"
+   ],
+   "correct": 2,
+   "explanation": "Kheops, Khefren i Micerí pertanyien a la IV dinastia, a l'Imperi Antic, fa uns 4.500 anys."
+  },
+  {
+   "id": "his-073",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin rei francès va ser conegut com «el Rei Sol»?",
+   "answers": [
+    "Lluís XVI",
+    "Francesc I",
+    "Enric IV",
+    "Lluís XIV"
+   ],
+   "correct": 3,
+   "explanation": "Lluís XIV va regnar 72 anys, del 1643 al 1715, i va fer construir el palau de Versalles."
+  },
+  {
+   "id": "his-074",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin emperador romà va fundar Constantinoble?",
+   "answers": [
+    "Trajà",
+    "Adrià",
+    "Constantí",
+    "Dioclecià"
+   ],
+   "correct": 2,
+   "explanation": "Constantí va refundar Bizanci com a Constantinoble l'any 330. També va ser el primer emperador cristià."
+  },
+  {
+   "id": "his-075",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin any va arribar l'ésser humà a la Lluna?",
+   "answers": [
+    "1965",
+    "1972",
+    "1961",
+    "1969"
+   ],
+   "correct": 3,
+   "explanation": "La missió Apollo 11 va allunar el 20 de juliol de 1969. L'última missió tripulada, l'Apollo 17, va ser el 1972."
+  },
+  {
+   "id": "his-076",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin poble antic va construir Stonehenge?",
+   "answers": [
+    "Els romans",
+    "Pobladors neolítics de Britània",
+    "Els vikings",
+    "Els celtes de l'edat del ferro"
+   ],
+   "correct": 1,
+   "explanation": "Stonehenge es va aixecar per fases aproximadament entre el 3000 i el 1500 aC, molt abans de l'arribada dels romans."
+  },
+  {
+   "id": "his-077",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país governava l'emperador Hirohito durant la Segona Guerra Mundial?",
+   "answers": [
+    "Xina",
+    "Alemanya",
+    "Corea",
+    "Japó"
+   ],
+   "correct": 3,
+   "explanation": "Hirohito va regnar del 1926 al 1989. Va anunciar per ràdio la rendició del Japó l'agost del 1945."
+  },
+  {
+   "id": "his-078",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin comte de Barcelona es considera el fundador de la dinastia que va unir Aragó i Catalunya?",
+   "answers": [
+    "Ramon Berenguer IV",
+    "Guifré el Pilós",
+    "Jaume I",
+    "Pere el Gran"
+   ],
+   "correct": 0,
+   "explanation": "Ramon Berenguer IV es va casar amb Peronella d'Aragó; el seu fill Alfons el Cast va regnar en tots dos territoris."
+  },
+  {
+   "id": "his-079",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin rei va conquerir Mallorca el 1229?",
+   "answers": [
+    "Pere III",
+    "Alfons V",
+    "Jaume I",
+    "Ferran el Catòlic"
+   ],
+   "correct": 2,
+   "explanation": "Jaume I el Conqueridor va prendre Mallorca el 1229 i més tard el regne de València, el 1238."
+  },
+  {
+   "id": "his-080",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin tractat del 1713 va posar fi a la guerra de Successió espanyola?",
+   "answers": [
+    "Tractat dels Pirineus",
+    "Pau de Westfàlia",
+    "Tractat d'Utrecht",
+    "Tractat de Viena"
+   ],
+   "correct": 2,
+   "explanation": "Amb el Tractat d'Utrecht, Felip V va ser reconegut rei i Espanya va cedir Gibraltar i Menorca a la Gran Bretanya."
+  },
+  {
+   "id": "his-081",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina data commemora la Diada Nacional de Catalunya?",
+   "answers": [
+    "El 23 d'abril de 1714",
+    "El 24 de juny de 1640",
+    "El 6 d'octubre de 1934",
+    "L'11 de setembre de 1714"
+   ],
+   "correct": 3,
+   "explanation": "La Diada recorda la caiguda de Barcelona davant les tropes borbòniques l'11 de setembre de 1714."
+  },
+  {
+   "id": "his-082",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin faraó va impulsar el culte a un únic déu, Aton?",
+   "answers": [
+    "Ramsès II",
+    "Tutankamon",
+    "Akhenaton",
+    "Kheops"
+   ],
+   "correct": 2,
+   "explanation": "Akhenaton va traslladar la capital a Amarna. Després de la seva mort es van restaurar els antics déus."
+  },
+  {
+   "id": "his-083",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin codi de lleis babilònic, de cap al 1750 aC, és un dels més antics conservats?",
+   "answers": [
+    "Les Dotze Taules",
+    "El Codi de Justinià",
+    "El Codi d'Hammurabi",
+    "El Codi napoleònic"
+   ],
+   "correct": 2,
+   "explanation": "El Codi d'Hammurabi està gravat en una estela de basalt que avui s'exposa al Museu del Louvre."
+  },
+  {
+   "id": "his-084",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina batalla del 1212 va ser decisiva en la Reconquesta?",
+   "answers": [
+    "Covadonga",
+    "Las Navas de Tolosa",
+    "Guadalete",
+    "Sagrajas"
+   ],
+   "correct": 1,
+   "explanation": "A Las Navas de Tolosa, els regnes cristians de Castella, Aragó i Navarra van vèncer els almohades."
+  },
+  {
+   "id": "his-085",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin canceller va unificar Alemanya el 1871?",
+   "answers": [
+    "Guillem II",
+    "Klemens von Metternich",
+    "Otto von Bismarck",
+    "Frederic el Gran"
+   ],
+   "correct": 2,
+   "explanation": "Bismarck, el «canceller de ferro», va unificar els estats alemanys sota el lideratge de Prússia després de tres guerres."
+  },
+  {
+   "id": "his-086",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina civilització mesoamericana va construir Chichén Itzá?",
+   "answers": [
+    "L'asteca",
+    "La maia",
+    "L'olmeca",
+    "L'inca"
+   ],
+   "correct": 1,
+   "explanation": "Chichén Itzá, a la península del Yucatán, va ser una gran ciutat maia. La seva piràmide de Kukulcan és famosa."
+  },
+  {
+   "id": "his-087",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quin any es va proclamar la Segona República espanyola?",
+   "answers": [
+    "1923",
+    "1936",
+    "1873",
+    "1931"
+   ],
+   "correct": 3,
+   "explanation": "La Segona República es va proclamar el 14 d'abril de 1931. La Primera República va ser el 1873."
+  },
+  {
+   "id": "his-088",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin explorador noruec va arribar el primer al pol sud el 1911?",
+   "answers": [
+    "Roald Amundsen",
+    "Robert Scott",
+    "Ernest Shackleton",
+    "Fridtjof Nansen"
+   ],
+   "correct": 0,
+   "explanation": "Amundsen hi va arribar el 14 de desembre de 1911, unes cinc setmanes abans que el britànic Robert Scott."
+  },
+  {
+   "id": "his-089",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin regne peninsular es va incorporar a la Corona de Castella després de la conquesta del 1512?",
+   "answers": [
+    "Portugal",
+    "Granada",
+    "Lleó",
+    "Navarra"
+   ],
+   "correct": 3,
+   "explanation": "Ferran el Catòlic va ocupar el regne de Navarra el 1512, i el 1515 va quedar incorporat a la Corona de Castella."
+  },
+  {
+   "id": "his-090",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin poble va derrotar Roma a la batalla d'Adrianòpolis l'any 378?",
+   "answers": [
+    "Els gots",
+    "Els perses",
+    "Els huns",
+    "Els vàndals"
+   ],
+   "correct": 0,
+   "explanation": "A Adrianòpolis els gots van vèncer l'exèrcit romà i van matar l'emperador Valent."
+  },
+  {
+   "id": "his-091",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "A quina ciutat va néixer la científica Marie Curie?",
+   "answers": [
+    "París",
+    "Varsòvia",
+    "Cracòvia",
+    "Viena"
+   ],
+   "correct": 1,
+   "explanation": "Marie Curie va néixer a Varsòvia el 1867 amb el nom de Maria Skłodowska i es va traslladar a París per estudiar a la Sorbona."
   }
  ]
 }

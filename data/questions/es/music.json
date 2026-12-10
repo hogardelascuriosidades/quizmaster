@@ -752,6 +752,606 @@
    ],
    "correct": 3,
    "explanation": "«Mediterráneo» es una de las canciones más conocidas de Joan Manuel Serrat, cantautor nacido en Barcelona en 1943."
+  },
+  {
+   "id": "mus-051",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos músicos forman un trío?",
+   "answers": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "correct": 0,
+   "explanation": "Un dúo tiene dos músicos, un trío tres, un cuarteto cuatro y un quinteto cinco."
+  },
+  {
+   "id": "mus-052",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué instrumento tocaba principalmente Ludwig van Beethoven?",
+   "answers": [
+    "El violín",
+    "El piano",
+    "La flauta",
+    "La trompeta"
+   ],
+   "correct": 1,
+   "explanation": "Beethoven fue un pianista virtuoso y compuso 32 sonatas para piano."
+  },
+  {
+   "id": "mus-053",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué instrumento de viento metal tiene una vara que se desliza?",
+   "answers": [
+    "El trombón",
+    "La trompeta",
+    "La tuba",
+    "La trompa"
+   ],
+   "correct": 0,
+   "explanation": "El trombón de varas cambia de nota alargando o acortando el tubo con la vara."
+  },
+  {
+   "id": "mus-054",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es la cantante Rosalía?",
+   "answers": [
+    "México",
+    "España",
+    "Argentina",
+    "Colombia"
+   ],
+   "correct": 1,
+   "explanation": "Rosalía nació en Sant Esteve Sesrovires (Barcelona) y se dio a conocer mezclando flamenco y pop con «El mal querer»."
+  },
+  {
+   "id": "mus-055",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el palito con el que dirige un director de orquesta?",
+   "answers": [
+    "Baqueta",
+    "Arco",
+    "Púa",
+    "Batuta"
+   ],
+   "correct": 3,
+   "explanation": "La batuta ayuda a marcar el ritmo. Las baquetas son para la percusión y el arco, para los instrumentos de cuerda."
+  },
+  {
+   "id": "mus-056",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué cantante estadounidense publicó el álbum «1989» y la gira «The Eras Tour»?",
+   "answers": [
+    "Katy Perry",
+    "Lady Gaga",
+    "Beyoncé",
+    "Taylor Swift"
+   ],
+   "correct": 3,
+   "explanation": "The Eras Tour (2023-2024) se convirtió en la gira con más recaudación de la historia."
+  },
+  {
+   "id": "mus-057",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué instrumento tiene 47 cuerdas y pedales en su versión de concierto?",
+   "answers": [
+    "El piano",
+    "El arpa",
+    "La guitarra",
+    "El laúd"
+   ],
+   "correct": 1,
+   "explanation": "El arpa de pedales de concierto tiene 47 cuerdas; los pedales cambian la afinación de las notas."
+  },
+  {
+   "id": "mus-058",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué baile y música caribeña tiene su origen en Cuba y Nueva York?",
+   "answers": [
+    "El tango",
+    "El vals",
+    "La salsa",
+    "La jota"
+   ],
+   "correct": 2,
+   "explanation": "La salsa se popularizó en Nueva York en los años sesenta y setenta a partir del son cubano y otros ritmos caribeños."
+  },
+  {
+   "id": "mus-059",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué cantante británico era conocido como «el Duque Blanco» y por su personaje Ziggy Stardust?",
+   "answers": [
+    "Elton John",
+    "David Bowie",
+    "Rod Stewart",
+    "Sting"
+   ],
+   "correct": 1,
+   "explanation": "David Bowie reinventó su imagen muchas veces. Ziggy Stardust apareció en 1972."
+  },
+  {
+   "id": "mus-060",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué danza típica de Cataluña se baila en corro cogidos de las manos?",
+   "answers": [
+    "La jota",
+    "La sardana",
+    "La muñeira",
+    "El chotis"
+   ],
+   "correct": 1,
+   "explanation": "La sardana se baila en círculo al son de la cobla, una formación con tenora, tible y flabiol."
+  },
+  {
+   "id": "mus-061",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántas cuerdas tiene un violín?",
+   "answers": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "correct": 1,
+   "explanation": "El violín tiene cuatro cuerdas afinadas en sol, re, la y mi."
+  },
+  {
+   "id": "mus-062",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué famoso festival de canciones se celebra cada año entre países europeos?",
+   "answers": [
+    "Sanremo",
+    "Primavera Sound",
+    "Glastonbury",
+    "Eurovisión"
+   ],
+   "correct": 3,
+   "explanation": "Eurovisión se celebra desde 1956. España lo ganó en 1968 y 1969."
+  },
+  {
+   "id": "mus-063",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué rapero estadounidense protagonizó la película «8 Millas»?",
+   "answers": [
+    "Jay-Z",
+    "50 Cent",
+    "Eminem",
+    "Snoop Dogg"
+   ],
+   "correct": 2,
+   "explanation": "Eminem ganó el Óscar a la mejor canción en 2003 por «Lose Yourself», de esa película."
+  },
+  {
+   "id": "mus-064",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué grupo de Liverpool cantaba «Yellow Submarine»?",
+   "answers": [
+    "The Beatles",
+    "The Rolling Stones",
+    "Queen",
+    "Oasis"
+   ],
+   "correct": 0,
+   "explanation": "«Yellow Submarine» (1966) la cantaba Ringo Starr y dio nombre a una película de animación."
+  },
+  {
+   "id": "mus-065",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué compositor polaco es famoso por sus nocturnos y mazurcas para piano?",
+   "answers": [
+    "Franz Liszt",
+    "Robert Schumann",
+    "Claude Debussy",
+    "Frédéric Chopin"
+   ],
+   "correct": 3,
+   "explanation": "Chopin compuso casi exclusivamente para piano. Pasó buena parte de su vida en París y un invierno en Mallorca."
+  },
+  {
+   "id": "mus-066",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué grupo grabó «Stairway to Heaven»?",
+   "answers": [
+    "Deep Purple",
+    "Black Sabbath",
+    "The Who",
+    "Led Zeppelin"
+   ],
+   "correct": 3,
+   "explanation": "La canción apareció en el cuarto álbum de Led Zeppelin, de 1971."
+  },
+  {
+   "id": "mus-067",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué cantante cubana era conocida como «la Reina de la Salsa»?",
+   "answers": [
+    "Gloria Estefan",
+    "Celia Cruz",
+    "La Lupe",
+    "Omara Portuondo"
+   ],
+   "correct": 1,
+   "explanation": "Celia Cruz popularizó su grito «¡Azúcar!» y grabó éxitos como «La vida es un carnaval»."
+  },
+  {
+   "id": "mus-068",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué compositor escribió la ópera «Madama Butterfly»?",
+   "answers": [
+    "Giuseppe Verdi",
+    "Gioachino Rossini",
+    "Vincenzo Bellini",
+    "Giacomo Puccini"
+   ],
+   "correct": 3,
+   "explanation": "Puccini también compuso «La bohème», «Tosca» y «Turandot», que dejó sin terminar."
+  },
+  {
+   "id": "mus-069",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué tenor catalán formó parte de «Los Tres Tenores»?",
+   "answers": [
+    "Plácido Domingo",
+    "Josep Carreras",
+    "Alfredo Kraus",
+    "Jaume Aragall"
+   ],
+   "correct": 1,
+   "explanation": "Josep Carreras cantó con Plácido Domingo y Luciano Pavarotti, por primera vez en Roma en 1990."
+  },
+  {
+   "id": "mus-070",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué soprano catalana cantó «Barcelona» con Freddie Mercury?",
+   "answers": [
+    "Victoria de los Ángeles",
+    "Teresa Berganza",
+    "Ainhoa Arteta",
+    "Montserrat Caballé"
+   ],
+   "correct": 3,
+   "explanation": "La canción, de 1987, se convirtió en himno de los Juegos Olímpicos de Barcelona 1992."
+  },
+  {
+   "id": "mus-071",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué indica el tempo «allegro» en una partitura?",
+   "answers": [
+    "Muy lento",
+    "Rápido y alegre",
+    "Moderado",
+    "Cada vez más fuerte"
+   ],
+   "correct": 1,
+   "explanation": "«Allegro» significa alegre en italiano. «Adagio» indica lento y «crescendo», aumentar el volumen."
+  },
+  {
+   "id": "mus-072",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué grupo británico publicó «Wonderwall» en 1995?",
+   "answers": [
+    "Blur",
+    "Radiohead",
+    "Coldplay",
+    "Oasis"
+   ],
+   "correct": 3,
+   "explanation": "Oasis, de los hermanos Gallagher, fue uno de los grandes grupos del britpop."
+  },
+  {
+   "id": "mus-073",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué instrumento tocaba Miles Davis?",
+   "answers": [
+    "El saxofón",
+    "El piano",
+    "La trompeta",
+    "El contrabajo"
+   ],
+   "correct": 2,
+   "explanation": "Miles Davis grabó «Kind of Blue» (1959), uno de los discos de jazz más vendidos de la historia."
+  },
+  {
+   "id": "mus-074",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántas corcheas caben en una blanca?",
+   "answers": [
+    "4",
+    "2",
+    "8",
+    "3"
+   ],
+   "correct": 0,
+   "explanation": "Una blanca equivale a dos negras y cada negra a dos corcheas: 2 × 2 = 4."
+  },
+  {
+   "id": "mus-075",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué grupo español cantaba «Hijo de la Luna»?",
+   "answers": [
+    "La Oreja de Van Gogh",
+    "Hombres G",
+    "Mecano",
+    "Héroes del Silencio"
+   ],
+   "correct": 2,
+   "explanation": "«Hijo de la Luna» apareció en el disco «Entre el cielo y el suelo» (1986) de Mecano."
+  },
+  {
+   "id": "mus-076",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué compositor austriaco es conocido como «el rey del vals»?",
+   "answers": [
+    "Johann Strauss hijo",
+    "Franz Schubert",
+    "Joseph Haydn",
+    "Gustav Mahler"
+   ],
+   "correct": 0,
+   "explanation": "Johann Strauss hijo compuso «El Danubio azul», que suena cada año en el Concierto de Año Nuevo de Viena."
+  },
+  {
+   "id": "mus-077",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué cantante es conocido como «el Boss»?",
+   "answers": [
+    "Bruce Springsteen",
+    "Bob Dylan",
+    "Bon Jovi",
+    "Tom Petty"
+   ],
+   "correct": 0,
+   "explanation": "Bruce Springsteen triunfó con discos como «Born to Run» y «Born in the U.S.A.»."
+  },
+  {
+   "id": "mus-078",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué músico estadounidense ganó el Nobel de Literatura en 2016?",
+   "answers": [
+    "Bob Dylan",
+    "Leonard Cohen",
+    "Paul Simon",
+    "Bruce Springsteen"
+   ],
+   "correct": 0,
+   "explanation": "La Academia sueca premió a Dylan por crear nuevas expresiones poéticas dentro de la tradición de la canción estadounidense."
+  },
+  {
+   "id": "mus-079",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántas sinfonías compuso Joseph Haydn?",
+   "answers": [
+    "41",
+    "9",
+    "56",
+    "104"
+   ],
+   "correct": 3,
+   "explanation": "Haydn, llamado «el padre de la sinfonía», compuso 104 sinfonías numeradas."
+  },
+  {
+   "id": "mus-080",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué compositor escribió «El anillo del nibelungo», un ciclo de cuatro óperas?",
+   "answers": [
+    "Richard Strauss",
+    "Giuseppe Verdi",
+    "Richard Wagner",
+    "Engelbert Humperdinck"
+   ],
+   "correct": 2,
+   "explanation": "Wagner tardó unos 26 años en completar el ciclo y construyó un teatro en Bayreuth para representarlo."
+  },
+  {
+   "id": "mus-081",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué compositor catalán escribió «Canción y danza» y «Música callada»?",
+   "answers": [
+    "Isaac Albéniz",
+    "Enrique Granados",
+    "Pau Casals",
+    "Federico Mompou"
+   ],
+   "correct": 3,
+   "explanation": "Frederic Mompou, nacido en Barcelona en 1893, es conocido por su música para piano íntima y sencilla."
+  },
+  {
+   "id": "mus-082",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué violonchelista catalán interpretó «El cant dels ocells» en la ONU en 1971?",
+   "answers": [
+    "Gaspar Cassadó",
+    "Mstislav Rostropóvich",
+    "Jacqueline du Pré",
+    "Pau Casals"
+   ],
+   "correct": 3,
+   "explanation": "Pau Casals pronunció entonces su famosa frase «I am a Catalan» y recibió la Medalla de la Paz de la ONU."
+  },
+  {
+   "id": "mus-083",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántos semitonos tiene una octava?",
+   "answers": [
+    "12",
+    "8",
+    "7",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "La escala cromática divide la octava en 12 semitonos, que son todas las teclas blancas y negras del piano en esa octava."
+  },
+  {
+   "id": "mus-084",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué compositor francés escribió «Claro de luna» para piano?",
+   "answers": [
+    "Claude Debussy",
+    "Maurice Ravel",
+    "Erik Satie",
+    "Gabriel Fauré"
+   ],
+   "correct": 0,
+   "explanation": "«Clair de lune» forma parte de la «Suite bergamasque» de Debussy. Beethoven tiene una sonata apodada «Claro de luna»."
+  },
+  {
+   "id": "mus-085",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué ciudad se estrenó la ópera «Aida» de Verdi, en 1871?",
+   "answers": [
+    "Milán",
+    "Venecia",
+    "El Cairo",
+    "París"
+   ],
+   "correct": 2,
+   "explanation": "Verdi la compuso por encargo del jedive de Egipto y se estrenó en el Teatro de la Ópera de El Cairo."
+  },
+  {
+   "id": "mus-086",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué cantautor catalán compuso «L'estaca»?",
+   "answers": [
+    "Lluís Llach",
+    "Raimon",
+    "Joan Manuel Serrat",
+    "Ovidi Montllor"
+   ],
+   "correct": 0,
+   "explanation": "«L'estaca» (1968) se convirtió en un himno contra la dictadura y se ha cantado en muchos países."
+  },
+  {
+   "id": "mus-087",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué instrumento barroco precedió al piano y pulsa las cuerdas en lugar de golpearlas?",
+   "answers": [
+    "El órgano",
+    "El clave",
+    "El celesta",
+    "El arpa"
+   ],
+   "correct": 1,
+   "explanation": "En el clave, unas púas pulsan las cuerdas. El piano, inventado hacia 1700 por Cristofori, las golpea con martillos."
+  },
+  {
+   "id": "mus-088",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué cantante de jazz era conocida como «Lady Day»?",
+   "answers": [
+    "Billie Holiday",
+    "Ella Fitzgerald",
+    "Nina Simone",
+    "Sarah Vaughan"
+   ],
+   "correct": 0,
+   "explanation": "Billie Holiday grabó «Strange Fruit» (1939), una canción contra el racismo en Estados Unidos."
+  },
+  {
+   "id": "mus-089",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué compositor ruso escribió «Cuadros de una exposición»?",
+   "answers": [
+    "Aleksandr Borodín",
+    "Serguéi Rajmáninov",
+    "Modest Músorgski",
+    "Mijaíl Glinka"
+   ],
+   "correct": 2,
+   "explanation": "Músorgski la escribió para piano en 1874; Ravel hizo en 1922 la famosa versión orquestal."
+  },
+  {
+   "id": "mus-090",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué disco de los Beatles muestra al grupo cruzando un paso de cebra?",
+   "answers": [
+    "Let It Be",
+    "Revolver",
+    "Abbey Road",
+    "Help!"
+   ],
+   "correct": 2,
+   "explanation": "«Abbey Road» (1969) toma su nombre de la calle de Londres donde estaban los estudios de grabación."
   }
  ]
 }

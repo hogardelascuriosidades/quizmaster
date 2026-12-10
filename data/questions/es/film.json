@@ -752,6 +752,591 @@
    ],
    "correct": 3,
    "explanation": "«La forma del agua» ganó cuatro Óscar, incluidos mejor película y mejor dirección."
+  },
+  {
+   "id": "cin-051",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el muñeco de nieve de «Frozen»?",
+   "answers": [
+    "Sven",
+    "Olaf",
+    "Kristoff",
+    "Hans"
+   ],
+   "correct": 1,
+   "explanation": "Olaf es el muñeco de nieve que sueña con el verano. Sven es el reno de Kristoff."
+  },
+  {
+   "id": "cin-052",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué superhéroe lleva un escudo con una estrella?",
+   "answers": [
+    "Thor",
+    "Iron Man",
+    "El Capitán América",
+    "Hulk"
+   ],
+   "correct": 2,
+   "explanation": "El escudo del Capitán América es de vibranium, un metal ficticio del universo Marvel."
+  },
+  {
+   "id": "cin-053",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué animal es Dumbo?",
+   "answers": [
+    "Un elefante",
+    "Un ratón",
+    "Un ciervo",
+    "Un perro"
+   ],
+   "correct": 0,
+   "explanation": "Dumbo es un elefante bebé de orejas enormes que aprende a volar. Disney lo estrenó en 1941."
+  },
+  {
+   "id": "cin-054",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué personaje de Disney pierde un zapato de cristal?",
+   "answers": [
+    "Blancanieves",
+    "Cenicienta",
+    "Aurora",
+    "Ariel"
+   ],
+   "correct": 1,
+   "explanation": "Cenicienta pierde el zapato al huir del baile a medianoche, y el príncipe la busca con él."
+  },
+  {
+   "id": "cin-055",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el amigo extraterrestre de Elliott en la película de Spielberg de 1982?",
+   "answers": [
+    "Alf",
+    "Yoda",
+    "Stitch",
+    "E.T."
+   ],
+   "correct": 3,
+   "explanation": "«E.T., el extraterrestre» es famosa por la escena de la bicicleta volando delante de la Luna."
+  },
+  {
+   "id": "cin-056",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué ciudad protege Batman?",
+   "answers": [
+    "Metrópolis",
+    "Nueva York",
+    "Star City",
+    "Gotham"
+   ],
+   "correct": 3,
+   "explanation": "Batman vigila Gotham City. Metrópolis es la ciudad de Superman."
+  },
+  {
+   "id": "cin-057",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué serie de animación aparece Bob Esponja?",
+   "answers": [
+    "Bob Esponja",
+    "Hora de aventuras",
+    "Pokémon",
+    "Doraemon"
+   ],
+   "correct": 0,
+   "explanation": "Bob Esponja vive en una piña bajo el mar, en Fondo de Bikini, con su caracol Gary."
+  },
+  {
+   "id": "cin-058",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué gato azul del futuro ayuda a Nobita?",
+   "answers": [
+    "Doraemon",
+    "Garfield",
+    "Tom",
+    "Silvestre"
+   ],
+   "correct": 0,
+   "explanation": "Doraemon es un gato robot que viaja desde el siglo XXII y saca inventos de su bolsillo mágico."
+  },
+  {
+   "id": "cin-059",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué princesa de Disney tiene una cola de sirena?",
+   "answers": [
+    "Ariel",
+    "Bella",
+    "Mulán",
+    "Jasmín"
+   ],
+   "correct": 0,
+   "explanation": "Ariel protagoniza «La sirenita» (1989), basada en un cuento de Hans Christian Andersen."
+  },
+  {
+   "id": "cin-060",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué personajes amarillos con gafas trabajan para Gru?",
+   "answers": [
+    "Los Pitufos",
+    "Los Minions",
+    "Los Teletubbies",
+    "Los Fraggle"
+   ],
+   "correct": 1,
+   "explanation": "Los Minions aparecieron en «Gru, mi villano favorito» (2010) y después tuvieron sus propias películas."
+  },
+  {
+   "id": "cin-061",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué actor dio vida a Jack en «Titanic»?",
+   "answers": [
+    "Leonardo DiCaprio",
+    "Brad Pitt",
+    "Matt Damon",
+    "Tom Cruise"
+   ],
+   "correct": 0,
+   "explanation": "Leonardo DiCaprio protagonizó «Titanic» junto a Kate Winslet. Ganó su primer Óscar en 2016 por «El renacido»."
+  },
+  {
+   "id": "cin-062",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el villano principal de «Harry Potter»?",
+   "answers": [
+    "Lord Voldemort",
+    "Draco Malfoy",
+    "Severus Snape",
+    "Sauron"
+   ],
+   "correct": 0,
+   "explanation": "Voldemort, «el que no debe ser nombrado», se llamaba de joven Tom Riddle."
+  },
+  {
+   "id": "cin-063",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué serie de Netflix unos niños se enfrentan al «Mundo del Revés»?",
+   "answers": [
+    "La casa de papel",
+    "Stranger Things",
+    "Élite",
+    "The Crown"
+   ],
+   "correct": 1,
+   "explanation": "«Stranger Things» se ambienta en los años ochenta en el pueblo ficticio de Hawkins, Indiana."
+  },
+  {
+   "id": "cin-064",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué serie española sigue a un grupo de atracadores con máscaras de Dalí?",
+   "answers": [
+    "Élite",
+    "Vis a vis",
+    "La casa de papel",
+    "El Ministerio del Tiempo"
+   ],
+   "correct": 2,
+   "explanation": "«La casa de papel» se convirtió en una de las series de habla no inglesa más vistas de Netflix."
+  },
+  {
+   "id": "cin-065",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Quién dirigió «Titanic» y «Avatar»?",
+   "answers": [
+    "Steven Spielberg",
+    "James Cameron",
+    "Peter Jackson",
+    "Ridley Scott"
+   ],
+   "correct": 1,
+   "explanation": "James Cameron dirigió dos de las películas más taquilleras de la historia: «Avatar» (2009) y «Titanic» (1997)."
+  },
+  {
+   "id": "cin-066",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué actor interpretó al Joker en «El caballero oscuro» (2008)?",
+   "answers": [
+    "Joaquin Phoenix",
+    "Jack Nicholson",
+    "Jared Leto",
+    "Heath Ledger"
+   ],
+   "correct": 3,
+   "explanation": "Heath Ledger ganó un Óscar póstumo por ese papel. Joaquin Phoenix lo ganó en 2020 con «Joker»."
+  },
+  {
+   "id": "cin-067",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué película surcoreana ganó el Óscar a la mejor película en 2020?",
+   "answers": [
+    "Old Boy",
+    "Train to Busan",
+    "Minari",
+    "Parásitos"
+   ],
+   "correct": 3,
+   "explanation": "«Parásitos», de Bong Joon-ho, fue la primera película de habla no inglesa en ganar el Óscar a la mejor película."
+  },
+  {
+   "id": "cin-068",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué saga aparece el personaje de Katniss Everdeen?",
+   "answers": [
+    "Divergente",
+    "Crepúsculo",
+    "El corredor del laberinto",
+    "Los juegos del hambre"
+   ],
+   "correct": 3,
+   "explanation": "Jennifer Lawrence interpretó a Katniss en las películas basadas en las novelas de Suzanne Collins."
+  },
+  {
+   "id": "cin-069",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué famoso dúo de humor formaban Stan Laurel y Oliver Hardy?",
+   "answers": [
+    "Los hermanos Marx",
+    "Tip y Coll",
+    "Abbott y Costello",
+    "El Gordo y el Flaco"
+   ],
+   "correct": 3,
+   "explanation": "Laurel y Hardy rodaron más de 100 películas juntos entre los años veinte y los cincuenta."
+  },
+  {
+   "id": "cin-070",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué cómico del cine mudo creó al personaje de Charlot?",
+   "answers": [
+    "Buster Keaton",
+    "Charles Chaplin",
+    "Harold Lloyd",
+    "Groucho Marx"
+   ],
+   "correct": 1,
+   "explanation": "Charlot, el vagabundo con bombín y bastón, apareció por primera vez en 1914."
+  },
+  {
+   "id": "cin-071",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué película de 1985 Marty McFly viaja en el tiempo en un DeLorean?",
+   "answers": [
+    "Terminator",
+    "Los Goonies",
+    "Gremlins",
+    "Regreso al futuro"
+   ],
+   "correct": 3,
+   "explanation": "En «Regreso al futuro», Marty viaja a 1955 en la máquina del tiempo inventada por el Doc Brown."
+  },
+  {
+   "id": "cin-072",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué actriz protagonizó «Pretty Woman» (1990)?",
+   "answers": [
+    "Meg Ryan",
+    "Julia Roberts",
+    "Sandra Bullock",
+    "Michelle Pfeiffer"
+   ],
+   "correct": 1,
+   "explanation": "Julia Roberts compartió protagonismo con Richard Gere y fue nominada al Óscar por este papel."
+  },
+  {
+   "id": "cin-073",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama la escuela de magia de Harry Potter?",
+   "answers": [
+    "Beauxbatons",
+    "Durmstrang",
+    "Hogwarts",
+    "Narnia"
+   ],
+   "correct": 2,
+   "explanation": "Hogwarts tiene cuatro casas: Gryffindor, Hufflepuff, Ravenclaw y Slytherin."
+  },
+  {
+   "id": "cin-074",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué película de Pixar transcurre dentro de la mente de una niña llamada Riley?",
+   "answers": [
+    "Coco",
+    "Soul",
+    "Del revés (Inside Out)",
+    "Up"
+   ],
+   "correct": 2,
+   "explanation": "En «Del revés» las emociones Alegría, Tristeza, Miedo, Ira y Asco dirigen la mente de Riley."
+  },
+  {
+   "id": "cin-075",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué película de Pixar se inspira en el Día de Muertos mexicano?",
+   "answers": [
+    "Encanto",
+    "Coco",
+    "Luca",
+    "Ratatouille"
+   ],
+   "correct": 1,
+   "explanation": "«Coco» (2017) cuenta la historia de Miguel, un niño que sueña con ser músico. Ganó dos Óscar."
+  },
+  {
+   "id": "cin-076",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué director español dirigió «Lo imposible» (2012), sobre el tsunami de 2004?",
+   "answers": [
+    "Alejandro Amenábar",
+    "Álex de la Iglesia",
+    "J. A. Bayona",
+    "Fernando León de Aranoa"
+   ],
+   "correct": 2,
+   "explanation": "Juan Antonio Bayona también dirigió «El orfanato» y «La sociedad de la nieve»."
+  },
+  {
+   "id": "cin-077",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué serie británica sigue a la familia Crawley y sus sirvientes a principios del siglo XX?",
+   "answers": [
+    "Downton Abbey",
+    "The Crown",
+    "Peaky Blinders",
+    "Bridgerton"
+   ],
+   "correct": 0,
+   "explanation": "«Downton Abbey» se emitió entre 2010 y 2015 y tuvo después varias películas."
+  },
+  {
+   "id": "cin-078",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué película de 1994 cuenta la amistad de dos presos en la cárcel de Shawshank?",
+   "answers": [
+    "La milla verde",
+    "Fuga de Alcatraz",
+    "Cadena perpetua",
+    "El expreso de medianoche"
+   ],
+   "correct": 2,
+   "explanation": "«Cadena perpetua», basada en un relato de Stephen King, encabeza muchas listas de películas favoritas del público."
+  },
+  {
+   "id": "cin-079",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué actor ha ganado tres Óscar al mejor actor principal?",
+   "answers": [
+    "Jack Nicholson",
+    "Tom Hanks",
+    "Daniel Day-Lewis",
+    "Marlon Brando"
+   ],
+   "correct": 2,
+   "explanation": "Daniel Day-Lewis los ganó por «Mi pie izquierdo», «Pozos de ambición» y «Lincoln»."
+  },
+  {
+   "id": "cin-080",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué película de Federico Fellini muestra el famoso baño en la Fontana di Trevi?",
+   "answers": [
+    "Ocho y medio",
+    "Amarcord",
+    "La strada",
+    "La dolce vita"
+   ],
+   "correct": 3,
+   "explanation": "En «La dolce vita» (1960), Anita Ekberg se mete en la Fontana di Trevi junto a Marcello Mastroianni."
+  },
+  {
+   "id": "cin-081",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué cineasta dirigió «Lawrence de Arabia» (1962)?",
+   "answers": [
+    "John Ford",
+    "Stanley Kubrick",
+    "Akira Kurosawa",
+    "David Lean"
+   ],
+   "correct": 3,
+   "explanation": "David Lean ganó el Óscar a la mejor dirección por «Lawrence de Arabia», rodada en parte en Almería."
+  },
+  {
+   "id": "cin-082",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué película de Pedro Almodóvar ganó el Óscar al mejor guion original en 2003?",
+   "answers": [
+    "Todo sobre mi madre",
+    "Volver",
+    "Dolor y gloria",
+    "Hable con ella"
+   ],
+   "correct": 3,
+   "explanation": "«Hable con ella» le dio el Óscar al guion. «Todo sobre mi madre» había ganado el de película extranjera en 2000."
+  },
+  {
+   "id": "cin-083",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué hermanos franceses organizaron la primera proyección pública de cine de pago en 1895?",
+   "answers": [
+    "Los hermanos Pathé",
+    "Los hermanos Méliès",
+    "Los hermanos Lumière",
+    "Los hermanos Warner"
+   ],
+   "correct": 2,
+   "explanation": "Los Lumière proyectaron sus películas en el Salón Indio del Grand Café de París el 28 de diciembre de 1895."
+  },
+  {
+   "id": "cin-084",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué director de cine francés hizo «Viaje a la Luna» (1902)?",
+   "answers": [
+    "Louis Lumière",
+    "Jean Renoir",
+    "Georges Méliès",
+    "Abel Gance"
+   ],
+   "correct": 2,
+   "explanation": "Méliès fue pionero de los efectos especiales. La imagen de la cápsula clavada en el ojo de la Luna es icónica."
+  },
+  {
+   "id": "cin-085",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué película fue la primera del cine sonoro de larga duración con diálogos sincronizados, en 1927?",
+   "answers": [
+    "Metrópolis",
+    "El cantor de jazz",
+    "Amanecer",
+    "Alas"
+   ],
+   "correct": 1,
+   "explanation": "«El cantor de jazz», con Al Jolson, marcó el inicio del cine sonoro, aunque la mayor parte del filme seguía siendo muda."
+  },
+  {
+   "id": "cin-086",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué actriz ostenta el récord de nominaciones a los Óscar de interpretación?",
+   "answers": [
+    "Katharine Hepburn",
+    "Bette Davis",
+    "Meryl Streep",
+    "Cate Blanchett"
+   ],
+   "correct": 2,
+   "explanation": "Meryl Streep acumula 21 nominaciones y ha ganado tres Óscar."
+  },
+  {
+   "id": "cin-087",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué película de Disney fue un fracaso inicial y hoy es un clásico que une música clásica y animación?",
+   "answers": [
+    "Bambi",
+    "Fantasía",
+    "Pinocho",
+    "Dumbo"
+   ],
+   "correct": 1,
+   "explanation": "«Fantasía» se estrenó en 1940; combina piezas de música clásica con animación y al principio fue poco rentable."
+  },
+  {
+   "id": "cin-088",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué director estadounidense rodó «Taxi Driver» y «Uno de los nuestros»?",
+   "answers": [
+    "Francis Ford Coppola",
+    "Brian De Palma",
+    "Sidney Lumet",
+    "Martin Scorsese"
+   ],
+   "correct": 3,
+   "explanation": "Scorsese colaboró en ambas con Robert De Niro. Ganó el Óscar a la mejor dirección por «Infiltrados» (2006)."
+  },
+  {
+   "id": "cin-089",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué película argentina ganó el Óscar a la mejor película extranjera en 2010?",
+   "answers": [
+    "Relatos salvajes",
+    "Nueve reinas",
+    "La historia oficial",
+    "El secreto de sus ojos"
+   ],
+   "correct": 3,
+   "explanation": "La película de Juan José Campanella fue el segundo Óscar para Argentina, tras «La historia oficial» (1986)."
   }
  ]
 }

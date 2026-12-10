@@ -752,6 +752,606 @@
    ],
    "correct": 3,
    "explanation": "«Mediterráneo» és una de les cançons més conegudes de Joan Manuel Serrat, cantautor nascut a Barcelona el 1943."
+  },
+  {
+   "id": "mus-051",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants músics formen un trio?",
+   "answers": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "correct": 0,
+   "explanation": "Un duet té dos músics, un trio tres, un quartet quatre i un quintet cinc."
+  },
+  {
+   "id": "mus-052",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin instrument tocava principalment Ludwig van Beethoven?",
+   "answers": [
+    "El violí",
+    "El piano",
+    "La flauta",
+    "La trompeta"
+   ],
+   "correct": 1,
+   "explanation": "Beethoven va ser un pianista virtuós i va compondre 32 sonates per a piano."
+  },
+  {
+   "id": "mus-053",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin instrument de vent metall té una vara que llisca?",
+   "answers": [
+    "El trombó",
+    "La trompeta",
+    "La tuba",
+    "La trompa"
+   ],
+   "correct": 0,
+   "explanation": "El trombó de vares canvia de nota allargant o escurçant el tub amb la vara."
+  },
+  {
+   "id": "mus-054",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és la cantant Rosalía?",
+   "answers": [
+    "Mèxic",
+    "Espanya",
+    "Argentina",
+    "Colòmbia"
+   ],
+   "correct": 1,
+   "explanation": "Rosalía va néixer a Sant Esteve Sesrovires (Barcelona) i es va donar a conèixer barrejant flamenc i pop amb «El mal querer»."
+  },
+  {
+   "id": "mus-055",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena el bastonet amb què dirigeix un director d'orquestra?",
+   "answers": [
+    "Baqueta",
+    "Arc",
+    "Pua",
+    "Batuta"
+   ],
+   "correct": 3,
+   "explanation": "La batuta ajuda a marcar el ritme. Les baquetes són per a la percussió i l'arc, per als instruments de corda."
+  },
+  {
+   "id": "mus-056",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina cantant nord-americana va publicar l'àlbum «1989» i la gira «The Eras Tour»?",
+   "answers": [
+    "Katy Perry",
+    "Lady Gaga",
+    "Beyoncé",
+    "Taylor Swift"
+   ],
+   "correct": 3,
+   "explanation": "The Eras Tour (2023-2024) es va convertir en la gira amb més recaptació de la història."
+  },
+  {
+   "id": "mus-057",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin instrument té 47 cordes i pedals en la seva versió de concert?",
+   "answers": [
+    "El piano",
+    "L'arpa",
+    "La guitarra",
+    "El llaüt"
+   ],
+   "correct": 1,
+   "explanation": "L'arpa de pedals de concert té 47 cordes; els pedals canvien l'afinació de les notes."
+  },
+  {
+   "id": "mus-058",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin ball i música caribenya té l'origen a Cuba i Nova York?",
+   "answers": [
+    "El tango",
+    "El vals",
+    "La salsa",
+    "La jota"
+   ],
+   "correct": 2,
+   "explanation": "La salsa es va popularitzar a Nova York als anys seixanta i setanta a partir del son cubà i altres ritmes caribenys."
+  },
+  {
+   "id": "mus-059",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin cantant britànic era conegut com «el Duc Blanc» i pel seu personatge Ziggy Stardust?",
+   "answers": [
+    "Elton John",
+    "David Bowie",
+    "Rod Stewart",
+    "Sting"
+   ],
+   "correct": 1,
+   "explanation": "David Bowie va reinventar la seva imatge moltes vegades. Ziggy Stardust va aparèixer el 1972."
+  },
+  {
+   "id": "mus-060",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina dansa típica de Catalunya es balla en rotllana agafats de les mans?",
+   "answers": [
+    "La jota",
+    "La sardana",
+    "La muinyeira",
+    "El xotis"
+   ],
+   "correct": 1,
+   "explanation": "La sardana es balla en rotllana al so de la cobla, una formació amb tenora, tible i flabiol."
+  },
+  {
+   "id": "mus-061",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quantes cordes té un violí?",
+   "answers": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "correct": 1,
+   "explanation": "El violí té quatre cordes afinades en sol, re, la i mi."
+  },
+  {
+   "id": "mus-062",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin famós festival de cançons se celebra cada any entre països europeus?",
+   "answers": [
+    "Sanremo",
+    "Primavera Sound",
+    "Glastonbury",
+    "Eurovisió"
+   ],
+   "correct": 3,
+   "explanation": "Eurovisió se celebra des del 1956. Espanya el va guanyar el 1968 i el 1969."
+  },
+  {
+   "id": "mus-063",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin raper nord-americà va protagonitzar la pel·lícula «8 Mile»?",
+   "answers": [
+    "Jay-Z",
+    "50 Cent",
+    "Eminem",
+    "Snoop Dogg"
+   ],
+   "correct": 2,
+   "explanation": "Eminem va guanyar l'Oscar a la millor cançó el 2003 per «Lose Yourself», d'aquesta pel·lícula."
+  },
+  {
+   "id": "mus-064",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin grup de Liverpool cantava «Yellow Submarine»?",
+   "answers": [
+    "The Beatles",
+    "The Rolling Stones",
+    "Queen",
+    "Oasis"
+   ],
+   "correct": 0,
+   "explanation": "«Yellow Submarine» (1966) la cantava Ringo Starr i va donar nom a una pel·lícula d'animació."
+  },
+  {
+   "id": "mus-065",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin compositor polonès és famós pels seus nocturns i masurques per a piano?",
+   "answers": [
+    "Franz Liszt",
+    "Robert Schumann",
+    "Claude Debussy",
+    "Frédéric Chopin"
+   ],
+   "correct": 3,
+   "explanation": "Chopin va compondre gairebé exclusivament per a piano. Va passar bona part de la vida a París i un hivern a Mallorca."
+  },
+  {
+   "id": "mus-066",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin grup va gravar «Stairway to Heaven»?",
+   "answers": [
+    "Deep Purple",
+    "Black Sabbath",
+    "The Who",
+    "Led Zeppelin"
+   ],
+   "correct": 3,
+   "explanation": "La cançó va aparèixer al quart àlbum de Led Zeppelin, del 1971."
+  },
+  {
+   "id": "mus-067",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina cantant cubana era coneguda com «la Reina de la Salsa»?",
+   "answers": [
+    "Gloria Estefan",
+    "Celia Cruz",
+    "La Lupe",
+    "Omara Portuondo"
+   ],
+   "correct": 1,
+   "explanation": "Celia Cruz va popularitzar el seu crit «¡Azúcar!» i va gravar èxits com «La vida es un carnaval»."
+  },
+  {
+   "id": "mus-068",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin compositor va escriure l'òpera «Madama Butterfly»?",
+   "answers": [
+    "Giuseppe Verdi",
+    "Gioachino Rossini",
+    "Vincenzo Bellini",
+    "Giacomo Puccini"
+   ],
+   "correct": 3,
+   "explanation": "Puccini també va compondre «La bohème», «Tosca» i «Turandot», que va deixar inacabada."
+  },
+  {
+   "id": "mus-069",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin tenor català va formar part de «Els Tres Tenors»?",
+   "answers": [
+    "Plácido Domingo",
+    "Josep Carreras",
+    "Alfredo Kraus",
+    "Jaume Aragall"
+   ],
+   "correct": 1,
+   "explanation": "Josep Carreras va cantar amb Plácido Domingo i Luciano Pavarotti, per primera vegada a Roma el 1990."
+  },
+  {
+   "id": "mus-070",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina soprano catalana va cantar «Barcelona» amb Freddie Mercury?",
+   "answers": [
+    "Victoria de los Ángeles",
+    "Teresa Berganza",
+    "Ainhoa Arteta",
+    "Montserrat Caballé"
+   ],
+   "correct": 3,
+   "explanation": "La cançó, del 1987, es va convertir en himne dels Jocs Olímpics de Barcelona 1992."
+  },
+  {
+   "id": "mus-071",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què indica el tempo «allegro» en una partitura?",
+   "answers": [
+    "Molt lent",
+    "Ràpid i alegre",
+    "Moderat",
+    "Cada vegada més fort"
+   ],
+   "correct": 1,
+   "explanation": "«Allegro» vol dir alegre en italià. «Adagio» indica lent i «crescendo», augmentar el volum."
+  },
+  {
+   "id": "mus-072",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin grup britànic va publicar «Wonderwall» el 1995?",
+   "answers": [
+    "Blur",
+    "Radiohead",
+    "Coldplay",
+    "Oasis"
+   ],
+   "correct": 3,
+   "explanation": "Oasis, dels germans Gallagher, va ser un dels grans grups del britpop."
+  },
+  {
+   "id": "mus-073",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin instrument tocava Miles Davis?",
+   "answers": [
+    "El saxòfon",
+    "El piano",
+    "La trompeta",
+    "El contrabaix"
+   ],
+   "correct": 2,
+   "explanation": "Miles Davis va gravar «Kind of Blue» (1959), un dels discos de jazz més venuts de la història."
+  },
+  {
+   "id": "mus-074",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quantes corxeres caben en una blanca?",
+   "answers": [
+    "4",
+    "2",
+    "8",
+    "3"
+   ],
+   "correct": 0,
+   "explanation": "Una blanca equival a dues negres i cada negra a dues corxeres: 2 × 2 = 4."
+  },
+  {
+   "id": "mus-075",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin grup espanyol cantava «Hijo de la Luna»?",
+   "answers": [
+    "La Oreja de Van Gogh",
+    "Hombres G",
+    "Mecano",
+    "Héroes del Silencio"
+   ],
+   "correct": 2,
+   "explanation": "«Hijo de la Luna» va aparèixer al disc «Entre el cielo y el suelo» (1986) de Mecano."
+  },
+  {
+   "id": "mus-076",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin compositor austríac és conegut com «el rei del vals»?",
+   "answers": [
+    "Johann Strauss fill",
+    "Franz Schubert",
+    "Joseph Haydn",
+    "Gustav Mahler"
+   ],
+   "correct": 0,
+   "explanation": "Johann Strauss fill va compondre «El Danubi blau», que sona cada any al Concert de Cap d'Any de Viena."
+  },
+  {
+   "id": "mus-077",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin cantant és conegut com «el Boss»?",
+   "answers": [
+    "Bruce Springsteen",
+    "Bob Dylan",
+    "Bon Jovi",
+    "Tom Petty"
+   ],
+   "correct": 0,
+   "explanation": "Bruce Springsteen va triomfar amb discos com «Born to Run» i «Born in the U.S.A.»."
+  },
+  {
+   "id": "mus-078",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin músic nord-americà va guanyar el Nobel de Literatura el 2016?",
+   "answers": [
+    "Bob Dylan",
+    "Leonard Cohen",
+    "Paul Simon",
+    "Bruce Springsteen"
+   ],
+   "correct": 0,
+   "explanation": "L'Acadèmia sueca va premiar Dylan per crear noves expressions poètiques dins la tradició de la cançó nord-americana."
+  },
+  {
+   "id": "mus-079",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quantes simfonies va compondre Joseph Haydn?",
+   "answers": [
+    "41",
+    "9",
+    "56",
+    "104"
+   ],
+   "correct": 3,
+   "explanation": "Haydn, anomenat «el pare de la simfonia», va compondre 104 simfonies numerades."
+  },
+  {
+   "id": "mus-080",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin compositor va escriure «L'anell del nibelung», un cicle de quatre òperes?",
+   "answers": [
+    "Richard Strauss",
+    "Giuseppe Verdi",
+    "Richard Wagner",
+    "Engelbert Humperdinck"
+   ],
+   "correct": 2,
+   "explanation": "Wagner va trigar uns 26 anys a completar el cicle i va construir un teatre a Bayreuth per representar-lo."
+  },
+  {
+   "id": "mus-081",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin compositor català va escriure «Cançó i dansa» i «Música callada»?",
+   "answers": [
+    "Isaac Albéniz",
+    "Enric Granados",
+    "Pau Casals",
+    "Frederic Mompou"
+   ],
+   "correct": 3,
+   "explanation": "Frederic Mompou, nascut a Barcelona el 1893, és conegut per la seva música per a piano íntima i senzilla."
+  },
+  {
+   "id": "mus-082",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin violoncel·lista català va interpretar «El cant dels ocells» a l'ONU el 1971?",
+   "answers": [
+    "Gaspar Cassadó",
+    "Mstislav Rostropóvitx",
+    "Jacqueline du Pré",
+    "Pau Casals"
+   ],
+   "correct": 3,
+   "explanation": "Pau Casals hi va pronunciar la seva famosa frase «I am a Catalan» i va rebre la Medalla de la Pau de l'ONU."
+  },
+  {
+   "id": "mus-083",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quants semitons té una octava?",
+   "answers": [
+    "12",
+    "8",
+    "7",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "L'escala cromàtica divideix l'octava en 12 semitons, que són totes les tecles blanques i negres del piano en aquesta octava."
+  },
+  {
+   "id": "mus-084",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin compositor francès va escriure «Clar de lluna» per a piano?",
+   "answers": [
+    "Claude Debussy",
+    "Maurice Ravel",
+    "Erik Satie",
+    "Gabriel Fauré"
+   ],
+   "correct": 0,
+   "explanation": "«Clair de lune» forma part de la «Suite bergamasque» de Debussy. Beethoven té una sonata anomenada «Clar de lluna»."
+  },
+  {
+   "id": "mus-085",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "A quina ciutat es va estrenar l'òpera «Aida» de Verdi, el 1871?",
+   "answers": [
+    "Milà",
+    "Venècia",
+    "El Caire",
+    "París"
+   ],
+   "correct": 2,
+   "explanation": "Verdi la va compondre per encàrrec del kediv d'Egipte i es va estrenar al Teatre de l'Òpera del Caire."
+  },
+  {
+   "id": "mus-086",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin cantautor català va compondre «L'estaca»?",
+   "answers": [
+    "Lluís Llach",
+    "Raimon",
+    "Joan Manuel Serrat",
+    "Ovidi Montllor"
+   ],
+   "correct": 0,
+   "explanation": "«L'estaca» (1968) es va convertir en un himne contra la dictadura i s'ha cantat a molts països."
+  },
+  {
+   "id": "mus-087",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin instrument barroc va precedir el piano i pinça les cordes en lloc de colpejar-les?",
+   "answers": [
+    "L'orgue",
+    "El clavecí",
+    "La celesta",
+    "L'arpa"
+   ],
+   "correct": 1,
+   "explanation": "Al clavecí, unes pues pincen les cordes. El piano, inventat cap al 1700 per Cristofori, les colpeja amb martells."
+  },
+  {
+   "id": "mus-088",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina cantant de jazz era coneguda com «Lady Day»?",
+   "answers": [
+    "Billie Holiday",
+    "Ella Fitzgerald",
+    "Nina Simone",
+    "Sarah Vaughan"
+   ],
+   "correct": 0,
+   "explanation": "Billie Holiday va gravar «Strange Fruit» (1939), una cançó contra el racisme als Estats Units."
+  },
+  {
+   "id": "mus-089",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin compositor rus va escriure «Quadres d'una exposició»?",
+   "answers": [
+    "Aleksandr Borodín",
+    "Serguei Rakhmàninov",
+    "Modest Mússorgski",
+    "Mikhaïl Glinka"
+   ],
+   "correct": 2,
+   "explanation": "Mússorgski la va escriure per a piano el 1874; Ravel en va fer el 1922 la famosa versió orquestral."
+  },
+  {
+   "id": "mus-090",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin disc dels Beatles mostra el grup travessant un pas de zebra?",
+   "answers": [
+    "Let It Be",
+    "Revolver",
+    "Abbey Road",
+    "Help!"
+   ],
+   "correct": 2,
+   "explanation": "«Abbey Road» (1969) pren el nom del carrer de Londres on hi havia els estudis de gravació."
   }
  ]
 }

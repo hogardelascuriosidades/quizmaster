@@ -752,6 +752,621 @@
    ],
    "correct": 3,
    "explanation": "Espanya va organitzar el Mundial del 1982, que va guanyar Itàlia en vèncer 3-1 l'Alemanya Federal a la final del Santiago Bernabéu."
+  },
+  {
+   "id": "dep-051",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants jugadors formen un equip d'handbol a la pista, porter inclòs?",
+   "answers": [
+    "6",
+    "7",
+    "5",
+    "11"
+   ],
+   "correct": 1,
+   "explanation": "Cada equip juga amb sis jugadors de camp i un porter."
+  },
+  {
+   "id": "dep-052",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin esport es fa servir un tauler en forma de diana i dards?",
+   "answers": [
+    "Tir amb arc",
+    "Billar",
+    "Petanca",
+    "Dards"
+   ],
+   "correct": 3,
+   "explanation": "Als dards, el centre de la diana, la «bullseye», val 50 punts."
+  },
+  {
+   "id": "dep-053",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin esport practica un jugador que porta un estic i una bola o un disc?",
+   "answers": [
+    "Golf",
+    "Hoquei",
+    "Beisbol",
+    "Pàdel"
+   ],
+   "correct": 1,
+   "explanation": "L'hoquei herba fa servir una bola; l'hoquei sobre gel, un disc anomenat puck."
+  },
+  {
+   "id": "dep-054",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina targeta mostra l'àrbitre de futbol per expulsar un jugador?",
+   "answers": [
+    "Groga",
+    "Verda",
+    "Blava",
+    "Vermella"
+   ],
+   "correct": 3,
+   "explanation": "La targeta vermella suposa l'expulsió. Dues grogues en el mateix partit equivalen a una vermella."
+  },
+  {
+   "id": "dep-055",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin esport va destacar Pau Gasol?",
+   "answers": [
+    "Tennis",
+    "Handbol",
+    "Bàsquet",
+    "Futbol"
+   ],
+   "correct": 2,
+   "explanation": "Pau Gasol va guanyar dos anells de l'NBA amb Los Angeles Lakers i va ser un pilar de la selecció espanyola."
+  },
+  {
+   "id": "dep-056",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Cada quants anys se celebra el Mundial de futbol masculí?",
+   "answers": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "correct": 1,
+   "explanation": "El Mundial se celebra cada quatre anys des del 1930, excepte el 1942 i el 1946 per la Segona Guerra Mundial."
+  },
+  {
+   "id": "dep-057",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Sobre quina superfície es juga Wimbledon?",
+   "answers": [
+    "Terra batuda",
+    "Pista dura",
+    "Herba",
+    "Moqueta"
+   ],
+   "correct": 2,
+   "explanation": "Wimbledon, a Londres, és el torneig de tennis més antic i l'únic Grand Slam sobre herba."
+  },
+  {
+   "id": "dep-058",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin esport es fa una «esmaixada» o «mate»?",
+   "answers": [
+    "Voleibol",
+    "Tennis",
+    "Bàsquet",
+    "Rugbi"
+   ],
+   "correct": 2,
+   "explanation": "Una esmaixada consisteix a ficar la pilota a la cistella empenyent-la amb força des de dalt."
+  },
+  {
+   "id": "dep-059",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin esport es juga en una pista amb parets de vidre i pales sense cordes?",
+   "answers": [
+    "Esquaix",
+    "Pàdel",
+    "Tennis",
+    "Frontó"
+   ],
+   "correct": 1,
+   "explanation": "El pàdel va néixer a Mèxic el 1969 i és molt popular a Espanya i a l'Argentina."
+  },
+  {
+   "id": "dep-060",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina medalla rep qui queda segon en uns Jocs Olímpics?",
+   "answers": [
+    "Or",
+    "Bronze",
+    "Coure",
+    "Plata"
+   ],
+   "correct": 3,
+   "explanation": "El primer rep l'or, el segon la plata i el tercer el bronze."
+  },
+  {
+   "id": "dep-061",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin esport es competeix en la prova de 110 metres tanques?",
+   "answers": [
+    "Natació",
+    "Atletisme",
+    "Ciclisme",
+    "Hípica"
+   ],
+   "correct": 1,
+   "explanation": "Els 110 metres tanques són una prova masculina d'atletisme; les dones corren els 100 metres tanques."
+  },
+  {
+   "id": "dep-062",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin esport practica Alexia Putellas?",
+   "answers": [
+    "Bàsquet",
+    "Tennis",
+    "Futbol",
+    "Natació"
+   ],
+   "correct": 2,
+   "explanation": "Alexia Putellas, jugadora del FC Barcelona, va guanyar la Pilota d'Or el 2021 i el 2022."
+  },
+  {
+   "id": "dep-063",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quantes persones remen en un caiac K1?",
+   "answers": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "La K indica caiac i el número, els palistes: K1 és individual, K2 per parelles i K4 de quatre."
+  },
+  {
+   "id": "dep-064",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin esport es juga amb una pilota ovalada i en el qual es marquen assajos?",
+   "answers": [
+    "Futbol",
+    "Rugbi",
+    "Handbol",
+    "Waterpolo"
+   ],
+   "correct": 1,
+   "explanation": "Al rugbi la pilota només es pot passar amb la mà cap enrere."
+  },
+  {
+   "id": "dep-065",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin tennista suís va guanyar 8 vegades Wimbledon?",
+   "answers": [
+    "Stan Wawrinka",
+    "Björn Borg",
+    "Pete Sampras",
+    "Roger Federer"
+   ],
+   "correct": 3,
+   "explanation": "Federer va guanyar Wimbledon vuit vegades, un rècord masculí. Sampras el va guanyar set vegades."
+  },
+  {
+   "id": "dep-066",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país ha guanyat més Mundials de futbol masculí?",
+   "answers": [
+    "Alemanya",
+    "Brasil",
+    "Itàlia",
+    "Argentina"
+   ],
+   "correct": 1,
+   "explanation": "El Brasil ha guanyat cinc Mundials: 1958, 1962, 1970, 1994 i 2002."
+  },
+  {
+   "id": "dep-067",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin esport es fa servir la tècnica del «crol»?",
+   "answers": [
+    "Rem",
+    "Esquí",
+    "Natació",
+    "Escalada"
+   ],
+   "correct": 2,
+   "explanation": "El crol és l'estil lliure més ràpid. Els altres estils són esquena, braça i papallona."
+  },
+  {
+   "id": "dep-068",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin nedador nord-americà va guanyar 23 medalles d'or olímpiques?",
+   "answers": [
+    "Mark Spitz",
+    "Ryan Lochte",
+    "Ian Thorpe",
+    "Michael Phelps"
+   ],
+   "correct": 3,
+   "explanation": "Michael Phelps va guanyar 28 medalles olímpiques, 23 de les quals d'or, entre el 2004 i el 2016."
+  },
+  {
+   "id": "dep-069",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "A quina ciutat es van celebrar els primers Jocs Olímpics d'hivern, el 1924?",
+   "answers": [
+    "St. Moritz",
+    "Lake Placid",
+    "Oslo",
+    "Chamonix"
+   ],
+   "correct": 3,
+   "explanation": "Els primers Jocs d'hivern es van celebrar a Chamonix, als Alps francesos."
+  },
+  {
+   "id": "dep-070",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants punts val un «touchdown» al futbol americà?",
+   "answers": [
+    "6",
+    "3",
+    "7",
+    "2"
+   ],
+   "correct": 0,
+   "explanation": "Un touchdown val 6 punts i després es pot intentar un punt extra o una conversió de dos."
+  },
+  {
+   "id": "dep-071",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin pilot va igualar el 2025 els set títols de Valentino Rossi a la categoria reina del motociclisme?",
+   "answers": [
+    "Jorge Lorenzo",
+    "Casey Stoner",
+    "Dani Pedrosa",
+    "Marc Márquez"
+   ],
+   "correct": 3,
+   "explanation": "Marc Márquez va sumar el 2025 el seu setè títol a la categoria reina i va igualar Valentino Rossi."
+  },
+  {
+   "id": "dep-072",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina selecció va guanyar l'Eurocopa del 2024?",
+   "answers": [
+    "Anglaterra",
+    "França",
+    "Espanya",
+    "Itàlia"
+   ],
+   "correct": 2,
+   "explanation": "Espanya va vèncer 2-1 Anglaterra a la final de Berlín i va aconseguir la seva quarta Eurocopa, un rècord."
+  },
+  {
+   "id": "dep-073",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin esport ha competit la gimnasta nord-americana Simone Biles?",
+   "answers": [
+    "Gimnàstica rítmica",
+    "Gimnàstica artística",
+    "Patinatge artístic",
+    "Natació sincronitzada"
+   ],
+   "correct": 1,
+   "explanation": "Simone Biles és la gimnasta amb més medalles de la història entre Mundials i Jocs Olímpics."
+  },
+  {
+   "id": "dep-074",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants jugadors té un equip de beisbol al camp quan defensa?",
+   "answers": [
+    "11",
+    "7",
+    "9",
+    "10"
+   ],
+   "correct": 2,
+   "explanation": "L'equip que defensa té nou jugadors: llançador, receptor, quatre jugadors de quadre i tres jardiners."
+  },
+  {
+   "id": "dep-075",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina distància recorre la prova de ciclisme en pista anomenada «quilòmetre»?",
+   "answers": [
+    "500 metres",
+    "4.000 metres",
+    "250 metres",
+    "1.000 metres"
+   ],
+   "correct": 3,
+   "explanation": "El quilòmetre contrarellotge és una prova de velocitat pura sobre 1.000 metres."
+  },
+  {
+   "id": "dep-076",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin esport va destacar Severiano Ballesteros?",
+   "answers": [
+    "Tennis",
+    "Ciclisme",
+    "Golf",
+    "Vela"
+   ],
+   "correct": 2,
+   "explanation": "Seve Ballesteros va guanyar cinc grans, entre els quals tres Open Britànics i dos Masters d'Augusta."
+  },
+  {
+   "id": "dep-077",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin país es van celebrar els Jocs Olímpics del 2016?",
+   "answers": [
+    "Japó",
+    "Xina",
+    "Regne Unit",
+    "Brasil"
+   ],
+   "correct": 3,
+   "explanation": "Rio de Janeiro va organitzar els Jocs del 2016, els primers celebrats a Sud-amèrica."
+  },
+  {
+   "id": "dep-078",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com s'anomena el cop de tennis que es fa abans que la pilota boti?",
+   "answers": [
+    "Revés",
+    "Deixada",
+    "Globus",
+    "Volea"
+   ],
+   "correct": 3,
+   "explanation": "La volea es colpeja a l'aire, normalment a prop de la xarxa. La deixada és una pilota curta que cau just darrere de la xarxa."
+  },
+  {
+   "id": "dep-079",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país va guanyar la primera Copa del Món de Rugbi, el 1987?",
+   "answers": [
+    "Austràlia",
+    "Sud-àfrica",
+    "Nova Zelanda",
+    "Anglaterra"
+   ],
+   "correct": 2,
+   "explanation": "Els All Blacks van vèncer França a la final del 1987, disputada a Auckland."
+  },
+  {
+   "id": "dep-080",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin jugador ha guanyat més Pilotes d'Or?",
+   "answers": [
+    "Cristiano Ronaldo",
+    "Lionel Messi",
+    "Michel Platini",
+    "Johan Cruyff"
+   ],
+   "correct": 1,
+   "explanation": "Messi ha guanyat vuit Pilotes d'Or, l'última el 2023. Cristiano Ronaldo en té cinc."
+  },
+  {
+   "id": "dep-081",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina és la longitud d'una volta a una pista d'atletisme estàndard a l'aire lliure, pel carrer 1?",
+   "answers": [
+    "400 metres",
+    "200 metres",
+    "300 metres",
+    "500 metres"
+   ],
+   "correct": 0,
+   "explanation": "Una volta pel carrer interior d'una pista estàndard fa 400 metres. Les pistes cobertes solen fer-ne 200."
+  },
+  {
+   "id": "dep-082",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Qui va guanyar el primer Mundial de Fórmula 1, el 1950?",
+   "answers": [
+    "Juan Manuel Fangio",
+    "Giuseppe Farina",
+    "Alberto Ascari",
+    "Stirling Moss"
+   ],
+   "correct": 1,
+   "explanation": "L'italià Giuseppe «Nino» Farina va guanyar amb Alfa Romeo. Fangio seria campió cinc vegades als anys cinquanta."
+  },
+  {
+   "id": "dep-083",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina tennista va guanyar 23 títols de Grand Slam individuals?",
+   "answers": [
+    "Steffi Graf",
+    "Martina Navratilova",
+    "Serena Williams",
+    "Chris Evert"
+   ],
+   "correct": 2,
+   "explanation": "Serena Williams va guanyar 23 grans a l'era oberta. Margaret Court en té 24, la majoria abans del 1968."
+  },
+  {
+   "id": "dep-084",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quants jugadors té un equip de rugbi a XV al camp?",
+   "answers": [
+    "13",
+    "11",
+    "12",
+    "15"
+   ],
+   "correct": 3,
+   "explanation": "El rugbi a XV es juga amb 15 per equip. El rugbi a XIII en fa servir 13 i el rugbi a set, 7."
+  },
+  {
+   "id": "dep-085",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin atleta etíop va guanyar la marató olímpica de Roma 1960 corrent descalç?",
+   "answers": [
+    "Haile Gebrselassie",
+    "Kenenisa Bekele",
+    "Abebe Bikila",
+    "Mamo Wolde"
+   ],
+   "correct": 2,
+   "explanation": "Abebe Bikila va guanyar descalç a Roma i va repetir l'or a Tòquio 1964, ja amb sabatilles."
+  },
+  {
+   "id": "dep-086",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin club de bàsquet espanyol ha guanyat més Eurolligues?",
+   "answers": [
+    "FC Barcelona",
+    "Joventut de Badalona",
+    "Baskonia",
+    "Reial Madrid"
+   ],
+   "correct": 3,
+   "explanation": "El Reial Madrid ha guanyat l'Eurolliga (antiga Copa d'Europa) més de deu vegades, més que cap altre club."
+  },
+  {
+   "id": "dep-087",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin esport combina esquí de fons i tir amb carrabina?",
+   "answers": [
+    "Combinada nòrdica",
+    "Biatló",
+    "Pentatló modern",
+    "Eslàlom"
+   ],
+   "correct": 1,
+   "explanation": "Al biatló els esportistes alternen trams d'esquí de fons amb sèries de tir. La combinada nòrdica barreja fons i salts."
+  },
+  {
+   "id": "dep-088",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin ciclista belga, anomenat «el Caníbal», va guanyar cinc Tours de França?",
+   "answers": [
+    "Eddy Merckx",
+    "Tom Boonen",
+    "Philippe Gilbert",
+    "Remco Evenepoel"
+   ],
+   "correct": 0,
+   "explanation": "Eddy Merckx va guanyar cinc Tours, cinc Giros i una Volta, i es considera el millor ciclista de la història."
+  },
+  {
+   "id": "dep-089",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quin any va guanyar Espanya el seu primer Mundial de bàsquet masculí?",
+   "answers": [
+    "2006",
+    "2019",
+    "1984",
+    "2002"
+   ],
+   "correct": 0,
+   "explanation": "Espanya va guanyar el Mundial del Japó 2006 vencent Grècia a la final; va repetir títol a la Xina 2019."
+  },
+  {
+   "id": "dep-090",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quants quilòmetres es recorren en bicicleta en un triatló Ironman?",
+   "answers": [
+    "180",
+    "90",
+    "40",
+    "220"
+   ],
+   "correct": 0,
+   "explanation": "Un Ironman combina 3,8 km de natació, 180 km de ciclisme i una marató de 42,195 km."
+  },
+  {
+   "id": "dep-091",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin pilot alemany va guanyar set Mundials de Fórmula 1?",
+   "answers": [
+    "Sebastian Vettel",
+    "Nico Rosberg",
+    "Ralf Schumacher",
+    "Michael Schumacher"
+   ],
+   "correct": 3,
+   "explanation": "Michael Schumacher va guanyar set títols (1994, 1995 i del 2000 al 2004), igualat després per Lewis Hamilton."
   }
  ]
 }
