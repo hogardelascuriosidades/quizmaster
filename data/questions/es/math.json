@@ -752,6 +752,278 @@
    ],
    "correct": 1,
    "explanation": "Hay 64 cuadrados de 1 × 1, 49 de 2 × 2, 36 de 3 × 3… hasta 1 de 8 × 8. La suma de 1² a 8² es 204."
+  },
+  {
+   "id": "mat-051",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué hora marca el reloj?",
+   "answers": [
+    "3:45",
+    "9:45",
+    "9:15",
+    "3:15"
+   ],
+   "correct": 2,
+   "explanation": "La aguja corta (las horas) está justo pasado el 9 y la larga (los minutos) apunta al 3, que son 15 minutos.",
+   "image": "assets/q/logic/clock-0915.svg"
+  },
+  {
+   "id": "mat-052",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué hora marca el reloj?",
+   "answers": [
+    "4:30",
+    "6:20",
+    "5:30",
+    "6:04"
+   ],
+   "correct": 0,
+   "explanation": "El minutero apunta al 6 (30 minutos) y la aguja de las horas está a mitad de camino entre el 4 y el 5.",
+   "image": "assets/q/logic/clock-0430.svg"
+  },
+  {
+   "id": "mat-053",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué hora marca el reloj?",
+   "answers": [
+    "10:55",
+    "12:50",
+    "10:11",
+    "11:50"
+   ],
+   "correct": 3,
+   "explanation": "El minutero apunta al 10 (50 minutos) y la aguja de las horas está casi en el 12, porque faltan 10 minutos para las doce.",
+   "image": "assets/q/logic/clock-1150.svg"
+  },
+  {
+   "id": "mat-054",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué fracción del círculo está coloreada?",
+   "answers": [
+    "3/8",
+    "3/5",
+    "1/3",
+    "5/8"
+   ],
+   "correct": 0,
+   "explanation": "El círculo está dividido en 8 partes iguales y hay 3 coloreadas: 3/8.",
+   "image": "assets/q/logic/fraction-pie.svg"
+  },
+  {
+   "id": "mat-055",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué fracción de la cuadrícula está coloreada?",
+   "answers": [
+    "6/10",
+    "1/2",
+    "1/3",
+    "2/3"
+   ],
+   "correct": 1,
+   "explanation": "Hay 6 casillas coloreadas de 12: 6/12, que simplificado es 1/2.",
+   "image": "assets/q/logic/fraction-grid.svg"
+  },
+  {
+   "id": "mat-056",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cuántos triángulos hay en total en la figura?",
+   "answers": [
+    "3",
+    "6",
+    "4",
+    "5"
+   ],
+   "correct": 1,
+   "explanation": "Hay 3 triángulos pequeños, 2 formados por dos pequeños y 1 grande: 6 en total.",
+   "image": "assets/q/logic/triangles-6.svg"
+  },
+  {
+   "id": "mat-057",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántos triángulos hay en total en la figura?",
+   "answers": [
+    "10",
+    "4",
+    "8",
+    "12"
+   ],
+   "correct": 0,
+   "explanation": "Cada triángulo se forma eligiendo 2 de los 5 puntos de la base y uniéndolos con el vértice: hay 10 parejas posibles.",
+   "image": "assets/q/logic/triangles-10.svg"
+  },
+  {
+   "id": "mat-058",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos cuadrados hay en total en la figura?",
+   "answers": [
+    "4",
+    "6",
+    "8",
+    "5"
+   ],
+   "correct": 3,
+   "explanation": "Hay 4 cuadrados pequeños y 1 grande que los contiene a todos: 5.",
+   "image": "assets/q/logic/squares-2.svg"
+  },
+  {
+   "id": "mat-059",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cuántos cuadrados hay en total en la figura?",
+   "answers": [
+    "14",
+    "9",
+    "10",
+    "13"
+   ],
+   "correct": 0,
+   "explanation": "Hay 9 cuadrados de 1 × 1, 4 de 2 × 2 y 1 de 3 × 3: 14 en total.",
+   "image": "assets/q/logic/squares-3.svg"
+  },
+  {
+   "id": "mat-060",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué figura sigue en la serie?",
+   "answers": [
+    "Un círculo",
+    "Un triángulo",
+    "Un cuadrado",
+    "Una estrella"
+   ],
+   "correct": 1,
+   "explanation": "La serie repite círculo, cuadrado y triángulo, así que después del cuadrado viene el triángulo.",
+   "image": "assets/q/logic/sequence-shapes.svg"
+  },
+  {
+   "id": "mat-061",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Hacia dónde apuntará la siguiente flecha?",
+   "answers": [
+    "Hacia arriba",
+    "Hacia la izquierda",
+    "Hacia la derecha",
+    "Hacia abajo"
+   ],
+   "correct": 1,
+   "explanation": "Cada flecha gira un cuarto de vuelta en el sentido de las agujas del reloj: arriba, derecha, abajo… y luego izquierda.",
+   "image": "assets/q/logic/sequence-arrows.svg"
+  },
+  {
+   "id": "mat-062",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos puntos tendrá la siguiente figura?",
+   "answers": [
+    "6",
+    "8",
+    "5",
+    "16"
+   ],
+   "correct": 1,
+   "explanation": "El número de puntos se duplica cada vez: 1, 2, 4 y después 8.",
+   "image": "assets/q/logic/sequence-dots.svg"
+  },
+  {
+   "id": "mat-063",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuánto suman los puntos de los tres dados?",
+   "answers": [
+    "13",
+    "15",
+    "14",
+    "12"
+   ],
+   "correct": 2,
+   "explanation": "Los dados muestran 3, 5 y 6 puntos: 3 + 5 + 6 = 14.",
+   "image": "assets/q/logic/dice-sum.svg"
+  },
+  {
+   "id": "mat-064",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué figura es diferente de las demás?",
+   "answers": [
+    "A",
+    "D",
+    "B",
+    "C"
+   ],
+   "correct": 1,
+   "explanation": "A, B y C tienen cuatro lados (cuadrado, rectángulo y rombo). D es un triángulo, con solo tres.",
+   "image": "assets/q/logic/odd-shape.svg"
+  },
+  {
+   "id": "mat-065",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "Cada bloque es la suma de los dos que tiene debajo. ¿Qué número va arriba?",
+   "answers": [
+    "10",
+    "12",
+    "35",
+    "9"
+   ],
+   "correct": 1,
+   "explanation": "En la fila del medio, 2 + 3 = 5 y 3 + 4 = 7. Arriba: 5 + 7 = 12.",
+   "image": "assets/q/logic/pyramid.svg"
+  },
+  {
+   "id": "mat-066",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "En este cuadrado mágico todas las filas, columnas y diagonales suman lo mismo. ¿Qué número falta?",
+   "answers": [
+    "5",
+    "4",
+    "6",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "Cada fila suma 15 (2 + 7 + 6). En la fila del medio, 9 + ? + 1 = 15, así que falta el 5.",
+   "image": "assets/q/logic/magic-square.svg"
+  },
+  {
+   "id": "mat-067",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántos grados mide este ángulo?",
+   "answers": [
+    "45°",
+    "180°",
+    "90°",
+    "60°"
+   ],
+   "correct": 2,
+   "explanation": "El pequeño cuadrado en la esquina indica un ángulo recto, que mide 90°.",
+   "image": "assets/q/logic/angle-90.svg"
   }
  ]
 }

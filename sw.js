@@ -1,7 +1,7 @@
 // QuizMaster — service worker: makes the app work offline after the first visit.
 // When any app file changes, bump VERSION so iPhones download the new files.
 
-const VERSION = 'qm-v1.3.0';
+const VERSION = 'qm-v1.4.0';
 
 const PRECACHE = [
   './',
@@ -103,6 +103,51 @@ const PRECACHE = [
   'assets/q/flags/tr.svg',
   'assets/q/flags/ua.svg',
   'assets/q/flags/vn.svg',
+  'assets/q/logic/angle-90.svg',
+  'assets/q/logic/clock-0430.svg',
+  'assets/q/logic/clock-0915.svg',
+  'assets/q/logic/clock-1150.svg',
+  'assets/q/logic/dice-sum.svg',
+  'assets/q/logic/fraction-grid.svg',
+  'assets/q/logic/fraction-pie.svg',
+  'assets/q/logic/magic-square.svg',
+  'assets/q/logic/odd-shape.svg',
+  'assets/q/logic/pyramid.svg',
+  'assets/q/logic/sequence-arrows.svg',
+  'assets/q/logic/sequence-dots.svg',
+  'assets/q/logic/sequence-shapes.svg',
+  'assets/q/logic/squares-2.svg',
+  'assets/q/logic/squares-3.svg',
+  'assets/q/logic/triangles-10.svg',
+  'assets/q/logic/triangles-6.svg',
+  'assets/q/maps/ar.svg',
+  'assets/q/maps/au.svg',
+  'assets/q/maps/br.svg',
+  'assets/q/maps/cl.svg',
+  'assets/q/maps/cn.svg',
+  'assets/q/maps/cu.svg',
+  'assets/q/maps/de.svg',
+  'assets/q/maps/eg.svg',
+  'assets/q/maps/es.svg',
+  'assets/q/maps/fr.svg',
+  'assets/q/maps/gb.svg',
+  'assets/q/maps/gr.svg',
+  'assets/q/maps/ie.svg',
+  'assets/q/maps/in.svg',
+  'assets/q/maps/is.svg',
+  'assets/q/maps/it.svg',
+  'assets/q/maps/jp.svg',
+  'assets/q/maps/kr.svg',
+  'assets/q/maps/mg.svg',
+  'assets/q/maps/mx.svg',
+  'assets/q/maps/no.svg',
+  'assets/q/maps/nz.svg',
+  'assets/q/maps/pe.svg',
+  'assets/q/maps/pt.svg',
+  'assets/q/maps/tr.svg',
+  'assets/q/maps/ua.svg',
+  'assets/q/maps/us.svg',
+  'assets/q/maps/za.svg',
 ];
 
 self.addEventListener('install', (event) => {

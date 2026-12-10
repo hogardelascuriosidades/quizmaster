@@ -60,3 +60,10 @@
 
 - Sonidos nuevos (síntesis Web Audio, sin archivos): acierto, fallo, racha, «¡Ya!», comodín, monedas, logro y subida de nivel. Vibración donde el navegador la permite (no en iPhone).
 - Evento semanal: cada lunes una categoría protagonista con tres objetivos (partidas, aciertos, racha) que dan monedas; completarlos desbloquea un marco exclusivo de esa categoría.
+
+## Versión 1.4 — más preguntas con imagen
+
+- 28 siluetas de países (Geografía), generadas desde Natural Earth (dominio público) con `tools/silhouettes.py`.
+- 17 figuras de lógica (relojes, fracciones, contar triángulos y cuadrados, series, dados, pirámide y cuadrado mágico) dibujadas con `tools/logic-figures.py`.
+- Desde ahora los JSON de `data/questions` son la fuente: las preguntas nuevas se añaden en español y catalán a la vez con `tools/append-questions.py`.
+- Banco: 470 preguntas.

@@ -1152,6 +1152,454 @@
    "correct": 3,
    "explanation": "Segons la interpretació més estesa, el blau és el cel, el negre la terra i el blanc, la neu i l'esperança.",
    "image": "assets/q/flags/ee.svg"
+  },
+  {
+   "id": "geo-076",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Grècia",
+    "Croàcia",
+    "Portugal",
+    "Itàlia"
+   ],
+   "correct": 3,
+   "explanation": "La famosa «bota» d'Itàlia, amb Sicília i Sardenya al costat.",
+   "image": "assets/q/maps/it.svg"
+  },
+  {
+   "id": "geo-077",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "França",
+    "Portugal",
+    "Marroc",
+    "Espanya"
+   ],
+   "correct": 3,
+   "explanation": "La península Ibèrica amb les illes Balears. Les Canàries no hi surten perquè són lluny, davant de l'Àfrica.",
+   "image": "assets/q/maps/es.svg"
+  },
+  {
+   "id": "geo-078",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "França",
+    "Espanya",
+    "Alemanya",
+    "Polònia"
+   ],
+   "correct": 0,
+   "explanation": "Per la seva forma, els francesos anomenen el seu país «l'Hexàgon». A baix a la dreta es veu Còrsega.",
+   "image": "assets/q/maps/fr.svg"
+  },
+  {
+   "id": "geo-079",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Austràlia",
+    "Nova Zelanda",
+    "Madagascar",
+    "Indonèsia"
+   ],
+   "correct": 0,
+   "explanation": "Austràlia és tan gran que es considera un continent. A baix es veu l'illa de Tasmània.",
+   "image": "assets/q/maps/au.svg"
+  },
+  {
+   "id": "geo-080",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Filipines",
+    "Corea del Sud",
+    "Japó",
+    "Taiwan"
+   ],
+   "correct": 2,
+   "explanation": "El Japó està format per quatre illes principals: Hokkaido, Honshu, Shikoku i Kyushu, i milers d'illes més petites.",
+   "image": "assets/q/maps/jp.svg"
+  },
+  {
+   "id": "geo-081",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Irlanda",
+    "Regne Unit",
+    "Islàndia",
+    "Dinamarca"
+   ],
+   "correct": 1,
+   "explanation": "La Gran Bretanya i Irlanda del Nord formen el Regne Unit. L'illa d'Irlanda, a l'esquerra, es comparteix amb la República d'Irlanda.",
+   "image": "assets/q/maps/gb.svg"
+  },
+  {
+   "id": "geo-082",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Argentina",
+    "Perú",
+    "Brasil",
+    "Colòmbia"
+   ],
+   "correct": 2,
+   "explanation": "El Brasil ocupa gairebé la meitat d'Amèrica del Sud i té frontera amb tots els països sud-americans excepte Xile i l'Equador.",
+   "image": "assets/q/maps/br.svg"
+  },
+  {
+   "id": "geo-083",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Argentina",
+    "Noruega",
+    "Xile",
+    "Perú"
+   ],
+   "correct": 2,
+   "explanation": "Xile fa més de 4.000 km de nord a sud, però de mitjana només uns 180 km d'amplada.",
+   "image": "assets/q/maps/cl.svg"
+  },
+  {
+   "id": "geo-084",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Canadà",
+    "Mèxic",
+    "Estats Units",
+    "Rússia"
+   ],
+   "correct": 2,
+   "explanation": "Són els 48 estats contigus dels Estats Units; Alaska i Hawaii no hi surten.",
+   "image": "assets/q/maps/us.svg"
+  },
+  {
+   "id": "geo-085",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Índia",
+    "Pakistan",
+    "Bangladesh",
+    "Sri Lanka"
+   ],
+   "correct": 0,
+   "explanation": "L'Índia té forma de gran triangle que s'endinsa a l'oceà Índic.",
+   "image": "assets/q/maps/in.svg"
+  },
+  {
+   "id": "geo-086",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Guatemala",
+    "Mèxic",
+    "Cuba",
+    "Estats Units"
+   ],
+   "correct": 1,
+   "explanation": "A l'esquerra es veu la llarga península de Baixa Califòrnia i, a la dreta, la península del Yucatán.",
+   "image": "assets/q/maps/mx.svg"
+  },
+  {
+   "id": "geo-087",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Líbia",
+    "Egipte",
+    "Sudan",
+    "Aràbia Saudita"
+   ],
+   "correct": 1,
+   "explanation": "Egipte té fronteres molt rectes a l'oest i al sud. A dalt a la dreta es veu la península del Sinai.",
+   "image": "assets/q/maps/eg.svg"
+  },
+  {
+   "id": "geo-088",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Grècia",
+    "Turquia",
+    "Croàcia",
+    "Itàlia"
+   ],
+   "correct": 0,
+   "explanation": "Grècia té milers d'illes als mars Egeu i Jònic. A baix es veu Creta, la més gran.",
+   "image": "assets/q/maps/gr.svg"
+  },
+  {
+   "id": "geo-089",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Espanya",
+    "Portugal",
+    "Xile",
+    "Panamà"
+   ],
+   "correct": 1,
+   "explanation": "Portugal ocupa la franja occidental de la península Ibèrica, davant de l'oceà Atlàntic.",
+   "image": "assets/q/maps/pt.svg"
+  },
+  {
+   "id": "geo-090",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Suècia",
+    "Finlàndia",
+    "Noruega",
+    "Xile"
+   ],
+   "correct": 2,
+   "explanation": "La costa noruega és plena de fiords, entrades del mar tallades per antigues glaceres.",
+   "image": "assets/q/maps/no.svg"
+  },
+  {
+   "id": "geo-091",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Xile",
+    "Uruguai",
+    "Argentina",
+    "Bolívia"
+   ],
+   "correct": 2,
+   "explanation": "L'Argentina s'estreny cap al sud fins a la Terra del Foc, que comparteix amb Xile.",
+   "image": "assets/q/maps/ar.svg"
+  },
+  {
+   "id": "geo-092",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Mongòlia",
+    "Xina",
+    "Rússia",
+    "Índia"
+   ],
+   "correct": 1,
+   "explanation": "Se sol dir que el mapa de la Xina recorda un gall. A baix es veu l'illa de Hainan.",
+   "image": "assets/q/maps/cn.svg"
+  },
+  {
+   "id": "geo-093",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Irlanda",
+    "Islàndia",
+    "Escòcia",
+    "Gal·les"
+   ],
+   "correct": 0,
+   "explanation": "La República d'Irlanda ocupa la major part de l'illa; el nord-est és Irlanda del Nord, part del Regne Unit.",
+   "image": "assets/q/maps/ie.svg"
+  },
+  {
+   "id": "geo-094",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Alemanya",
+    "Polònia",
+    "Àustria",
+    "França"
+   ],
+   "correct": 0,
+   "explanation": "Alemanya té frontera amb nou països: Dinamarca, Polònia, Txèquia, Àustria, Suïssa, França, Luxemburg, Bèlgica i els Països Baixos.",
+   "image": "assets/q/maps/de.svg"
+  },
+  {
+   "id": "geo-095",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Namíbia",
+    "Botswana",
+    "Sud-àfrica",
+    "Moçambic"
+   ],
+   "correct": 2,
+   "explanation": "Sud-àfrica ocupa l'extrem sud de l'Àfrica. El forat de l'interior és Lesotho, un país que envolta completament.",
+   "image": "assets/q/maps/za.svg"
+  },
+  {
+   "id": "geo-096",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Iran",
+    "Grècia",
+    "Turquia",
+    "Ucraïna"
+   ],
+   "correct": 2,
+   "explanation": "A l'esquerra es veu la petita part europea de Turquia, separada de l'Àsia pel Bòsfor.",
+   "image": "assets/q/maps/tr.svg"
+  },
+  {
+   "id": "geo-097",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Japó",
+    "Filipines",
+    "Austràlia",
+    "Nova Zelanda"
+   ],
+   "correct": 3,
+   "explanation": "Nova Zelanda té dues illes principals, l'illa del Nord i l'illa del Sud.",
+   "image": "assets/q/maps/nz.svg"
+  },
+  {
+   "id": "geo-098",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Jamaica",
+    "Cuba",
+    "Puerto Rico",
+    "Haití"
+   ],
+   "correct": 1,
+   "explanation": "Cuba és l'illa més gran del Carib. A baix a l'esquerra es veu l'illa de la Juventud.",
+   "image": "assets/q/maps/cu.svg"
+  },
+  {
+   "id": "geo-099",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Sri Lanka",
+    "Madagascar",
+    "Taiwan",
+    "Cuba"
+   ],
+   "correct": 1,
+   "explanation": "Madagascar, davant de la costa de l'Àfrica, és la quarta illa més gran del món.",
+   "image": "assets/q/maps/mg.svg"
+  },
+  {
+   "id": "geo-100",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Irlanda",
+    "Groenlàndia",
+    "Illes Fèroe",
+    "Islàndia"
+   ],
+   "correct": 3,
+   "explanation": "Islàndia és sobre la dorsal mesoatlàntica, per això té tants volcans i guèisers.",
+   "image": "assets/q/maps/is.svg"
+  },
+  {
+   "id": "geo-101",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Corea del Nord",
+    "Japó",
+    "Taiwan",
+    "Corea del Sud"
+   ],
+   "correct": 3,
+   "explanation": "Corea del Sud ocupa la meitat sud de la península de Corea. A baix es veu l'illa volcànica de Jeju.",
+   "image": "assets/q/maps/kr.svg"
+  },
+  {
+   "id": "geo-102",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Perú",
+    "Equador",
+    "Bolívia",
+    "Colòmbia"
+   ],
+   "correct": 0,
+   "explanation": "El Perú té costa al Pacífic, els Andes al centre i la selva amazònica a l'est.",
+   "image": "assets/q/maps/pe.svg"
+  },
+  {
+   "id": "geo-103",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Polònia",
+    "Ucraïna",
+    "Romania",
+    "Bielorússia"
+   ],
+   "correct": 1,
+   "explanation": "Ucraïna és el país més extens situat del tot a Europa. A baix es veu la península de Crimea.",
+   "image": "assets/q/maps/ua.svg"
   }
  ]
 }

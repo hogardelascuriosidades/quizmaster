@@ -1152,6 +1152,454 @@
    "correct": 3,
    "explanation": "Según la interpretación más extendida, el azul es el cielo, el negro la tierra y el blanco, la nieve y la esperanza.",
    "image": "assets/q/flags/ee.svg"
+  },
+  {
+   "id": "geo-076",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Grecia",
+    "Croacia",
+    "Portugal",
+    "Italia"
+   ],
+   "correct": 3,
+   "explanation": "La famosa «bota» de Italia, con Sicilia y Cerdeña a su lado.",
+   "image": "assets/q/maps/it.svg"
+  },
+  {
+   "id": "geo-077",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Francia",
+    "Portugal",
+    "Marruecos",
+    "España"
+   ],
+   "correct": 3,
+   "explanation": "La península ibérica con las islas Baleares. Las Canarias no aparecen porque están lejos, frente a África.",
+   "image": "assets/q/maps/es.svg"
+  },
+  {
+   "id": "geo-078",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Francia",
+    "España",
+    "Alemania",
+    "Polonia"
+   ],
+   "correct": 0,
+   "explanation": "Por su forma, los franceses llaman a su país «el Hexágono». Abajo a la derecha se ve Córcega.",
+   "image": "assets/q/maps/fr.svg"
+  },
+  {
+   "id": "geo-079",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Australia",
+    "Nueva Zelanda",
+    "Madagascar",
+    "Indonesia"
+   ],
+   "correct": 0,
+   "explanation": "Australia es tan grande que se considera un continente. Abajo se ve la isla de Tasmania.",
+   "image": "assets/q/maps/au.svg"
+  },
+  {
+   "id": "geo-080",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Filipinas",
+    "Corea del Sur",
+    "Japón",
+    "Taiwán"
+   ],
+   "correct": 2,
+   "explanation": "Japón está formado por cuatro islas principales: Hokkaido, Honshu, Shikoku y Kyushu, y miles de islas más pequeñas.",
+   "image": "assets/q/maps/jp.svg"
+  },
+  {
+   "id": "geo-081",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Irlanda",
+    "Reino Unido",
+    "Islandia",
+    "Dinamarca"
+   ],
+   "correct": 1,
+   "explanation": "Gran Bretaña e Irlanda del Norte forman el Reino Unido. La isla de Irlanda, a la izquierda, se comparte con la República de Irlanda.",
+   "image": "assets/q/maps/gb.svg"
+  },
+  {
+   "id": "geo-082",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Argentina",
+    "Perú",
+    "Brasil",
+    "Colombia"
+   ],
+   "correct": 2,
+   "explanation": "Brasil ocupa casi la mitad de América del Sur y tiene frontera con todos los países sudamericanos salvo Chile y Ecuador.",
+   "image": "assets/q/maps/br.svg"
+  },
+  {
+   "id": "geo-083",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Argentina",
+    "Noruega",
+    "Chile",
+    "Perú"
+   ],
+   "correct": 2,
+   "explanation": "Chile mide más de 4.000 km de norte a sur, pero de media solo unos 180 km de ancho.",
+   "image": "assets/q/maps/cl.svg"
+  },
+  {
+   "id": "geo-084",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Canadá",
+    "México",
+    "Estados Unidos",
+    "Rusia"
+   ],
+   "correct": 2,
+   "explanation": "Son los 48 estados contiguos de Estados Unidos; Alaska y Hawái no aparecen.",
+   "image": "assets/q/maps/us.svg"
+  },
+  {
+   "id": "geo-085",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "India",
+    "Pakistán",
+    "Bangladés",
+    "Sri Lanka"
+   ],
+   "correct": 0,
+   "explanation": "La India tiene forma de gran triángulo que se adentra en el océano Índico.",
+   "image": "assets/q/maps/in.svg"
+  },
+  {
+   "id": "geo-086",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Guatemala",
+    "México",
+    "Cuba",
+    "Estados Unidos"
+   ],
+   "correct": 1,
+   "explanation": "A la izquierda se ve la larga península de Baja California y, a la derecha, la península de Yucatán.",
+   "image": "assets/q/maps/mx.svg"
+  },
+  {
+   "id": "geo-087",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Libia",
+    "Egipto",
+    "Sudán",
+    "Arabia Saudí"
+   ],
+   "correct": 1,
+   "explanation": "Egipto tiene fronteras muy rectas al oeste y al sur. Arriba a la derecha se ve la península del Sinaí.",
+   "image": "assets/q/maps/eg.svg"
+  },
+  {
+   "id": "geo-088",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Grecia",
+    "Turquía",
+    "Croacia",
+    "Italia"
+   ],
+   "correct": 0,
+   "explanation": "Grecia tiene miles de islas en los mares Egeo y Jónico. Abajo se ve Creta, la mayor.",
+   "image": "assets/q/maps/gr.svg"
+  },
+  {
+   "id": "geo-089",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "España",
+    "Portugal",
+    "Chile",
+    "Panamá"
+   ],
+   "correct": 1,
+   "explanation": "Portugal ocupa la franja occidental de la península ibérica, frente al océano Atlántico.",
+   "image": "assets/q/maps/pt.svg"
+  },
+  {
+   "id": "geo-090",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Suecia",
+    "Finlandia",
+    "Noruega",
+    "Chile"
+   ],
+   "correct": 2,
+   "explanation": "La costa noruega está llena de fiordos, entradas del mar talladas por antiguos glaciares.",
+   "image": "assets/q/maps/no.svg"
+  },
+  {
+   "id": "geo-091",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Chile",
+    "Uruguay",
+    "Argentina",
+    "Bolivia"
+   ],
+   "correct": 2,
+   "explanation": "Argentina se estrecha hacia el sur hasta Tierra del Fuego, que comparte con Chile.",
+   "image": "assets/q/maps/ar.svg"
+  },
+  {
+   "id": "geo-092",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Mongolia",
+    "China",
+    "Rusia",
+    "India"
+   ],
+   "correct": 1,
+   "explanation": "Se suele decir que el mapa de China recuerda a un gallo. Abajo se ve la isla de Hainan.",
+   "image": "assets/q/maps/cn.svg"
+  },
+  {
+   "id": "geo-093",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Irlanda",
+    "Islandia",
+    "Escocia",
+    "Gales"
+   ],
+   "correct": 0,
+   "explanation": "La República de Irlanda ocupa la mayor parte de la isla; el noreste es Irlanda del Norte, parte del Reino Unido.",
+   "image": "assets/q/maps/ie.svg"
+  },
+  {
+   "id": "geo-094",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Alemania",
+    "Polonia",
+    "Austria",
+    "Francia"
+   ],
+   "correct": 0,
+   "explanation": "Alemania tiene frontera con nueve países: Dinamarca, Polonia, Chequia, Austria, Suiza, Francia, Luxemburgo, Bélgica y Países Bajos.",
+   "image": "assets/q/maps/de.svg"
+  },
+  {
+   "id": "geo-095",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Namibia",
+    "Botsuana",
+    "Sudáfrica",
+    "Mozambique"
+   ],
+   "correct": 2,
+   "explanation": "Sudáfrica ocupa el extremo sur de África. El hueco del interior es Lesoto, un país que rodea por completo.",
+   "image": "assets/q/maps/za.svg"
+  },
+  {
+   "id": "geo-096",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Irán",
+    "Grecia",
+    "Turquía",
+    "Ucrania"
+   ],
+   "correct": 2,
+   "explanation": "A la izquierda se ve la pequeña parte europea de Turquía, separada de Asia por el Bósforo.",
+   "image": "assets/q/maps/tr.svg"
+  },
+  {
+   "id": "geo-097",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Japón",
+    "Filipinas",
+    "Australia",
+    "Nueva Zelanda"
+   ],
+   "correct": 3,
+   "explanation": "Nueva Zelanda tiene dos islas principales, la Isla Norte y la Isla Sur.",
+   "image": "assets/q/maps/nz.svg"
+  },
+  {
+   "id": "geo-098",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Jamaica",
+    "Cuba",
+    "Puerto Rico",
+    "Haití"
+   ],
+   "correct": 1,
+   "explanation": "Cuba es la isla más grande del Caribe. Abajo a la izquierda se ve la Isla de la Juventud.",
+   "image": "assets/q/maps/cu.svg"
+  },
+  {
+   "id": "geo-099",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Sri Lanka",
+    "Madagascar",
+    "Taiwán",
+    "Cuba"
+   ],
+   "correct": 1,
+   "explanation": "Madagascar, frente a la costa de África, es la cuarta isla más grande del mundo.",
+   "image": "assets/q/maps/mg.svg"
+  },
+  {
+   "id": "geo-100",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Irlanda",
+    "Groenlandia",
+    "Islas Feroe",
+    "Islandia"
+   ],
+   "correct": 3,
+   "explanation": "Islandia está sobre la dorsal mesoatlántica, por eso tiene tantos volcanes y géiseres.",
+   "image": "assets/q/maps/is.svg"
+  },
+  {
+   "id": "geo-101",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Corea del Norte",
+    "Japón",
+    "Taiwán",
+    "Corea del Sur"
+   ],
+   "correct": 3,
+   "explanation": "Corea del Sur ocupa la mitad sur de la península de Corea. Abajo se ve la isla volcánica de Jeju.",
+   "image": "assets/q/maps/kr.svg"
+  },
+  {
+   "id": "geo-102",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Perú",
+    "Ecuador",
+    "Bolivia",
+    "Colombia"
+   ],
+   "correct": 0,
+   "explanation": "Perú tiene costa en el Pacífico, los Andes en el centro y la selva amazónica al este.",
+   "image": "assets/q/maps/pe.svg"
+  },
+  {
+   "id": "geo-103",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Polonia",
+    "Ucrania",
+    "Rumanía",
+    "Bielorrusia"
+   ],
+   "correct": 1,
+   "explanation": "Ucrania es el país más extenso situado por completo en Europa. Abajo se ve la península de Crimea.",
+   "image": "assets/q/maps/ua.svg"
   }
  ]
 }

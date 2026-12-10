@@ -752,6 +752,278 @@
    ],
    "correct": 1,
    "explanation": "Hi ha 64 quadrats d'1 × 1, 49 de 2 × 2, 36 de 3 × 3… fins a 1 de 8 × 8. La suma d'1² a 8² és 204."
+  },
+  {
+   "id": "mat-051",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina hora marca el rellotge?",
+   "answers": [
+    "3:45",
+    "9:45",
+    "9:15",
+    "3:15"
+   ],
+   "correct": 2,
+   "explanation": "L'agulla curta (les hores) és just passat el 9 i la llarga (els minuts) apunta al 3, que són 15 minuts.",
+   "image": "assets/q/logic/clock-0915.svg"
+  },
+  {
+   "id": "mat-052",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina hora marca el rellotge?",
+   "answers": [
+    "4:30",
+    "6:20",
+    "5:30",
+    "6:04"
+   ],
+   "correct": 0,
+   "explanation": "L'agulla dels minuts apunta al 6 (30 minuts) i la de les hores és a mig camí entre el 4 i el 5.",
+   "image": "assets/q/logic/clock-0430.svg"
+  },
+  {
+   "id": "mat-053",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina hora marca el rellotge?",
+   "answers": [
+    "10:55",
+    "12:50",
+    "10:11",
+    "11:50"
+   ],
+   "correct": 3,
+   "explanation": "L'agulla dels minuts apunta al 10 (50 minuts) i la de les hores és gairebé al 12, perquè falten 10 minuts per a les dotze.",
+   "image": "assets/q/logic/clock-1150.svg"
+  },
+  {
+   "id": "mat-054",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina fracció del cercle està pintada?",
+   "answers": [
+    "3/8",
+    "3/5",
+    "1/3",
+    "5/8"
+   ],
+   "correct": 0,
+   "explanation": "El cercle està dividit en 8 parts iguals i n'hi ha 3 de pintades: 3/8.",
+   "image": "assets/q/logic/fraction-pie.svg"
+  },
+  {
+   "id": "mat-055",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina fracció de la quadrícula està pintada?",
+   "answers": [
+    "6/10",
+    "1/2",
+    "1/3",
+    "2/3"
+   ],
+   "correct": 1,
+   "explanation": "Hi ha 6 caselles pintades de 12: 6/12, que simplificat és 1/2.",
+   "image": "assets/q/logic/fraction-grid.svg"
+  },
+  {
+   "id": "mat-056",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quants triangles hi ha en total a la figura?",
+   "answers": [
+    "3",
+    "6",
+    "4",
+    "5"
+   ],
+   "correct": 1,
+   "explanation": "Hi ha 3 triangles petits, 2 formats per dos de petits i 1 de gran: 6 en total.",
+   "image": "assets/q/logic/triangles-6.svg"
+  },
+  {
+   "id": "mat-057",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quants triangles hi ha en total a la figura?",
+   "answers": [
+    "10",
+    "4",
+    "8",
+    "12"
+   ],
+   "correct": 0,
+   "explanation": "Cada triangle es forma triant 2 dels 5 punts de la base i unint-los amb el vèrtex: hi ha 10 parelles possibles.",
+   "image": "assets/q/logic/triangles-10.svg"
+  },
+  {
+   "id": "mat-058",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants quadrats hi ha en total a la figura?",
+   "answers": [
+    "4",
+    "6",
+    "8",
+    "5"
+   ],
+   "correct": 3,
+   "explanation": "Hi ha 4 quadrats petits i 1 de gran que els conté tots: 5.",
+   "image": "assets/q/logic/squares-2.svg"
+  },
+  {
+   "id": "mat-059",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quants quadrats hi ha en total a la figura?",
+   "answers": [
+    "14",
+    "9",
+    "10",
+    "13"
+   ],
+   "correct": 0,
+   "explanation": "Hi ha 9 quadrats d'1 × 1, 4 de 2 × 2 i 1 de 3 × 3: 14 en total.",
+   "image": "assets/q/logic/squares-3.svg"
+  },
+  {
+   "id": "mat-060",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina figura segueix a la sèrie?",
+   "answers": [
+    "Un cercle",
+    "Un triangle",
+    "Un quadrat",
+    "Una estrella"
+   ],
+   "correct": 1,
+   "explanation": "La sèrie repeteix cercle, quadrat i triangle, així que després del quadrat ve el triangle.",
+   "image": "assets/q/logic/sequence-shapes.svg"
+  },
+  {
+   "id": "mat-061",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Cap a on apuntarà la fletxa següent?",
+   "answers": [
+    "Cap amunt",
+    "Cap a l'esquerra",
+    "Cap a la dreta",
+    "Cap avall"
+   ],
+   "correct": 1,
+   "explanation": "Cada fletxa gira un quart de volta en el sentit de les agulles del rellotge: amunt, dreta, avall… i després esquerra.",
+   "image": "assets/q/logic/sequence-arrows.svg"
+  },
+  {
+   "id": "mat-062",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants punts tindrà la figura següent?",
+   "answers": [
+    "6",
+    "8",
+    "5",
+    "16"
+   ],
+   "correct": 1,
+   "explanation": "El nombre de punts es duplica cada vegada: 1, 2, 4 i després 8.",
+   "image": "assets/q/logic/sequence-dots.svg"
+  },
+  {
+   "id": "mat-063",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quant sumen els punts dels tres daus?",
+   "answers": [
+    "13",
+    "15",
+    "14",
+    "12"
+   ],
+   "correct": 2,
+   "explanation": "Els daus mostren 3, 5 i 6 punts: 3 + 5 + 6 = 14.",
+   "image": "assets/q/logic/dice-sum.svg"
+  },
+  {
+   "id": "mat-064",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina figura és diferent de les altres?",
+   "answers": [
+    "A",
+    "D",
+    "B",
+    "C"
+   ],
+   "correct": 1,
+   "explanation": "A, B i C tenen quatre costats (quadrat, rectangle i rombe). D és un triangle, amb només tres.",
+   "image": "assets/q/logic/odd-shape.svg"
+  },
+  {
+   "id": "mat-065",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Cada bloc és la suma dels dos que té a sota. Quin nombre va a dalt?",
+   "answers": [
+    "10",
+    "12",
+    "35",
+    "9"
+   ],
+   "correct": 1,
+   "explanation": "A la fila del mig, 2 + 3 = 5 i 3 + 4 = 7. A dalt: 5 + 7 = 12.",
+   "image": "assets/q/logic/pyramid.svg"
+  },
+  {
+   "id": "mat-066",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En aquest quadrat màgic totes les files, columnes i diagonals sumen el mateix. Quin nombre hi falta?",
+   "answers": [
+    "5",
+    "4",
+    "6",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "Cada fila suma 15 (2 + 7 + 6). A la fila del mig, 9 + ? + 1 = 15, així que hi falta el 5.",
+   "image": "assets/q/logic/magic-square.svg"
+  },
+  {
+   "id": "mat-067",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quants graus fa aquest angle?",
+   "answers": [
+    "45°",
+    "180°",
+    "90°",
+    "60°"
+   ],
+   "correct": 2,
+   "explanation": "El petit quadrat a la cantonada indica un angle recte, que fa 90°.",
+   "image": "assets/q/logic/angle-90.svg"
   }
  ]
 }
