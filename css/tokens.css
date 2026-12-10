@@ -1,0 +1,63 @@
+/* QuizMaster — design tokens.
+   Change colours, type and spacing here; every other stylesheet reads these variables. */
+
+@font-face { font-family: "Manrope"; font-weight: 400; font-display: swap; src: url("../assets/fonts/manrope-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-weight: 600; font-display: swap; src: url("../assets/fonts/manrope-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-weight: 700; font-display: swap; src: url("../assets/fonts/manrope-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Sora"; font-weight: 600; font-display: swap; src: url("../assets/fonts/sora-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Sora"; font-weight: 700; font-display: swap; src: url("../assets/fonts/sora-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg: #07080f;
+  --bg-2: #0e1022;
+  --s1: #141729;
+  --s2: #1c2036;
+  --s3: #262b47;
+  --line: #2a2f4a;
+
+  /* Text */
+  --ink: #f4f4fa;
+  --mut: #9aa0bd;
+  --dim: #6b7194;
+
+  /* Accent (overridden by unlockable themes) */
+  --acc: #8b5cf6;
+  --acc-2: #a78bfa;
+  --acc-deep: #7346e6;
+  --acc-glow: #2a1d5c;
+
+  /* Rewards and states */
+  --gold: #e6c27a;
+  --gold-deep: #9c7a32;
+  --ok: #22c55e;
+  --bad: #ef4444;
+  --warn: #f59e0b;
+
+  /* Type */
+  --f-display: "Sora", system-ui, -apple-system, sans-serif;
+  --f-ui: "Manrope", system-ui, -apple-system, sans-serif;
+
+  /* Shape and spacing */
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --gap: 12px;
+  --pad: 16px;
+  --tap: 48px;
+
+  /* Safe areas (iPhone notch and home bar) */
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+
+  --ease: cubic-bezier(.2, .8, .2, 1);
+}
+
+/* Unlockable accent themes */
+:root[data-accent="gold"]    { --acc: #d4a94f; --acc-2: #e6c27a; --acc-deep: #a67c2a; --acc-glow: #3a2c12; }
+:root[data-accent="emerald"] { --acc: #10b981; --acc-2: #34d399; --acc-deep: #08936a; --acc-glow: #0d3328; }
+:root[data-accent="ruby"]    { --acc: #e11d48; --acc-2: #fb7185; --acc-deep: #b0133a; --acc-glow: #3d0f1e; }
+:root[data-accent="ocean"]   { --acc: #3b82f6; --acc-2: #60a5fa; --acc-deep: #2563eb; --acc-glow: #10224a; }
+:root[data-accent="aurora"]  { --acc: #06b6d4; --acc-2: #67e8f9; --acc-deep: #0891b2; --acc-glow: #0b2f3a; }
