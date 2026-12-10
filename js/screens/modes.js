@@ -5,7 +5,7 @@ import { icon } from '../ui/icons.js';
 import { t } from '../i18n.js';
 import { getState } from '../storage.js';
 import { go } from '../router.js';
-import { MODES, MODE_ORDER } from '../modes/index.js';
+import { MODES, MODE_ORDER, FRIEND_MODES } from '../modes/index.js';
 import { levelInfo } from '../progression/levels.js';
 import { toast } from '../ui/feedback.js';
 
@@ -27,9 +27,15 @@ export default {
           ${locked ? `<br><span class="gold">${esc(t('modes.expertLocked', { n: m.minLevel }))}</span>` : best ? `<br><span class="gold">${esc(t('modes.best', { n: fmt(best) }))}</span>` : ''}</div>
         </button>`;
       }).join('')}
+      </div>
+      <h2 class="h3" style="margin-top:8px">${esc(t('modes.friendsTitle'))}</h2>
+      <div class="col" style="gap:10px">
+      ${FRIEND_MODES.map((id) => `<button class="mode-tile wide" style="grid-column:auto" data-action="friend" data-id="${id}">
+          ${icon(MODES[id].icon)}<div style="flex:1"><b>${esc(t(`modes.${id}.name`))}</b><br><span>${esc(t(`modes.${id}.desc`))}</span></div></button>`).join('')}
       </div>`;
 
     return onAction(view, {
+      friend: (el) => go(el.dataset.id),
       mode: (el) => {
         const id = el.dataset.id;
         const m = MODES[id];

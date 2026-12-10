@@ -12,6 +12,7 @@ import { CATALOG, itemStatus } from '../progression/unlockables.js';
 import { ACHIEVEMENTS } from '../progression/achievements.js';
 import { confirmDialog, toast, play } from '../ui/feedback.js';
 import { applyTheme } from '../theme.js';
+import { POWERUPS, MAX_STOCK, buy } from '../progression/powerups.js';
 
 const FIELD = { avatars: 'avatar', frames: 'frame', themes: 'accent' };
 
@@ -49,6 +50,14 @@ export default {
       const badges = ACHIEVEMENTS.filter((a) => st.achievements[a.id]);
       view.innerHTML = `
         ${topbar(t('customize.title'), { backTo: 'profile', right: `<span class="pill">${coin(15)}<span class="num">${fmt(st.progress.coins)}</span></span>` })}
+        <h2 class="h3">${esc(t('powerups.title'))}</h2>
+        <p class="small">${esc(t('powerups.shopHint'))}</p>
+        <div class="shop-grid">
+          ${POWERUPS.map((p) => `<button class="shop-item" data-action="pu" data-id="${p.id}" aria-label="${esc(t(`powerups.${p.id}Desc`))}">
+            <span class="pu-ico">${icon(p.icon)}</span><span>${esc(t(`powerups.${p.id}`))}</span>
+            <span class="tiny">${esc(t('powerups.have', { n: st.progress.items?.[p.id] || 0 }))}</span>
+            <span class="cost">${coin(12)}${fmt(p.cost)}</span></button>`).join('')}
+        </div>
         ${section('avatars')}
         ${section('frames')}
         ${section('themes')}
@@ -68,6 +77,16 @@ export default {
 
     return onAction(view, {
       back: (el) => go(el.dataset.to),
+      pu: (el) => {
+        const id = el.dataset.id;
+        const p = POWERUPS.find((x) => x.id === id);
+        const res = buy(id);
+        if (res === 'coins') return toast(t('customize.notEnough', { n: fmt(p.cost - getState().progress.coins) }), 'info');
+        if (res === 'full') return toast(t('powerups.full', { n: MAX_STOCK }), 'info');
+        toast(`${t('powerups.bought')}: ${t(`powerups.${id}`)}`, p.icon);
+        play('win');
+        draw();
+      },
       badge: (el) => {
         update((s) => { s.profile.badge = el.dataset.id || null; });
         play('tap');

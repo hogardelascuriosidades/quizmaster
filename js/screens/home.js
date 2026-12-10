@@ -33,6 +33,11 @@ export default {
         <p class="small">${esc(done ? t('home.dailyDone', { score: fmt(st.daily.challenge.score) }) : t('home.dailyReward', { coins: DAILY_BONUS.coins, xp: DAILY_BONUS.xp }))}</p>
         <button class="btn ${done ? 'ghost' : ''}" data-action="daily" style="margin-top:6px">${esc(done ? t('home.dailyView') : t('home.dailyCta'))}</button>
       </section>
+      <section class="friends">
+        <h2 class="h3">${icon('users')}${esc(t('home.friendsTitle'))}</h2>
+        <button data-action="go" data-to="duel">${icon('swords')}${esc(t('home.friendsDuel'))}</button>
+        <button data-action="go" data-to="challenge">${icon('send')}${esc(t('home.friendsChallenge'))}</button>
+      </section>
       <div class="row" style="margin-top:4px"><h2 class="h3" style="flex:1">${esc(t('home.modesTitle'))}</h2>
         <button class="btn ghost small" data-action="modes">${esc(t('home.allModes'))}</button></div>
       <div class="grid-2">

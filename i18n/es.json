@@ -66,7 +66,10 @@
     "allModes": "Ver todos",
     "quickRanking": "Clasificación",
     "quickCustomize": "Personalizar",
-    "quickSettings": "Ajustes"
+    "quickSettings": "Ajustes",
+    "friendsTitle": "Juega con tu pareja o tus amigos",
+    "friendsDuel": "Duelo en este móvil",
+    "friendsChallenge": "Retar por enlace"
   },
   "modes": {
     "title": "Elige un modo",
@@ -104,7 +107,16 @@
     },
     "best": "Récord: {n}",
     "noBest": "Sin récord todavía",
-    "expertLocked": "Se desbloquea en el nivel {n}"
+    "expertLocked": "Se desbloquea en el nivel {n}",
+    "duel": {
+      "name": "Duelo en el mismo móvil",
+      "desc": "Dos jugadores, las mismas 10 preguntas por turnos. Gana quien más puntos consiga."
+    },
+    "challenge": {
+      "name": "Reto por enlace",
+      "desc": "Juega 10 preguntas y envía el enlace: tu rival responderá exactamente las mismas."
+    },
+    "friendsTitle": "Jugar con amigos"
   },
   "categories": {
     "title": "Categorías",
@@ -146,7 +158,10 @@
     "timeLeft": "Tiempo",
     "penalty": "−{n} s",
     "gain": "+{n}",
-    "notEnough": "No hay suficientes preguntas para este modo todavía."
+    "notEnough": "No hay suficientes preguntas para este modo todavía.",
+    "ready": "¿Preparado?",
+    "go": "¡Ya!",
+    "turnOf": "Turno de {name}"
   },
   "results": {
     "finished": "Partida terminada: {mode}",
@@ -168,7 +183,14 @@
       "great": "¡Gran partida!",
       "good": "Bien jugado",
       "keep": "Sigue practicando"
-    }
+    },
+    "bonusItem": "Regalo del desafío diario: comodín {name}",
+    "challengeShare": "Retar a alguien con estas preguntas",
+    "challengeYou": "Tú",
+    "challengeWin": "¡Has ganado el reto!",
+    "challengeLose": "{name} gana esta vez",
+    "challengeTie": "¡Empate!",
+    "challengeReturn": "Devolver el reto"
   },
   "daily": {
     "title": "Desafío diario",
@@ -403,5 +425,49 @@
     "questionsCount": "{n} preguntas en el banco",
     "install": "Instalar en el iPhone",
     "installSteps": "En Safari pulsa el botón Compartir y elige «Añadir a pantalla de inicio». QuizMaster se abrirá a pantalla completa y funcionará sin conexión."
+  },
+  "powerups": {
+    "title": "Comodines",
+    "fifty": "50/50",
+    "time": "+10 s",
+    "skip": "Saltar",
+    "fiftyDesc": "Elimina dos respuestas incorrectas.",
+    "timeDesc": "Diez segundos más para la pregunta.",
+    "skipDesc": "Cambia la pregunta por otra sin penalización.",
+    "none": "No te quedan comodines de este tipo. Cómpralos en Personalización.",
+    "notHere": "En este modo no se pueden usar comodines.",
+    "have": "Tienes {n}",
+    "bought": "Comodín comprado",
+    "full": "Ya tienes el máximo ({n})",
+    "shopHint": "Úsalos durante las partidas. El desafío diario regala uno cada día."
+  },
+  "duel": {
+    "title": "Duelo en el mismo móvil",
+    "intro": "Cada jugador responde las mismas 10 preguntas por turnos. Pasaos el móvil cuando toque.",
+    "player1": "Jugador 1",
+    "player2": "Jugador 2",
+    "start": "Empezar el duelo",
+    "namesMissing": "Escribid los dos nombres",
+    "handoffTitle": "Turno de {name}",
+    "handoffBody": "{prev} ha conseguido {score} puntos. Pasa el móvil a {name} sin mirar las respuestas.",
+    "handoffGo": "Estoy listo",
+    "winner": "¡Gana {name}!",
+    "tie": "¡Empate!",
+    "points": "{n} pts",
+    "correct": "{n}/10 aciertos",
+    "rematch": "Revancha",
+    "home": "Volver al inicio",
+    "noRewards": "Los duelos no cuentan para tus estadísticas ni dan recompensas."
+  },
+  "challenge": {
+    "title": "Reto por enlace",
+    "intro": "Juega 10 preguntas. Al terminar podrás enviar un enlace por WhatsApp o mensaje y tu rival jugará exactamente las mismas preguntas.",
+    "start": "Empezar mi partida",
+    "incoming": "{name} te reta",
+    "incomingScore": "Ha conseguido {score} puntos ({correct}/10). ¿Puedes superarlo?",
+    "accept": "Aceptar el reto",
+    "shareText": "¡Te reto en QuizMaster! Hice {score} puntos ({correct}/10). ¿Puedes superarlo?",
+    "copied": "Enlace copiado. Pégalo en WhatsApp o en un mensaje.",
+    "invalid": "Este enlace de reto no es válido."
   }
 }

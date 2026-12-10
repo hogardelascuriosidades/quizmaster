@@ -38,3 +38,12 @@
 - Desafío diario: +100 XP y +150 monedas una sola vez al día.
 - A partir de 20 partidas en un día las recompensas bajan a la mitad, y a partir de 40, a una quinta parte.
 - Las partidas abandonadas no dan recompensas.
+
+## Versión 1.1 — más entretenida
+
+- Preguntas con imagen: 25 banderas dibujadas en SVG (sin derechos de terceros) en Geografía.
+- Aspecto: tarjetas de pregunta con color de categoría, cuenta atrás 3-2-1, confeti en buenos resultados, animaciones.
+- Comodines (50/50, +10 s, saltar) que se compran con monedas en Personalización; el desafío diario regala uno.
+- Duelo en el mismo móvil por turnos (no cuenta para estadísticas).
+- Reto por enlace: mismas preguntas para el rival gracias a una semilla en el enlace; comparación de resultados.
+- `tools/update-sw.py` regenera la lista de archivos sin conexión de `sw.js`.

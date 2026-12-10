@@ -29,7 +29,7 @@ export function recordGame(summary, { now = new Date() } = {}) {
       if (list.length > SEEN_KEEP) list.splice(0, list.length - SEEN_KEEP);
     }
 
-    if (summary.abandoned || summary.answered === 0) return;
+    if (summary.abandoned || summary.answered === 0 || mode.noRecord) return;
 
     // Statistics
     const s = st.stats;
@@ -72,6 +72,10 @@ export function recordGame(summary, { now = new Date() } = {}) {
       d.dailyChallengeStreak = d.lastChallengeDay && dayDiff(d.lastChallengeDay, day) === 1 ? d.dailyChallengeStreak + 1 : 1;
       d.lastChallengeDay = day;
       d.challenge = { day, done: true, score: summary.score, correct: summary.correct };
+      // A free power-up for the daily challenge, rotating through the three kinds.
+      const kinds = ['fifty', 'time', 'skip'];
+      out.bonusItem = kinds[(d.dailyChallengeStreak - 1) % 3];
+      st.progress.items[out.bonusItem] = (st.progress.items[out.bonusItem] || 0) + 1;
     }
 
     // Rewards (with daily fatigue)

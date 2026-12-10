@@ -19,8 +19,12 @@ export const MODES = {
   marathon: { id: 'marathon', icon: 'infinity', count: 50, questionTime: 15, spread: true, explanation: true, scoreMult: 1, rewardMult: 1 },
   category: { id: 'category', icon: 'layers', count: 10, questionTime: 15, needsCategory: true, explanation: true, scoreMult: 1, rewardMult: 1 },
   random: { id: 'random', icon: 'shuffle', count: 10, questionTime: 15, spread: true, explanation: true, scoreMult: 1, rewardMult: 1 },
+  // Play with friends: both players get exactly the same questions (from a shared seed).
+  duel: { id: 'duel', icon: 'users', count: 10, questionTime: 15, mix: [3, 4, 3], spread: true, explanation: true, noPowerups: true, noRecord: true, scoreMult: 1, rewardMult: 1 },
+  challenge: { id: 'challenge', icon: 'send', count: 10, questionTime: 15, mix: [3, 4, 3], spread: true, explanation: true, noPowerups: true, scoreMult: 1, rewardMult: 1 },
 };
 
 export const MODE_ORDER = ['classic', 'timeattack', 'survival', 'daily', 'expert', 'marathon', 'category', 'random'];
+export const FRIEND_MODES = ['duel', 'challenge'];
 
 export const getMode = (id) => MODES[id] || MODES.classic;

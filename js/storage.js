@@ -14,6 +14,7 @@ export function defaultState() {
       xp: 0,
       coins: 0,
       owned: { avatars: [], frames: [], themes: [] },
+      items: { fifty: 1, time: 1, skip: 1 },
     },
     stats: {
       games: 0,

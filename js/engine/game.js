@@ -37,7 +37,7 @@ export function buildQuestionList(modeId, pool, { category = null, difficulty = 
 }
 
 export class GameSession {
-  constructor(modeId, questions, { rand = Math.random, clock = () => performance.now(), category = null, difficulty = 'any' } = {}) {
+  constructor(modeId, questions, { rand = Math.random, clock = () => performance.now(), category = null, difficulty = 'any', spares = [] } = {}) {
     this.mode = getMode(modeId);
     this.rand = rand;
     this.clock = clock;
@@ -59,16 +59,21 @@ export class GameSession {
     this.usedMs = 0; // time spent in question phase (for Contrarreloj)
     this.penaltyMs = 0;
     this.ended = false;
+    this.spares = spares.slice();
+    this.used = { fifty: 0, time: 0, skip: 0 };
+    this.qUsed = {}; // power-ups used on the current question
   }
 
   get total() { return this.mode.count ?? this.prepared.length; }
+  /** Current per-question time budget (15 s, or more after a +10 s power-up). */
+  maxTime() { return (this.mode.questionTime || 0) + (this.qBonus || 0); }
   current() { return this.prepared[this.index] || null; }
 
   /** Seconds left for the current question, or null if this mode has no per-question clock. */
   timeLeft() {
     if (!this.mode.questionTime) return null;
     if (this.phase !== 'question') return this._frozenLeft ?? 0;
-    return Math.max(0, this.mode.questionTime - (this.clock() - this.qStartedAt) / 1000);
+    return Math.max(0, this.maxTime() - (this.clock() - this.qStartedAt) / 1000);
   }
 
   /** Seconds left in the whole game (Contrarreloj), or null. */
@@ -86,7 +91,7 @@ export class GameSession {
     const now = this.clock();
     const spent = now - this.qStartedAt;
     this.usedMs += spent;
-    const timeLeft = this.mode.questionTime ? Math.max(0, this.mode.questionTime - spent / 1000) : null;
+    const timeLeft = this.mode.questionTime ? Math.max(0, this.maxTime() - spent / 1000) : null;
     this._frozenLeft = timeLeft;
 
     const correct = !timedOut && i === q.correctIndex;
@@ -115,7 +120,7 @@ export class GameSession {
       id: q.id, category: q.category, difficulty: q.difficulty,
       picked: timedOut ? -1 : i, correctIndex: q.correctIndex, correct, timedOut,
       points: s.points, ms: Math.round(spent),
-      question: q.question, answers: q.answers, explanation: q.explanation,
+      question: q.question, answers: q.answers, explanation: q.explanation, image: q.image,
     };
     this.log.push(entry);
     this.phase = 'feedback';
@@ -123,6 +128,51 @@ export class GameSession {
   }
 
   timeout() { return this.answer(-1, { timedOut: true }); }
+
+  /* ---------- Power-ups (comodines) ---------- */
+
+  /** Can power-up `kind` be used on the current question? */
+  canUse(kind) {
+    if (this.phase !== 'question' || this.ended || this.mode.noPowerups) return false;
+    if (this.qUsed[kind]) return false;
+    if (kind === 'time') return !!(this.mode.questionTime || this.mode.totalTime);
+    if (kind === 'skip') return this.spares.length > 0;
+    if (kind === 'fifty') return true;
+    return false;
+  }
+
+  /** 50/50: returns the indexes of two wrong answers to hide. */
+  fifty() {
+    if (!this.canUse('fifty')) return null;
+    const q = this.current();
+    const wrong = [0, 1, 2, 3].filter((i) => i !== q.correctIndex);
+    const keep = wrong[Math.floor(this.rand() * wrong.length)];
+    this.qUsed.fifty = true;
+    this.used.fifty += 1;
+    return wrong.filter((i) => i !== keep);
+  }
+
+  /** +10 seconds for this question (or for the whole game in Contrarreloj). */
+  addTime(seconds = 10) {
+    if (!this.canUse('time')) return false;
+    if (this.mode.totalTime) this.penaltyMs -= seconds * 1000;
+    else this.qBonus = seconds;
+    this.qUsed.time = true;
+    this.used.time += 1;
+    return true;
+  }
+
+  /** Swap the current question for a spare one, without penalty. */
+  skip() {
+    if (!this.canUse('skip')) return false;
+    const spare = this.spares.shift();
+    this.prepared[this.index] = prepareQuestion(spare, this.rand);
+    this.qStartedAt = this.clock();
+    this.qUsed = { skip: true };
+    this.qBonus = 0;
+    this.used.skip += 1;
+    return true;
+  }
 
   /** Should the game stop now? */
   isOver() {
@@ -142,6 +192,8 @@ export class GameSession {
     this.phase = 'question';
     this._frozenLeft = null;
     this.qStartedAt = this.clock();
+    this.qUsed = {};
+    this.qBonus = 0;
     return true;
   }
 
@@ -177,6 +229,7 @@ export class GameSession {
       durationMs: Math.round(this.clock() - this.startedAt),
       avgMs: this.answered ? Math.round(answeredMs / this.answered) : 0,
       byCategory,
+      powerups: { ...this.used },
       log: this.log,
     };
   }

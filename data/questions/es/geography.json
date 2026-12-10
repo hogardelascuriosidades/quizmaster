@@ -752,6 +752,406 @@
    ],
    "correct": 1,
    "explanation": "La bandera de Mozambique muestra un fusil AK-47 cruzado con una azada sobre un libro, símbolos de defensa, trabajo y educación."
+  },
+  {
+   "id": "geo-051",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Países Bajos",
+    "Italia",
+    "Francia",
+    "Rusia"
+   ],
+   "correct": 2,
+   "explanation": "La bandera tricolor azul, blanca y roja de Francia se adoptó durante la Revolución francesa.",
+   "image": "assets/q/flags/fr.svg"
+  },
+  {
+   "id": "geo-052",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Irlanda",
+    "Italia",
+    "México",
+    "Hungría"
+   ],
+   "correct": 1,
+   "explanation": "El verde, el blanco y el rojo de la bandera italiana se usan desde finales del siglo XVIII. México usa los mismos colores, con su escudo en el centro.",
+   "image": "assets/q/flags/it.svg"
+  },
+  {
+   "id": "geo-053",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Bélgica",
+    "España",
+    "Alemania",
+    "Colombia"
+   ],
+   "correct": 2,
+   "explanation": "Los colores negro, rojo y oro se remontan a los movimientos por la unidad alemana del siglo XIX.",
+   "image": "assets/q/flags/de.svg"
+  },
+  {
+   "id": "geo-054",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Italia",
+    "Irlanda",
+    "India",
+    "Nigeria"
+   ],
+   "correct": 1,
+   "explanation": "El verde representa la tradición católica, el naranja la protestante y el blanco, la paz entre ambas.",
+   "image": "assets/q/flags/ie.svg"
+  },
+  {
+   "id": "geo-055",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Alemania",
+    "Bélgica",
+    "España",
+    "Colombia"
+   ],
+   "correct": 1,
+   "explanation": "Los colores de Bélgica proceden del escudo del antiguo ducado de Brabante. A diferencia de la alemana, sus franjas son verticales.",
+   "image": "assets/q/flags/be.svg"
+  },
+  {
+   "id": "geo-056",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Francia",
+    "Rusia",
+    "Países Bajos",
+    "Croacia"
+   ],
+   "correct": 2,
+   "explanation": "Es una de las banderas tricolores más antiguas. Su franja superior fue originalmente naranja, el color de la casa de Orange.",
+   "image": "assets/q/flags/nl.svg"
+  },
+  {
+   "id": "geo-057",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Polonia",
+    "Indonesia",
+    "Austria",
+    "Dinamarca"
+   ],
+   "correct": 2,
+   "explanation": "Según la leyenda, la túnica blanca del duque Leopoldo V quedó teñida de sangre salvo bajo el cinturón, de ahí el rojo, blanco y rojo.",
+   "image": "assets/q/flags/at.svg"
+  },
+  {
+   "id": "geo-058",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Polonia",
+    "Indonesia",
+    "Mónaco",
+    "Austria"
+   ],
+   "correct": 0,
+   "explanation": "Polonia lleva el blanco arriba y el rojo abajo. Indonesia y Mónaco usan los mismos colores, pero con el rojo arriba.",
+   "image": "assets/q/flags/pl.svg"
+  },
+  {
+   "id": "geo-059",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Suecia",
+    "Kazajistán",
+    "Rumanía",
+    "Ucrania"
+   ],
+   "correct": 3,
+   "explanation": "El azul sobre el amarillo suele interpretarse como el cielo sobre los campos de trigo.",
+   "image": "assets/q/flags/ua.svg"
+  },
+  {
+   "id": "geo-060",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Bangladés",
+    "Japón",
+    "Corea del Sur",
+    "China"
+   ],
+   "correct": 1,
+   "explanation": "La bandera de Japón se llama Hinomaru, «círculo del sol», y representa el sol naciente.",
+   "image": "assets/q/flags/jp.svg"
+  },
+  {
+   "id": "geo-061",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Bangladés",
+    "Japón",
+    "Palaos",
+    "Pakistán"
+   ],
+   "correct": 0,
+   "explanation": "El círculo rojo está algo desplazado hacia el mástil para que parezca centrado cuando la bandera ondea.",
+   "image": "assets/q/flags/bd.svg"
+  },
+  {
+   "id": "geo-062",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Finlandia",
+    "Suecia",
+    "Noruega",
+    "Dinamarca"
+   ],
+   "correct": 1,
+   "explanation": "La cruz amarilla sobre azul es una cruz nórdica, desplazada hacia el mástil como en las banderas de sus vecinos.",
+   "image": "assets/q/flags/se.svg"
+  },
+  {
+   "id": "geo-063",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Islandia",
+    "Noruega",
+    "Dinamarca",
+    "Finlandia"
+   ],
+   "correct": 1,
+   "explanation": "Noruega combina la cruz nórdica con el rojo, el blanco y el azul. Islandia usa los mismos colores, pero con el fondo azul.",
+   "image": "assets/q/flags/no.svg"
+  },
+  {
+   "id": "geo-064",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Suiza",
+    "Dinamarca",
+    "Noruega",
+    "Suecia"
+   ],
+   "correct": 1,
+   "explanation": "La bandera danesa, el Dannebrog, se considera la bandera nacional en uso continuo más antigua del mundo.",
+   "image": "assets/q/flags/dk.svg"
+  },
+  {
+   "id": "geo-065",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Suecia",
+    "Grecia",
+    "Finlandia",
+    "Islandia"
+   ],
+   "correct": 2,
+   "explanation": "Se suele decir que el azul de la bandera finlandesa representa sus miles de lagos y el blanco, la nieve.",
+   "image": "assets/q/flags/fi.svg"
+  },
+  {
+   "id": "geo-066",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Dinamarca",
+    "Austria",
+    "Tonga",
+    "Suiza"
+   ],
+   "correct": 3,
+   "explanation": "Suiza y la Ciudad del Vaticano son los dos únicos países con bandera nacional cuadrada.",
+   "image": "assets/q/flags/ch.svg"
+  },
+  {
+   "id": "geo-067",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Israel",
+    "Uruguay",
+    "Grecia",
+    "Finlandia"
+   ],
+   "correct": 2,
+   "explanation": "Sus nueve franjas se asocian tradicionalmente a las sílabas del lema «Libertad o muerte» en griego.",
+   "image": "assets/q/flags/gr.svg"
+  },
+  {
+   "id": "geo-068",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Venezuela",
+    "Ecuador",
+    "Rumanía",
+    "Colombia"
+   ],
+   "correct": 3,
+   "explanation": "En la bandera de Colombia la franja amarilla ocupa la mitad superior. Venezuela y Ecuador usan colores parecidos.",
+   "image": "assets/q/flags/co.svg"
+  },
+  {
+   "id": "geo-069",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Países Bajos",
+    "Rusia",
+    "Francia",
+    "Eslovaquia"
+   ],
+   "correct": 1,
+   "explanation": "El blanco, azul y rojo ya se usaba en tiempos de los zares y volvió a ser la bandera del país en 1991.",
+   "image": "assets/q/flags/ru.svg"
+  },
+  {
+   "id": "geo-070",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Hungría",
+    "Italia",
+    "Bulgaria",
+    "Irán"
+   ],
+   "correct": 0,
+   "explanation": "Hungría usa rojo, blanco y verde en franjas horizontales; Italia usa los mismos colores en vertical.",
+   "image": "assets/q/flags/hu.svg"
+  },
+  {
+   "id": "geo-071",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Túnez",
+    "Pakistán",
+    "Azerbaiyán",
+    "Turquía"
+   ],
+   "correct": 3,
+   "explanation": "La media luna y la estrella blancas sobre fondo rojo ya se usaban en tiempos del Imperio otomano.",
+   "image": "assets/q/flags/tr.svg"
+  },
+  {
+   "id": "geo-072",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Chile",
+    "Cuba",
+    "Puerto Rico",
+    "Panamá"
+   ],
+   "correct": 0,
+   "explanation": "La bandera de Chile, conocida como «la Estrella Solitaria», se adoptó en 1817.",
+   "image": "assets/q/flags/cl.svg"
+  },
+  {
+   "id": "geo-073",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "China",
+    "Marruecos",
+    "Corea del Norte",
+    "Vietnam"
+   ],
+   "correct": 3,
+   "explanation": "Las cinco puntas de la estrella amarilla representan a campesinos, obreros, intelectuales, jóvenes y soldados.",
+   "image": "assets/q/flags/vn.svg"
+  },
+  {
+   "id": "geo-074",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Noruega",
+    "Dinamarca",
+    "Islandia",
+    "Islas Feroe"
+   ],
+   "correct": 2,
+   "explanation": "Islandia usa una cruz roja con borde blanco sobre fondo azul: los colores de Noruega, pero invertidos.",
+   "image": "assets/q/flags/is.svg"
+  },
+  {
+   "id": "geo-075",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Letonia",
+    "Lituania",
+    "Finlandia",
+    "Estonia"
+   ],
+   "correct": 3,
+   "explanation": "Según la interpretación más extendida, el azul es el cielo, el negro la tierra y el blanco, la nieve y la esperanza.",
+   "image": "assets/q/flags/ee.svg"
   }
  ]
 }

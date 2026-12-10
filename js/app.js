@@ -20,8 +20,10 @@ import achievements from './screens/achievements.js';
 import profile from './screens/profile.js';
 import customize from './screens/customize.js';
 import settings from './screens/settings.js';
+import duel from './screens/duel.js';
+import challenge from './screens/challenge.js';
 
-const SCREENS = { welcome, home, modes, categories, game, results, daily, leaderboard, achievements, profile, customize, settings };
+const SCREENS = { welcome, home, modes, categories, game, results, daily, leaderboard, achievements, profile, customize, settings, duel, challenge };
 
 const TABS = [
   { id: 'home', route: 'home', icon: 'home' },
@@ -60,7 +62,7 @@ async function boot() {
   const { name } = parse();
   if (!getState().onboarded && name !== 'welcome') {
     history.replaceState(null, '', '#/welcome');
-  } else if (getState().onboarded && (name === 'welcome' || name === 'results' || name === 'game')) {
+  } else if (getState().onboarded && (name === 'welcome' || name === 'results' || name === 'game' || (name === 'duel' && parse().params.step))) {
     history.replaceState(null, '', '#/home');
   }
   await start();

@@ -19,6 +19,7 @@ const appFiles = [
   ...walk('css'), ...walk('js'), ...walk('i18n'), ...walk('data'),
   ...walk('assets/fonts').filter((f) => f.endsWith('.woff2')),
   ...walk('assets/icons').filter((f) => f.endsWith('.png')),
+  ...walk('assets/q'),
 ];
 
 test('service worker caches every app file (for offline play)', () => {

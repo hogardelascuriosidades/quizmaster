@@ -7,11 +7,12 @@ import { getState, today } from '../storage.js';
 import { go } from '../router.js';
 import { getPool } from '../engine/bank.js';
 import { GameSession, buildQuestionList } from '../engine/game.js';
-import { CATEGORIES } from '../engine/questions.js';
+import { CATEGORIES, selectQuestions } from '../engine/questions.js';
 import { seeded, hashString } from '../engine/rng.js';
 import { getMode } from '../modes/index.js';
 import { recordGame, seenSet } from '../progression/record.js';
-import { confirmDialog, play } from '../ui/feedback.js';
+import { confirmDialog, play, toast } from '../ui/feedback.js';
+import { POWERUPS, stock, consume } from '../progression/powerups.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 const RING = 2 * Math.PI * 30;
@@ -19,7 +20,7 @@ const AUTO_NEXT_MS = 650; // Contrarreloj moves on by itself
 
 export default {
   tab: null,
-  async render(view, params) {
+  async render(view, params, carried) {
     view.classList.add('no-tabs', 'game');
     view.innerHTML = `<p class="mut center" style="margin-top:40vh">${esc(t('app.loading'))}</p>`;
 
@@ -33,11 +34,12 @@ export default {
     }
 
     const day = today();
-    const rand = mode.seeded ? seeded(hashString(`daily:${day}`)) : Math.random;
+    const rand = params.seed ? seeded(hashString(`seed:${params.seed}`))
+      : mode.seeded ? seeded(hashString(`daily:${day}`)) : Math.random;
     const list = buildQuestionList(mode.id, pool, {
       category: params.cat || null,
       difficulty: params.diff || 'any',
-      seen: mode.seeded ? new Set() : seenSet(),
+      seen: mode.seeded || params.seed ? new Set() : seenSet(),
       rand,
     });
     const minNeeded = mode.count ? Math.min(mode.count, 5) : 5;
@@ -46,7 +48,9 @@ export default {
       return onAction(view, { home: () => go('home') });
     }
 
-    const session = new GameSession(mode.id, list, { rand, category: params.cat || null, difficulty: params.diff || 'any' });
+    const ids = new Set(list.map((q) => q.id));
+    const spares = mode.noPowerups ? [] : selectQuestions(pool.filter((q) => !ids.has(q.id) && (!params.cat || q.category === params.cat)), { seen: seenSet(), count: 6 });
+    let session = null;
     let raf = 0;
     let autoTimer = 0;
     let lastTick = null;
@@ -74,7 +78,7 @@ export default {
         return `<div class="timer" id="clock"><svg viewBox="0 0 68 68"><circle class="track" cx="34" cy="34" r="30"/><circle class="arc" cx="34" cy="34" r="30" stroke-dasharray="${RING}" stroke-dashoffset="0"/></svg><b id="clock-n">${Math.ceil(session.totalLeft())}</b></div>`;
       }
       if (mode.questionTime) {
-        return `<div class="timer" id="clock"><svg viewBox="0 0 68 68"><circle class="track" cx="34" cy="34" r="30"/><circle class="arc" cx="34" cy="34" r="30" stroke-dasharray="${RING}" stroke-dashoffset="0"/></svg><b id="clock-n">${mode.questionTime}</b></div>`;
+        return `<div class="timer" id="clock"><svg viewBox="0 0 68 68"><circle class="track" cx="34" cy="34" r="30"/><circle class="arc" cx="34" cy="34" r="30" stroke-dasharray="${RING}" stroke-dashoffset="0"/></svg><b id="clock-n">${Math.ceil(session.timeLeft())}</b></div>`;
       }
       return '';
     }
@@ -90,8 +94,18 @@ export default {
         : t('game.questionN', { n: session.answered + (session.phase === 'question' ? 1 : 0) });
     }
 
+    function powerupsMarkup() {
+      if (mode.noPowerups) return '';
+      return `<div class="powerups" id="powerups">${POWERUPS.map((p) => {
+        const n = stock(p.id);
+        const ok = session.canUse(p.id) && n > 0;
+        return `<button class="pu" data-action="pu" data-id="${p.id}" ${ok ? '' : 'disabled'} aria-label="${esc(t(`powerups.${p.id}Desc`))}">${icon(p.icon)}<span>${esc(t(`powerups.${p.id}`))}</span><i>${n}</i></button>`;
+      }).join('')}</div>`;
+    }
+
     function draw() {
       const q = session.current();
+      const cat = CATEGORIES.find((c) => c.id === q.category);
       view.innerHTML = `
         <div class="game-head">
           <button class="icon-btn" data-action="quit" aria-label="${esc(t('game.quit'))}">${icon('close')}</button>
@@ -106,10 +120,16 @@ export default {
           <span class="spacer"></span>
           <div class="score-box"><span class="tiny">${esc(t('game.points'))}</span><b id="score">${fmt(session.score)}</b><div class="streak" id="streak">${session.streak >= 2 ? esc(t('game.streak', { n: session.streak })) : ''}</div></div>
         </div>
-        <h2 class="question" id="q">${esc(q.question)}</h2>
+        ${params.turnName ? `<p class="small gold center">${esc(t('game.turnOf', { name: params.turnName }))}</p>` : ''}
+        <section class="qcard ${q.image ? 'has-img' : ''}" style="--c:${cat?.color || 'var(--acc-2)'}">
+          <span class="qcard-bg" aria-hidden="true">${icon(cat?.icon || 'general')}</span>
+          ${q.image ? `<img class="qimg" src="${esc(q.image)}" alt="" width="300" height="200">` : ''}
+          <h2 class="question" id="q">${esc(q.question)}</h2>
+        </section>
         <div class="answers" id="answers" role="group" aria-labelledby="q">
           ${q.answers.map((a, i) => `<button class="answer" data-action="answer" data-i="${i}"><span class="k">${LETTERS[i]}</span><span>${esc(a)}</span></button>`).join('')}
         </div>
+        ${powerupsMarkup()}
         <div id="after" class="col" aria-live="polite"></div>`;
       lastTick = null;
     }
@@ -119,8 +139,8 @@ export default {
       if (!el) return;
       let left;
       let max;
-      if (mode.totalTime) { left = session.totalLeft(); max = mode.totalTime; }
-      else { left = session.timeLeft(); max = mode.questionTime; }
+      if (mode.totalTime) { left = session.totalLeft(); max = Math.max(mode.totalTime, left); }
+      else { left = session.timeLeft(); max = session.maxTime(); }
       const arc = el.querySelector('.arc');
       arc.setAttribute('stroke-dashoffset', String(RING * (1 - left / max)));
       const n = Math.ceil(left);
@@ -145,6 +165,7 @@ export default {
       if (!r) return;
       const box = $('#answers', view);
       box.classList.add('locked');
+      view.querySelectorAll('.pu').forEach((b) => { b.disabled = true; });
       [...box.children].forEach((b, idx) => {
         if (idx === r.correctIndex) b.classList.add('ok');
         else if (idx === r.picked) b.classList.add('bad');
@@ -196,24 +217,70 @@ export default {
       clearTimeout(autoTimer);
       if (!session.ended) session.end();
       const summary = session.summary();
+      if (mode.id === 'duel') {
+        play('win');
+        const base = { seed: params.seed, p1: params.p1, p2: params.p2 };
+        if (params.turn === '1') return go('duel', { ...base, step: 'handoff' }, { replace: true, state: { s1: summary } });
+        return go('duel', { ...base, step: 'result' }, { replace: true, state: { s1: carried?.s1, s2: summary } });
+      }
       const record = recordGame(summary);
       play(summary.correct / Math.max(1, summary.answered) >= 0.5 ? 'win' : 'tap');
-      go('results', { mode: mode.id, cat: params.cat, diff: params.diff }, { replace: true, state: { summary, record } });
+      go('results', { mode: mode.id, cat: params.cat, diff: params.diff, seed: params.seed, from: params.from, fs: params.fs, fc: params.fc }, { replace: true, state: { summary, record } });
     }
 
-    draw();
-    raf = requestAnimationFrame(loop);
+    function begin() {
+      if (finished) return;
+      session = new GameSession(mode.id, list, { rand, category: params.cat || null, difficulty: params.diff || 'any', spares });
+      draw();
+      raf = requestAnimationFrame(loop);
+    }
+
+    // 3, 2, 1… countdown before the first question.
+    view.innerHTML = `<div class="countdown" aria-live="assertive"><span class="small">${esc(params.turnName ? t('game.turnOf', { name: params.turnName }) : t(`modes.${mode.id}.name`))}</span><b id="cd">3</b><span class="mut">${esc(t('game.ready'))}</span></div>`;
+    let n = 3;
+    play('tick');
+    const cdTimer = setInterval(() => {
+      n -= 1;
+      const el = $('#cd', view);
+      if (!el) { clearInterval(cdTimer); return; }
+      if (n > 0) { el.textContent = n; el.style.animation = 'none'; void el.offsetWidth; el.style.animation = ''; play('tick'); }
+      else if (n === 0) { el.textContent = t('game.go'); el.classList.add('go'); play('ok'); }
+      else { clearInterval(cdTimer); begin(); }
+    }, 650);
+
+    function usePowerup(id) {
+      if (!session || !session.canUse(id)) return;
+      if (stock(id) <= 0) { toast(t('powerups.none'), 'info'); return; }
+      if (id === 'fifty') {
+        const hide = session.fifty();
+        if (!hide) return;
+        consume(id);
+        hide.forEach((i) => { const b = view.querySelector(`.answer[data-i="${i}"]`); if (b) { b.classList.add('gone'); b.disabled = true; } });
+      } else if (id === 'time') {
+        if (!session.addTime(10)) return;
+        consume(id);
+        lastTick = null;
+      } else if (id === 'skip') {
+        if (!session.skip()) return;
+        consume(id);
+        draw();
+      }
+      play('tap');
+      const bar = $('#powerups', view);
+      if (bar) bar.outerHTML = powerupsMarkup();
+    }
 
     const off = onAction(view, {
+      pu: (el) => usePowerup(el.dataset.id),
       answer: (el) => onAnswer(Number(el.dataset.i)),
       next: () => advance(),
       quit: async () => {
         const ok = await confirmDialog(t('game.quitTitle'), t('game.quitBody'), t('game.quitOk'), true);
         if (!ok || finished) return;
         finished = true;
+        clearInterval(cdTimer);
         cancelAnimationFrame(raf);
-        session.end({ abandoned: true });
-        recordGame(session.summary());
+        if (session) { session.end({ abandoned: true }); if (!mode.noRecord) recordGame(session.summary()); }
         go('home');
       },
       home: () => go('home'),
@@ -221,6 +288,7 @@ export default {
 
     return () => {
       finished = true;
+      clearInterval(cdTimer);
       cancelAnimationFrame(raf);
       clearTimeout(autoTimer);
       off();

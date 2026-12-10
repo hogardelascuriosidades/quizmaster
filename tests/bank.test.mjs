@@ -32,7 +32,7 @@ test('ids are unique', () => {
 });
 
 test('no repeated question text', () => {
-  const norm = all.map((q) => q.question.toLowerCase().replace(/[¿?¡!«»"\s]+/g, ' ').trim());
+  const norm = all.map((q) => `${q.question.toLowerCase().replace(/[¿?¡!«»"\s]+/g, ' ').trim()}|${q.image || ''}`);
   assert.equal(new Set(norm).size, norm.length);
 });
 
@@ -47,6 +47,12 @@ test('every category has at least 40 questions and all three difficulties', () =
 test('enough hard questions for Expert mode and 50 for Marathon', () => {
   assert.ok(all.filter((q) => q.difficulty === 'hard').length >= 30);
   assert.ok(all.length >= 50);
+});
+
+test('every question image exists', () => {
+  for (const q of all.filter((x) => x.image)) {
+    assert.ok(readdirSync(new URL('../' + q.image.split('/').slice(0, -1).join('/') + '/', import.meta.url)).includes(q.image.split('/').pop()), `${q.id}: ${q.image}`);
+  }
 });
 
 test('correct answers are spread over the four positions', () => {

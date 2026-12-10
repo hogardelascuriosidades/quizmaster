@@ -37,6 +37,7 @@ export function validateQuestion(q) {
   }
   if (!Number.isInteger(q.correct) || q.correct < 0 || q.correct > 3) errs.push('correct');
   if (typeof q.explanation !== 'string' || q.explanation.trim().length < 10) errs.push('explanation');
+  if (q.image !== undefined && (typeof q.image !== 'string' || !/^assets\/q\/[\w/-]+\.(svg|png|webp|jpg)$/.test(q.image))) errs.push('image');
   return errs;
 }
 
@@ -134,5 +135,6 @@ export function prepareQuestion(q, rand = Math.random) {
     answers: order.map((i) => q.answers[i]),
     correctIndex: order.indexOf(q.correct),
     explanation: q.explanation,
+    image: q.image || null,
   };
 }
