@@ -1,0 +1,501 @@
+{
+  "app": {
+    "name": "QuizMaster",
+    "tagline": "Trivia with style",
+    "loading": "Loading…",
+    "loadError": "The questions could not be loaded. Check your connection and open the app again."
+  },
+  "common": {
+    "back": "Back",
+    "close": "Close",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "play": "Play",
+    "playAgain": "Play again",
+    "home": "Back to home",
+    "level": "Level {n}",
+    "coins": "Coins",
+    "xp": "XP",
+    "seconds": "{n} s",
+    "questions": {
+      "one": "{n} question",
+      "other": "{n} questions"
+    },
+    "days": {
+      "one": "{n} day",
+      "other": "{n} days"
+    },
+    "soon": "Coming soon",
+    "locked": "Locked",
+    "unlockAtLevel": "Level {n}",
+    "buy": "Buy",
+    "use": "Use",
+    "inUse": "In use",
+    "of": "{a} of {b}"
+  },
+  "nav": {
+    "home": "Home",
+    "play": "Play",
+    "achievements": "Awards",
+    "profile": "Profile"
+  },
+  "welcome": {
+    "title": "Welcome to QuizMaster",
+    "subtitle": "Eight categories, eight game modes and hundreds of questions to put your knowledge to the test.",
+    "nameLabel": "What's your name?",
+    "namePlaceholder": "Your player name",
+    "avatarLabel": "Choose your avatar",
+    "start": "Start playing",
+    "nameMissing": "Type a name to continue",
+    "installTip": "Tip: in Safari tap Share and then “Add to Home Screen” to install QuizMaster as an app.",
+    "language": "Language"
+  },
+  "home": {
+    "greeting": "Hi, {name}",
+    "dailyKicker": "Daily challenge",
+    "dailyTitle": "10 questions from every category",
+    "dailyReward": "Today's reward: {coins} coins and {xp} XP",
+    "dailyDone": "Completed today with {score} points. Come back tomorrow for a new challenge.",
+    "dailyCta": "Play the challenge",
+    "dailyView": "See the challenge",
+    "streak": {
+      "one": "{n} day",
+      "other": "{n} days"
+    },
+    "modesTitle": "Game modes",
+    "allModes": "See all",
+    "quickRanking": "Rankings",
+    "quickCustomize": "Customize",
+    "quickSettings": "Settings",
+    "friendsTitle": "Play with your partner or friends",
+    "friendsDuel": "Duel on this phone",
+    "friendsChallenge": "Challenge by link"
+  },
+  "modes": {
+    "title": "Choose a mode",
+    "classic": {
+      "name": "Classic",
+      "desc": "10 questions, 15 seconds each. Points for right answers, speed and streaks."
+    },
+    "timeattack": {
+      "name": "Time attack",
+      "desc": "60 seconds to answer as many as you can. Each mistake costs 3 seconds."
+    },
+    "survival": {
+      "name": "Survival",
+      "desc": "Three lives. Each mistake costs one. Questions get harder and harder."
+    },
+    "daily": {
+      "name": "Daily challenge",
+      "desc": "A new challenge every day, the same for everyone. Special reward once a day."
+    },
+    "expert": {
+      "name": "Expert",
+      "desc": "Only hard questions and 12 seconds. Points and rewards x1.5."
+    },
+    "marathon": {
+      "name": "Marathon",
+      "desc": "50 questions in a row. Prove your stamina."
+    },
+    "category": {
+      "name": "By category",
+      "desc": "Choose a category and difficulty."
+    },
+    "random": {
+      "name": "Random",
+      "desc": "10 random questions from every category and difficulty."
+    },
+    "best": "Best: {n}",
+    "noBest": "No record yet",
+    "expertLocked": "Unlocks at level {n}",
+    "duel": {
+      "name": "Duel on one phone",
+      "desc": "Two players, the same 10 questions, taking turns. Highest score wins."
+    },
+    "challenge": {
+      "name": "Challenge by link",
+      "desc": "Play 10 questions and send the link: your rival will answer exactly the same ones."
+    },
+    "friendsTitle": "Play with friends"
+  },
+  "categories": {
+    "title": "Categories",
+    "difficulty": "Difficulty",
+    "geography": "Geography",
+    "sports": "Sports",
+    "film": "Film and TV",
+    "science": "Science",
+    "history": "History",
+    "music": "Music",
+    "math": "Maths and logic",
+    "general": "General knowledge",
+    "accuracy": "{n} % correct",
+    "notPlayed": "Not played"
+  },
+  "difficulty": {
+    "any": "All",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  "game": {
+    "question": "Question {n} of {total}",
+    "questionN": "Question {n}",
+    "points": "Points",
+    "streak": "Streak x{n}",
+    "correct": "Correct!",
+    "wrong": "Wrong",
+    "timeout": "Time's up",
+    "theAnswerWas": "The right answer was: {a}",
+    "didYouKnow": "Did you know",
+    "next": "Next",
+    "finish": "See results",
+    "quit": "Leave the game",
+    "quitTitle": "Leave the game?",
+    "quitBody": "You'll lose this game's progress and won't get any rewards.",
+    "quitOk": "Leave",
+    "lives": "Lives",
+    "timeLeft": "Time",
+    "penalty": "−{n} s",
+    "gain": "+{n}",
+    "notEnough": "There aren't enough questions for this mode yet.",
+    "ready": "Ready?",
+    "go": "Go!",
+    "turnOf": "{name}'s turn"
+  },
+  "results": {
+    "finished": "Game over: {mode}",
+    "newRecord": "New personal best",
+    "rank": "#{n} in your rankings",
+    "correct": "Correct",
+    "bestStreak": "Best streak",
+    "avgTime": "Average time",
+    "rewards": "Rewards",
+    "levelUp": "You reached level {n}!",
+    "fatigue": "You've played a lot today: rewards are reduced until tomorrow.",
+    "dailyBonus": "Daily challenge bonus included",
+    "achievement": "Award unlocked: {name}",
+    "review": "Review answers",
+    "yourAnswer": "Your answer: {a}",
+    "noAnswer": "No answer",
+    "titles": {
+      "perfect": "Perfect!",
+      "great": "Great game!",
+      "good": "Well played",
+      "keep": "Keep practising"
+    },
+    "bonusItem": "Daily challenge gift: {name} power-up",
+    "challengeShare": "Challenge someone with these questions",
+    "challengeYou": "You",
+    "challengeWin": "You won the challenge!",
+    "challengeLose": "{name} wins this time",
+    "challengeTie": "It's a tie!",
+    "challengeReturn": "Challenge back",
+    "eventGoal": "Event goal completed: {goal}",
+    "eventFrame": "Event complete! Exclusive frame unlocked"
+  },
+  "daily": {
+    "title": "Daily challenge",
+    "subtitle": "A different challenge every day with questions from every category. The reward can be claimed once a day.",
+    "reward": "Reward: {coins} coins and {xp} XP",
+    "done": "You've already completed today's challenge",
+    "doneScore": "Your result: {score} points ({correct}/10 correct)",
+    "replay": "Play again (no reward)",
+    "start": "Start the challenge",
+    "streak": "Challenges in a row: {n}",
+    "nextIn": "New challenge in {h} h {m} min",
+    "week": "Last 7 days",
+    "weekdays": "S,M,T,W,T,F,S"
+  },
+  "leaderboard": {
+    "title": "Local rankings",
+    "subtitle": "Your best games on this device.",
+    "empty": "No games in this mode yet. Play one to appear here!",
+    "pts": "{n} pts"
+  },
+  "achievementsScreen": {
+    "title": "Awards",
+    "progress": "{a} of {b} unlocked",
+    "medals": "Category medals",
+    "medalNext": "{n} correct answers for the next one",
+    "medalMax": "Gold medal",
+    "list": "All awards",
+    "reward": "+{n} coins"
+  },
+  "medal": {
+    "none": "No medal",
+    "bronze": "Bronze",
+    "silver": "Silver",
+    "gold": "Gold"
+  },
+  "achievements": {
+    "first_game": {
+      "name": "First step",
+      "desc": "Finish your first game."
+    },
+    "games_10": {
+      "name": "Enthusiast",
+      "desc": "Finish 10 games."
+    },
+    "games_50": {
+      "name": "Regular",
+      "desc": "Finish 50 games."
+    },
+    "games_200": {
+      "name": "Tireless",
+      "desc": "Finish 200 games."
+    },
+    "correct_100": {
+      "name": "A hundred right",
+      "desc": "Answer 100 questions correctly in total."
+    },
+    "correct_500": {
+      "name": "Scholar",
+      "desc": "Answer 500 questions correctly in total."
+    },
+    "correct_1000": {
+      "name": "Encyclopedia",
+      "desc": "Answer 1,000 questions correctly in total."
+    },
+    "perfect_classic": {
+      "name": "Clean sweep",
+      "desc": "Get all 10 questions right in a classic game."
+    },
+    "streak_5": {
+      "name": "On a roll",
+      "desc": "Get 5 right answers in a row."
+    },
+    "streak_10": {
+      "name": "Unstoppable",
+      "desc": "Get 10 right answers in a row."
+    },
+    "streak_20": {
+      "name": "Legend",
+      "desc": "Get 20 right answers in a row."
+    },
+    "speed": {
+      "name": "Lightning",
+      "desc": "Answer a question correctly in under 2 seconds."
+    },
+    "timeattack_15": {
+      "name": "Beat the clock",
+      "desc": "Get 15 right in a Time attack game."
+    },
+    "survival_15": {
+      "name": "Survivor",
+      "desc": "Get 15 right in Survival."
+    },
+    "survival_30": {
+      "name": "Indestructible",
+      "desc": "Get 30 right in Survival."
+    },
+    "expert_7": {
+      "name": "True expert",
+      "desc": "Get 7 right in Expert mode."
+    },
+    "marathon_done": {
+      "name": "Marathoner",
+      "desc": "Finish a 50-question Marathon."
+    },
+    "marathon_40": {
+      "name": "Elite runner",
+      "desc": "Get 40 right in a Marathon."
+    },
+    "daily_first": {
+      "name": "Daily date",
+      "desc": "Complete your first daily challenge."
+    },
+    "daily_7": {
+      "name": "Perfect week",
+      "desc": "Complete the daily challenge 7 days in a row."
+    },
+    "days_7": {
+      "name": "Consistency",
+      "desc": "Play 7 days in a row."
+    },
+    "days_30": {
+      "name": "Discipline",
+      "desc": "Play 30 days in a row."
+    },
+    "all_categories": {
+      "name": "All-rounder",
+      "desc": "Answer questions from all 8 categories."
+    },
+    "first_medal": {
+      "name": "First medal",
+      "desc": "Earn a bronze medal in any category."
+    },
+    "gold_medal": {
+      "name": "Master",
+      "desc": "Earn a gold medal in a category."
+    },
+    "level_5": {
+      "name": "Level 5",
+      "desc": "Reach level 5."
+    },
+    "level_10": {
+      "name": "Level 10",
+      "desc": "Reach level 10."
+    },
+    "level_25": {
+      "name": "Level 25",
+      "desc": "Reach level 25."
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "edit": "Edit profile",
+    "xpToNext": "{a} / {b} XP to level {n}",
+    "summary": "Summary",
+    "games": "Games",
+    "accuracy": "Accuracy",
+    "bestScore": "Best score",
+    "bestStreak": "Best streak",
+    "dayStreak": "Days in a row",
+    "answered": "Answered",
+    "timePlayed": "Time played",
+    "byCategory": "By category",
+    "byMode": "Records by mode",
+    "customize": "Customize",
+    "leaderboard": "Local rankings",
+    "settings": "Settings",
+    "minutes": "{n} min",
+    "hours": "{h} h {m} min"
+  },
+  "customize": {
+    "title": "Customize",
+    "avatars": "Avatars",
+    "frames": "Frames",
+    "themes": "Colour themes",
+    "badges": "Badges",
+    "badgesHint": "Each award unlocks a badge to show next to your name.",
+    "noBadge": "None",
+    "buyTitle": "Unlock {name}?",
+    "buyBody": "It costs {n} coins. You have {have}.",
+    "notEnough": "You need {n} more coins",
+    "needLevel": "Available at level {n}",
+    "unlocked": "{name} unlocked",
+    "eventOnly": "Event",
+    "eventOnlyLong": "This frame can only be won by completing its weekly event."
+  },
+  "avatar": {
+    "planet": "Planet",
+    "moon": "Moon",
+    "wave": "Wave",
+    "leaf": "Leaf",
+    "flame": "Flame",
+    "bolt": "Bolt",
+    "mountain": "Mountain",
+    "atom": "Atom",
+    "eye": "Gaze",
+    "diamond": "Diamond",
+    "star": "Star",
+    "crown": "Crown"
+  },
+  "frame": {
+    "basic": "Basic",
+    "silver": "Silver",
+    "gold": "Gold",
+    "aurora": "Aurora",
+    "ember": "Ember",
+    "event": "{cat} frame"
+  },
+  "theme": {
+    "violet": "Violet",
+    "ocean": "Ocean",
+    "emerald": "Emerald",
+    "ruby": "Ruby",
+    "aurora": "Aurora",
+    "gold": "Gold"
+  },
+  "settings": {
+    "title": "Settings",
+    "player": "Player",
+    "name": "Name",
+    "save": "Save",
+    "saved": "Saved",
+    "game": "Game",
+    "sound": "Sound",
+    "reduceMotion": "Reduce motion",
+    "language": "Language",
+    "data": "Data",
+    "dataInfo": "Your progress is only saved on this iPhone. If you clear Safari's data or remove the app, it will be lost.",
+    "reset": "Erase all progress",
+    "resetTitle": "Erase all progress?",
+    "resetBody": "You'll lose your level, coins, awards, statistics and unlocks. This can't be undone.",
+    "resetOk": "Erase everything",
+    "resetDone": "Progress erased",
+    "about": "About",
+    "version": "Version {v}",
+    "questionsCount": "{n} questions in the bank",
+    "install": "Install on iPhone",
+    "installSteps": "In Safari tap the Share button and choose “Add to Home Screen”. QuizMaster will open full screen and work offline."
+  },
+  "powerups": {
+    "title": "Power-ups",
+    "fifty": "50/50",
+    "time": "+10 s",
+    "skip": "Skip",
+    "fiftyDesc": "Removes two wrong answers.",
+    "timeDesc": "Ten more seconds for the question.",
+    "skipDesc": "Swaps the question for another with no penalty.",
+    "none": "You have none of this power-up left. Buy more in Customize.",
+    "notHere": "Power-ups can't be used in this mode.",
+    "have": "You have {n}",
+    "bought": "Power-up bought",
+    "full": "You already have the maximum ({n})",
+    "shopHint": "Use them during games. The daily challenge gives you one every day."
+  },
+  "duel": {
+    "title": "Duel on one phone",
+    "intro": "Each player answers the same 10 questions in turns. Pass the phone when it's time.",
+    "player1": "Player 1",
+    "player2": "Player 2",
+    "start": "Start the duel",
+    "namesMissing": "Type both names",
+    "handoffTitle": "{name}'s turn",
+    "handoffBody": "{prev} scored {score} points. Pass the phone to {name} without peeking at the answers.",
+    "handoffGo": "I'm ready",
+    "winner": "{name} wins!",
+    "tie": "It's a tie!",
+    "points": "{n} pts",
+    "correct": "{n}/10 correct",
+    "rematch": "Rematch",
+    "home": "Back to home",
+    "noRewards": "Duels don't count towards your statistics or give rewards."
+  },
+  "challenge": {
+    "title": "Challenge by link",
+    "intro": "Play 10 questions. When you finish you can send a link by WhatsApp or message, and your rival will play exactly the same questions.",
+    "start": "Start my game",
+    "incoming": "{name} challenges you",
+    "incomingScore": "They scored {score} points ({correct}/10). Can you beat it?",
+    "accept": "Accept the challenge",
+    "shareText": "I challenge you on QuizMaster! I scored {score} points ({correct}/10). Can you beat it?",
+    "copied": "Link copied. Paste it into WhatsApp or a message.",
+    "invalid": "This challenge link isn't valid."
+  },
+  "event": {
+    "title": "Weekly event",
+    "kicker": "This week's event",
+    "name": "{cat} week",
+    "desc": "Complete the three goals before Sunday to win coins and the exclusive {cat} frame.",
+    "endsIn": "Ends in {d} d {h} h",
+    "goals": {
+      "games": "Finish {n} {cat} games",
+      "correct": "Answer {n} {cat} questions correctly",
+      "streak": "A streak of {n} in a {cat} game"
+    },
+    "goalsShort": {
+      "games": "games",
+      "correct": "correct answers",
+      "streak": "streak"
+    },
+    "bonus": "Final prize: this exclusive {cat} frame and {n} extra coins.",
+    "complete": "Event complete! The frame is yours: put it on in Customize.",
+    "completeShort": "Completed!",
+    "progress": "{a} of {b} goals",
+    "play": "Play {cat}"
+  }
+}

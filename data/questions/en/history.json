@@ -1,0 +1,1372 @@
+{
+ "category": "history",
+ "lang": "en",
+ "version": 1,
+ "questions": [
+  {
+   "id": "his-001",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which year did Christopher Columbus reach the Americas?",
+   "answers": [
+    "1500",
+    "1492",
+    "1488",
+    "1519"
+   ],
+   "correct": 1,
+   "explanation": "Columbus landed on 12 October 1492 on an island in the Bahamas that he named San Salvador."
+  },
+  {
+   "id": "his-002",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which civilisation built the pyramids of Giza?",
+   "answers": [
+    "The Egyptians",
+    "The Maya",
+    "The Romans",
+    "The Persians"
+   ],
+   "correct": 0,
+   "explanation": "The Giza pyramids were built about 4,500 years ago as tombs for the pharaohs Khufu, Khafre and Menkaure."
+  },
+  {
+   "id": "his-003",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which year did the Berlin Wall fall?",
+   "answers": [
+    "1989",
+    "1991",
+    "1985",
+    "1975"
+   ],
+   "correct": 0,
+   "explanation": "The Wall fell on 9 November 1989. Germany was reunified less than a year later, in October 1990."
+  },
+  {
+   "id": "his-004",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who was the first human to walk on the Moon?",
+   "answers": [
+    "Buzz Aldrin",
+    "Yuri Gagarin",
+    "Michael Collins",
+    "Neil Armstrong"
+   ],
+   "correct": 3,
+   "explanation": "Neil Armstrong set foot on the Moon on 20 July 1969 during the Apollo 11 mission. Gagarin was the first human in space."
+  },
+  {
+   "id": "his-005",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What were the kings of ancient Egypt called?",
+   "answers": [
+    "Tsars",
+    "Sultans",
+    "Pharaohs",
+    "Shoguns"
+   ],
+   "correct": 2,
+   "explanation": "Pharaohs were considered intermediaries between the gods and the Egyptian people."
+  },
+  {
+   "id": "his-006",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which year did the Second World War end?",
+   "answers": [
+    "1945",
+    "1944",
+    "1939",
+    "1950"
+   ],
+   "correct": 0,
+   "explanation": "The war ended in 1945: Germany surrendered in May and Japan in September."
+  },
+  {
+   "id": "his-007",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which people built the citadel of Machu Picchu?",
+   "answers": [
+    "The Incas",
+    "The Aztecs",
+    "The Maya",
+    "The Olmecs"
+   ],
+   "correct": 0,
+   "explanation": "Machu Picchu was built by the Incas in the 15th century in the Andes of Peru."
+  },
+  {
+   "id": "his-008",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which year did the French Revolution begin?",
+   "answers": [
+    "1776",
+    "1815",
+    "1789",
+    "1848"
+   ],
+   "correct": 2,
+   "explanation": "The storming of the Bastille, on 14 July 1789, is the symbol of the start of the French Revolution."
+  },
+  {
+   "id": "his-009",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which famous ocean liner sank in 1912 after hitting an iceberg?",
+   "answers": [
+    "Lusitania",
+    "Bismarck",
+    "Mayflower",
+    "Titanic"
+   ],
+   "correct": 3,
+   "explanation": "The Titanic sank on its maiden voyage, between Southampton and New York. More than 1,500 people died."
+  },
+  {
+   "id": "his-010",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country gave the Statue of Liberty to the United States?",
+   "answers": [
+    "France",
+    "United Kingdom",
+    "Spain",
+    "Italy"
+   ],
+   "correct": 0,
+   "explanation": "France gave it to mark the centenary of American independence. It was unveiled in New York in 1886."
+  },
+  {
+   "id": "his-011",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Nordic people sailed in ships called longships?",
+   "answers": [
+    "The Celts",
+    "The Vikings",
+    "The Visigoths",
+    "The Huns"
+   ],
+   "correct": 1,
+   "explanation": "The Vikings of Scandinavia sailed their ships to places as far away as Greenland and North America."
+  },
+  {
+   "id": "his-012",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which huge structure was built in China for protection against northern peoples?",
+   "answers": [
+    "The Great Wall",
+    "Hadrian's Wall",
+    "The Forbidden City",
+    "The Grand Canal"
+   ],
+   "correct": 0,
+   "explanation": "The Great Wall was built and rebuilt over centuries; most of what survives dates from the Ming dynasty."
+  },
+  {
+   "id": "his-013",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which year did the Spanish Civil War begin?",
+   "answers": [
+    "1936",
+    "1931",
+    "1939",
+    "1923"
+   ],
+   "correct": 0,
+   "explanation": "The Civil War began in July 1936 with a military coup against the Second Republic and ended in 1939."
+  },
+  {
+   "id": "his-014",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Indian leader championed non-violent resistance to British rule?",
+   "answers": [
+    "Mahatma Gandhi",
+    "Jawaharlal Nehru",
+    "Nelson Mandela",
+    "Simón Bolívar"
+   ],
+   "correct": 0,
+   "explanation": "Gandhi led peaceful campaigns such as the Salt March (1930). India became independent in 1947."
+  },
+  {
+   "id": "his-015",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which ancient Greek city was democracy born?",
+   "answers": [
+    "Sparta",
+    "Athens",
+    "Corinth",
+    "Thebes"
+   ],
+   "correct": 1,
+   "explanation": "In Athens, around 508 BC, the reforms of Cleisthenes gave citizens a voice in the assembly."
+  },
+  {
+   "id": "his-016",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who was the first president of the United States?",
+   "answers": [
+    "Abraham Lincoln",
+    "Thomas Jefferson",
+    "George Washington",
+    "John Adams"
+   ],
+   "correct": 2,
+   "explanation": "George Washington governed from 1789 to 1797. The country's capital bears his name."
+  },
+  {
+   "id": "his-017",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What happened in New York on 11 September 2001?",
+   "answers": [
+    "The fall of the Berlin Wall",
+    "The Moon landing",
+    "The end of the Cold War",
+    "The attacks on the Twin Towers"
+   ],
+   "correct": 3,
+   "explanation": "That day, attacks using hijacked planes destroyed the Twin Towers of the World Trade Center."
+  },
+  {
+   "id": "his-018",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who was the first emperor of Rome?",
+   "answers": [
+    "Julius Caesar",
+    "Nero",
+    "Caligula",
+    "Augustus"
+   ],
+   "correct": 3,
+   "explanation": "Octavian received the title of Augustus in 27 BC. Julius Caesar was a dictator, but never emperor."
+  },
+  {
+   "id": "his-019",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which monarchs completed the conquest of the kingdom of Granada in 1492?",
+   "answers": [
+    "Charles I and Philip II",
+    "Alfonso X the Wise",
+    "The Catholic Monarchs",
+    "James I and Peter III"
+   ],
+   "correct": 2,
+   "explanation": "Isabella of Castile and Ferdinand of Aragon entered Granada on 2 January 1492, ending the last Muslim kingdom in the peninsula."
+  },
+  {
+   "id": "his-020",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which navigator completed the first voyage around the world in 1522 after Magellan's death?",
+   "answers": [
+    "Juan Sebastián Elcano",
+    "Vasco da Gama",
+    "Amerigo Vespucci",
+    "Francis Drake"
+   ],
+   "correct": 0,
+   "explanation": "Elcano returned to Sanlúcar de Barrameda aboard the Victoria with only 18 survivors of the expedition."
+  },
+  {
+   "id": "his-021",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which year was Spain's current Constitution approved?",
+   "answers": [
+    "1975",
+    "1982",
+    "1931",
+    "1978"
+   ],
+   "correct": 3,
+   "explanation": "The Constitution was approved by referendum on 6 December 1978, now a national holiday."
+  },
+  {
+   "id": "his-022",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which 1805 naval battle pitted the British fleet against the Franco-Spanish fleet?",
+   "answers": [
+    "Lepanto",
+    "Trafalgar",
+    "Waterloo",
+    "Austerlitz"
+   ],
+   "correct": 1,
+   "explanation": "At Trafalgar, off Cádiz, Admiral Nelson's British fleet won, although he died in the battle."
+  },
+  {
+   "id": "his-023",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "At which battle was Napoleon finally defeated in 1815?",
+   "answers": [
+    "Austerlitz",
+    "Trafalgar",
+    "Waterloo",
+    "Leipzig"
+   ],
+   "correct": 2,
+   "explanation": "After Waterloo, in present-day Belgium, Napoleon was exiled to the island of Saint Helena, where he died in 1821."
+  },
+  {
+   "id": "his-024",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which people founded the city of Tenochtitlan, on which Mexico City stands?",
+   "answers": [
+    "The Maya",
+    "The Incas",
+    "The Toltecs",
+    "The Mexica (Aztecs)"
+   ],
+   "correct": 3,
+   "explanation": "The Mexica founded Tenochtitlan in 1325 on an islet in Lake Texcoco."
+  },
+  {
+   "id": "his-025",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who led the Soviet Union during the Second World War?",
+   "answers": [
+    "Vladimir Lenin",
+    "Nikita Khrushchev",
+    "Leon Trotsky",
+    "Joseph Stalin"
+   ],
+   "correct": 3,
+   "explanation": "Stalin ruled the USSR from the late 1920s until his death in 1953. Lenin had died in 1924."
+  },
+  {
+   "id": "his-026",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which year was the independence of the United States declared?",
+   "answers": [
+    "1789",
+    "1783",
+    "1812",
+    "1776"
+   ],
+   "correct": 3,
+   "explanation": "The Declaration of Independence was adopted on 4 July 1776, now a national holiday in the United States."
+  },
+  {
+   "id": "his-027",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which king of France was guillotined in 1793?",
+   "answers": [
+    "Louis XIV",
+    "Louis XV",
+    "Charles X",
+    "Louis XVI"
+   ],
+   "correct": 3,
+   "explanation": "Louis XVI was executed in January 1793; his wife, Marie Antoinette, was executed in October that same year."
+  },
+  {
+   "id": "his-028",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who founded the Mongol Empire in the early 13th century?",
+   "answers": [
+    "Kublai Khan",
+    "Tamerlane",
+    "Attila",
+    "Genghis Khan"
+   ],
+   "correct": 3,
+   "explanation": "Genghis Khan united the Mongol tribes in 1206. His successors extended the empire from Korea to Eastern Europe."
+  },
+  {
+   "id": "his-029",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which people entered the Iberian Peninsula in the year 711?",
+   "answers": [
+    "The Muslims",
+    "The Visigoths",
+    "The Vikings",
+    "The Carthaginians"
+   ],
+   "correct": 0,
+   "explanation": "Muslim troops crossed the strait in 711 and within a few years controlled almost the whole peninsula: al-Andalus had begun."
+  },
+  {
+   "id": "his-030",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What was the rivalry between the United States and the USSR after the Second World War called?",
+   "answers": [
+    "Korean War",
+    "Six-Day War",
+    "Cold War",
+    "Vietnam War"
+   ],
+   "correct": 2,
+   "explanation": "The Cold War lasted from 1947 until the dissolution of the USSR in 1991, without direct military conflict between the two powers."
+  },
+  {
+   "id": "his-031",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who was South Africa's first black president?",
+   "answers": [
+    "Desmond Tutu",
+    "Thabo Mbeki",
+    "Nelson Mandela",
+    "Jacob Zuma"
+   ],
+   "correct": 2,
+   "explanation": "Nelson Mandela spent 27 years in prison and was elected president in 1994, after the end of apartheid."
+  },
+  {
+   "id": "his-032",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which invention by Johannes Gutenberg, around 1450, revolutionised the spread of knowledge?",
+   "answers": [
+    "The telescope",
+    "The compass",
+    "The movable-type printing press",
+    "Paper"
+   ],
+   "correct": 2,
+   "explanation": "Gutenberg's press made it possible to produce books much faster and more cheaply than copying them by hand."
+  },
+  {
+   "id": "his-033",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What was the capital of the Byzantine Empire?",
+   "answers": [
+    "Rome",
+    "Constantinople",
+    "Athens",
+    "Alexandria"
+   ],
+   "correct": 1,
+   "explanation": "Constantinople, now Istanbul, was founded by Emperor Constantine in 330 on the site of ancient Byzantium."
+  },
+  {
+   "id": "his-034",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which year did the Ottomans conquer Constantinople?",
+   "answers": [
+    "1492",
+    "1204",
+    "1517",
+    "1453"
+   ],
+   "correct": 3,
+   "explanation": "The fall of Constantinople in 1453 ended the Byzantine Empire and is often used to mark the end of the Middle Ages."
+  },
+  {
+   "id": "his-035",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which pharaoh's almost intact tomb was discovered in the Valley of the Kings in 1922?",
+   "answers": [
+    "Ramesses II",
+    "Khufu",
+    "Tutankhamun",
+    "Akhenaten"
+   ],
+   "correct": 2,
+   "explanation": "Howard Carter discovered Tutankhamun's tomb, with thousands of objects, including his famous gold mask."
+  },
+  {
+   "id": "his-036",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which 1494 treaty divided the lands yet to be discovered between Castile and Portugal?",
+   "answers": [
+    "Treaty of Tordesillas",
+    "Treaty of Utrecht",
+    "Peace of Westphalia",
+    "Treaty of Versailles"
+   ],
+   "correct": 0,
+   "explanation": "The Treaty of Tordesillas set a line 370 leagues west of Cape Verde. That is why Portuguese is spoken in Brazil."
+  },
+  {
+   "id": "his-037",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which king of Castile was known as \"the Wise\"?",
+   "answers": [
+    "Ferdinand III",
+    "Alfonso X",
+    "Sancho IV",
+    "Peter I"
+   ],
+   "correct": 1,
+   "explanation": "Alfonso X promoted the Toledo School of Translators and works such as the Siete Partidas and the Cantigas de Santa María."
+  },
+  {
+   "id": "his-038",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which year was the Battle of Lepanto fought?",
+   "answers": [
+    "1571",
+    "1588",
+    "1492",
+    "1648"
+   ],
+   "correct": 0,
+   "explanation": "At Lepanto, the Holy League defeated the Ottoman fleet. Miguel de Cervantes took part and was wounded in his left hand."
+  },
+  {
+   "id": "his-039",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which 1919 treaty ended the war between the Allies and Germany after the First World War?",
+   "answers": [
+    "Treaty of Tordesillas",
+    "Treaty of Versailles",
+    "Treaty of Utrecht",
+    "Peace of Westphalia"
+   ],
+   "correct": 1,
+   "explanation": "The Treaty of Versailles imposed harsh terms on Germany, such as territorial losses and the payment of reparations."
+  },
+  {
+   "id": "his-040",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who was the last tsar of Russia?",
+   "answers": [
+    "Nicholas II",
+    "Alexander III",
+    "Peter the Great",
+    "Ivan the Terrible"
+   ],
+   "correct": 0,
+   "explanation": "Nicholas II abdicated in 1917 during the Russian Revolution and was executed with his family in 1918."
+  },
+  {
+   "id": "his-041",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which civilisation developed cuneiform writing?",
+   "answers": [
+    "The Sumerians",
+    "The Egyptians",
+    "The Phoenicians",
+    "The Greeks"
+   ],
+   "correct": 0,
+   "explanation": "The Sumerians of Mesopotamia wrote more than 5,000 years ago with a stylus on clay tablets."
+  },
+  {
+   "id": "his-042",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Carthaginian general crossed the Alps with elephants to attack Rome?",
+   "answers": [
+    "Hamilcar Barca",
+    "Hannibal",
+    "Hasdrubal",
+    "Scipio"
+   ],
+   "correct": 1,
+   "explanation": "Hannibal crossed the Alps in 218 BC, during the Second Punic War. Scipio was the Roman general who finally defeated him."
+  },
+  {
+   "id": "his-043",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which year was Julius Caesar assassinated?",
+   "answers": [
+    "44 BC",
+    "27 BC",
+    "AD 14",
+    "AD 79"
+   ],
+   "correct": 0,
+   "explanation": "Julius Caesar was stabbed in the Senate on the Ides of March, 15 March 44 BC."
+  },
+  {
+   "id": "his-044",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which war pitted England against France between 1337 and 1453?",
+   "answers": [
+    "Thirty Years' War",
+    "Seven Years' War",
+    "Wars of the Roses",
+    "Hundred Years' War"
+   ],
+   "correct": 3,
+   "explanation": "Despite its name, the Hundred Years' War lasted 116 years. Joan of Arc stood out in it."
+  },
+  {
+   "id": "his-045",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which US president signed the Emancipation Proclamation in 1863?",
+   "answers": [
+    "Abraham Lincoln",
+    "George Washington",
+    "Ulysses S. Grant",
+    "Thomas Jefferson"
+   ],
+   "correct": 0,
+   "explanation": "Lincoln signed the proclamation during the Civil War. Slavery was abolished nationwide by the Thirteenth Amendment in 1865."
+  },
+  {
+   "id": "his-046",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What was the capital of the Nasrid kingdom, the last Muslim kingdom in the Iberian Peninsula?",
+   "answers": [
+    "Córdoba",
+    "Seville",
+    "Granada",
+    "Toledo"
+   ],
+   "correct": 2,
+   "explanation": "The Nasrids ruled Granada from 1238 to 1492 and built most of the Alhambra."
+  },
+  {
+   "id": "his-047",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Mesopotamian city was famous for its legendary hanging gardens?",
+   "answers": [
+    "Nineveh",
+    "Ur",
+    "Babylon",
+    "Persepolis"
+   ],
+   "correct": 2,
+   "explanation": "The Hanging Gardens of Babylon are one of the Seven Wonders of the Ancient World, although no remains have been found to confirm them."
+  },
+  {
+   "id": "his-048",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Spanish conquistador defeated the Inca Empire?",
+   "answers": [
+    "Hernán Cortés",
+    "Francisco Pizarro",
+    "Diego de Almagro",
+    "Pedro de Valdivia"
+   ],
+   "correct": 1,
+   "explanation": "Pizarro captured the Inca emperor Atahualpa at Cajamarca in 1532. Hernán Cortés conquered the Aztec Empire."
+  },
+  {
+   "id": "his-049",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which country was the first to give women the vote in national elections, in 1893?",
+   "answers": [
+    "Finland",
+    "United Kingdom",
+    "New Zealand",
+    "United States"
+   ],
+   "correct": 2,
+   "explanation": "New Zealand approved women's suffrage in 1893. In Spain women voted for the first time in 1933."
+  },
+  {
+   "id": "his-050",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who was the last Visigothic king before the Muslims arrived in 711?",
+   "answers": [
+    "Reccared",
+    "Roderic",
+    "Liuvigild",
+    "Wamba"
+   ],
+   "correct": 1,
+   "explanation": "King Roderic died or disappeared at the Battle of Guadalete, in 711."
+  },
+  {
+   "id": "his-051",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which civilisation built the Colosseum in Rome?",
+   "answers": [
+    "The Greeks",
+    "The Romans",
+    "The Egyptians",
+    "The Etruscans"
+   ],
+   "correct": 1,
+   "explanation": "The Colosseum opened in the year 80 and could hold about 50,000 spectators."
+  },
+  {
+   "id": "his-052",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which queen of Egypt is famous for her relationships with Julius Caesar and Mark Antony?",
+   "answers": [
+    "Nefertiti",
+    "Cleopatra",
+    "Hatshepsut",
+    "Isis"
+   ],
+   "correct": 1,
+   "explanation": "Cleopatra VII was the last ruler of Ptolemaic Egypt. She died in 30 BC."
+  },
+  {
+   "id": "his-053",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which century did Napoleon Bonaparte live?",
+   "answers": [
+    "In the 16th century",
+    "Between the 18th and 19th centuries",
+    "In the 20th century",
+    "In the 15th century"
+   ],
+   "correct": 1,
+   "explanation": "Napoleon was born in 1769 and died in 1821, so he lived across the 18th and 19th centuries."
+  },
+  {
+   "id": "his-054",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country launched the first artificial satellite, Sputnik, in 1957?",
+   "answers": [
+    "United States",
+    "The Soviet Union",
+    "United Kingdom",
+    "China"
+   ],
+   "correct": 1,
+   "explanation": "Sputnik 1 started the space race between the USSR and the United States."
+  },
+  {
+   "id": "his-055",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which famous 15th-century French leader is known as \"the Maid of Orléans\"?",
+   "answers": [
+    "Marie Antoinette",
+    "Joan of Arc",
+    "Catherine de' Medici",
+    "Eleanor of Aquitaine"
+   ],
+   "correct": 1,
+   "explanation": "Joan of Arc helped lift the siege of Orléans in 1429, during the Hundred Years' War."
+  },
+  {
+   "id": "his-056",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which great war began in 1914?",
+   "answers": [
+    "The Second World War",
+    "The First World War",
+    "The Crimean War",
+    "The Korean War"
+   ],
+   "correct": 1,
+   "explanation": "The First World War began after the assassination of Archduke Franz Ferdinand in Sarajevo and ended in 1918."
+  },
+  {
+   "id": "his-057",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What were the Japanese warriors who followed the bushido code called?",
+   "answers": [
+    "Ninjas",
+    "Samurai",
+    "Shoguns",
+    "Geishas"
+   ],
+   "correct": 1,
+   "explanation": "The samurai were the warrior class of feudal Japan; the shogun was the supreme military leader."
+  },
+  {
+   "id": "his-058",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Italian scientist was put on trial for arguing that the Earth goes round the Sun?",
+   "answers": [
+    "Leonardo da Vinci",
+    "Giordano Bruno",
+    "Galileo Galilei",
+    "Marco Polo"
+   ],
+   "correct": 2,
+   "explanation": "Galileo was condemned by the Inquisition in 1633 and spent his last years under house arrest."
+  },
+  {
+   "id": "his-059",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Venetian traveller described his journey to Kublai Khan's China?",
+   "answers": [
+    "Christopher Columbus",
+    "Ibn Battuta",
+    "Vasco da Gama",
+    "Marco Polo"
+   ],
+   "correct": 3,
+   "explanation": "Marco Polo's book, written around 1298, made the riches of Asia known in Europe."
+  },
+  {
+   "id": "his-060",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which city is the Acropolis with the Parthenon?",
+   "answers": [
+    "Athens",
+    "Rome",
+    "Sparta",
+    "Istanbul"
+   ],
+   "correct": 0,
+   "explanation": "The Parthenon was built in the 5th century BC in honour of the goddess Athena."
+  },
+  {
+   "id": "his-061",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which American leader gave the \"I have a dream\" speech in 1963?",
+   "answers": [
+    "Martin Luther King",
+    "Malcolm X",
+    "John F. Kennedy",
+    "Barack Obama"
+   ],
+   "correct": 0,
+   "explanation": "Martin Luther King gave it at the March on Washington, in support of civil rights."
+  },
+  {
+   "id": "his-062",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which US president was assassinated in Dallas in 1963?",
+   "answers": [
+    "Abraham Lincoln",
+    "Richard Nixon",
+    "John F. Kennedy",
+    "Franklin D. Roosevelt"
+   ],
+   "correct": 2,
+   "explanation": "John F. Kennedy was assassinated on 22 November 1963 while riding through the city in an open-top car."
+  },
+  {
+   "id": "his-063",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which currency started circulating in Spain in 2002?",
+   "answers": [
+    "The peseta",
+    "The euro",
+    "The ecu",
+    "The real"
+   ],
+   "correct": 1,
+   "explanation": "Euro notes and coins replaced the peseta on 1 January 2002."
+  },
+  {
+   "id": "his-064",
+   "category": "history",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which empire had its capital in Cusco?",
+   "answers": [
+    "The Aztec",
+    "The Maya",
+    "The Ottoman",
+    "The Inca"
+   ],
+   "correct": 3,
+   "explanation": "Cusco, in the Andes of Peru, was the capital of the Inca Empire, which stretched from Ecuador to Chile."
+  },
+  {
+   "id": "his-065",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which queen ruled the United Kingdom for more than 63 years in the 19th century?",
+   "answers": [
+    "Victoria",
+    "Elizabeth I",
+    "Anne",
+    "Mary II"
+   ],
+   "correct": 0,
+   "explanation": "Victoria reigned from 1837 to 1901. Her record was only beaten by Elizabeth II, who reigned for 70 years."
+  },
+  {
+   "id": "his-066",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which year did the Allies land in Normandy?",
+   "answers": [
+    "1942",
+    "1945",
+    "1940",
+    "1944"
+   ],
+   "correct": 3,
+   "explanation": "D-Day, 6 June 1944, was the largest amphibious operation in history."
+  },
+  {
+   "id": "his-067",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which king of Spain abdicated in 2014 in favour of his son Felipe?",
+   "answers": [
+    "Alfonso XIII",
+    "Philip V",
+    "Charles IV",
+    "Juan Carlos I"
+   ],
+   "correct": 3,
+   "explanation": "Juan Carlos I reigned from 1975 until his abdication in June 2014."
+  },
+  {
+   "id": "his-068",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which city was destroyed by the eruption of Vesuvius in the year 79?",
+   "answers": [
+    "Pompeii",
+    "Rome",
+    "Carthage",
+    "Troy"
+   ],
+   "correct": 0,
+   "explanation": "The ash buried Pompeii and preserved it so well that its streets, houses and paintings can be seen today."
+  },
+  {
+   "id": "his-069",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which revolution began in Britain in the late 18th century with the steam engine?",
+   "answers": [
+    "The Industrial Revolution",
+    "The French Revolution",
+    "The Russian Revolution",
+    "The Glorious Revolution"
+   ],
+   "correct": 0,
+   "explanation": "The Industrial Revolution transformed production with factories, steam engines and railways."
+  },
+  {
+   "id": "his-070",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Spanish conquistador defeated the Aztec Empire?",
+   "answers": [
+    "Francisco Pizarro",
+    "Hernán Cortés",
+    "Vasco Núñez de Balboa",
+    "Hernando de Soto"
+   ],
+   "correct": 1,
+   "explanation": "Cortés took Tenochtitlan in 1521 with the help of thousands of indigenous allies, such as the Tlaxcalans."
+  },
+  {
+   "id": "his-071",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which war pitted the North against the South of the United States between 1861 and 1865?",
+   "answers": [
+    "The War of Independence",
+    "The Civil War",
+    "The War of 1812",
+    "The Spanish-American War"
+   ],
+   "correct": 1,
+   "explanation": "The North's victory ended slavery throughout the country."
+  },
+  {
+   "id": "his-072",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which dynasty of pharaohs built the pyramids of Giza?",
+   "answers": [
+    "The 18th Dynasty",
+    "The Ptolemaic dynasty",
+    "The 4th Dynasty",
+    "The 1st Dynasty"
+   ],
+   "correct": 2,
+   "explanation": "Khufu, Khafre and Menkaure belonged to the 4th Dynasty, in the Old Kingdom, about 4,500 years ago."
+  },
+  {
+   "id": "his-073",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which French king was known as \"the Sun King\"?",
+   "answers": [
+    "Louis XVI",
+    "Francis I",
+    "Henry IV",
+    "Louis XIV"
+   ],
+   "correct": 3,
+   "explanation": "Louis XIV reigned for 72 years, from 1643 to 1715, and had the Palace of Versailles built."
+  },
+  {
+   "id": "his-074",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Roman emperor divided the empire and founded Constantinople?",
+   "answers": [
+    "Trajan",
+    "Hadrian",
+    "Constantine",
+    "Diocletian"
+   ],
+   "correct": 2,
+   "explanation": "Constantine refounded Byzantium as Constantinople in the year 330. He was also the first Christian emperor."
+  },
+  {
+   "id": "his-075",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which year did humans reach the Moon?",
+   "answers": [
+    "1965",
+    "1972",
+    "1961",
+    "1969"
+   ],
+   "correct": 3,
+   "explanation": "The Apollo 11 mission landed on 20 July 1969. The last crewed mission, Apollo 17, was in 1972."
+  },
+  {
+   "id": "his-076",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which ancient people built Stonehenge?",
+   "answers": [
+    "The Romans",
+    "Neolithic inhabitants of Britain",
+    "The Vikings",
+    "Iron Age Celts"
+   ],
+   "correct": 1,
+   "explanation": "Stonehenge was built in stages between roughly 3000 and 1500 BC, long before the Romans arrived."
+  },
+  {
+   "id": "his-077",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country was ruled by Emperor Hirohito during the Second World War?",
+   "answers": [
+    "China",
+    "Germany",
+    "Korea",
+    "Japan"
+   ],
+   "correct": 3,
+   "explanation": "Hirohito reigned from 1926 to 1989. He announced Japan's surrender on the radio in August 1945."
+  },
+  {
+   "id": "his-078",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Count of Barcelona is considered the founder of the dynasty that united Aragon and Catalonia?",
+   "answers": [
+    "Ramon Berenguer IV",
+    "Wilfred the Hairy",
+    "James I",
+    "Peter the Great"
+   ],
+   "correct": 0,
+   "explanation": "Ramon Berenguer IV married Petronilla of Aragon; their son Alfonso II reigned over both territories."
+  },
+  {
+   "id": "his-079",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which king conquered Mallorca in 1229?",
+   "answers": [
+    "Peter III",
+    "Alfonso V",
+    "James I",
+    "Ferdinand the Catholic"
+   ],
+   "correct": 2,
+   "explanation": "James I the Conqueror took Mallorca in 1229 and later the kingdom of Valencia, in 1238."
+  },
+  {
+   "id": "his-080",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which 1713 treaty ended the War of the Spanish Succession?",
+   "answers": [
+    "Treaty of the Pyrenees",
+    "Peace of Westphalia",
+    "Treaty of Utrecht",
+    "Treaty of Vienna"
+   ],
+   "correct": 2,
+   "explanation": "With the Treaty of Utrecht, Philip V was recognised as king and Spain ceded Gibraltar and Menorca to Great Britain."
+  },
+  {
+   "id": "his-081",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which date does Catalonia's National Day (the Diada) commemorate?",
+   "answers": [
+    "23 April 1714",
+    "24 June 1640",
+    "6 October 1934",
+    "11 September 1714"
+   ],
+   "correct": 3,
+   "explanation": "The Diada remembers the fall of Barcelona to the Bourbon troops on 11 September 1714."
+  },
+  {
+   "id": "his-082",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which pharaoh promoted the worship of a single god, Aten?",
+   "answers": [
+    "Ramesses II",
+    "Tutankhamun",
+    "Akhenaten",
+    "Khufu"
+   ],
+   "correct": 2,
+   "explanation": "Akhenaten moved the capital to Amarna. After his death the old gods were restored."
+  },
+  {
+   "id": "his-083",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Babylonian law code, from around 1750 BC, is one of the oldest surviving?",
+   "answers": [
+    "The Twelve Tables",
+    "The Code of Justinian",
+    "The Code of Hammurabi",
+    "The Napoleonic Code"
+   ],
+   "correct": 2,
+   "explanation": "The Code of Hammurabi is carved on a basalt stele now on display in the Louvre Museum."
+  },
+  {
+   "id": "his-084",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which 1212 battle was decisive in the Reconquista?",
+   "answers": [
+    "Covadonga",
+    "Las Navas de Tolosa",
+    "Guadalete",
+    "Sagrajas"
+   ],
+   "correct": 1,
+   "explanation": "At Las Navas de Tolosa, the Christian kingdoms of Castile, Aragon and Navarre defeated the Almohads."
+  },
+  {
+   "id": "his-085",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which chancellor unified Germany in 1871?",
+   "answers": [
+    "Wilhelm II",
+    "Klemens von Metternich",
+    "Otto von Bismarck",
+    "Frederick the Great"
+   ],
+   "correct": 2,
+   "explanation": "Bismarck, the \"Iron Chancellor\", unified the German states under Prussian leadership after three wars."
+  },
+  {
+   "id": "his-086",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Mesoamerican civilisation built Chichén Itzá?",
+   "answers": [
+    "The Aztecs",
+    "The Maya",
+    "The Olmecs",
+    "The Incas"
+   ],
+   "correct": 1,
+   "explanation": "Chichén Itzá, on the Yucatán Peninsula, was a great Maya city. Its pyramid of Kukulkan is famous."
+  },
+  {
+   "id": "his-087",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which year was the Second Spanish Republic proclaimed?",
+   "answers": [
+    "1923",
+    "1936",
+    "1873",
+    "1931"
+   ],
+   "correct": 3,
+   "explanation": "The Second Republic was proclaimed on 14 April 1931. The First Republic was in 1873."
+  },
+  {
+   "id": "his-088",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Norwegian explorer was the first to reach the South Pole, in 1911?",
+   "answers": [
+    "Roald Amundsen",
+    "Robert Scott",
+    "Ernest Shackleton",
+    "Fridtjof Nansen"
+   ],
+   "correct": 0,
+   "explanation": "Amundsen arrived on 14 December 1911, about five weeks before the British explorer Robert Scott."
+  },
+  {
+   "id": "his-089",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Iberian kingdom was incorporated into the Crown of Castile after being conquered in 1512?",
+   "answers": [
+    "Portugal",
+    "Granada",
+    "León",
+    "Navarre"
+   ],
+   "correct": 3,
+   "explanation": "Ferdinand the Catholic occupied the kingdom of Navarre in 1512, and in 1515 it was incorporated into the Crown of Castile."
+  },
+  {
+   "id": "his-090",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which people defeated Rome at the Battle of Adrianople in 378?",
+   "answers": [
+    "The Goths",
+    "The Persians",
+    "The Huns",
+    "The Vandals"
+   ],
+   "correct": 0,
+   "explanation": "At Adrianople the Goths defeated the Roman army and killed Emperor Valens."
+  },
+  {
+   "id": "his-091",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which city was the scientist Marie Curie born?",
+   "answers": [
+    "Paris",
+    "Warsaw",
+    "Kraków",
+    "Vienna"
+   ],
+   "correct": 1,
+   "explanation": "Marie Curie was born in Warsaw in 1867 as Maria Skłodowska and moved to Paris to study at the Sorbonne."
+  }
+ ]
+}

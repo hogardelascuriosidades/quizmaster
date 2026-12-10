@@ -1,0 +1,1342 @@
+{
+ "category": "film",
+ "lang": "en",
+ "version": 1,
+ "questions": [
+  {
+   "id": "cin-001",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who directed the film \"Jurassic Park\" (1993)?",
+   "answers": [
+    "James Cameron",
+    "George Lucas",
+    "Steven Spielberg",
+    "Ridley Scott"
+   ],
+   "correct": 2,
+   "explanation": "Steven Spielberg adapted Michael Crichton's novel and revolutionised special effects with computer-generated dinosaurs."
+  },
+  {
+   "id": "cin-002",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the young wizard in the saga written by J. K. Rowling?",
+   "answers": [
+    "Percy Jackson",
+    "Harry Potter",
+    "Frodo Baggins",
+    "Eragon"
+   ],
+   "correct": 1,
+   "explanation": "Harry Potter is the hero of seven novels and eight films released between 2001 and 2011."
+  },
+  {
+   "id": "cin-003",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which 1997 film tells the story of the sinking of a famous ocean liner?",
+   "answers": [
+    "Poseidon",
+    "Titanic",
+    "The Abyss",
+    "Waterworld"
+   ],
+   "correct": 1,
+   "explanation": "James Cameron's \"Titanic\" is inspired by the real 1912 shipwreck and was for years the highest-grossing film in history."
+  },
+  {
+   "id": "cin-004",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the toy cowboy who stars in \"Toy Story\"?",
+   "answers": [
+    "Buzz Lightyear",
+    "Woody",
+    "Jessie",
+    "Andy"
+   ],
+   "correct": 1,
+   "explanation": "Woody is Andy's favourite cowboy. Buzz Lightyear is the astronaut who arrives to compete with him."
+  },
+  {
+   "id": "cin-005",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which city is the Oscars ceremony held?",
+   "answers": [
+    "Los Angeles",
+    "New York",
+    "Cannes",
+    "Venice"
+   ],
+   "correct": 0,
+   "explanation": "The Oscars are presented in Los Angeles, in Hollywood, the traditional home of the American film industry."
+  },
+  {
+   "id": "cin-006",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which film saga does Darth Vader belong to?",
+   "answers": [
+    "Star Trek",
+    "Alien",
+    "Dune",
+    "Star Wars"
+   ],
+   "correct": 3,
+   "explanation": "Darth Vader is the great villain of the original Star Wars trilogy, started by George Lucas in 1977."
+  },
+  {
+   "id": "cin-007",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What animal is Simba, the hero of \"The Lion King\"?",
+   "answers": [
+    "A lion",
+    "A tiger",
+    "A cheetah",
+    "A leopard"
+   ],
+   "correct": 0,
+   "explanation": "Simba is a lion cub who must reclaim the throne of the savannah after the death of his father, Mufasa."
+  },
+  {
+   "id": "cin-008",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the yellow family in the animated series created by Matt Groening?",
+   "answers": [
+    "The Simpsons",
+    "Family Guy's Griffins",
+    "The Flintstones",
+    "The Jetsons"
+   ],
+   "correct": 0,
+   "explanation": "\"The Simpsons\" has aired since 1989 and is the American animated series with the most seasons."
+  },
+  {
+   "id": "cin-009",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which superhero is secretly the millionaire Bruce Wayne?",
+   "answers": [
+    "Batman",
+    "Superman",
+    "Iron Man",
+    "Spider-Man"
+   ],
+   "correct": 0,
+   "explanation": "Bruce Wayne becomes Batman after his parents are murdered. Iron Man is Tony Stark."
+  },
+  {
+   "id": "cin-010",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which actor played Captain Jack Sparrow in \"Pirates of the Caribbean\"?",
+   "answers": [
+    "Orlando Bloom",
+    "Johnny Depp",
+    "Brad Pitt",
+    "Leonardo DiCaprio"
+   ],
+   "correct": 1,
+   "explanation": "Johnny Depp was nominated for an Oscar for playing Jack Sparrow in the saga's first film, from 2003."
+  },
+  {
+   "id": "cin-011",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In \"The Matrix\", what colour is the pill Neo takes to learn the truth?",
+   "answers": [
+    "Blue",
+    "Green",
+    "White",
+    "Red"
+   ],
+   "correct": 3,
+   "explanation": "Morpheus offers Neo a blue pill to stay in the illusion or a red one to discover reality. Neo chooses the red one."
+  },
+  {
+   "id": "cin-012",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which country was the film director Pedro Almodóvar born?",
+   "answers": [
+    "Spain",
+    "Mexico",
+    "Argentina",
+    "Italy"
+   ],
+   "correct": 0,
+   "explanation": "Pedro Almodóvar was born in Calzada de Calatrava (Ciudad Real) and has won two Oscars."
+  },
+  {
+   "id": "cin-013",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the green ogre who lives in a swamp in the 2001 DreamWorks film?",
+   "answers": [
+    "Grinch",
+    "Shrek",
+    "Hulk",
+    "Yoda"
+   ],
+   "correct": 1,
+   "explanation": "\"Shrek\" won the first Oscar for Best Animated Feature, awarded for the first time in 2002."
+  },
+  {
+   "id": "cin-014",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the little Pixar robot that cleans up an abandoned Earth?",
+   "answers": [
+    "EVE",
+    "WALL·E",
+    "R2-D2",
+    "Baymax"
+   ],
+   "correct": 1,
+   "explanation": "WALL·E is a trash-compacting robot who falls in love with EVE, an explorer robot, in the 2008 film."
+  },
+  {
+   "id": "cin-015",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which famous fictional detective lives at 221B Baker Street, London?",
+   "answers": [
+    "Hercule Poirot",
+    "Philip Marlowe",
+    "Sherlock Holmes",
+    "Miss Marple"
+   ],
+   "correct": 2,
+   "explanation": "Sherlock Holmes, created by Arthur Conan Doyle, is one of the most adapted characters in film and television."
+  },
+  {
+   "id": "cin-016",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which Disney film are the sisters Elsa and Anna the heroines?",
+   "answers": [
+    "Tangled",
+    "Frozen",
+    "Brave",
+    "Moana"
+   ],
+   "correct": 1,
+   "explanation": "\"Frozen\" (2013) is loosely inspired by Hans Christian Andersen's tale \"The Snow Queen\"."
+  },
+  {
+   "id": "cin-017",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which British secret agent is known by the number 007?",
+   "answers": [
+    "Jason Bourne",
+    "Ethan Hunt",
+    "Jack Ryan",
+    "James Bond"
+   ],
+   "correct": 3,
+   "explanation": "James Bond was created by the writer Ian Fleming in 1953 and reached the cinema in 1962 with \"Dr. No\"."
+  },
+  {
+   "id": "cin-018",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many Oscars did the film \"Titanic\" win?",
+   "answers": [
+    "9",
+    "11",
+    "12",
+    "14"
+   ],
+   "correct": 1,
+   "explanation": "\"Titanic\" won 11 Oscars, a record it shares with \"Ben-Hur\" and \"The Lord of the Rings: The Return of the King\"."
+  },
+  {
+   "id": "cin-019",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who directed the film \"Pulp Fiction\" (1994)?",
+   "answers": [
+    "Martin Scorsese",
+    "Quentin Tarantino",
+    "Guy Ritchie",
+    "Robert Rodriguez"
+   ],
+   "correct": 1,
+   "explanation": "\"Pulp Fiction\" won the Palme d'Or at Cannes and the Oscar for Best Original Screenplay."
+  },
+  {
+   "id": "cin-020",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which TV series is set in the Seven Kingdoms of Westeros?",
+   "answers": [
+    "Game of Thrones",
+    "The Witcher",
+    "Vikings",
+    "The Rings of Power"
+   ],
+   "correct": 0,
+   "explanation": "\"Game of Thrones\", based on George R. R. Martin's novels, aired on HBO between 2011 and 2019."
+  },
+  {
+   "id": "cin-021",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which actor played Vito Corleone in \"The Godfather\" (1972)?",
+   "answers": [
+    "Marlon Brando",
+    "Al Pacino",
+    "Robert De Niro",
+    "James Caan"
+   ],
+   "correct": 0,
+   "explanation": "Marlon Brando won the Oscar for that role. Robert De Niro played the young Vito in \"The Godfather Part II\"."
+  },
+  {
+   "id": "cin-022",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which city is the series \"Friends\" set?",
+   "answers": [
+    "Los Angeles",
+    "Chicago",
+    "Boston",
+    "New York"
+   ],
+   "correct": 3,
+   "explanation": "The six friends live in Manhattan and meet at the Central Perk café. The series aired between 1994 and 2004."
+  },
+  {
+   "id": "cin-023",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of the chemistry teacher who stars in \"Breaking Bad\"?",
+   "answers": [
+    "Jesse Pinkman",
+    "Saul Goodman",
+    "Walter White",
+    "Hank Schrader"
+   ],
+   "correct": 2,
+   "explanation": "Bryan Cranston played Walter White, a teacher who becomes a methamphetamine maker."
+  },
+  {
+   "id": "cin-024",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Spanish director won the Oscar for Best Foreign Language Film with \"The Sea Inside\"?",
+   "answers": [
+    "Alejandro Amenábar",
+    "Pedro Almodóvar",
+    "Fernando Trueba",
+    "J. A. Bayona"
+   ],
+   "correct": 0,
+   "explanation": "\"The Sea Inside\" (2004), starring Javier Bardem, won the Oscar at the 2005 ceremony."
+  },
+  {
+   "id": "cin-025",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which film saga is the hobbit Frodo Baggins the hero?",
+   "answers": [
+    "The Lord of the Rings",
+    "The Chronicles of Narnia",
+    "Harry Potter",
+    "The NeverEnding Story"
+   ],
+   "correct": 0,
+   "explanation": "Peter Jackson directed \"The Lord of the Rings\" trilogy, based on J. R. R. Tolkien's work, between 2001 and 2003."
+  },
+  {
+   "id": "cin-026",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who directed \"Psycho\" (1960)?",
+   "answers": [
+    "Alfred Hitchcock",
+    "Stanley Kubrick",
+    "Orson Welles",
+    "Billy Wilder"
+   ],
+   "correct": 0,
+   "explanation": "Alfred Hitchcock, nicknamed \"the Master of Suspense\", filmed the famous shower scene in \"Psycho\"."
+  },
+  {
+   "id": "cin-027",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which 1939 film do Dorothy and her dog Toto travel along a yellow brick road?",
+   "answers": [
+    "Gone with the Wind",
+    "Alice in Wonderland",
+    "The Wizard of Oz",
+    "Peter Pan"
+   ],
+   "correct": 2,
+   "explanation": "\"The Wizard of Oz\", starring Judy Garland, is one of the great classics of musical cinema."
+  },
+  {
+   "id": "cin-028",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What was Walt Disney's first animated feature film?",
+   "answers": [
+    "Pinocchio",
+    "Fantasia",
+    "Bambi",
+    "Snow White and the Seven Dwarfs"
+   ],
+   "correct": 3,
+   "explanation": "\"Snow White and the Seven Dwarfs\" was released in 1937 and was Disney's first animated feature."
+  },
+  {
+   "id": "cin-029",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which actress played Holly Golightly in \"Breakfast at Tiffany's\"?",
+   "answers": [
+    "Marilyn Monroe",
+    "Audrey Hepburn",
+    "Grace Kelly",
+    "Elizabeth Taylor"
+   ],
+   "correct": 1,
+   "explanation": "Audrey Hepburn starred in this 1961 film, based on a novella by Truman Capote."
+  },
+  {
+   "id": "cin-030",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which year was the first \"Star Wars\" film released?",
+   "answers": [
+    "1980",
+    "1977",
+    "1975",
+    "1983"
+   ],
+   "correct": 1,
+   "explanation": "\"Star Wars\" was released in 1977. It was later retitled \"Episode IV: A New Hope\"."
+  },
+  {
+   "id": "cin-031",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which composer wrote the music for \"Jaws\" and \"Star Wars\"?",
+   "answers": [
+    "Hans Zimmer",
+    "Ennio Morricone",
+    "John Williams",
+    "Howard Shore"
+   ],
+   "correct": 2,
+   "explanation": "John Williams is one of the most Oscar-nominated people in history."
+  },
+  {
+   "id": "cin-032",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of the little clownfish whose father searches for him in a 2003 Pixar film?",
+   "answers": [
+    "Dory",
+    "Nemo",
+    "Marlin",
+    "Gill"
+   ],
+   "correct": 1,
+   "explanation": "In \"Finding Nemo\", Marlin crosses the ocean to find his son Nemo with Dory's help."
+  },
+  {
+   "id": "cin-033",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which HBO series follows mobster Tony and his family in New Jersey?",
+   "answers": [
+    "The Sopranos",
+    "Boardwalk Empire",
+    "The Wire",
+    "Peaky Blinders"
+   ],
+   "correct": 0,
+   "explanation": "\"The Sopranos\" aired between 1999 and 2007 and is considered one of the best series ever made."
+  },
+  {
+   "id": "cin-034",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which actor starred in \"Forrest Gump\" (1994)?",
+   "answers": [
+    "Kevin Costner",
+    "Robin Williams",
+    "Tom Hanks",
+    "Tom Cruise"
+   ],
+   "correct": 2,
+   "explanation": "With \"Forrest Gump\" Tom Hanks won his second Best Actor Oscar in a row, after \"Philadelphia\"."
+  },
+  {
+   "id": "cin-035",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which film festival awards the Palme d'Or?",
+   "answers": [
+    "Venice Film Festival",
+    "Cannes Film Festival",
+    "Berlin Film Festival",
+    "San Sebastián Film Festival"
+   ],
+   "correct": 1,
+   "explanation": "The Palme d'Or is Cannes' top prize. Venice awards the Golden Lion, Berlin the Golden Bear and San Sebastián the Golden Shell."
+  },
+  {
+   "id": "cin-036",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which film won the first Best Picture Oscar, at the 1929 ceremony?",
+   "answers": [
+    "Sunrise",
+    "The Jazz Singer",
+    "Wings",
+    "Metropolis"
+   ],
+   "correct": 2,
+   "explanation": "\"Wings\" (1927), a film about First World War pilots, was the first winner of the top award."
+  },
+  {
+   "id": "cin-037",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Orson Welles film revolves around the mystery of the word \"Rosebud\"?",
+   "answers": [
+    "The Third Man",
+    "Citizen Kane",
+    "Touch of Evil",
+    "The Lady from Shanghai"
+   ],
+   "correct": 1,
+   "explanation": "\"Citizen Kane\" (1941) was Welles's first feature film and often appears on lists of the greatest films ever made."
+  },
+  {
+   "id": "cin-038",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Japanese director made \"Seven Samurai\" (1954)?",
+   "answers": [
+    "Akira Kurosawa",
+    "Yasujirō Ozu",
+    "Hayao Miyazaki",
+    "Kenji Mizoguchi"
+   ],
+   "correct": 0,
+   "explanation": "Akira Kurosawa influenced Western cinema: \"Seven Samurai\" inspired the western \"The Magnificent Seven\"."
+  },
+  {
+   "id": "cin-039",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Studio Ghibli film won the Oscar for Best Animated Feature in 2003?",
+   "answers": [
+    "Princess Mononoke",
+    "My Neighbor Totoro",
+    "Spirited Away",
+    "Howl's Moving Castle"
+   ],
+   "correct": 2,
+   "explanation": "Hayao Miyazaki's \"Spirited Away\" also won the Golden Bear in Berlin in 2002."
+  },
+  {
+   "id": "cin-040",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Luis Buñuel film won the Oscar for Best Foreign Language Film in 1973?",
+   "answers": [
+    "Viridiana",
+    "Belle de Jour",
+    "The Discreet Charm of the Bourgeoisie",
+    "Un Chien Andalou"
+   ],
+   "correct": 2,
+   "explanation": "Buñuel shot this satire in France, which submitted it to the Oscars. \"Viridiana\" had won the Palme d'Or in 1961."
+  },
+  {
+   "id": "cin-041",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who was the first woman to win the Oscar for Best Director?",
+   "answers": [
+    "Jane Campion",
+    "Kathryn Bigelow",
+    "Sofia Coppola",
+    "Chloé Zhao"
+   ],
+   "correct": 1,
+   "explanation": "Kathryn Bigelow won it in 2010 for \"The Hurt Locker\", a film about bomb disposal experts in the Iraq War."
+  },
+  {
+   "id": "cin-042",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the name of the hotel where \"The Shining\" (1980) takes place?",
+   "answers": [
+    "The Overlook Hotel",
+    "Bates Motel",
+    "Hotel Cecil",
+    "The Grand Budapest Hotel"
+   ],
+   "correct": 0,
+   "explanation": "In Stanley Kubrick's film, based on Stephen King's novel, Jack Torrance looks after the isolated Overlook Hotel in winter."
+  },
+  {
+   "id": "cin-043",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Spanish actor won the Oscar for Best Supporting Actor for \"No Country for Old Men\"?",
+   "answers": [
+    "Antonio Banderas",
+    "Javier Bardem",
+    "Eduardo Noriega",
+    "Jordi Mollà"
+   ],
+   "correct": 1,
+   "explanation": "Javier Bardem played the chilling Anton Chigurh and in 2008 became the first Spanish actor to win an acting Oscar."
+  },
+  {
+   "id": "cin-044",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which 1927 silent film, directed by Fritz Lang, shows a futuristic city and a robot?",
+   "answers": [
+    "Nosferatu",
+    "The Cabinet of Dr. Caligari",
+    "Metropolis",
+    "M"
+   ],
+   "correct": 2,
+   "explanation": "\"Metropolis\" is a masterpiece of German Expressionism and one of the first great science fiction films."
+  },
+  {
+   "id": "cin-045",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which British series, first aired in 1963, follows a time traveller who uses a blue police box?",
+   "answers": [
+    "Black Mirror",
+    "Red Dwarf",
+    "Star Trek",
+    "Doctor Who"
+   ],
+   "correct": 3,
+   "explanation": "\"Doctor Who\" is one of the longest-running science fiction series. The Doctor's ship is called the TARDIS."
+  },
+  {
+   "id": "cin-046",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which actress won four Best Actress Oscars between 1934 and 1982?",
+   "answers": [
+    "Meryl Streep",
+    "Katharine Hepburn",
+    "Bette Davis",
+    "Ingrid Bergman"
+   ],
+   "correct": 1,
+   "explanation": "Katharine Hepburn won for \"Morning Glory\", \"Guess Who's Coming to Dinner\", \"The Lion in Winter\" and \"On Golden Pond\"."
+  },
+  {
+   "id": "cin-047",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Christopher Nolan film takes place largely inside dreams?",
+   "answers": [
+    "Interstellar",
+    "Inception",
+    "Memento",
+    "Tenet"
+   ],
+   "correct": 1,
+   "explanation": "In \"Inception\" (2010) a team of thieves infiltrates dreams to steal or plant ideas."
+  },
+  {
+   "id": "cin-048",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which Stanley Kubrick film does the computer HAL 9000 appear?",
+   "answers": [
+    "A Clockwork Orange",
+    "2001: A Space Odyssey",
+    "The Shining",
+    "Dr. Strangelove"
+   ],
+   "correct": 1,
+   "explanation": "HAL 9000 controls the spaceship Discovery One in \"2001: A Space Odyssey\" (1968)."
+  },
+  {
+   "id": "cin-049",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What made \"Toy Story\" (1995) a pioneer?",
+   "answers": [
+    "It was the first animated film in colour",
+    "It was the first feature film made entirely by computer",
+    "It was Disney's first sound film",
+    "It was the first stereoscopic 3D film"
+   ],
+   "correct": 1,
+   "explanation": "Pixar took about four years to complete \"Toy Story\", the first fully computer-animated feature film."
+  },
+  {
+   "id": "cin-050",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Guillermo del Toro film won the Oscar for Best Picture in 2018?",
+   "answers": [
+    "Pan's Labyrinth",
+    "Pinocchio",
+    "Nightmare Alley",
+    "The Shape of Water"
+   ],
+   "correct": 3,
+   "explanation": "\"The Shape of Water\" won four Oscars, including Best Picture and Best Director."
+  },
+  {
+   "id": "cin-051",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the snowman in \"Frozen\"?",
+   "answers": [
+    "Sven",
+    "Olaf",
+    "Kristoff",
+    "Hans"
+   ],
+   "correct": 1,
+   "explanation": "Olaf is the snowman who dreams of summer. Sven is Kristoff's reindeer."
+  },
+  {
+   "id": "cin-052",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which superhero carries a shield with a star on it?",
+   "answers": [
+    "Thor",
+    "Iron Man",
+    "Captain America",
+    "Hulk"
+   ],
+   "correct": 2,
+   "explanation": "Captain America's shield is made of vibranium, a fictional metal from the Marvel universe."
+  },
+  {
+   "id": "cin-053",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What animal is Dumbo?",
+   "answers": [
+    "An elephant",
+    "A mouse",
+    "A deer",
+    "A dog"
+   ],
+   "correct": 0,
+   "explanation": "Dumbo is a baby elephant with huge ears who learns to fly. Disney released it in 1941."
+  },
+  {
+   "id": "cin-054",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Disney character loses a glass slipper?",
+   "answers": [
+    "Snow White",
+    "Cinderella",
+    "Aurora",
+    "Ariel"
+   ],
+   "correct": 1,
+   "explanation": "Cinderella loses the slipper as she flees the ball at midnight, and the prince uses it to find her."
+  },
+  {
+   "id": "cin-055",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of Elliott's alien friend in Spielberg's 1982 film?",
+   "answers": [
+    "Alf",
+    "Yoda",
+    "Stitch",
+    "E.T."
+   ],
+   "correct": 3,
+   "explanation": "\"E.T. the Extra-Terrestrial\" is famous for the scene of the bicycle flying in front of the Moon."
+  },
+  {
+   "id": "cin-056",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which city does Batman protect?",
+   "answers": [
+    "Metropolis",
+    "New York",
+    "Star City",
+    "Gotham"
+   ],
+   "correct": 3,
+   "explanation": "Batman watches over Gotham City. Metropolis is Superman's city."
+  },
+  {
+   "id": "cin-057",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which animated series does SpongeBob appear?",
+   "answers": [
+    "SpongeBob SquarePants",
+    "Adventure Time",
+    "Pokémon",
+    "Doraemon"
+   ],
+   "correct": 0,
+   "explanation": "SpongeBob lives in a pineapple under the sea, in Bikini Bottom, with his snail Gary."
+  },
+  {
+   "id": "cin-058",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which blue cat from the future helps Nobita?",
+   "answers": [
+    "Doraemon",
+    "Garfield",
+    "Tom",
+    "Sylvester"
+   ],
+   "correct": 0,
+   "explanation": "Doraemon is a robot cat who travels from the 22nd century and pulls gadgets out of his magic pocket."
+  },
+  {
+   "id": "cin-059",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Disney princess has a mermaid's tail?",
+   "answers": [
+    "Ariel",
+    "Belle",
+    "Mulan",
+    "Jasmine"
+   ],
+   "correct": 0,
+   "explanation": "Ariel is the heroine of \"The Little Mermaid\" (1989), based on a tale by Hans Christian Andersen."
+  },
+  {
+   "id": "cin-060",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which yellow characters with goggles work for Gru?",
+   "answers": [
+    "The Smurfs",
+    "The Minions",
+    "The Teletubbies",
+    "The Fraggles"
+   ],
+   "correct": 1,
+   "explanation": "The Minions appeared in \"Despicable Me\" (2010) and later got their own films."
+  },
+  {
+   "id": "cin-061",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which actor played Jack in \"Titanic\"?",
+   "answers": [
+    "Leonardo DiCaprio",
+    "Brad Pitt",
+    "Matt Damon",
+    "Tom Cruise"
+   ],
+   "correct": 0,
+   "explanation": "Leonardo DiCaprio starred in \"Titanic\" alongside Kate Winslet. He won his first Oscar in 2016 for \"The Revenant\"."
+  },
+  {
+   "id": "cin-062",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of the main villain in \"Harry Potter\"?",
+   "answers": [
+    "Lord Voldemort",
+    "Draco Malfoy",
+    "Severus Snape",
+    "Sauron"
+   ],
+   "correct": 0,
+   "explanation": "Voldemort, \"He Who Must Not Be Named\", was called Tom Riddle as a young man."
+  },
+  {
+   "id": "cin-063",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which Netflix series do some kids face the \"Upside Down\"?",
+   "answers": [
+    "Money Heist",
+    "Stranger Things",
+    "Elite",
+    "The Crown"
+   ],
+   "correct": 1,
+   "explanation": "\"Stranger Things\" is set in the 1980s in the fictional town of Hawkins, Indiana."
+  },
+  {
+   "id": "cin-064",
+   "category": "film",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Spanish series follows a gang of robbers wearing Dalí masks?",
+   "answers": [
+    "Elite",
+    "Locked Up",
+    "Money Heist",
+    "The Ministry of Time"
+   ],
+   "correct": 2,
+   "explanation": "\"Money Heist\" (\"La casa de papel\") became one of Netflix's most-watched non-English-language series."
+  },
+  {
+   "id": "cin-065",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who directed \"Titanic\" and \"Avatar\"?",
+   "answers": [
+    "Steven Spielberg",
+    "James Cameron",
+    "Peter Jackson",
+    "Ridley Scott"
+   ],
+   "correct": 1,
+   "explanation": "James Cameron directed two of the highest-grossing films in history: \"Avatar\" (2009) and \"Titanic\" (1997)."
+  },
+  {
+   "id": "cin-066",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which actor played the Joker in \"The Dark Knight\" (2008)?",
+   "answers": [
+    "Joaquin Phoenix",
+    "Jack Nicholson",
+    "Jared Leto",
+    "Heath Ledger"
+   ],
+   "correct": 3,
+   "explanation": "Heath Ledger won a posthumous Oscar for that role. Joaquin Phoenix won one in 2020 for \"Joker\"."
+  },
+  {
+   "id": "cin-067",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which South Korean film won the Oscar for Best Picture in 2020?",
+   "answers": [
+    "Oldboy",
+    "Train to Busan",
+    "Minari",
+    "Parasite"
+   ],
+   "correct": 3,
+   "explanation": "Bong Joon-ho's \"Parasite\" was the first non-English-language film to win Best Picture."
+  },
+  {
+   "id": "cin-068",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which saga does the character Katniss Everdeen appear?",
+   "answers": [
+    "Divergent",
+    "Twilight",
+    "The Maze Runner",
+    "The Hunger Games"
+   ],
+   "correct": 3,
+   "explanation": "Jennifer Lawrence played Katniss in the films based on Suzanne Collins's novels."
+  },
+  {
+   "id": "cin-069",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which famous comedy duo did Stan Laurel and Oliver Hardy form?",
+   "answers": [
+    "The Marx Brothers",
+    "Tip and Coll",
+    "Abbott and Costello",
+    "Laurel and Hardy"
+   ],
+   "correct": 3,
+   "explanation": "Laurel and Hardy made more than 100 films together between the 1920s and the 1950s."
+  },
+  {
+   "id": "cin-070",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which silent film comedian created the character of the Tramp?",
+   "answers": [
+    "Buster Keaton",
+    "Charles Chaplin",
+    "Harold Lloyd",
+    "Groucho Marx"
+   ],
+   "correct": 1,
+   "explanation": "The Tramp, with his bowler hat and cane, first appeared in 1914."
+  },
+  {
+   "id": "cin-071",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which 1985 film does Marty McFly travel through time in a DeLorean?",
+   "answers": [
+    "The Terminator",
+    "The Goonies",
+    "Gremlins",
+    "Back to the Future"
+   ],
+   "correct": 3,
+   "explanation": "In \"Back to the Future\", Marty travels to 1955 in the time machine invented by Doc Brown."
+  },
+  {
+   "id": "cin-072",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which actress starred in \"Pretty Woman\" (1990)?",
+   "answers": [
+    "Meg Ryan",
+    "Julia Roberts",
+    "Sandra Bullock",
+    "Michelle Pfeiffer"
+   ],
+   "correct": 1,
+   "explanation": "Julia Roberts co-starred with Richard Gere and was nominated for an Oscar for this role."
+  },
+  {
+   "id": "cin-073",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of Harry Potter's school of magic?",
+   "answers": [
+    "Beauxbatons",
+    "Durmstrang",
+    "Hogwarts",
+    "Narnia"
+   ],
+   "correct": 2,
+   "explanation": "Hogwarts has four houses: Gryffindor, Hufflepuff, Ravenclaw and Slytherin."
+  },
+  {
+   "id": "cin-074",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Pixar film takes place inside the mind of a girl called Riley?",
+   "answers": [
+    "Coco",
+    "Soul",
+    "Inside Out",
+    "Up"
+   ],
+   "correct": 2,
+   "explanation": "In \"Inside Out\" the emotions Joy, Sadness, Fear, Anger and Disgust run Riley's mind."
+  },
+  {
+   "id": "cin-075",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Pixar film is inspired by the Mexican Day of the Dead?",
+   "answers": [
+    "Encanto",
+    "Coco",
+    "Luca",
+    "Ratatouille"
+   ],
+   "correct": 1,
+   "explanation": "\"Coco\" (2017) tells the story of Miguel, a boy who dreams of being a musician. It won two Oscars."
+  },
+  {
+   "id": "cin-076",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Spanish director made \"The Impossible\" (2012), about the 2004 tsunami?",
+   "answers": [
+    "Alejandro Amenábar",
+    "Álex de la Iglesia",
+    "J. A. Bayona",
+    "Fernando León de Aranoa"
+   ],
+   "correct": 2,
+   "explanation": "Juan Antonio Bayona also directed \"The Orphanage\" and \"Society of the Snow\"."
+  },
+  {
+   "id": "cin-077",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which British series follows the Crawley family and their servants in the early 20th century?",
+   "answers": [
+    "Downton Abbey",
+    "The Crown",
+    "Peaky Blinders",
+    "Bridgerton"
+   ],
+   "correct": 0,
+   "explanation": "\"Downton Abbey\" aired between 2010 and 2015 and was later followed by several films."
+  },
+  {
+   "id": "cin-078",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which 1994 film tells of the friendship between two prisoners in Shawshank prison?",
+   "answers": [
+    "The Green Mile",
+    "Escape from Alcatraz",
+    "The Shawshank Redemption",
+    "Midnight Express"
+   ],
+   "correct": 2,
+   "explanation": "\"The Shawshank Redemption\", based on a Stephen King story, tops many audience lists of favourite films."
+  },
+  {
+   "id": "cin-079",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which actor has won three Oscars for Best Actor?",
+   "answers": [
+    "Jack Nicholson",
+    "Tom Hanks",
+    "Daniel Day-Lewis",
+    "Marlon Brando"
+   ],
+   "correct": 2,
+   "explanation": "Daniel Day-Lewis won them for \"My Left Foot\", \"There Will Be Blood\" and \"Lincoln\"."
+  },
+  {
+   "id": "cin-080",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Federico Fellini film shows the famous dip in the Trevi Fountain?",
+   "answers": [
+    "8½",
+    "Amarcord",
+    "La Strada",
+    "La Dolce Vita"
+   ],
+   "correct": 3,
+   "explanation": "In \"La Dolce Vita\" (1960), Anita Ekberg wades into the Trevi Fountain with Marcello Mastroianni."
+  },
+  {
+   "id": "cin-081",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which filmmaker directed \"Lawrence of Arabia\" (1962)?",
+   "answers": [
+    "John Ford",
+    "Stanley Kubrick",
+    "Akira Kurosawa",
+    "David Lean"
+   ],
+   "correct": 3,
+   "explanation": "David Lean won the Oscar for Best Director for \"Lawrence of Arabia\", partly filmed in Almería, Spain."
+  },
+  {
+   "id": "cin-082",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Pedro Almodóvar film won the Oscar for Best Original Screenplay in 2003?",
+   "answers": [
+    "All About My Mother",
+    "Volver",
+    "Pain and Glory",
+    "Talk to Her"
+   ],
+   "correct": 3,
+   "explanation": "\"Talk to Her\" won him the screenplay Oscar. \"All About My Mother\" had won Best Foreign Language Film in 2000."
+  },
+  {
+   "id": "cin-083",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which French brothers held the first paid public film screening in 1895?",
+   "answers": [
+    "The Pathé brothers",
+    "The Méliès brothers",
+    "The Lumière brothers",
+    "The Warner brothers"
+   ],
+   "correct": 2,
+   "explanation": "The Lumières screened their films in the Salon Indien of the Grand Café in Paris on 28 December 1895."
+  },
+  {
+   "id": "cin-084",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which French filmmaker made \"A Trip to the Moon\" (1902)?",
+   "answers": [
+    "Louis Lumière",
+    "Jean Renoir",
+    "Georges Méliès",
+    "Abel Gance"
+   ],
+   "correct": 2,
+   "explanation": "Méliès was a special effects pioneer. The image of the capsule stuck in the Moon's eye is iconic."
+  },
+  {
+   "id": "cin-085",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which 1927 film was the first feature-length talkie with synchronised dialogue?",
+   "answers": [
+    "Metropolis",
+    "The Jazz Singer",
+    "Sunrise",
+    "Wings"
+   ],
+   "correct": 1,
+   "explanation": "\"The Jazz Singer\", with Al Jolson, marked the start of sound cinema, although most of the film was still silent."
+  },
+  {
+   "id": "cin-086",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which actress holds the record for acting Oscar nominations?",
+   "answers": [
+    "Katharine Hepburn",
+    "Bette Davis",
+    "Meryl Streep",
+    "Cate Blanchett"
+   ],
+   "correct": 2,
+   "explanation": "Meryl Streep has 21 nominations and has won three Oscars."
+  },
+  {
+   "id": "cin-087",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Disney film was an initial flop but is now a classic combining classical music and animation?",
+   "answers": [
+    "Bambi",
+    "Fantasia",
+    "Pinocchio",
+    "Dumbo"
+   ],
+   "correct": 1,
+   "explanation": "\"Fantasia\" was released in 1940; it combines classical music pieces with animation and at first made little money."
+  },
+  {
+   "id": "cin-088",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which American director made \"Taxi Driver\" and \"Goodfellas\"?",
+   "answers": [
+    "Francis Ford Coppola",
+    "Brian De Palma",
+    "Sidney Lumet",
+    "Martin Scorsese"
+   ],
+   "correct": 3,
+   "explanation": "Scorsese worked with Robert De Niro on both. He won the Oscar for Best Director for \"The Departed\" (2006)."
+  },
+  {
+   "id": "cin-089",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Argentine film won the Oscar for Best Foreign Language Film in 2010?",
+   "answers": [
+    "Wild Tales",
+    "Nine Queens",
+    "The Official Story",
+    "The Secret in Their Eyes"
+   ],
+   "correct": 3,
+   "explanation": "Juan José Campanella's film was Argentina's second Oscar, after \"The Official Story\" (1986)."
+  }
+ ]
+}

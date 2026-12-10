@@ -1,7 +1,7 @@
 // QuizMaster — service worker: makes the app work offline after the first visit.
 // When any app file changes, bump VERSION so iPhones download the new files.
 
-const VERSION = 'qm-v1.5.0';
+const VERSION = 'qm-v1.6.0';
 
 const PRECACHE = [
   './',
@@ -51,6 +51,7 @@ const PRECACHE = [
   'js/ui/icons.js',
   'js/ui/parts.js',
   'i18n/ca.json',
+  'i18n/en.json',
   'i18n/es.json',
   'data/questions/ca/film.json',
   'data/questions/ca/general.json',
@@ -60,6 +61,14 @@ const PRECACHE = [
   'data/questions/ca/music.json',
   'data/questions/ca/science.json',
   'data/questions/ca/sports.json',
+  'data/questions/en/film.json',
+  'data/questions/en/general.json',
+  'data/questions/en/geography.json',
+  'data/questions/en/history.json',
+  'data/questions/en/math.json',
+  'data/questions/en/music.json',
+  'data/questions/en/science.json',
+  'data/questions/en/sports.json',
   'data/questions/es/film.json',
   'data/questions/es/general.json',
   'data/questions/es/geography.json',

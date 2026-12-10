@@ -1,0 +1,1357 @@
+{
+ "category": "music",
+ "lang": "en",
+ "version": 1,
+ "questions": [
+  {
+   "id": "mus-001",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which British band was made up of John, Paul, George and Ringo?",
+   "answers": [
+    "The Rolling Stones",
+    "Queen",
+    "The Who",
+    "The Beatles"
+   ],
+   "correct": 3,
+   "explanation": "The Beatles, from Liverpool, split up in 1970 and are still one of the best-selling bands in history."
+  },
+  {
+   "id": "mus-002",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many strings does a classical Spanish guitar have?",
+   "answers": [
+    "4",
+    "5",
+    "6",
+    "12"
+   ],
+   "correct": 2,
+   "explanation": "The classical guitar has six strings. Twelve-string guitars exist, but they are a different kind of instrument."
+  },
+  {
+   "id": "mus-003",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which German composer kept writing masterpieces after going deaf?",
+   "answers": [
+    "Johann Sebastian Bach",
+    "Johannes Brahms",
+    "Ludwig van Beethoven",
+    "Richard Wagner"
+   ],
+   "correct": 2,
+   "explanation": "Beethoven was almost completely deaf when he wrote his Ninth Symphony, premiered in 1824."
+  },
+  {
+   "id": "mus-004",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who is known as \"the King of Rock and Roll\"?",
+   "answers": [
+    "Chuck Berry",
+    "Elvis Presley",
+    "Little Richard",
+    "Jerry Lee Lewis"
+   ],
+   "correct": 1,
+   "explanation": "Elvis Presley popularised rock and roll in the 1950s with songs like \"Jailhouse Rock\"."
+  },
+  {
+   "id": "mus-005",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which family of instruments does the violin belong to?",
+   "answers": [
+    "Woodwind",
+    "Strings",
+    "Brass",
+    "Percussion"
+   ],
+   "correct": 1,
+   "explanation": "The violin is a bowed string instrument, like the viola, the cello and the double bass."
+  },
+  {
+   "id": "mus-006",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who was the lead singer of Queen?",
+   "answers": [
+    "Brian May",
+    "Mick Jagger",
+    "Freddie Mercury",
+    "David Bowie"
+   ],
+   "correct": 2,
+   "explanation": "Freddie Mercury was the voice of Queen and wrote songs like \"Bohemian Rhapsody\". Brian May was the guitarist."
+  },
+  {
+   "id": "mus-007",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many notes are in the scale do, re, mi, fa, sol, la, ti?",
+   "answers": [
+    "5",
+    "7",
+    "8",
+    "12"
+   ],
+   "correct": 1,
+   "explanation": "The diatonic scale has seven notes; after that, do repeats one octave higher."
+  },
+  {
+   "id": "mus-008",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which singer is known as \"the King of Pop\"?",
+   "answers": [
+    "Prince",
+    "Michael Jackson",
+    "Elton John",
+    "Justin Timberlake"
+   ],
+   "correct": 1,
+   "explanation": "Michael Jackson triumphed with albums like \"Thriller\" and popularised the famous dance move called the moonwalk."
+  },
+  {
+   "id": "mus-009",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which country was flamenco born?",
+   "answers": [
+    "Portugal",
+    "Mexico",
+    "Argentina",
+    "Spain"
+   ],
+   "correct": 3,
+   "explanation": "Flamenco was born in Andalusia, and in 2010 UNESCO declared it Intangible Cultural Heritage of Humanity."
+  },
+  {
+   "id": "mus-010",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which country was the tango born?",
+   "answers": [
+    "Argentina",
+    "Cuba",
+    "Spain",
+    "Brazil"
+   ],
+   "correct": 0,
+   "explanation": "Tango emerged in the late 19th century in the Río de la Plata region, in Buenos Aires and Montevideo."
+  },
+  {
+   "id": "mus-011",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which instrument has black and white keys?",
+   "answers": [
+    "The harp",
+    "The cello",
+    "The flute",
+    "The piano"
+   ],
+   "correct": 3,
+   "explanation": "On the piano, the white keys are the natural notes and the black keys are the sharps and flats."
+  },
+  {
+   "id": "mus-012",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Swedish band won Eurovision in 1974 with the song \"Waterloo\"?",
+   "answers": [
+    "Roxette",
+    "Ace of Base",
+    "Europe",
+    "ABBA"
+   ],
+   "correct": 3,
+   "explanation": "ABBA shot to worldwide fame with \"Waterloo\" and later triumphed with songs like \"Dancing Queen\"."
+  },
+  {
+   "id": "mus-013",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the set of drums and cymbals played by one musician in a rock band called?",
+   "answers": [
+    "Timpani",
+    "Drum kit",
+    "Xylophone",
+    "Tambourine"
+   ],
+   "correct": 1,
+   "explanation": "A drum kit usually includes a bass drum, snare, toms and cymbals, and it keeps the band's rhythm."
+  },
+  {
+   "id": "mus-014",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the highest female voice?",
+   "answers": [
+    "Contralto",
+    "Mezzo-soprano",
+    "Tenor",
+    "Soprano"
+   ],
+   "correct": 3,
+   "explanation": "From highest to lowest, female voices are soprano, mezzo-soprano and contralto. Tenor is a male voice."
+  },
+  {
+   "id": "mus-015",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Colombian singer performs \"Hips Don't Lie\"?",
+   "answers": [
+    "Karol G",
+    "Thalía",
+    "Shakira",
+    "Jennifer Lopez"
+   ],
+   "correct": 2,
+   "explanation": "Shakira, born in Barranquilla, released \"Hips Don't Lie\" in 2006 with Wyclef Jean."
+  },
+  {
+   "id": "mus-016",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which composer wrote \"The Four Seasons\"?",
+   "answers": [
+    "Antonio Vivaldi",
+    "Johann Sebastian Bach",
+    "Wolfgang Amadeus Mozart",
+    "George Frideric Handel"
+   ],
+   "correct": 0,
+   "explanation": "Vivaldi, a Venetian Baroque composer, published these four violin concertos in 1725."
+  },
+  {
+   "id": "mus-017",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which traditional instrument do Scotland and Galicia share?",
+   "answers": [
+    "The harp",
+    "The accordion",
+    "The violin",
+    "The bagpipes"
+   ],
+   "correct": 3,
+   "explanation": "The bagpipes, with their air bag and pipes, are a musical symbol of Scotland as well as Galicia and Asturias."
+  },
+  {
+   "id": "mus-018",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many keys does a standard modern piano have?",
+   "answers": [
+    "88",
+    "76",
+    "85",
+    "96"
+   ],
+   "correct": 0,
+   "explanation": "A standard piano has 88 keys: 52 white and 36 black, covering just over seven octaves."
+  },
+  {
+   "id": "mus-019",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which city was Wolfgang Amadeus Mozart born?",
+   "answers": [
+    "Vienna",
+    "Bonn",
+    "Prague",
+    "Salzburg"
+   ],
+   "correct": 3,
+   "explanation": "Mozart was born in Salzburg in 1756 and died in Vienna in 1791. Bonn is Beethoven's hometown."
+  },
+  {
+   "id": "mus-020",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is Michael Jackson's best-selling album?",
+   "answers": [
+    "Bad",
+    "Off the Wall",
+    "Dangerous",
+    "Thriller"
+   ],
+   "correct": 3,
+   "explanation": "\"Thriller\" (1982) is considered the best-selling album in music history."
+  },
+  {
+   "id": "mus-021",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Georges Bizet opera is set in Seville?",
+   "answers": [
+    "Aida",
+    "La traviata",
+    "Carmen",
+    "Tosca"
+   ],
+   "correct": 2,
+   "explanation": "\"Carmen\" (1875) tells the story of a cigarette girl from Seville and contains the famous habanera \"L'amour est un oiseau rebelle\"."
+  },
+  {
+   "id": "mus-022",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Spanish composer created the \"Concierto de Aranjuez\"?",
+   "answers": [
+    "Manuel de Falla",
+    "Isaac Albéniz",
+    "Joaquín Rodrigo",
+    "Enrique Granados"
+   ],
+   "correct": 2,
+   "explanation": "Joaquín Rodrigo composed this concerto for guitar and orchestra in 1939. Its second movement is world-famous."
+  },
+  {
+   "id": "mus-023",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which band recorded the album \"The Dark Side of the Moon\" (1973)?",
+   "answers": [
+    "Led Zeppelin",
+    "The Doors",
+    "Pink Floyd",
+    "Genesis"
+   ],
+   "correct": 2,
+   "explanation": "Pink Floyd's album spent more than 900 weeks on the US Billboard 200 chart."
+  },
+  {
+   "id": "mus-024",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which instrument did Paco de Lucía play?",
+   "answers": [
+    "The guitar",
+    "The piano",
+    "The bandurria",
+    "The violin"
+   ],
+   "correct": 0,
+   "explanation": "Paco de Lucía revolutionised flamenco guitar. His rumba \"Entre dos aguas\" (1973) was a big hit."
+  },
+  {
+   "id": "mus-025",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many lines does a musical staff have?",
+   "answers": [
+    "4",
+    "6",
+    "5",
+    "7"
+   ],
+   "correct": 2,
+   "explanation": "The staff (or pentagram, from Greek \"penta\", five) has five lines and four spaces where notes are written."
+  },
+  {
+   "id": "mus-026",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which jazz musician was known as \"Satchmo\"?",
+   "answers": [
+    "Miles Davis",
+    "Louis Armstrong",
+    "Duke Ellington",
+    "Dizzy Gillespie"
+   ],
+   "correct": 1,
+   "explanation": "Louis Armstrong, a trumpeter and singer from New Orleans, recorded hits like \"What a Wonderful World\"."
+  },
+  {
+   "id": "mus-027",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country is the band U2 from?",
+   "answers": [
+    "Ireland",
+    "United Kingdom",
+    "Australia",
+    "United States"
+   ],
+   "correct": 0,
+   "explanation": "U2 formed in Dublin in 1976. Their singer, Bono, is also known for his activism."
+  },
+  {
+   "id": "mus-028",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which composer wrote the ballet \"Swan Lake\"?",
+   "answers": [
+    "Pyotr Tchaikovsky",
+    "Nikolai Rimsky-Korsakov",
+    "Sergei Prokofiev",
+    "Igor Stravinsky"
+   ],
+   "correct": 0,
+   "explanation": "Tchaikovsky premiered \"Swan Lake\" in 1877. He also composed \"The Nutcracker\" and \"The Sleeping Beauty\"."
+  },
+  {
+   "id": "mus-029",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which music genre did Bob Marley popularise around the world?",
+   "answers": [
+    "Salsa",
+    "Reggae",
+    "Calypso",
+    "Bossa nova"
+   ],
+   "correct": 1,
+   "explanation": "Reggae was born in Jamaica in the late 1960s. Bob Marley brought it to an international audience."
+  },
+  {
+   "id": "mus-030",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What does the word \"forte\" mean on a score?",
+   "answers": [
+    "Play softly",
+    "Play fast",
+    "Play slowly",
+    "Play loudly"
+   ],
+   "correct": 3,
+   "explanation": "\"Forte\" (f) means loud in Italian. Its opposite is \"piano\" (p), which means soft."
+  },
+  {
+   "id": "mus-031",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which British singer released the album \"21\", featuring \"Rolling in the Deep\"?",
+   "answers": [
+    "Amy Winehouse",
+    "Duffy",
+    "Florence Welch",
+    "Adele"
+   ],
+   "correct": 3,
+   "explanation": "Adele's \"21\" (2011) won the Grammy for Album of the Year and was one of the best-selling records of its decade."
+  },
+  {
+   "id": "mus-032",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which instrument did Jimi Hendrix play?",
+   "answers": [
+    "Electric guitar",
+    "Bass",
+    "Drums",
+    "Keyboard"
+   ],
+   "correct": 0,
+   "explanation": "Jimi Hendrix is considered one of rock's most influential guitarists. He played a right-handed guitar flipped upside down."
+  },
+  {
+   "id": "mus-033",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which composer wrote the \"St Matthew Passion\"?",
+   "answers": [
+    "George Frideric Handel",
+    "Georg Philipp Telemann",
+    "Ludwig van Beethoven",
+    "Johann Sebastian Bach"
+   ],
+   "correct": 3,
+   "explanation": "Bach wrote this work for St Thomas Church in Leipzig. Mendelssohn revived it in 1829, almost a century later."
+  },
+  {
+   "id": "mus-034",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the lowest male voice?",
+   "answers": [
+    "Baritone",
+    "Tenor",
+    "Bass",
+    "Countertenor"
+   ],
+   "correct": 2,
+   "explanation": "From highest to lowest, the main male voices are tenor, baritone and bass."
+  },
+  {
+   "id": "mus-035",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Mick Jagger is the singer of which rock band?",
+   "answers": [
+    "The Beatles",
+    "The Kinks",
+    "The Who",
+    "The Rolling Stones"
+   ],
+   "correct": 3,
+   "explanation": "The Rolling Stones formed in London in 1962 and are one of the longest-running rock bands."
+  },
+  {
+   "id": "mus-036",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many symphonies did Beethoven complete?",
+   "answers": [
+    "7",
+    "9",
+    "10",
+    "41"
+   ],
+   "correct": 1,
+   "explanation": "Beethoven completed nine symphonies. The Ninth includes the \"Ode to Joy\", now the anthem of the European Union. Mozart wrote 41."
+  },
+  {
+   "id": "mus-037",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which composer from Cádiz wrote \"El amor brujo\"?",
+   "answers": [
+    "Isaac Albéniz",
+    "Enrique Granados",
+    "Manuel de Falla",
+    "Joaquín Turina"
+   ],
+   "correct": 2,
+   "explanation": "Manuel de Falla, born in Cádiz, composed \"El amor brujo\", which includes the famous \"Ritual Fire Dance\"."
+  },
+  {
+   "id": "mus-038",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Russian composer wrote \"The Rite of Spring\"?",
+   "answers": [
+    "Pyotr Tchaikovsky",
+    "Sergei Rachmaninoff",
+    "Dmitri Shostakovich",
+    "Igor Stravinsky"
+   ],
+   "correct": 3,
+   "explanation": "Its 1913 premiere in Paris caused a huge scandal because of its groundbreaking rhythm and choreography."
+  },
+  {
+   "id": "mus-039",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which instruments make up a classic string quartet?",
+   "answers": [
+    "Violin, viola, cello and double bass",
+    "Two violins and two cellos",
+    "Violin, guitar, viola and harp",
+    "Two violins, viola and cello"
+   ],
+   "correct": 3,
+   "explanation": "The string quartet, with two violins, viola and cello, became established with Haydn in the 18th century."
+  },
+  {
+   "id": "mus-040",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who composed the opera \"The Magic Flute\"?",
+   "answers": [
+    "Giuseppe Verdi",
+    "Richard Wagner",
+    "Wolfgang Amadeus Mozart",
+    "Gioachino Rossini"
+   ],
+   "correct": 2,
+   "explanation": "Mozart premiered it in Vienna in 1791, a few weeks before he died. It includes the Queen of the Night's aria."
+  },
+  {
+   "id": "mus-041",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which year was the Woodstock festival held?",
+   "answers": [
+    "1969",
+    "1967",
+    "1971",
+    "1965"
+   ],
+   "correct": 0,
+   "explanation": "Woodstock brought together hundreds of thousands of people in August 1969, with artists like Jimi Hendrix and Janis Joplin."
+  },
+  {
+   "id": "mus-042",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What interval is there from C up to G?",
+   "answers": [
+    "A perfect fourth",
+    "A major third",
+    "A perfect fifth",
+    "A major sixth"
+   ],
+   "correct": 2,
+   "explanation": "From C to G there are five notes counting both (C, D, E, F, G), so the interval is a fifth."
+  },
+  {
+   "id": "mus-043",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which instrument did the Belgian Adolphe Sax invent around 1840?",
+   "answers": [
+    "The clarinet",
+    "The tuba",
+    "The bassoon",
+    "The saxophone"
+   ],
+   "correct": 3,
+   "explanation": "Adolphe Sax patented the saxophone in 1846. Although it is made of metal, it belongs to the woodwind family because of its reed."
+  },
+  {
+   "id": "mus-044",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Italian composer wrote the operas \"Aida\" and \"La traviata\"?",
+   "answers": [
+    "Giuseppe Verdi",
+    "Giacomo Puccini",
+    "Gioachino Rossini",
+    "Gaetano Donizetti"
+   ],
+   "correct": 0,
+   "explanation": "Giuseppe Verdi is one of the great opera composers of the 19th century. \"Aida\" premiered in Cairo in 1871."
+  },
+  {
+   "id": "mus-045",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What was Freddie Mercury's real name?",
+   "answers": [
+    "Reginald Dwight",
+    "David Jones",
+    "Farrokh Bulsara",
+    "Gordon Sumner"
+   ],
+   "correct": 2,
+   "explanation": "Freddie Mercury was born in Zanzibar as Farrokh Bulsara. The other names are the real names of Elton John, David Bowie and Sting."
+  },
+  {
+   "id": "mus-046",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who composed the \"Boléro\" (1928)?",
+   "answers": [
+    "Claude Debussy",
+    "Erik Satie",
+    "Maurice Ravel",
+    "Georges Bizet"
+   ],
+   "correct": 2,
+   "explanation": "Ravel's \"Boléro\" repeats the same melody with a continuous crescendo for about 15 minutes."
+  },
+  {
+   "id": "mus-047",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What does singing \"a cappella\" mean?",
+   "answers": [
+    "Without instrumental accompaniment",
+    "With organ accompaniment",
+    "Very quietly",
+    "In two voices"
+   ],
+   "correct": 0,
+   "explanation": "The Italian expression means \"in the manner of the chapel\", where people traditionally sang without instruments."
+  },
+  {
+   "id": "mus-048",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many beats are in each bar of a piece written in 3/4?",
+   "answers": [
+    "4",
+    "2",
+    "3",
+    "6"
+   ],
+   "correct": 2,
+   "explanation": "In 3/4 each bar has three crotchet (quarter-note) beats. It is the typical time signature of the waltz."
+  },
+  {
+   "id": "mus-049",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Spanish band released the song \"Entre dos tierras\" in 1990?",
+   "answers": [
+    "Mecano",
+    "Los Secretos",
+    "Héroes del Silencio",
+    "Radio Futura"
+   ],
+   "correct": 2,
+   "explanation": "Héroes del Silencio, from Zaragoza, included \"Entre dos tierras\" on their album \"Senderos de traición\"."
+  },
+  {
+   "id": "mus-050",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which singer-songwriter released the album \"Mediterráneo\" in 1971?",
+   "answers": [
+    "Lluís Llach",
+    "Joaquín Sabina",
+    "Raimon",
+    "Joan Manuel Serrat"
+   ],
+   "correct": 3,
+   "explanation": "\"Mediterráneo\" is one of the best-known songs by Joan Manuel Serrat, a singer-songwriter born in Barcelona in 1943."
+  },
+  {
+   "id": "mus-051",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many musicians make up a trio?",
+   "answers": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "correct": 0,
+   "explanation": "A duo has two musicians, a trio three, a quartet four and a quintet five."
+  },
+  {
+   "id": "mus-052",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which instrument did Ludwig van Beethoven mainly play?",
+   "answers": [
+    "The violin",
+    "The piano",
+    "The flute",
+    "The trumpet"
+   ],
+   "correct": 1,
+   "explanation": "Beethoven was a virtuoso pianist and composed 32 piano sonatas."
+  },
+  {
+   "id": "mus-053",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which brass instrument has a slide?",
+   "answers": [
+    "The trombone",
+    "The trumpet",
+    "The tuba",
+    "The French horn"
+   ],
+   "correct": 0,
+   "explanation": "The slide trombone changes notes by lengthening or shortening the tube with the slide."
+  },
+  {
+   "id": "mus-054",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country is the singer Rosalía from?",
+   "answers": [
+    "Mexico",
+    "Spain",
+    "Argentina",
+    "Colombia"
+   ],
+   "correct": 1,
+   "explanation": "Rosalía was born in Sant Esteve Sesrovires (Barcelona) and became famous mixing flamenco and pop with \"El mal querer\"."
+  },
+  {
+   "id": "mus-055",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the little stick a conductor uses to lead an orchestra called?",
+   "answers": [
+    "Drumstick",
+    "Bow",
+    "Pick",
+    "Baton"
+   ],
+   "correct": 3,
+   "explanation": "The baton helps mark the beat. Drumsticks are for percussion and the bow is for string instruments."
+  },
+  {
+   "id": "mus-056",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which American singer released the album \"1989\" and went on \"The Eras Tour\"?",
+   "answers": [
+    "Katy Perry",
+    "Lady Gaga",
+    "Beyoncé",
+    "Taylor Swift"
+   ],
+   "correct": 3,
+   "explanation": "The Eras Tour (2023-2024) became the highest-grossing tour in history."
+  },
+  {
+   "id": "mus-057",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which instrument has 47 strings and pedals in its concert version?",
+   "answers": [
+    "The piano",
+    "The harp",
+    "The guitar",
+    "The lute"
+   ],
+   "correct": 1,
+   "explanation": "The concert pedal harp has 47 strings; the pedals change the tuning of the notes."
+  },
+  {
+   "id": "mus-058",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Caribbean music and dance has its roots in Cuba and New York?",
+   "answers": [
+    "Tango",
+    "Waltz",
+    "Salsa",
+    "Jota"
+   ],
+   "correct": 2,
+   "explanation": "Salsa became popular in New York in the 1960s and 70s, based on Cuban son and other Caribbean rhythms."
+  },
+  {
+   "id": "mus-059",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which British singer was known as \"the Thin White Duke\" and for his character Ziggy Stardust?",
+   "answers": [
+    "Elton John",
+    "David Bowie",
+    "Rod Stewart",
+    "Sting"
+   ],
+   "correct": 1,
+   "explanation": "David Bowie reinvented his image many times. Ziggy Stardust appeared in 1972."
+  },
+  {
+   "id": "mus-060",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which traditional Catalan dance is danced in a circle holding hands?",
+   "answers": [
+    "The jota",
+    "The sardana",
+    "The muiñeira",
+    "The chotis"
+   ],
+   "correct": 1,
+   "explanation": "The sardana is danced in a circle to the music of the cobla, a band with tenora, tible and flabiol."
+  },
+  {
+   "id": "mus-061",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many strings does a violin have?",
+   "answers": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "correct": 1,
+   "explanation": "The violin has four strings tuned to G, D, A and E."
+  },
+  {
+   "id": "mus-062",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which famous song contest is held every year between European countries?",
+   "answers": [
+    "Sanremo",
+    "Primavera Sound",
+    "Glastonbury",
+    "Eurovision"
+   ],
+   "correct": 3,
+   "explanation": "Eurovision has been held since 1956. Spain won it in 1968 and 1969."
+  },
+  {
+   "id": "mus-063",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which American rapper starred in the film \"8 Mile\"?",
+   "answers": [
+    "Jay-Z",
+    "50 Cent",
+    "Eminem",
+    "Snoop Dogg"
+   ],
+   "correct": 2,
+   "explanation": "Eminem won the 2003 Oscar for Best Original Song for \"Lose Yourself\", from that film."
+  },
+  {
+   "id": "mus-064",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Liverpool band sang \"Yellow Submarine\"?",
+   "answers": [
+    "The Beatles",
+    "The Rolling Stones",
+    "Queen",
+    "Oasis"
+   ],
+   "correct": 0,
+   "explanation": "\"Yellow Submarine\" (1966) was sung by Ringo Starr and gave its name to an animated film."
+  },
+  {
+   "id": "mus-065",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Polish composer is famous for his nocturnes and mazurkas for piano?",
+   "answers": [
+    "Franz Liszt",
+    "Robert Schumann",
+    "Claude Debussy",
+    "Frédéric Chopin"
+   ],
+   "correct": 3,
+   "explanation": "Chopin composed almost exclusively for piano. He spent much of his life in Paris and one winter in Mallorca."
+  },
+  {
+   "id": "mus-066",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which band recorded \"Stairway to Heaven\"?",
+   "answers": [
+    "Deep Purple",
+    "Black Sabbath",
+    "The Who",
+    "Led Zeppelin"
+   ],
+   "correct": 3,
+   "explanation": "The song appeared on Led Zeppelin's fourth album, from 1971."
+  },
+  {
+   "id": "mus-067",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Cuban singer was known as \"the Queen of Salsa\"?",
+   "answers": [
+    "Gloria Estefan",
+    "Celia Cruz",
+    "La Lupe",
+    "Omara Portuondo"
+   ],
+   "correct": 1,
+   "explanation": "Celia Cruz popularised her cry \"¡Azúcar!\" and recorded hits like \"La vida es un carnaval\"."
+  },
+  {
+   "id": "mus-068",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which composer wrote the opera \"Madama Butterfly\"?",
+   "answers": [
+    "Giuseppe Verdi",
+    "Gioachino Rossini",
+    "Vincenzo Bellini",
+    "Giacomo Puccini"
+   ],
+   "correct": 3,
+   "explanation": "Puccini also composed \"La bohème\", \"Tosca\" and \"Turandot\", which he left unfinished."
+  },
+  {
+   "id": "mus-069",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Catalan tenor was one of \"The Three Tenors\"?",
+   "answers": [
+    "Plácido Domingo",
+    "Josep Carreras",
+    "Alfredo Kraus",
+    "Jaume Aragall"
+   ],
+   "correct": 1,
+   "explanation": "Josep Carreras sang with Plácido Domingo and Luciano Pavarotti, for the first time in Rome in 1990."
+  },
+  {
+   "id": "mus-070",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Catalan soprano sang \"Barcelona\" with Freddie Mercury?",
+   "answers": [
+    "Victoria de los Ángeles",
+    "Teresa Berganza",
+    "Ainhoa Arteta",
+    "Montserrat Caballé"
+   ],
+   "correct": 3,
+   "explanation": "The 1987 song became an anthem of the Barcelona 1992 Olympic Games."
+  },
+  {
+   "id": "mus-071",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What does the tempo \"allegro\" mean on a score?",
+   "answers": [
+    "Very slow",
+    "Fast and lively",
+    "Moderate",
+    "Getting louder"
+   ],
+   "correct": 1,
+   "explanation": "\"Allegro\" means cheerful in Italian. \"Adagio\" means slow and \"crescendo\" means getting louder."
+  },
+  {
+   "id": "mus-072",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which British band released \"Wonderwall\" in 1995?",
+   "answers": [
+    "Blur",
+    "Radiohead",
+    "Coldplay",
+    "Oasis"
+   ],
+   "correct": 3,
+   "explanation": "Oasis, led by the Gallagher brothers, was one of the great Britpop bands."
+  },
+  {
+   "id": "mus-073",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which instrument did Miles Davis play?",
+   "answers": [
+    "The saxophone",
+    "The piano",
+    "The trumpet",
+    "The double bass"
+   ],
+   "correct": 2,
+   "explanation": "Miles Davis recorded \"Kind of Blue\" (1959), one of the best-selling jazz records of all time."
+  },
+  {
+   "id": "mus-074",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many quavers (eighth notes) fit in a minim (half note)?",
+   "answers": [
+    "4",
+    "2",
+    "8",
+    "3"
+   ],
+   "correct": 0,
+   "explanation": "A minim equals two crotchets and each crotchet equals two quavers: 2 × 2 = 4."
+  },
+  {
+   "id": "mus-075",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Spanish band sang \"Hijo de la Luna\"?",
+   "answers": [
+    "La Oreja de Van Gogh",
+    "Hombres G",
+    "Mecano",
+    "Héroes del Silencio"
+   ],
+   "correct": 2,
+   "explanation": "\"Hijo de la Luna\" appeared on Mecano's album \"Entre el cielo y el suelo\" (1986)."
+  },
+  {
+   "id": "mus-076",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Austrian composer is known as \"the Waltz King\"?",
+   "answers": [
+    "Johann Strauss II",
+    "Franz Schubert",
+    "Joseph Haydn",
+    "Gustav Mahler"
+   ],
+   "correct": 0,
+   "explanation": "Johann Strauss II composed \"The Blue Danube\", which is played every year at the Vienna New Year's Concert."
+  },
+  {
+   "id": "mus-077",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which singer is known as \"the Boss\"?",
+   "answers": [
+    "Bruce Springsteen",
+    "Bob Dylan",
+    "Bon Jovi",
+    "Tom Petty"
+   ],
+   "correct": 0,
+   "explanation": "Bruce Springsteen triumphed with albums like \"Born to Run\" and \"Born in the U.S.A.\"."
+  },
+  {
+   "id": "mus-078",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which American musician won the Nobel Prize in Literature in 2016?",
+   "answers": [
+    "Bob Dylan",
+    "Leonard Cohen",
+    "Paul Simon",
+    "Bruce Springsteen"
+   ],
+   "correct": 0,
+   "explanation": "The Swedish Academy honoured Dylan for creating new poetic expressions within the great American song tradition."
+  },
+  {
+   "id": "mus-079",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many symphonies did Joseph Haydn compose?",
+   "answers": [
+    "41",
+    "9",
+    "56",
+    "104"
+   ],
+   "correct": 3,
+   "explanation": "Haydn, called \"the father of the symphony\", composed 104 numbered symphonies."
+  },
+  {
+   "id": "mus-080",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which composer wrote \"The Ring of the Nibelung\", a cycle of four operas?",
+   "answers": [
+    "Richard Strauss",
+    "Giuseppe Verdi",
+    "Richard Wagner",
+    "Engelbert Humperdinck"
+   ],
+   "correct": 2,
+   "explanation": "Wagner took about 26 years to complete the cycle and built a theatre in Bayreuth to stage it."
+  },
+  {
+   "id": "mus-081",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Catalan composer wrote \"Cançó i dansa\" and \"Música callada\"?",
+   "answers": [
+    "Isaac Albéniz",
+    "Enrique Granados",
+    "Pau Casals",
+    "Federico Mompou"
+   ],
+   "correct": 3,
+   "explanation": "Frederic Mompou, born in Barcelona in 1893, is known for his intimate, simple piano music."
+  },
+  {
+   "id": "mus-082",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Catalan cellist played \"El cant dels ocells\" at the UN in 1971?",
+   "answers": [
+    "Gaspar Cassadó",
+    "Mstislav Rostropovich",
+    "Jacqueline du Pré",
+    "Pau Casals"
+   ],
+   "correct": 3,
+   "explanation": "Pau Casals then said his famous words \"I am a Catalan\" and received the UN Peace Medal."
+  },
+  {
+   "id": "mus-083",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many semitones are in an octave?",
+   "answers": [
+    "12",
+    "8",
+    "7",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "The chromatic scale divides the octave into 12 semitones: all the white and black piano keys in that octave."
+  },
+  {
+   "id": "mus-084",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which French composer wrote \"Clair de lune\" for piano?",
+   "answers": [
+    "Claude Debussy",
+    "Maurice Ravel",
+    "Erik Satie",
+    "Gabriel Fauré"
+   ],
+   "correct": 0,
+   "explanation": "\"Clair de lune\" is part of Debussy's \"Suite bergamasque\". Beethoven has a sonata nicknamed \"Moonlight\"."
+  },
+  {
+   "id": "mus-085",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which city did Verdi's opera \"Aida\" premiere in 1871?",
+   "answers": [
+    "Milan",
+    "Venice",
+    "Cairo",
+    "Paris"
+   ],
+   "correct": 2,
+   "explanation": "Verdi wrote it on commission from the Khedive of Egypt, and it premiered at the Cairo Opera House."
+  },
+  {
+   "id": "mus-086",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Catalan singer-songwriter wrote \"L'estaca\"?",
+   "answers": [
+    "Lluís Llach",
+    "Raimon",
+    "Joan Manuel Serrat",
+    "Ovidi Montllor"
+   ],
+   "correct": 0,
+   "explanation": "\"L'estaca\" (1968) became an anthem against the dictatorship and has been sung in many countries."
+  },
+  {
+   "id": "mus-087",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Baroque instrument came before the piano and plucks its strings instead of striking them?",
+   "answers": [
+    "The organ",
+    "The harpsichord",
+    "The celesta",
+    "The harp"
+   ],
+   "correct": 1,
+   "explanation": "In the harpsichord, quills pluck the strings. The piano, invented around 1700 by Cristofori, strikes them with hammers."
+  },
+  {
+   "id": "mus-088",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which jazz singer was known as \"Lady Day\"?",
+   "answers": [
+    "Billie Holiday",
+    "Ella Fitzgerald",
+    "Nina Simone",
+    "Sarah Vaughan"
+   ],
+   "correct": 0,
+   "explanation": "Billie Holiday recorded \"Strange Fruit\" (1939), a song against racism in the United States."
+  },
+  {
+   "id": "mus-089",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Russian composer wrote \"Pictures at an Exhibition\"?",
+   "answers": [
+    "Alexander Borodin",
+    "Sergei Rachmaninoff",
+    "Modest Mussorgsky",
+    "Mikhail Glinka"
+   ],
+   "correct": 2,
+   "explanation": "Mussorgsky wrote it for piano in 1874; Ravel made the famous orchestral version in 1922."
+  },
+  {
+   "id": "mus-090",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Beatles album shows the band crossing a zebra crossing?",
+   "answers": [
+    "Let It Be",
+    "Revolver",
+    "Abbey Road",
+    "Help!"
+   ],
+   "correct": 2,
+   "explanation": "\"Abbey Road\" (1969) is named after the London street where the recording studios were."
+  }
+ ]
+}

@@ -1,0 +1,1357 @@
+{
+ "category": "general",
+ "lang": "en",
+ "version": 1,
+ "questions": [
+  {
+   "id": "cul-001",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many days are there in a leap year?",
+   "answers": [
+    "365",
+    "364",
+    "367",
+    "366"
+   ],
+   "correct": 3,
+   "explanation": "Leap years add 29 February to make up for the fact that the Earth takes about 365.25 days to go round the Sun."
+  },
+  {
+   "id": "cul-002",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who painted the \"Mona Lisa\"?",
+   "answers": [
+    "Michelangelo",
+    "Leonardo da Vinci",
+    "Raphael",
+    "Sandro Botticelli"
+   ],
+   "correct": 1,
+   "explanation": "Leonardo da Vinci painted it in the early 16th century. Today it hangs in the Louvre Museum in Paris."
+  },
+  {
+   "id": "cul-003",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who wrote \"Don Quixote\"?",
+   "answers": [
+    "Lope de Vega",
+    "Francisco de Quevedo",
+    "Miguel de Cervantes",
+    "Luis de Góngora"
+   ],
+   "correct": 2,
+   "explanation": "Cervantes published the first part of Don Quixote in 1605 and the second in 1615."
+  },
+  {
+   "id": "cul-004",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many colours are traditionally counted in the rainbow?",
+   "answers": [
+    "5",
+    "6",
+    "8",
+    "7"
+   ],
+   "correct": 3,
+   "explanation": "Traditionally there are seven: red, orange, yellow, green, blue, indigo and violet. The division comes from Isaac Newton."
+  },
+  {
+   "id": "cul-005",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which language has the most native speakers in the world?",
+   "answers": [
+    "Spanish",
+    "English",
+    "Hindi",
+    "Mandarin Chinese"
+   ],
+   "correct": 3,
+   "explanation": "Mandarin Chinese is the language with the most native speakers. Spanish is in second place."
+  },
+  {
+   "id": "cul-006",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the currency of Japan?",
+   "answers": [
+    "The yen",
+    "The yuan",
+    "The won",
+    "The rupee"
+   ],
+   "correct": 0,
+   "explanation": "The yen is Japan's currency. The yuan is China's and the won is South Korea's."
+  },
+  {
+   "id": "cul-007",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many months of the year have 31 days?",
+   "answers": [
+    "7",
+    "6",
+    "5",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "January, March, May, July, August, October and December have 31 days."
+  },
+  {
+   "id": "cul-008",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the largest animal alive?",
+   "answers": [
+    "The African elephant",
+    "The blue whale",
+    "The whale shark",
+    "The giraffe"
+   ],
+   "correct": 1,
+   "explanation": "The blue whale can be over 30 metres long and is the largest animal known, dinosaurs included."
+  },
+  {
+   "id": "cul-009",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which museum is Velázquez's \"Las Meninas\" displayed?",
+   "answers": [
+    "Prado Museum",
+    "Louvre Museum",
+    "Reina Sofía Museum",
+    "Thyssen-Bornemisza Museum"
+   ],
+   "correct": 0,
+   "explanation": "\"Las Meninas\" (1656) is one of the most famous works in the Prado Museum in Madrid."
+  },
+  {
+   "id": "cul-010",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which plant is one of the symbols of Ireland?",
+   "answers": [
+    "The rose",
+    "The shamrock",
+    "The thistle",
+    "The daffodil"
+   ],
+   "correct": 1,
+   "explanation": "The shamrock is linked to Saint Patrick, Ireland's patron saint. The thistle is a symbol of Scotland and the rose of England."
+  },
+  {
+   "id": "cul-011",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the fastest land animal?",
+   "answers": [
+    "The lion",
+    "The cheetah",
+    "The antelope",
+    "The horse"
+   ],
+   "correct": 1,
+   "explanation": "The cheetah can reach about 100 km/h in short sprints."
+  },
+  {
+   "id": "cul-012",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Who wrote \"Romeo and Juliet\"?",
+   "answers": [
+    "William Shakespeare",
+    "Miguel de Cervantes",
+    "Molière",
+    "Charles Dickens"
+   ],
+   "correct": 0,
+   "explanation": "Shakespeare wrote this tragedy around 1595. It is set in the Italian city of Verona."
+  },
+  {
+   "id": "cul-013",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What colour do you get by mixing blue and yellow paint?",
+   "answers": [
+    "Green",
+    "Purple",
+    "Orange",
+    "Brown"
+   ],
+   "correct": 0,
+   "explanation": "Blue and yellow make green. Purple comes from blue and red, and orange from red and yellow."
+  },
+  {
+   "id": "cul-014",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which country is the Taj Mahal?",
+   "answers": [
+    "Pakistan",
+    "Iran",
+    "Egypt",
+    "India"
+   ],
+   "correct": 3,
+   "explanation": "The Taj Mahal, in Agra, is a white marble mausoleum that Emperor Shah Jahan had built for his wife."
+  },
+  {
+   "id": "cul-015",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which instrument is used to measure temperature?",
+   "answers": [
+    "The barometer",
+    "The hygrometer",
+    "The anemometer",
+    "The thermometer"
+   ],
+   "correct": 3,
+   "explanation": "The thermometer measures temperature; the barometer, pressure; the hygrometer, humidity; and the anemometer, wind speed."
+  },
+  {
+   "id": "cul-016",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the official language of Brazil?",
+   "answers": [
+    "Portuguese",
+    "Spanish",
+    "English",
+    "French"
+   ],
+   "correct": 0,
+   "explanation": "Brazil was a Portuguese colony and is the country with the most Portuguese speakers in the world."
+  },
+  {
+   "id": "cul-017",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which bird is traditionally used as a symbol of peace?",
+   "answers": [
+    "The eagle",
+    "The swan",
+    "The white dove",
+    "The owl"
+   ],
+   "correct": 2,
+   "explanation": "The white dove with an olive branch is an ancient symbol of peace. Picasso popularised it in a famous 1949 poster."
+  },
+  {
+   "id": "cul-018",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What do the opposite faces of a normal six-sided die always add up to?",
+   "answers": [
+    "6",
+    "8",
+    "7",
+    "12"
+   ],
+   "correct": 2,
+   "explanation": "On a standard die, 1 is opposite 6, 2 opposite 5 and 3 opposite 4: they always add up to 7."
+  },
+  {
+   "id": "cul-019",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which mammal lays eggs?",
+   "answers": [
+    "The bat",
+    "The kangaroo",
+    "The platypus",
+    "The dolphin"
+   ],
+   "correct": 2,
+   "explanation": "The platypus, from Australia, is one of the few mammals that lay eggs, along with echidnas."
+  },
+  {
+   "id": "cul-020",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who painted \"Guernica\"?",
+   "answers": [
+    "Salvador Dalí",
+    "Joan Miró",
+    "Pablo Picasso",
+    "Francisco de Goya"
+   ],
+   "correct": 2,
+   "explanation": "Picasso painted it in 1937 after the bombing of Guernica. Today it hangs in the Reina Sofía Museum in Madrid."
+  },
+  {
+   "id": "cul-021",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"One Hundred Years of Solitude\"?",
+   "answers": [
+    "Mario Vargas Llosa",
+    "Gabriel García Márquez",
+    "Julio Cortázar",
+    "Jorge Luis Borges"
+   ],
+   "correct": 1,
+   "explanation": "The Colombian García Márquez published the novel in 1967 and won the Nobel Prize in Literature in 1982."
+  },
+  {
+   "id": "cul-022",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many pieces does each player start a game of chess with?",
+   "answers": [
+    "12",
+    "18",
+    "20",
+    "16"
+   ],
+   "correct": 3,
+   "explanation": "Each player has 16 pieces: 8 pawns, 2 rooks, 2 knights, 2 bishops, 1 queen and 1 king."
+  },
+  {
+   "id": "cul-023",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which architect designed the Sagrada Família in Barcelona?",
+   "answers": [
+    "Santiago Calatrava",
+    "Antoni Gaudí",
+    "Lluís Domènech i Montaner",
+    "Josep Puig i Cadafalch"
+   ],
+   "correct": 1,
+   "explanation": "Gaudí devoted more than 40 years to the Sagrada Família, until his death in 1926. The church is still under construction."
+  },
+  {
+   "id": "cul-024",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the only mammal capable of true flight?",
+   "answers": [
+    "The flying squirrel",
+    "The bat",
+    "The sugar glider",
+    "The colugo"
+   ],
+   "correct": 1,
+   "explanation": "Bats flap their wings to fly. The flying squirrel, sugar glider and colugo can only glide."
+  },
+  {
+   "id": "cul-025",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which country was paper invented?",
+   "answers": [
+    "China",
+    "Egypt",
+    "India",
+    "Greece"
+   ],
+   "correct": 0,
+   "explanation": "According to tradition, Cai Lun perfected papermaking in China around the year 105. Egyptian papyrus is a different material."
+  },
+  {
+   "id": "cul-026",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Spanish writer won the Nobel Prize in Literature in 1989?",
+   "answers": [
+    "Camilo José Cela",
+    "Vicente Aleixandre",
+    "Juan Ramón Jiménez",
+    "Jacinto Benavente"
+   ],
+   "correct": 0,
+   "explanation": "Camilo José Cela, author of \"The Family of Pascual Duarte\", won the Nobel in 1989. Aleixandre had won it in 1977."
+  },
+  {
+   "id": "cul-027",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many years are there in a lustrum?",
+   "answers": [
+    "10",
+    "5",
+    "4",
+    "15"
+   ],
+   "correct": 1,
+   "explanation": "A lustrum is five years; a decade, ten; and a century, a hundred."
+  },
+  {
+   "id": "cul-028",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is a 50th wedding anniversary called?",
+   "answers": [
+    "Silver anniversary",
+    "Diamond anniversary",
+    "Golden anniversary",
+    "Ruby anniversary"
+   ],
+   "correct": 2,
+   "explanation": "Silver anniversaries celebrate 25 years, ruby 40, golden 50 and diamond 60."
+  },
+  {
+   "id": "cul-029",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which painter cut off part of his ear in 1888?",
+   "answers": [
+    "Paul Gauguin",
+    "Claude Monet",
+    "Salvador Dalí",
+    "Vincent van Gogh"
+   ],
+   "correct": 3,
+   "explanation": "Van Gogh injured his ear in Arles after an argument with Paul Gauguin and later painted himself with a bandaged head."
+  },
+  {
+   "id": "cul-030",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Paris museum has a large glass pyramid at its entrance?",
+   "answers": [
+    "The Louvre",
+    "The Musée d'Orsay",
+    "The Centre Pompidou",
+    "The Rodin Museum"
+   ],
+   "correct": 0,
+   "explanation": "The Louvre Pyramid, designed by the architect I. M. Pei, opened in 1989."
+  },
+  {
+   "id": "cul-031",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What does the abbreviation UN stand for?",
+   "answers": [
+    "United Nations",
+    "Unified Nations",
+    "Universal Nations",
+    "Union of Nations"
+   ],
+   "correct": 0,
+   "explanation": "The UN was founded in 1945, after the Second World War. Its headquarters are in New York."
+  },
+  {
+   "id": "cul-032",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which board game can you give \"checkmate\"?",
+   "answers": [
+    "Draughts",
+    "Go",
+    "Chess",
+    "Ludo"
+   ],
+   "correct": 2,
+   "explanation": "Checkmate means the king is under attack and cannot escape: the game is over."
+  },
+  {
+   "id": "cul-033",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which animal appears on the logo of the conservation organisation WWF?",
+   "answers": [
+    "The koala",
+    "The polar bear",
+    "The tiger",
+    "The giant panda"
+   ],
+   "correct": 3,
+   "explanation": "The giant panda has been WWF's symbol since its founding in 1961."
+  },
+  {
+   "id": "cul-034",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which writer created the detective Hercule Poirot?",
+   "answers": [
+    "Agatha Christie",
+    "Arthur Conan Doyle",
+    "Georges Simenon",
+    "Raymond Chandler"
+   ],
+   "correct": 0,
+   "explanation": "Agatha Christie introduced Poirot in 1920 and made him the hero of more than 30 novels."
+  },
+  {
+   "id": "cul-035",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the main raw material of glass?",
+   "answers": [
+    "Silica sand",
+    "Clay",
+    "Salt",
+    "Coal"
+   ],
+   "correct": 0,
+   "explanation": "Glass is made by melting silica-rich sand at high temperatures, usually with soda and lime."
+  },
+  {
+   "id": "cul-036",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which year did the Prado Museum open its doors?",
+   "answers": [
+    "1785",
+    "1868",
+    "1900",
+    "1819"
+   ],
+   "correct": 3,
+   "explanation": "The Prado opened on 19 November 1819. Juan de Villanueva's building had been designed in 1785 as a natural science cabinet."
+  },
+  {
+   "id": "cul-037",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Portuguese writer won the Nobel Prize in Literature in 1998?",
+   "answers": [
+    "José Saramago",
+    "Fernando Pessoa",
+    "António Lobo Antunes",
+    "Eça de Queirós"
+   ],
+   "correct": 0,
+   "explanation": "José Saramago, author of \"Blindness\", is the only Portuguese-language writer to have won the Nobel Prize in Literature."
+  },
+  {
+   "id": "cul-038",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is an intense fear of spiders called?",
+   "answers": [
+    "Agoraphobia",
+    "Arachnophobia",
+    "Acrophobia",
+    "Claustrophobia"
+   ],
+   "correct": 1,
+   "explanation": "Arachnophobia is one of the most common phobias. Acrophobia is the fear of heights and claustrophobia the fear of enclosed spaces."
+  },
+  {
+   "id": "cul-039",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which painter created \"The Persistence of Memory\", the painting of the melting clocks?",
+   "answers": [
+    "Joan Miró",
+    "Pablo Picasso",
+    "Salvador Dalí",
+    "René Magritte"
+   ],
+   "correct": 2,
+   "explanation": "Dalí painted it in 1931. It is one of the most famous Surrealist works and hangs in MoMA in New York."
+  },
+  {
+   "id": "cul-040",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which alphabet is used to write the Russian language?",
+   "answers": [
+    "Greek",
+    "Latin",
+    "Cyrillic",
+    "Arabic"
+   ],
+   "correct": 2,
+   "explanation": "The Cyrillic alphabet was developed in the 9th century and is also used for Bulgarian, Serbian and Ukrainian, among others."
+  },
+  {
+   "id": "cul-041",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What does the Latin expression \"carpe diem\" mean?",
+   "answers": [
+    "Know thyself",
+    "The die is cast",
+    "Divide and conquer",
+    "Seize the day"
+   ],
+   "correct": 3,
+   "explanation": "\"Carpe diem\" comes from a poem by the Roman author Horace and encourages us to enjoy the present."
+  },
+  {
+   "id": "cul-042",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is a palindrome?",
+   "answers": [
+    "A word that contains every vowel",
+    "A word or phrase that reads the same backwards",
+    "A word with two meanings",
+    "A word of Greek origin"
+   ],
+   "correct": 1,
+   "explanation": "\"Level\" and \"A man, a plan, a canal: Panama\" are palindromes: they read the same left to right as right to left."
+  },
+  {
+   "id": "cul-043",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is Dante Alighieri's most famous work?",
+   "answers": [
+    "The Decameron",
+    "The Canzoniere",
+    "The Divine Comedy",
+    "The Prince"
+   ],
+   "correct": 2,
+   "explanation": "The Divine Comedy tells of a journey through Hell, Purgatory and Paradise. The Decameron is by Boccaccio and The Prince by Machiavelli."
+  },
+  {
+   "id": "cul-044",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which sculptor created \"The Thinker\"?",
+   "answers": [
+    "Michelangelo",
+    "Gian Lorenzo Bernini",
+    "Auguste Rodin",
+    "Antonio Canova"
+   ],
+   "correct": 2,
+   "explanation": "Rodin conceived \"The Thinker\" as part of \"The Gates of Hell\", inspired by the Divine Comedy."
+  },
+  {
+   "id": "cul-045",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the plural of \"mouse\" (the animal)?",
+   "answers": [
+    "Mouses",
+    "Mice",
+    "Mices",
+    "Meese"
+   ],
+   "correct": 1,
+   "explanation": "\"Mouse\" has an irregular plural: \"mice\", just like \"louse\" becomes \"lice\"."
+  },
+  {
+   "id": "cul-046",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which painter created \"The Garden of Earthly Delights\", on display in the Prado?",
+   "answers": [
+    "Hieronymus Bosch",
+    "Pieter Bruegel the Elder",
+    "Albrecht Dürer",
+    "Jan van Eyck"
+   ],
+   "correct": 0,
+   "explanation": "Hieronymus Bosch, a Flemish painter, painted it around 1500. Philip II of Spain was a great admirer of his work."
+  },
+  {
+   "id": "cul-047",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which of these words is stressed on the last syllable?",
+   "answers": [
+    "Balloon",
+    "Apple",
+    "Table",
+    "Music"
+   ],
+   "correct": 0,
+   "explanation": "\"Balloon\" is stressed on the last syllable: bal-LOON. Apple, table and music are stressed on the first."
+  },
+  {
+   "id": "cul-048",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who wrote the novel \"Frankenstein\" (1818)?",
+   "answers": [
+    "Jane Austen",
+    "Emily Brontë",
+    "Mary Shelley",
+    "Virginia Woolf"
+   ],
+   "correct": 2,
+   "explanation": "Mary Shelley began writing it aged just 18 during a summer in Switzerland, in a challenge to write horror stories."
+  },
+  {
+   "id": "cul-049",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Greek philosopher was Alexander the Great's teacher?",
+   "answers": [
+    "Plato",
+    "Aristotle",
+    "Socrates",
+    "Pythagoras"
+   ],
+   "correct": 1,
+   "explanation": "Aristotle, a student of Plato, tutored the young Alexander in Macedonia."
+  },
+  {
+   "id": "cul-050",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Argentine writer wrote \"The Aleph\"?",
+   "answers": [
+    "Jorge Luis Borges",
+    "Julio Cortázar",
+    "Ernesto Sabato",
+    "Adolfo Bioy Casares"
+   ],
+   "correct": 0,
+   "explanation": "\"The Aleph\" (1949) is a book of short stories by Borges. Its main story is about a point that contains all the points in the universe."
+  },
+  {
+   "id": "cul-051",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many hours are in a day?",
+   "answers": [
+    "24",
+    "12",
+    "48",
+    "20"
+   ],
+   "correct": 0,
+   "explanation": "A day has 24 hours, the time it takes the Earth to turn once on its axis relative to the Sun."
+  },
+  {
+   "id": "cul-052",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which animal is known as \"the king of the jungle\"?",
+   "answers": [
+    "The lion",
+    "The tiger",
+    "The elephant",
+    "The gorilla"
+   ],
+   "correct": 0,
+   "explanation": "Despite the name, the lion lives mainly on the savannah, not in the jungle."
+  },
+  {
+   "id": "cul-053",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many continents are traditionally taught in Spain?",
+   "answers": [
+    "5",
+    "6",
+    "7",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "Traditionally five are taught: Europe, Asia, Africa, America and Oceania. Other models count six or seven."
+  },
+  {
+   "id": "cul-054",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which dried fruit is made by drying grapes?",
+   "answers": [
+    "Prunes",
+    "Dried apricots",
+    "Raisins",
+    "Dates"
+   ],
+   "correct": 2,
+   "explanation": "Raisins are dried grapes. Dried apricots are apricots and prunes are plums."
+  },
+  {
+   "id": "cul-055",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What colour do you get by mixing red and white?",
+   "answers": [
+    "Orange",
+    "Purple",
+    "Pink",
+    "Brown"
+   ],
+   "correct": 2,
+   "explanation": "Adding white to a colour makes it lighter: red with white gives pink."
+  },
+  {
+   "id": "cul-056",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many sides does a stop sign have?",
+   "answers": [
+    "6",
+    "5",
+    "8",
+    "4"
+   ],
+   "correct": 2,
+   "explanation": "The stop sign is a red octagon, a shape you can recognise even from behind or covered in snow."
+  },
+  {
+   "id": "cul-057",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is celebrated in Catalonia on 23 April with books and roses?",
+   "answers": [
+    "Sant Jordi",
+    "La Mercè",
+    "Sant Joan",
+    "La Diada"
+   ],
+   "correct": 0,
+   "explanation": "On Sant Jordi (St George's Day) it is tradition to give books and roses. It is also World Book Day."
+  },
+  {
+   "id": "cul-058",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which animal makes honey?",
+   "answers": [
+    "The wasp",
+    "The bee",
+    "The ant",
+    "The butterfly"
+   ],
+   "correct": 1,
+   "explanation": "Bees make honey from flower nectar and store it in wax honeycombs."
+  },
+  {
+   "id": "cul-059",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which storybook character has a nose that grows when he lies?",
+   "answers": [
+    "Peter Pan",
+    "Little Red Riding Hood",
+    "Tom Thumb",
+    "Pinocchio"
+   ],
+   "correct": 3,
+   "explanation": "Pinocchio is a wooden puppet created by the Italian writer Carlo Collodi in 1883."
+  },
+  {
+   "id": "cul-060",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many players take part in a game of chess?",
+   "answers": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "correct": 1,
+   "explanation": "Chess is played between two people, one with the white pieces and one with the black. White always moves first."
+  },
+  {
+   "id": "cul-061",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which season do many trees lose their leaves?",
+   "answers": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+   ],
+   "correct": 2,
+   "explanation": "In autumn many deciduous trees shed their leaves to save water and energy over the winter."
+  },
+  {
+   "id": "cul-062",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the official language of Austria?",
+   "answers": [
+    "Austrian",
+    "French",
+    "German",
+    "Hungarian"
+   ],
+   "correct": 2,
+   "explanation": "German is the official language of Austria, with some words and expressions of its own."
+  },
+  {
+   "id": "cul-063",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What object do you wear on your wrist to tell the time?",
+   "answers": [
+    "A compass",
+    "A thermometer",
+    "A wristwatch",
+    "A calendar"
+   ],
+   "correct": 2,
+   "explanation": "Wristwatches became popular in the early 20th century, especially among soldiers."
+  },
+  {
+   "id": "cul-064",
+   "category": "general",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which number is used in Spain to call the emergency services?",
+   "answers": [
+    "091",
+    "911",
+    "061",
+    "112"
+   ],
+   "correct": 3,
+   "explanation": "112 is the single emergency number throughout the European Union, free from any phone."
+  },
+  {
+   "id": "cul-065",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which writer created the character Don Juan Tenorio in Spanish Romantic theatre?",
+   "answers": [
+    "Gustavo Adolfo Bécquer",
+    "Benito Pérez Galdós",
+    "Tirso de Molina",
+    "José Zorrilla"
+   ],
+   "correct": 3,
+   "explanation": "Zorrilla premiered \"Don Juan Tenorio\" in 1844. Tirso de Molina had earlier created \"The Trickster of Seville\"."
+  },
+  {
+   "id": "cul-066",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Catalan-language writer is the author of \"Tirant lo Blanc\"?",
+   "answers": [
+    "Ramon Llull",
+    "Ausiàs March",
+    "Jacint Verdaguer",
+    "Joanot Martorell"
+   ],
+   "correct": 3,
+   "explanation": "Joanot Martorell, a 15th-century Valencian, wrote this chivalric novel, which Cervantes praises in Don Quixote."
+  },
+  {
+   "id": "cul-067",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Catalan painter is famous for his stars, moons and primary colours?",
+   "answers": [
+    "Joan Miró",
+    "Salvador Dalí",
+    "Antoni Tàpies",
+    "Ramon Casas"
+   ],
+   "correct": 0,
+   "explanation": "Joan Miró created his own language of signs and colours. His foundation is on Montjuïc hill in Barcelona."
+  },
+  {
+   "id": "cul-068",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who wrote \"The House of Bernarda Alba\"?",
+   "answers": [
+    "Antonio Machado",
+    "Federico García Lorca",
+    "Ramón del Valle-Inclán",
+    "Miguel de Unamuno"
+   ],
+   "correct": 1,
+   "explanation": "García Lorca finished the play in 1936, shortly before he was murdered at the start of the Spanish Civil War."
+  },
+  {
+   "id": "cul-069",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which famous Russian writer wrote \"War and Peace\"?",
+   "answers": [
+    "Fyodor Dostoevsky",
+    "Anton Chekhov",
+    "Leo Tolstoy",
+    "Nikolai Gogol"
+   ],
+   "correct": 2,
+   "explanation": "Tolstoy published \"War and Peace\" between 1865 and 1869; it tells of Napoleon's invasion of Russia."
+  },
+  {
+   "id": "cul-070",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Italian city is famous for its canals and gondolas?",
+   "answers": [
+    "Florence",
+    "Naples",
+    "Venice",
+    "Genoa"
+   ],
+   "correct": 2,
+   "explanation": "Venice was built on more than a hundred islands in a lagoon, joined by about 400 bridges."
+  },
+  {
+   "id": "cul-071",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many cards are in a complete Spanish deck?",
+   "answers": [
+    "48",
+    "40",
+    "52",
+    "54"
+   ],
+   "correct": 0,
+   "explanation": "The complete Spanish deck has 48 cards in four suits: coins, cups, swords and clubs. Many games use only 40."
+  },
+  {
+   "id": "cul-072",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which architect designed the Guggenheim Museum in Bilbao?",
+   "answers": [
+    "Frank Gehry",
+    "Santiago Calatrava",
+    "Norman Foster",
+    "Zaha Hadid"
+   ],
+   "correct": 0,
+   "explanation": "The titanium-clad museum opened in 1997 and transformed the city."
+  },
+  {
+   "id": "cul-073",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which famous George Orwell novel describes a society watched by Big Brother?",
+   "answers": [
+    "Animal Farm",
+    "Brave New World",
+    "Fahrenheit 451",
+    "1984"
+   ],
+   "correct": 3,
+   "explanation": "\"1984\" was published in 1949. \"Brave New World\" is by Aldous Huxley and \"Fahrenheit 451\" by Ray Bradbury."
+  },
+  {
+   "id": "cul-074",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is a haiku?",
+   "answers": [
+    "A Korean dish",
+    "A short Japanese poem",
+    "A martial art",
+    "A type of origami"
+   ],
+   "correct": 1,
+   "explanation": "The classic haiku has three lines of 5, 7 and 5 syllables and usually speaks of nature."
+  },
+  {
+   "id": "cul-075",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the capital of the Valencian Community?",
+   "answers": [
+    "Alicante",
+    "Castellón de la Plana",
+    "Elche",
+    "Valencia"
+   ],
+   "correct": 3,
+   "explanation": "Valencia is Spain's third most populous city, after Madrid and Barcelona."
+  },
+  {
+   "id": "cul-076",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which animal is the symbol of the publisher Penguin?",
+   "answers": [
+    "An owl",
+    "A pelican",
+    "A parrot",
+    "A penguin"
+   ],
+   "correct": 3,
+   "explanation": "Penguin Books was founded in 1935 and popularised cheap paperback books."
+  },
+  {
+   "id": "cul-077",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Renaissance sculptor created the marble \"David\" in Florence?",
+   "answers": [
+    "Donatello",
+    "Michelangelo",
+    "Bernini",
+    "Rodin"
+   ],
+   "correct": 1,
+   "explanation": "Michelangelo carved it between 1501 and 1504 from a single block of marble. It is more than 5 metres tall."
+  },
+  {
+   "id": "cul-078",
+   "category": "general",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which famous character did the Belgian Hergé create, always with his dog Snowy?",
+   "answers": [
+    "Asterix",
+    "Tintin",
+    "Spirou",
+    "Lucky Luke"
+   ],
+   "correct": 1,
+   "explanation": "Tintin is a young reporter; he first appeared in 1929 and had 24 adventures."
+  },
+  {
+   "id": "cul-079",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Colombian writer wrote \"Love in the Time of Cholera\"?",
+   "answers": [
+    "Gabriel García Márquez",
+    "Álvaro Mutis",
+    "Fernando Vallejo",
+    "Jorge Isaacs"
+   ],
+   "correct": 0,
+   "explanation": "García Márquez published this novel in 1985, three years after receiving the Nobel Prize."
+  },
+  {
+   "id": "cul-080",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Catalan poet wrote \"L'Atlàntida\" and \"Canigó\"?",
+   "answers": [
+    "Joan Maragall",
+    "Salvador Espriu",
+    "Jacint Verdaguer",
+    "Josep Carner"
+   ],
+   "correct": 2,
+   "explanation": "Mossèn Cinto Verdaguer is a key figure of the Renaixença, the 19th-century Catalan literary revival."
+  },
+  {
+   "id": "cul-081",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Chilean writer wrote \"The House of the Spirits\"?",
+   "answers": [
+    "Gabriela Mistral",
+    "Marcela Serrano",
+    "Isabel Allende",
+    "María Luisa Bombal"
+   ],
+   "correct": 2,
+   "explanation": "Isabel Allende published her first novel in 1982. Gabriela Mistral was the first Latin American to win the Nobel Prize in Literature."
+  },
+  {
+   "id": "cul-082",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which architect designed the Palau de la Música Catalana?",
+   "answers": [
+    "Antoni Gaudí",
+    "Josep Puig i Cadafalch",
+    "Lluís Domènech i Montaner",
+    "Josep Maria Jujol"
+   ],
+   "correct": 2,
+   "explanation": "The Palau, opened in 1908, is a gem of Catalan Modernisme and a World Heritage Site."
+  },
+  {
+   "id": "cul-083",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which philosopher wrote \"I think, therefore I am\"?",
+   "answers": [
+    "René Descartes",
+    "Immanuel Kant",
+    "Baruch Spinoza",
+    "Blaise Pascal"
+   ],
+   "correct": 0,
+   "explanation": "Descartes wrote it in his \"Discourse on the Method\" (1637); in Latin it is known as \"cogito, ergo sum\"."
+  },
+  {
+   "id": "cul-084",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Dutch painter painted \"Girl with a Pearl Earring\"?",
+   "answers": [
+    "Rembrandt",
+    "Frans Hals",
+    "Johannes Vermeer",
+    "Vincent van Gogh"
+   ],
+   "correct": 2,
+   "explanation": "Vermeer painted it around 1665. It is kept in the Mauritshuis museum in The Hague."
+  },
+  {
+   "id": "cul-085",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Spanish writer wrote \"Bohemian Lights\" and created the \"esperpento\" style?",
+   "answers": [
+    "Pío Baroja",
+    "Azorín",
+    "Ramón del Valle-Inclán",
+    "Miguel de Unamuno"
+   ],
+   "correct": 2,
+   "explanation": "In \"Bohemian Lights\" (1920), Valle-Inclán defines the esperpento as a grotesque distortion of reality."
+  },
+  {
+   "id": "cul-086",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Catalan writer wrote \"La plaça del Diamant\" (\"In Diamond Square\")?",
+   "answers": [
+    "Montserrat Roig",
+    "Maria Aurèlia Capmany",
+    "Mercè Rodoreda",
+    "Caterina Albert"
+   ],
+   "correct": 2,
+   "explanation": "The novel, published in 1962, follows Natàlia, \"Colometa\", in Barcelona during the Republic and the war."
+  },
+  {
+   "id": "cul-087",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What does the Latin abbreviation \"i.e.\" mean in a text?",
+   "answers": [
+    "For example",
+    "And others",
+    "See",
+    "That is"
+   ],
+   "correct": 3,
+   "explanation": "\"I.e.\" comes from \"id est\", \"that is\". \"For example\" is \"e.g.\" (exempli gratia)."
+  },
+  {
+   "id": "cul-088",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Spanish painter painted \"The Third of May 1808\"?",
+   "answers": [
+    "Diego Velázquez",
+    "El Greco",
+    "Francisco de Goya",
+    "Joaquín Sorolla"
+   ],
+   "correct": 2,
+   "explanation": "Goya painted it in 1814 to remember the French repression in Madrid after the 1808 uprising."
+  },
+  {
+   "id": "cul-089",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which is the most spoken language in the world, counting native and non-native speakers?",
+   "answers": [
+    "Mandarin Chinese",
+    "English",
+    "Spanish",
+    "Hindi"
+   ],
+   "correct": 1,
+   "explanation": "Counting those who learn it as a second language, English has more than 1.5 billion speakers."
+  },
+  {
+   "id": "cul-090",
+   "category": "general",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which poet from Seville wrote the \"Rimas\" and the \"Leyendas\"?",
+   "answers": [
+    "Antonio Machado",
+    "Luis Cernuda",
+    "Gustavo Adolfo Bécquer",
+    "Vicente Aleixandre"
+   ],
+   "correct": 2,
+   "explanation": "Bécquer is the great poet of Spanish late Romanticism. His \"Rimas\" were published after his death, in 1871."
+  }
+ ]
+}

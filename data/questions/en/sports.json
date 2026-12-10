@@ -1,0 +1,1372 @@
+{
+ "category": "sports",
+ "lang": "en",
+ "version": 1,
+ "questions": [
+  {
+   "id": "dep-001",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many players does each football team have on the pitch at kick-off?",
+   "answers": [
+    "10",
+    "9",
+    "12",
+    "11"
+   ],
+   "correct": 3,
+   "explanation": "Each team fields 11 players, one of them the goalkeeper. If a team is left with fewer than 7, the match cannot continue."
+  },
+  {
+   "id": "dep-002",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How often are the Summer Olympic Games normally held?",
+   "answers": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "correct": 1,
+   "explanation": "They are held every four years. Because of the pandemic, the Tokyo 2020 Games were exceptionally held in 2021."
+  },
+  {
+   "id": "dep-003",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which sport do you hit a shuttlecock with a racket?",
+   "answers": [
+    "Badminton",
+    "Tennis",
+    "Squash",
+    "Padel"
+   ],
+   "correct": 0,
+   "explanation": "Badminton is played with a feathered or synthetic shuttlecock that must not touch the ground."
+  },
+  {
+   "id": "dep-004",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many players from each team are on the court in a basketball game?",
+   "answers": [
+    "6",
+    "5",
+    "7",
+    "4"
+   ],
+   "correct": 1,
+   "explanation": "In basketball each team has five players on the court and can make unlimited substitutions."
+  },
+  {
+   "id": "dep-005",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which national team won the 2010 football World Cup?",
+   "answers": [
+    "Netherlands",
+    "Spain",
+    "Germany",
+    "Brazil"
+   ],
+   "correct": 1,
+   "explanation": "Spain won its first World Cup in South Africa 2010, beating the Netherlands 1-0 with an Andrés Iniesta goal in extra time."
+  },
+  {
+   "id": "dep-006",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many points is a basketball shot from behind the three-point line worth?",
+   "answers": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "correct": 2,
+   "explanation": "A three-pointer is worth three points; a basket from inside the line is worth two and each free throw, one."
+  },
+  {
+   "id": "dep-007",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which tennis Grand Slam tournament is played on clay in Paris?",
+   "answers": [
+    "Wimbledon",
+    "US Open",
+    "Australian Open",
+    "Roland Garros"
+   ],
+   "correct": 3,
+   "explanation": "Roland Garros is the only Grand Slam played on clay. Wimbledon is played on grass."
+  },
+  {
+   "id": "dep-008",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which sport do you score a \"home run\"?",
+   "answers": [
+    "Cricket",
+    "Baseball",
+    "Rugby",
+    "Hockey"
+   ],
+   "correct": 1,
+   "explanation": "In baseball, a home run happens when the batter hits the ball and runs round all four bases in the same play."
+  },
+  {
+   "id": "dep-009",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many rings are there on the Olympic flag?",
+   "answers": [
+    "5",
+    "4",
+    "6",
+    "7"
+   ],
+   "correct": 0,
+   "explanation": "The five interlocking rings, designed by Pierre de Coubertin, represent the union of the continents."
+  },
+  {
+   "id": "dep-010",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the official distance of a marathon?",
+   "answers": [
+    "42.195 km",
+    "40 km",
+    "41.5 km",
+    "43.2 km"
+   ],
+   "correct": 0,
+   "explanation": "The 42.195 km distance was made official in 1921, based on the course of the London 1908 Games."
+  },
+  {
+   "id": "dep-011",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which sport is the Tour de France?",
+   "answers": [
+    "Cycling",
+    "Athletics",
+    "Motor racing",
+    "Triathlon"
+   ],
+   "correct": 0,
+   "explanation": "The Tour de France is the world's most famous stage race in cycling. It has been held since 1903."
+  },
+  {
+   "id": "dep-012",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What colour jersey does the leader of the Tour de France wear?",
+   "answers": [
+    "Pink",
+    "Yellow",
+    "Green",
+    "Red"
+   ],
+   "correct": 1,
+   "explanation": "The Tour leader wears the yellow jersey. In the Giro d'Italia the leader wears the pink jersey and in the Vuelta a España, the red one."
+  },
+  {
+   "id": "dep-013",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many sets must you win to take a men's singles Grand Slam match?",
+   "answers": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "correct": 0,
+   "explanation": "Men's Grand Slam matches are best of five sets, so the winner is the first to take three."
+  },
+  {
+   "id": "dep-014",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which sport did Michael Jordan become world-famous?",
+   "answers": [
+    "Baseball",
+    "Golf",
+    "American football",
+    "Basketball"
+   ],
+   "correct": 3,
+   "explanation": "Michael Jordan won six NBA rings with the Chicago Bulls in the 1990s."
+  },
+  {
+   "id": "dep-015",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many metres long is an Olympic swimming pool?",
+   "answers": [
+    "25",
+    "100",
+    "50",
+    "33"
+   ],
+   "correct": 2,
+   "explanation": "An Olympic pool is 50 metres long. 25-metre pools are called short-course pools."
+  },
+  {
+   "id": "dep-016",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which sport did Rafa Nadal play professionally?",
+   "answers": [
+    "Padel",
+    "Golf",
+    "Tennis",
+    "Football"
+   ],
+   "correct": 2,
+   "explanation": "Rafael Nadal won 22 Grand Slam singles titles before retiring in 2024."
+  },
+  {
+   "id": "dep-017",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many players from each team are on the court in a volleyball match?",
+   "answers": [
+    "6",
+    "5",
+    "7",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "In volleyball each team has six players on court, and they rotate positions every time they win back the serve."
+  },
+  {
+   "id": "dep-018",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which city hosted the 1992 Summer Olympics?",
+   "answers": [
+    "Atlanta",
+    "Barcelona",
+    "Seoul",
+    "Sydney"
+   ],
+   "correct": 1,
+   "explanation": "Barcelona 1992 is considered one of the most successful Games and transformed the city, especially its seafront."
+  },
+  {
+   "id": "dep-019",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which tennis player has won Roland Garros the most times?",
+   "answers": [
+    "Rafael Nadal",
+    "Björn Borg",
+    "Novak Djokovic",
+    "Roger Federer"
+   ],
+   "correct": 0,
+   "explanation": "Rafael Nadal won Roland Garros 14 times between 2005 and 2022, an unprecedented record at a single Grand Slam."
+  },
+  {
+   "id": "dep-020",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many points is a try worth in rugby union?",
+   "answers": [
+    "3",
+    "5",
+    "6",
+    "7"
+   ],
+   "correct": 1,
+   "explanation": "A try is worth five points and earns a conversion attempt worth two more."
+  },
+  {
+   "id": "dep-021",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many holes are there on a full standard golf course?",
+   "answers": [
+    "18",
+    "9",
+    "12",
+    "21"
+   ],
+   "correct": 0,
+   "explanation": "Standard golf courses have 18 holes, a rule that became established from the St Andrews course in Scotland."
+  },
+  {
+   "id": "dep-022",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which country was judo born?",
+   "answers": [
+    "China",
+    "South Korea",
+    "Thailand",
+    "Japan"
+   ],
+   "correct": 3,
+   "explanation": "Judo was created in Japan by Jigoro Kano in 1882 and has been an Olympic sport since Tokyo 1964."
+  },
+  {
+   "id": "dep-023",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How long is regulation time in a basketball game under FIBA rules?",
+   "answers": [
+    "48 minutes",
+    "60 minutes",
+    "36 minutes",
+    "40 minutes"
+   ],
+   "correct": 3,
+   "explanation": "Under FIBA rules there are four 10-minute quarters. In the NBA quarters last 12 minutes, 48 in total."
+  },
+  {
+   "id": "dep-024",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Spanish driver was Formula 1 world champion in 2005 and 2006?",
+   "answers": [
+    "Carlos Sainz",
+    "Pedro de la Rosa",
+    "Fernando Alonso",
+    "Marc Gené"
+   ],
+   "correct": 2,
+   "explanation": "Fernando Alonso won his two world titles with Renault and was then the youngest champion in history."
+  },
+  {
+   "id": "dep-025",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which sport is the Davis Cup contested?",
+   "answers": [
+    "Golf",
+    "Sailing",
+    "Tennis",
+    "Cycling"
+   ],
+   "correct": 2,
+   "explanation": "The Davis Cup is the great men's national team competition in tennis and has been held since 1900."
+  },
+  {
+   "id": "dep-026",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many minutes does a football match last, not counting stoppage time or extra time?",
+   "answers": [
+    "80",
+    "100",
+    "120",
+    "90"
+   ],
+   "correct": 3,
+   "explanation": "A football match has two 45-minute halves. Extra time, when played, adds two halves of 15."
+  },
+  {
+   "id": "dep-027",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which sport is the ball placed on a \"tee\" before the opening shot?",
+   "answers": [
+    "Cricket",
+    "Golf",
+    "Polo",
+    "Hockey"
+   ],
+   "correct": 1,
+   "explanation": "In golf, the tee is a small peg that raises the ball for the opening shot on each hole."
+  },
+  {
+   "id": "dep-028",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which city hosted the 2012 Summer Olympics?",
+   "answers": [
+    "Beijing",
+    "Rio de Janeiro",
+    "Madrid",
+    "London"
+   ],
+   "correct": 3,
+   "explanation": "London 2012 was the third time the city had hosted the Games, after 1908 and 1948."
+  },
+  {
+   "id": "dep-029",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which athlete set the 100 metres world record of 9.58 seconds in 2009?",
+   "answers": [
+    "Carl Lewis",
+    "Yohan Blake",
+    "Asafa Powell",
+    "Usain Bolt"
+   ],
+   "correct": 3,
+   "explanation": "Jamaica's Usain Bolt set that mark at the 2009 World Championships in Berlin, where he also broke the 200 metres record."
+  },
+  {
+   "id": "dep-030",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the Formula 1 championship contested between teams called?",
+   "answers": [
+    "Manufacturers' Cup",
+    "Teams' Trophy",
+    "Constructors' Championship",
+    "Grand Prix of Teams"
+   ],
+   "correct": 2,
+   "explanation": "The Constructors' Championship adds up the points of each team's two cars and has been held since 1958."
+  },
+  {
+   "id": "dep-031",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In tennis, what is the score called when both players have 40 points?",
+   "answers": [
+    "Deuce",
+    "Advantage",
+    "Break",
+    "Tie-break"
+   ],
+   "correct": 0,
+   "explanation": "At 40-40 it is called \"deuce\", and a player must win two points in a row to take the game."
+  },
+  {
+   "id": "dep-032",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which sport do players slide granite stones across the ice towards a target?",
+   "answers": [
+    "Biathlon",
+    "Bobsleigh",
+    "Ice hockey",
+    "Curling"
+   ],
+   "correct": 3,
+   "explanation": "In curling, players sweep the ice in front of the stone to control its speed and direction."
+  },
+  {
+   "id": "dep-033",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many players does each water polo team have in the water, goalkeeper included?",
+   "answers": [
+    "6",
+    "7",
+    "8",
+    "11"
+   ],
+   "correct": 1,
+   "explanation": "Each water polo team plays with six field players and a goalkeeper."
+  },
+  {
+   "id": "dep-034",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which club has won the European Cup or Champions League the most times?",
+   "answers": [
+    "AC Milan",
+    "FC Barcelona",
+    "Real Madrid",
+    "Bayern Munich"
+   ],
+   "correct": 2,
+   "explanation": "Real Madrid is the club with the most titles in the competition, well ahead of AC Milan, second on the list."
+  },
+  {
+   "id": "dep-035",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which sport is the Ryder Cup contested?",
+   "answers": [
+    "Tennis",
+    "Sailing",
+    "Golf",
+    "Polo"
+   ],
+   "correct": 2,
+   "explanation": "Every two years the Ryder Cup pits the best golfers from Europe against those from the United States."
+  },
+  {
+   "id": "dep-036",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which national team won the first football World Cup, in 1930?",
+   "answers": [
+    "Argentina",
+    "Brazil",
+    "Italy",
+    "Uruguay"
+   ],
+   "correct": 3,
+   "explanation": "Uruguay hosted and won the first World Cup, beating Argentina 4-2 in the final in Montevideo."
+  },
+  {
+   "id": "dep-037",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How much does the shot used in the men's shot put weigh?",
+   "answers": [
+    "5 kg",
+    "7.26 kg",
+    "6.5 kg",
+    "8 kg"
+   ],
+   "correct": 1,
+   "explanation": "The men's shot weighs 7.26 kg (16 pounds); the women's, 4 kg."
+  },
+  {
+   "id": "dep-038",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which year were the first Olympic Games of the modern era held?",
+   "answers": [
+    "1900",
+    "1888",
+    "1896",
+    "1912"
+   ],
+   "correct": 2,
+   "explanation": "The first modern Games were held in Athens in 1896, driven by Pierre de Coubertin."
+  },
+  {
+   "id": "dep-039",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who was the first gymnast to score a perfect 10 at the Olympic Games?",
+   "answers": [
+    "Olga Korbut",
+    "Simone Biles",
+    "Larisa Latynina",
+    "Nadia Comăneci"
+   ],
+   "correct": 3,
+   "explanation": "Romania's Nadia Comăneci scored the first Olympic 10 at Montreal 1976, aged just 14."
+  },
+  {
+   "id": "dep-040",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How high is the rim on a regulation basketball hoop?",
+   "answers": [
+    "3.05 m",
+    "2.90 m",
+    "3.20 m",
+    "3.50 m"
+   ],
+   "correct": 0,
+   "explanation": "The rim is 3.05 metres off the ground, that is, 10 feet, the height James Naismith used when he invented basketball."
+  },
+  {
+   "id": "dep-041",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many players make up a cricket team on the field?",
+   "answers": [
+    "9",
+    "11",
+    "13",
+    "15"
+   ],
+   "correct": 1,
+   "explanation": "A cricket team plays with 11 players, the same as in football."
+  },
+  {
+   "id": "dep-042",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which country is the Spa-Francorchamps circuit?",
+   "answers": [
+    "France",
+    "Netherlands",
+    "Luxembourg",
+    "Belgium"
+   ],
+   "correct": 3,
+   "explanation": "Spa-Francorchamps is in the Belgian Ardennes and hosts the Formula 1 Belgian Grand Prix."
+  },
+  {
+   "id": "dep-043",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which player scored 100 points in a single NBA game in 1962?",
+   "answers": [
+    "Bill Russell",
+    "Kareem Abdul-Jabbar",
+    "Kobe Bryant",
+    "Wilt Chamberlain"
+   ],
+   "correct": 3,
+   "explanation": "Wilt Chamberlain scored 100 points for the Philadelphia Warriors against the New York Knicks, a record that still stands."
+  },
+  {
+   "id": "dep-044",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which athletics event is the technique known as the \"Fosbury flop\" used?",
+   "answers": [
+    "Pole vault",
+    "High jump",
+    "Triple jump",
+    "Long jump"
+   ],
+   "correct": 1,
+   "explanation": "Dick Fosbury won gold at Mexico 1968 by jumping backwards over the bar, a technique almost all jumpers use today."
+  },
+  {
+   "id": "dep-045",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What distance is swum in an Olympic-distance triathlon?",
+   "answers": [
+    "750 m",
+    "3.8 km",
+    "1 km",
+    "1.5 km"
+   ],
+   "correct": 3,
+   "explanation": "The Olympic triathlon combines a 1.5 km swim, a 40 km bike ride and a 10 km run."
+  },
+  {
+   "id": "dep-046",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which national team has taken part in every men's football World Cup?",
+   "answers": [
+    "Germany",
+    "Argentina",
+    "Italy",
+    "Brazil"
+   ],
+   "correct": 3,
+   "explanation": "Brazil is the only national team to have qualified for every World Cup finals since 1930."
+  },
+  {
+   "id": "dep-047",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the highest possible score in a game of ten-pin bowling?",
+   "answers": [
+    "200",
+    "250",
+    "360",
+    "300"
+   ],
+   "correct": 3,
+   "explanation": "A perfect game consists of 12 strikes in a row and scores 300 points."
+  },
+  {
+   "id": "dep-048",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which cyclist won five Tours de France in a row between 1991 and 1995?",
+   "answers": [
+    "Eddy Merckx",
+    "Miguel Induráin",
+    "Bernard Hinault",
+    "Jacques Anquetil"
+   ],
+   "correct": 1,
+   "explanation": "Miguel Induráin, from Navarre, was the first cyclist to win five consecutive Tours."
+  },
+  {
+   "id": "dep-049",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How long does each round last in men's professional boxing?",
+   "answers": [
+    "2 minutes",
+    "4 minutes",
+    "3 minutes",
+    "5 minutes"
+   ],
+   "correct": 2,
+   "explanation": "In men's professional boxing each round lasts three minutes, with one minute's rest between rounds."
+  },
+  {
+   "id": "dep-050",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which country hosted the 1982 football World Cup?",
+   "answers": [
+    "Italy",
+    "Argentina",
+    "Mexico",
+    "Spain"
+   ],
+   "correct": 3,
+   "explanation": "Spain hosted the 1982 World Cup, won by Italy, who beat West Germany 3-1 in the final at the Santiago Bernabéu."
+  },
+  {
+   "id": "dep-051",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many players make up a handball team on court, goalkeeper included?",
+   "answers": [
+    "6",
+    "7",
+    "5",
+    "11"
+   ],
+   "correct": 1,
+   "explanation": "Each team plays with six court players and a goalkeeper."
+  },
+  {
+   "id": "dep-052",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which sport uses a round target board and darts?",
+   "answers": [
+    "Archery",
+    "Billiards",
+    "Pétanque",
+    "Darts"
+   ],
+   "correct": 3,
+   "explanation": "In darts, the centre of the board, the \"bullseye\", is worth 50 points."
+  },
+  {
+   "id": "dep-053",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which sport does a player with a stick and a ball or puck play?",
+   "answers": [
+    "Golf",
+    "Hockey",
+    "Baseball",
+    "Padel"
+   ],
+   "correct": 1,
+   "explanation": "Field hockey uses a ball; ice hockey uses a disc called a puck."
+  },
+  {
+   "id": "dep-054",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which card does a football referee show to send a player off?",
+   "answers": [
+    "Yellow",
+    "Green",
+    "Blue",
+    "Red"
+   ],
+   "correct": 3,
+   "explanation": "A red card means a sending-off. Two yellows in the same match equal a red."
+  },
+  {
+   "id": "dep-055",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which sport did Pau Gasol excel?",
+   "answers": [
+    "Tennis",
+    "Handball",
+    "Basketball",
+    "Football"
+   ],
+   "correct": 2,
+   "explanation": "Pau Gasol won two NBA rings with the Los Angeles Lakers and was a pillar of the Spanish national team."
+  },
+  {
+   "id": "dep-056",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How often is the men's football World Cup held?",
+   "answers": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "correct": 1,
+   "explanation": "The World Cup has been held every four years since 1930, except in 1942 and 1946 because of the Second World War."
+  },
+  {
+   "id": "dep-057",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "On what surface is Wimbledon played?",
+   "answers": [
+    "Clay",
+    "Hard court",
+    "Grass",
+    "Carpet"
+   ],
+   "correct": 2,
+   "explanation": "Wimbledon, in London, is the oldest tennis tournament and the only Grand Slam played on grass."
+  },
+  {
+   "id": "dep-058",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which sport do you perform a \"slam dunk\"?",
+   "answers": [
+    "Volleyball",
+    "Tennis",
+    "Basketball",
+    "Rugby"
+   ],
+   "correct": 2,
+   "explanation": "A slam dunk means forcing the ball down through the hoop from above."
+  },
+  {
+   "id": "dep-059",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which sport is played on a court with glass walls and stringless rackets?",
+   "answers": [
+    "Squash",
+    "Padel",
+    "Tennis",
+    "Fronton"
+   ],
+   "correct": 1,
+   "explanation": "Padel was born in Mexico in 1969 and is very popular in Spain and Argentina."
+  },
+  {
+   "id": "dep-060",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which medal does the runner-up receive at the Olympic Games?",
+   "answers": [
+    "Gold",
+    "Bronze",
+    "Copper",
+    "Silver"
+   ],
+   "correct": 3,
+   "explanation": "First place gets gold, second silver and third bronze."
+  },
+  {
+   "id": "dep-061",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which sport is the 110 metres hurdles contested?",
+   "answers": [
+    "Swimming",
+    "Athletics",
+    "Cycling",
+    "Equestrian"
+   ],
+   "correct": 1,
+   "explanation": "The 110 metres hurdles is a men's athletics event; women run the 100 metres hurdles."
+  },
+  {
+   "id": "dep-062",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which sport does Alexia Putellas play?",
+   "answers": [
+    "Basketball",
+    "Tennis",
+    "Football",
+    "Swimming"
+   ],
+   "correct": 2,
+   "explanation": "Alexia Putellas, an FC Barcelona player, won the Ballon d'Or in 2021 and 2022."
+  },
+  {
+   "id": "dep-063",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many people paddle a K1 canoe?",
+   "answers": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "The K stands for kayak and the number for the paddlers: K1 is single, K2 a pair and K4 a four."
+  },
+  {
+   "id": "dep-064",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which sport is played with an oval ball and involves scoring tries?",
+   "answers": [
+    "Football",
+    "Rugby",
+    "Handball",
+    "Water polo"
+   ],
+   "correct": 1,
+   "explanation": "In rugby the ball can only be passed backwards by hand."
+  },
+  {
+   "id": "dep-065",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Swiss tennis player won Wimbledon 8 times?",
+   "answers": [
+    "Stan Wawrinka",
+    "Björn Borg",
+    "Pete Sampras",
+    "Roger Federer"
+   ],
+   "correct": 3,
+   "explanation": "Federer won Wimbledon eight times, a men's record. Sampras won it seven times."
+  },
+  {
+   "id": "dep-066",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country has won the most men's football World Cups?",
+   "answers": [
+    "Germany",
+    "Brazil",
+    "Italy",
+    "Argentina"
+   ],
+   "correct": 1,
+   "explanation": "Brazil has won five World Cups: 1958, 1962, 1970, 1994 and 2002."
+  },
+  {
+   "id": "dep-067",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which sport is the \"front crawl\" technique used?",
+   "answers": [
+    "Rowing",
+    "Skiing",
+    "Swimming",
+    "Climbing"
+   ],
+   "correct": 2,
+   "explanation": "Front crawl is the fastest freestyle stroke. The other strokes are backstroke, breaststroke and butterfly."
+  },
+  {
+   "id": "dep-068",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which American swimmer won 23 Olympic gold medals?",
+   "answers": [
+    "Mark Spitz",
+    "Ryan Lochte",
+    "Ian Thorpe",
+    "Michael Phelps"
+   ],
+   "correct": 3,
+   "explanation": "Michael Phelps won 28 Olympic medals, 23 of them gold, between 2004 and 2016."
+  },
+  {
+   "id": "dep-069",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which town were the first Winter Olympics held, in 1924?",
+   "answers": [
+    "St. Moritz",
+    "Lake Placid",
+    "Oslo",
+    "Chamonix"
+   ],
+   "correct": 3,
+   "explanation": "The first Winter Games were held in Chamonix, in the French Alps."
+  },
+  {
+   "id": "dep-070",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many points is a \"touchdown\" worth in American football?",
+   "answers": [
+    "6",
+    "3",
+    "7",
+    "2"
+   ],
+   "correct": 0,
+   "explanation": "A touchdown is worth 6 points, after which a team can try for an extra point or a two-point conversion."
+  },
+  {
+   "id": "dep-071",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which rider equalled Valentino Rossi's seven titles in motorcycling's premier class in 2025?",
+   "answers": [
+    "Jorge Lorenzo",
+    "Casey Stoner",
+    "Dani Pedrosa",
+    "Marc Márquez"
+   ],
+   "correct": 3,
+   "explanation": "In 2025 Marc Márquez won his seventh premier-class title, equalling Valentino Rossi."
+  },
+  {
+   "id": "dep-072",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which national team won Euro 2024?",
+   "answers": [
+    "England",
+    "France",
+    "Spain",
+    "Italy"
+   ],
+   "correct": 2,
+   "explanation": "Spain beat England 2-1 in the final in Berlin to win a record fourth European Championship."
+  },
+  {
+   "id": "dep-073",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which sport did American gymnast Simone Biles compete?",
+   "answers": [
+    "Rhythmic gymnastics",
+    "Artistic gymnastics",
+    "Figure skating",
+    "Synchronised swimming"
+   ],
+   "correct": 1,
+   "explanation": "Simone Biles is the most decorated gymnast in history across World Championships and Olympic Games."
+  },
+  {
+   "id": "dep-074",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many players does a baseball team have on the field when fielding?",
+   "answers": [
+    "11",
+    "7",
+    "9",
+    "10"
+   ],
+   "correct": 2,
+   "explanation": "The fielding team has nine players: pitcher, catcher, four infielders and three outfielders."
+  },
+  {
+   "id": "dep-075",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What distance is covered in the track cycling event called the \"kilo\"?",
+   "answers": [
+    "500 metres",
+    "4,000 metres",
+    "250 metres",
+    "1,000 metres"
+   ],
+   "correct": 3,
+   "explanation": "The kilo time trial is a pure speed event over 1,000 metres."
+  },
+  {
+   "id": "dep-076",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which sport did Severiano Ballesteros excel?",
+   "answers": [
+    "Tennis",
+    "Cycling",
+    "Golf",
+    "Sailing"
+   ],
+   "correct": 2,
+   "explanation": "Seve Ballesteros won five majors, including three Open Championships and two Masters at Augusta."
+  },
+  {
+   "id": "dep-077",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which country were the 2016 Olympic Games held?",
+   "answers": [
+    "Japan",
+    "China",
+    "United Kingdom",
+    "Brazil"
+   ],
+   "correct": 3,
+   "explanation": "Rio de Janeiro hosted the 2016 Games, the first held in South America."
+  },
+  {
+   "id": "dep-078",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the tennis shot hit before the ball bounces called?",
+   "answers": [
+    "Backhand",
+    "Drop shot",
+    "Lob",
+    "Volley"
+   ],
+   "correct": 3,
+   "explanation": "A volley is hit in the air, usually near the net. A drop shot is a short ball that lands just past the net."
+  },
+  {
+   "id": "dep-079",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which country won the first Rugby World Cup, in 1987?",
+   "answers": [
+    "Australia",
+    "South Africa",
+    "New Zealand",
+    "England"
+   ],
+   "correct": 2,
+   "explanation": "The All Blacks beat France in the 1987 final, played in Auckland."
+  },
+  {
+   "id": "dep-080",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which player has won the most Ballon d'Or awards?",
+   "answers": [
+    "Cristiano Ronaldo",
+    "Lionel Messi",
+    "Michel Platini",
+    "Johan Cruyff"
+   ],
+   "correct": 1,
+   "explanation": "Messi has won eight Ballon d'Or awards, the last in 2023. Cristiano Ronaldo has five."
+  },
+  {
+   "id": "dep-081",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How long is one lap of a standard outdoor athletics track, in lane 1?",
+   "answers": [
+    "400 metres",
+    "200 metres",
+    "300 metres",
+    "500 metres"
+   ],
+   "correct": 0,
+   "explanation": "One lap of the inside lane of a standard track is 400 metres. Indoor tracks are usually 200."
+  },
+  {
+   "id": "dep-082",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who won the first Formula 1 World Championship, in 1950?",
+   "answers": [
+    "Juan Manuel Fangio",
+    "Giuseppe Farina",
+    "Alberto Ascari",
+    "Stirling Moss"
+   ],
+   "correct": 1,
+   "explanation": "Italy's Giuseppe \"Nino\" Farina won with Alfa Romeo. Fangio would become champion five times in the 1950s."
+  },
+  {
+   "id": "dep-083",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which tennis player won 23 Grand Slam singles titles?",
+   "answers": [
+    "Steffi Graf",
+    "Martina Navratilova",
+    "Serena Williams",
+    "Chris Evert"
+   ],
+   "correct": 2,
+   "explanation": "Serena Williams won 23 majors in the Open Era. Margaret Court has 24, most of them before 1968."
+  },
+  {
+   "id": "dep-084",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many players does a rugby union team have on the field?",
+   "answers": [
+    "13",
+    "11",
+    "12",
+    "15"
+   ],
+   "correct": 3,
+   "explanation": "Rugby union is played 15-a-side. Rugby league uses 13 and rugby sevens, 7."
+  },
+  {
+   "id": "dep-085",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Ethiopian athlete won the Rome 1960 Olympic marathon running barefoot?",
+   "answers": [
+    "Haile Gebrselassie",
+    "Kenenisa Bekele",
+    "Abebe Bikila",
+    "Mamo Wolde"
+   ],
+   "correct": 2,
+   "explanation": "Abebe Bikila won barefoot in Rome and won gold again at Tokyo 1964, this time in shoes."
+  },
+  {
+   "id": "dep-086",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Spanish basketball club has won the most EuroLeague titles?",
+   "answers": [
+    "FC Barcelona",
+    "Joventut de Badalona",
+    "Baskonia",
+    "Real Madrid"
+   ],
+   "correct": 3,
+   "explanation": "Real Madrid has won the EuroLeague (formerly the European Cup) more than ten times, more than any other club."
+  },
+  {
+   "id": "dep-087",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which sport combines cross-country skiing and rifle shooting?",
+   "answers": [
+    "Nordic combined",
+    "Biathlon",
+    "Modern pentathlon",
+    "Slalom"
+   ],
+   "correct": 1,
+   "explanation": "In biathlon, athletes alternate cross-country skiing legs with shooting rounds. Nordic combined mixes cross-country and ski jumping."
+  },
+  {
+   "id": "dep-088",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Belgian cyclist, nicknamed \"the Cannibal\", won five Tours de France?",
+   "answers": [
+    "Eddy Merckx",
+    "Tom Boonen",
+    "Philippe Gilbert",
+    "Remco Evenepoel"
+   ],
+   "correct": 0,
+   "explanation": "Eddy Merckx won five Tours, five Giros and one Vuelta, and is considered the greatest cyclist of all time."
+  },
+  {
+   "id": "dep-089",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which year did Spain win its first men's Basketball World Cup?",
+   "answers": [
+    "2006",
+    "2019",
+    "1984",
+    "2002"
+   ],
+   "correct": 0,
+   "explanation": "Spain won the 2006 World Cup in Japan, beating Greece in the final; it won again in China in 2019."
+  },
+  {
+   "id": "dep-090",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many kilometres are cycled in an Ironman triathlon?",
+   "answers": [
+    "180",
+    "90",
+    "40",
+    "220"
+   ],
+   "correct": 0,
+   "explanation": "An Ironman combines a 3.8 km swim, a 180 km bike ride and a 42.195 km marathon."
+  },
+  {
+   "id": "dep-091",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which German driver won seven Formula 1 World Championships?",
+   "answers": [
+    "Sebastian Vettel",
+    "Nico Rosberg",
+    "Ralf Schumacher",
+    "Michael Schumacher"
+   ],
+   "correct": 3,
+   "explanation": "Michael Schumacher won seven titles (1994, 1995 and 2000 to 2004), later matched by Lewis Hamilton."
+  }
+ ]
+}

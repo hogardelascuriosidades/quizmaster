@@ -1,0 +1,1524 @@
+{
+ "category": "math",
+ "lang": "en",
+ "version": 1,
+ "questions": [
+  {
+   "id": "mat-001",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is 7 × 8?",
+   "answers": [
+    "56",
+    "54",
+    "48",
+    "64"
+   ],
+   "correct": 0,
+   "explanation": "7 × 8 = 56. A trick: 5, 6, 7, 8 → 56 = 7 × 8."
+  },
+  {
+   "id": "mat-002",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the square root of 81?",
+   "answers": [
+    "9",
+    "8",
+    "7",
+    "18"
+   ],
+   "correct": 0,
+   "explanation": "The square root of 81 is 9, because 9 × 9 = 81."
+  },
+  {
+   "id": "mat-003",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many sides does a hexagon have?",
+   "answers": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 1,
+   "explanation": "The Greek prefix \"hexa\" means six. The cells of a honeycomb are hexagonal."
+  },
+  {
+   "id": "mat-004",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is 50% of 120?",
+   "answers": [
+    "50",
+    "70",
+    "60",
+    "24"
+   ],
+   "correct": 2,
+   "explanation": "50% is half: 120 ÷ 2 = 60."
+  },
+  {
+   "id": "mat-005",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which number comes next in the series 2, 4, 6, 8…?",
+   "answers": [
+    "12",
+    "10",
+    "9",
+    "16"
+   ],
+   "correct": 1,
+   "explanation": "It is the series of even numbers: each number adds 2 to the previous one, so after 8 comes 10."
+  },
+  {
+   "id": "mat-006",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many degrees do the interior angles of a triangle add up to?",
+   "answers": [
+    "90°",
+    "360°",
+    "270°",
+    "180°"
+   ],
+   "correct": 3,
+   "explanation": "In any flat triangle, the three interior angles always add up to 180°."
+  },
+  {
+   "id": "mat-007",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many minutes are there in two and a half hours?",
+   "answers": [
+    "130",
+    "120",
+    "150",
+    "250"
+   ],
+   "correct": 2,
+   "explanation": "Two hours are 120 minutes and half an hour is 30: 150 minutes in total."
+  },
+  {
+   "id": "mat-008",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the smallest prime number?",
+   "answers": [
+    "1",
+    "3",
+    "2",
+    "0"
+   ],
+   "correct": 2,
+   "explanation": "2 is the first prime number and the only even prime. 1 is not considered prime because it has only one divisor."
+  },
+  {
+   "id": "mat-009",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is 15 + 27?",
+   "answers": [
+    "32",
+    "42",
+    "43",
+    "52"
+   ],
+   "correct": 1,
+   "explanation": "15 + 27 = 42: 15 + 25 = 40, then add the remaining 2."
+  },
+  {
+   "id": "mat-010",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many centimetres are there in a metre?",
+   "answers": [
+    "10",
+    "1,000",
+    "50",
+    "100"
+   ],
+   "correct": 3,
+   "explanation": "A metre has 100 centimetres and 1,000 millimetres."
+  },
+  {
+   "id": "mat-011",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "If you have three dozen eggs, how many eggs do you have?",
+   "answers": [
+    "30",
+    "36",
+    "33",
+    "24"
+   ],
+   "correct": 1,
+   "explanation": "A dozen is 12 units, so three dozen is 3 × 12 = 36."
+  },
+  {
+   "id": "mat-012",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What number does the letter X represent in Roman numerals?",
+   "answers": [
+    "5",
+    "10",
+    "50",
+    "100"
+   ],
+   "correct": 1,
+   "explanation": "In Roman numerals, X is 10, V is 5, L is 50 and C is 100."
+  },
+  {
+   "id": "mat-013",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is 100 divided by 4?",
+   "answers": [
+    "20",
+    "40",
+    "24",
+    "25"
+   ],
+   "correct": 3,
+   "explanation": "100 ÷ 4 = 25, because 4 × 25 = 100. Dividing by 4 is the same as halving twice."
+  },
+  {
+   "id": "mat-014",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is an eight-sided polygon called?",
+   "answers": [
+    "Hexagon",
+    "Heptagon",
+    "Decagon",
+    "Octagon"
+   ],
+   "correct": 3,
+   "explanation": "An octagon has eight sides, like stop signs. A heptagon has seven and a decagon, ten."
+  },
+  {
+   "id": "mat-015",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "If today is Monday, what day will it be in three days?",
+   "answers": [
+    "Wednesday",
+    "Friday",
+    "Thursday",
+    "Tuesday"
+   ],
+   "correct": 2,
+   "explanation": "Counting from Monday: Tuesday (1), Wednesday (2) and Thursday (3)."
+  },
+  {
+   "id": "mat-016",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is 9 squared?",
+   "answers": [
+    "18",
+    "81",
+    "72",
+    "99"
+   ],
+   "correct": 1,
+   "explanation": "Squaring means multiplying a number by itself: 9 × 9 = 81."
+  },
+  {
+   "id": "mat-017",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the result of 3 + 4 × 2?",
+   "answers": [
+    "14",
+    "10",
+    "24",
+    "11"
+   ],
+   "correct": 3,
+   "explanation": "Multiplication comes before addition: 4 × 2 = 8 and then 3 + 8 = 11."
+  },
+  {
+   "id": "mat-018",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which number comes next in the series 1, 1, 2, 3, 5, 8…?",
+   "answers": [
+    "13",
+    "11",
+    "12",
+    "16"
+   ],
+   "correct": 0,
+   "explanation": "It is the Fibonacci sequence: each number is the sum of the two before it, so 5 + 8 = 13."
+  },
+  {
+   "id": "mat-019",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is 15% of 200?",
+   "answers": [
+    "15",
+    "20",
+    "35",
+    "30"
+   ],
+   "correct": 3,
+   "explanation": "10% of 200 is 20 and 5% is 10; together, 15% is 30."
+  },
+  {
+   "id": "mat-020",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "A train travels 240 km in 3 hours. What is its average speed?",
+   "answers": [
+    "60 km/h",
+    "80 km/h",
+    "90 km/h",
+    "72 km/h"
+   ],
+   "correct": 1,
+   "explanation": "Average speed is distance divided by time: 240 ÷ 3 = 80 km/h."
+  },
+  {
+   "id": "mat-021",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the value of pi rounded to two decimal places?",
+   "answers": [
+    "3.41",
+    "3.14",
+    "3.16",
+    "2.72"
+   ],
+   "correct": 1,
+   "explanation": "Pi is the ratio between a circle's circumference and its diameter: 3.14159… 2.72 is the number e rounded."
+  },
+  {
+   "id": "mat-022",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many diagonals does a pentagon have?",
+   "answers": [
+    "10",
+    "5",
+    "3",
+    "4"
+   ],
+   "correct": 1,
+   "explanation": "An n-sided polygon has n × (n − 3) ÷ 2 diagonals: 5 × 2 ÷ 2 = 5. Together they form a five-pointed star."
+  },
+  {
+   "id": "mat-023",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which number comes next in the series 2, 6, 18, 54…?",
+   "answers": [
+    "108",
+    "72",
+    "162",
+    "216"
+   ],
+   "correct": 2,
+   "explanation": "Each number is multiplied by 3: 54 × 3 = 162."
+  },
+  {
+   "id": "mat-024",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is 2 to the power of 10?",
+   "answers": [
+    "1,000",
+    "512",
+    "2,048",
+    "1,024"
+   ],
+   "correct": 3,
+   "explanation": "2¹⁰ = 1,024. That is why in computing a kilobyte has often been taken as 1,024 bytes."
+  },
+  {
+   "id": "mat-025",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the lowest common multiple of 4 and 6?",
+   "answers": [
+    "24",
+    "2",
+    "10",
+    "12"
+   ],
+   "correct": 3,
+   "explanation": "The multiples of 4 are 4, 8, 12… and those of 6 are 6, 12… The first one they share is 12."
+  },
+  {
+   "id": "mat-026",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "A product costs €80 and has a 25% discount. How much do you pay?",
+   "answers": [
+    "€55",
+    "€60",
+    "€65",
+    "€75"
+   ],
+   "correct": 1,
+   "explanation": "25% of 80 is 20, so you pay 80 − 20 = €60."
+  },
+  {
+   "id": "mat-027",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many seconds are there in an hour?",
+   "answers": [
+    "360",
+    "3,600",
+    "6,000",
+    "1,800"
+   ],
+   "correct": 1,
+   "explanation": "An hour has 60 minutes of 60 seconds each: 60 × 60 = 3,600 seconds."
+  },
+  {
+   "id": "mat-028",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which year does the Roman numeral MCMXCIX represent?",
+   "answers": [
+    "1899",
+    "1999",
+    "1949",
+    "2001"
+   ],
+   "correct": 1,
+   "explanation": "M = 1,000, CM = 900, XC = 90 and IX = 9. In total, 1999."
+  },
+  {
+   "id": "mat-029",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the area of a rectangle measuring 7 cm by 5 cm?",
+   "answers": [
+    "35 cm²",
+    "24 cm²",
+    "12 cm²",
+    "30 cm²"
+   ],
+   "correct": 0,
+   "explanation": "The area of a rectangle is base times height: 7 × 5 = 35 cm². 24 would be its perimeter, in centimetres."
+  },
+  {
+   "id": "mat-030",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "If 5 machines make 5 parts in 5 minutes, how long do 100 machines take to make 100 parts?",
+   "answers": [
+    "100 minutes",
+    "5 minutes",
+    "20 minutes",
+    "1 minute"
+   ],
+   "correct": 1,
+   "explanation": "Each machine takes 5 minutes to make one part. With 100 machines working at once, they make 100 parts in the same 5 minutes."
+  },
+  {
+   "id": "mat-031",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is double half of 30?",
+   "answers": [
+    "15",
+    "60",
+    "45",
+    "30"
+   ],
+   "correct": 3,
+   "explanation": "Half of 30 is 15, and double 15 is 30 again."
+  },
+  {
+   "id": "mat-032",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many prime numbers are there between 1 and 20?",
+   "answers": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "They are 2, 3, 5, 7, 11, 13, 17 and 19: eight prime numbers."
+  },
+  {
+   "id": "mat-033",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "A father is 40 and his son is 10. In how many years will the father be twice his son's age?",
+   "answers": [
+    "10",
+    "20",
+    "15",
+    "30"
+   ],
+   "correct": 1,
+   "explanation": "In 20 years the father will be 60 and the son 30, exactly half. The 30-year age gap never changes."
+  },
+  {
+   "id": "mat-034",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What do the interior angles of a quadrilateral add up to?",
+   "answers": [
+    "180°",
+    "540°",
+    "360°",
+    "270°"
+   ],
+   "correct": 2,
+   "explanation": "A quadrilateral can be split into two triangles by a diagonal: 2 × 180° = 360°."
+  },
+  {
+   "id": "mat-035",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is half of a quarter?",
+   "answers": [
+    "An eighth",
+    "A half",
+    "A sixth",
+    "Two quarters"
+   ],
+   "correct": 0,
+   "explanation": "Half of 1/4 is 1/4 ÷ 2 = 1/8."
+  },
+  {
+   "id": "mat-036",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "A bat and a ball cost €1.10 in total. The bat costs €1 more than the ball. How much does the ball cost?",
+   "answers": [
+    "€0.05",
+    "€0.10",
+    "€0.01",
+    "€0.15"
+   ],
+   "correct": 0,
+   "explanation": "If the ball cost €0.10, the bat would cost €1.10 and the total would be €1.20. At €0.05, the bat costs €1.05 and the total is €1.10."
+  },
+  {
+   "id": "mat-037",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many zeros does a \"billón\" have in Spanish?",
+   "answers": [
+    "9",
+    "6",
+    "12",
+    "15"
+   ],
+   "correct": 2,
+   "explanation": "In Spanish a \"billón\" is a million millions (12 zeros). The English \"billion\" is a thousand millions (9 zeros)."
+  },
+  {
+   "id": "mat-038",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What do all the whole numbers from 1 to 100 add up to?",
+   "answers": [
+    "5,000",
+    "5,050",
+    "10,100",
+    "4,950"
+   ],
+   "correct": 1,
+   "explanation": "You can pair 1 + 100, 2 + 99… : that is 50 pairs that each add up to 101, and 50 × 101 = 5,050."
+  },
+  {
+   "id": "mat-039",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many edges does a cube have?",
+   "answers": [
+    "8",
+    "6",
+    "12",
+    "24"
+   ],
+   "correct": 2,
+   "explanation": "A cube has 6 faces, 8 vertices and 12 edges."
+  },
+  {
+   "id": "mat-040",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which number comes next in the series 1, 4, 9, 16, 25…?",
+   "answers": [
+    "30",
+    "49",
+    "35",
+    "36"
+   ],
+   "correct": 3,
+   "explanation": "They are the perfect squares: 1², 2², 3², 4², 5²… The next is 6² = 36."
+  },
+  {
+   "id": "mat-041",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "A water lily doubles in size every day and takes 30 days to cover a whole lake. On which day did it cover half the lake?",
+   "answers": [
+    "Day 15",
+    "Day 29",
+    "Day 20",
+    "Day 28"
+   ],
+   "correct": 1,
+   "explanation": "Since it doubles every day, if it covers the whole lake on day 30, the day before it covered exactly half."
+  },
+  {
+   "id": "mat-042",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the first prime number greater than 31?",
+   "answers": [
+    "33",
+    "37",
+    "35",
+    "39"
+   ],
+   "correct": 1,
+   "explanation": "33 = 3 × 11, 35 = 5 × 7 and 39 = 3 × 13. 37 is only divisible by 1 and itself."
+  },
+  {
+   "id": "mat-043",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In how many different ways can 4 different books be arranged on a shelf?",
+   "answers": [
+    "24",
+    "16",
+    "12",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "There are 4 options for the first slot, 3 for the second, 2 for the third and 1 for the last: 4 × 3 × 2 × 1 = 24."
+  },
+  {
+   "id": "mat-044",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "When rolling two normal dice, which total is most likely?",
+   "answers": [
+    "6",
+    "8",
+    "12",
+    "7"
+   ],
+   "correct": 3,
+   "explanation": "7 can be rolled in 6 ways (1+6, 2+5, 3+4, 4+3, 5+2, 6+1) out of 36 possible, more than any other total."
+  },
+  {
+   "id": "mat-045",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the probability of getting heads twice in a row when tossing a coin?",
+   "answers": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "1/8"
+   ],
+   "correct": 2,
+   "explanation": "Each toss has a 1/2 chance of heads. For two in a row: 1/2 × 1/2 = 1/4."
+  },
+  {
+   "id": "mat-046",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In a race you overtake the runner in second place. What position are you in now?",
+   "answers": [
+    "First",
+    "Third",
+    "Second",
+    "Last"
+   ],
+   "correct": 2,
+   "explanation": "If you overtake the person in second, you take their place: you are second. To be first you would have to overtake the leader."
+  },
+  {
+   "id": "mat-047",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is 0.1 + 0.2 × 10?",
+   "answers": [
+    "3",
+    "1.2",
+    "0.3",
+    "2.1"
+   ],
+   "correct": 3,
+   "explanation": "First multiply: 0.2 × 10 = 2. Then add: 0.1 + 2 = 2.1."
+  },
+  {
+   "id": "mat-048",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which number comes next in the series 3, 7, 15, 31…?",
+   "answers": [
+    "47",
+    "63",
+    "62",
+    "64"
+   ],
+   "correct": 1,
+   "explanation": "Each number is double the previous one plus one: 31 × 2 + 1 = 63."
+  },
+  {
+   "id": "mat-049",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What angle do the hands of a clock make at 3:30?",
+   "answers": [
+    "75°",
+    "90°",
+    "60°",
+    "105°"
+   ],
+   "correct": 0,
+   "explanation": "The minute hand is on the 6 (180°). The hour hand is halfway between 3 and 4 (105°). The difference is 75°."
+  },
+  {
+   "id": "mat-050",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many squares of any size are there on an 8 × 8 chessboard?",
+   "answers": [
+    "64",
+    "204",
+    "100",
+    "196"
+   ],
+   "correct": 1,
+   "explanation": "There are 64 squares of 1 × 1, 49 of 2 × 2, 36 of 3 × 3… up to 1 of 8 × 8. The sum of 1² to 8² is 204."
+  },
+  {
+   "id": "mat-051",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What time does the clock show?",
+   "answers": [
+    "3:45",
+    "9:45",
+    "9:15",
+    "3:15"
+   ],
+   "correct": 2,
+   "explanation": "The short hand (hours) is just past 9 and the long hand (minutes) points to 3, which is 15 minutes.",
+   "image": "assets/q/logic/clock-0915.svg"
+  },
+  {
+   "id": "mat-052",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What time does the clock show?",
+   "answers": [
+    "4:30",
+    "6:20",
+    "5:30",
+    "6:04"
+   ],
+   "correct": 0,
+   "explanation": "The minute hand points to 6 (30 minutes) and the hour hand is halfway between 4 and 5.",
+   "image": "assets/q/logic/clock-0430.svg"
+  },
+  {
+   "id": "mat-053",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What time does the clock show?",
+   "answers": [
+    "10:55",
+    "12:50",
+    "10:11",
+    "11:50"
+   ],
+   "correct": 3,
+   "explanation": "The minute hand points to 10 (50 minutes) and the hour hand is almost on 12, because it is ten to twelve.",
+   "image": "assets/q/logic/clock-1150.svg"
+  },
+  {
+   "id": "mat-054",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What fraction of the circle is shaded?",
+   "answers": [
+    "3/8",
+    "3/5",
+    "1/3",
+    "5/8"
+   ],
+   "correct": 0,
+   "explanation": "The circle is divided into 8 equal parts and 3 are shaded: 3/8.",
+   "image": "assets/q/logic/fraction-pie.svg"
+  },
+  {
+   "id": "mat-055",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What fraction of the grid is shaded?",
+   "answers": [
+    "6/10",
+    "1/2",
+    "1/3",
+    "2/3"
+   ],
+   "correct": 1,
+   "explanation": "6 out of 12 squares are shaded: 6/12, which simplifies to 1/2.",
+   "image": "assets/q/logic/fraction-grid.svg"
+  },
+  {
+   "id": "mat-056",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many triangles are there in total in the figure?",
+   "answers": [
+    "3",
+    "6",
+    "4",
+    "5"
+   ],
+   "correct": 1,
+   "explanation": "There are 3 small triangles, 2 made of two small ones and 1 large one: 6 in total.",
+   "image": "assets/q/logic/triangles-6.svg"
+  },
+  {
+   "id": "mat-057",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many triangles are there in total in the figure?",
+   "answers": [
+    "10",
+    "4",
+    "8",
+    "12"
+   ],
+   "correct": 0,
+   "explanation": "Each triangle is formed by choosing 2 of the 5 points on the base and joining them to the top vertex: there are 10 possible pairs.",
+   "image": "assets/q/logic/triangles-10.svg"
+  },
+  {
+   "id": "mat-058",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many squares are there in total in the figure?",
+   "answers": [
+    "4",
+    "6",
+    "8",
+    "5"
+   ],
+   "correct": 3,
+   "explanation": "There are 4 small squares and 1 large one containing them all: 5.",
+   "image": "assets/q/logic/squares-2.svg"
+  },
+  {
+   "id": "mat-059",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many squares are there in total in the figure?",
+   "answers": [
+    "14",
+    "9",
+    "10",
+    "13"
+   ],
+   "correct": 0,
+   "explanation": "There are 9 squares of 1 × 1, 4 of 2 × 2 and 1 of 3 × 3: 14 in total.",
+   "image": "assets/q/logic/squares-3.svg"
+  },
+  {
+   "id": "mat-060",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which shape comes next in the series?",
+   "answers": [
+    "A circle",
+    "A triangle",
+    "A square",
+    "A star"
+   ],
+   "correct": 1,
+   "explanation": "The series repeats circle, square and triangle, so after the square comes the triangle.",
+   "image": "assets/q/logic/sequence-shapes.svg"
+  },
+  {
+   "id": "mat-061",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which way will the next arrow point?",
+   "answers": [
+    "Up",
+    "Left",
+    "Right",
+    "Down"
+   ],
+   "correct": 1,
+   "explanation": "Each arrow turns a quarter turn clockwise: up, right, down… and then left.",
+   "image": "assets/q/logic/sequence-arrows.svg"
+  },
+  {
+   "id": "mat-062",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many dots will the next figure have?",
+   "answers": [
+    "6",
+    "8",
+    "5",
+    "16"
+   ],
+   "correct": 1,
+   "explanation": "The number of dots doubles each time: 1, 2, 4 and then 8.",
+   "image": "assets/q/logic/sequence-dots.svg"
+  },
+  {
+   "id": "mat-063",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What do the dots on the three dice add up to?",
+   "answers": [
+    "13",
+    "15",
+    "14",
+    "12"
+   ],
+   "correct": 2,
+   "explanation": "The dice show 3, 5 and 6 dots: 3 + 5 + 6 = 14.",
+   "image": "assets/q/logic/dice-sum.svg"
+  },
+  {
+   "id": "mat-064",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which shape is different from the others?",
+   "answers": [
+    "A",
+    "D",
+    "B",
+    "C"
+   ],
+   "correct": 1,
+   "explanation": "A, B and C have four sides (square, rectangle and rhombus). D is a triangle, with only three.",
+   "image": "assets/q/logic/odd-shape.svg"
+  },
+  {
+   "id": "mat-065",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Each block is the sum of the two below it. Which number goes at the top?",
+   "answers": [
+    "10",
+    "12",
+    "35",
+    "9"
+   ],
+   "correct": 1,
+   "explanation": "In the middle row, 2 + 3 = 5 and 3 + 4 = 7. At the top: 5 + 7 = 12.",
+   "image": "assets/q/logic/pyramid.svg"
+  },
+  {
+   "id": "mat-066",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In this magic square every row, column and diagonal adds up to the same number. Which number is missing?",
+   "answers": [
+    "5",
+    "4",
+    "6",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "Each row adds up to 15 (2 + 7 + 6). In the middle row, 9 + ? + 1 = 15, so 5 is missing.",
+   "image": "assets/q/logic/magic-square.svg"
+  },
+  {
+   "id": "mat-067",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many degrees is this angle?",
+   "answers": [
+    "45°",
+    "180°",
+    "90°",
+    "60°"
+   ],
+   "correct": 2,
+   "explanation": "The small square in the corner shows a right angle, which measures 90°.",
+   "image": "assets/q/logic/angle-90.svg"
+  },
+  {
+   "id": "mat-068",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is 12 × 12?",
+   "answers": [
+    "124",
+    "122",
+    "154",
+    "144"
+   ],
+   "correct": 3,
+   "explanation": "12 × 12 = 144, which is also called \"a gross\" (twelve dozen)."
+  },
+  {
+   "id": "mat-069",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many days are there in a week?",
+   "answers": [
+    "7",
+    "5",
+    "6",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "The seven-day week goes back to ancient Babylon."
+  },
+  {
+   "id": "mat-070",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is half of 50?",
+   "answers": [
+    "25",
+    "20",
+    "30",
+    "15"
+   ],
+   "correct": 0,
+   "explanation": "Half of 50 is 50 ÷ 2 = 25."
+  },
+  {
+   "id": "mat-071",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many grams are there in a kilogram?",
+   "answers": [
+    "100",
+    "10",
+    "1,000",
+    "10,000"
+   ],
+   "correct": 2,
+   "explanation": "\"Kilo\" means a thousand: a kilogram is 1,000 grams."
+  },
+  {
+   "id": "mat-072",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is 1,000 − 1?",
+   "answers": [
+    "990",
+    "899",
+    "999",
+    "9,999"
+   ],
+   "correct": 2,
+   "explanation": "1,000 − 1 = 999, the largest three-digit number."
+  },
+  {
+   "id": "mat-073",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many sides does a triangle have?",
+   "answers": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 0,
+   "explanation": "\"Tri\" means three: a triangle has three sides and three angles."
+  },
+  {
+   "id": "mat-074",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which number is even?",
+   "answers": [
+    "15",
+    "17",
+    "21",
+    "14"
+   ],
+   "correct": 3,
+   "explanation": "A number is even if it can be divided by 2 with no remainder: 14 ÷ 2 = 7."
+  },
+  {
+   "id": "mat-075",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is 6 + 6 × 0?",
+   "answers": [
+    "0",
+    "12",
+    "6",
+    "36"
+   ],
+   "correct": 2,
+   "explanation": "First multiply: 6 × 0 = 0. Then 6 + 0 = 6."
+  },
+  {
+   "id": "mat-076",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many months have 28 days?",
+   "answers": [
+    "One",
+    "None",
+    "Two",
+    "All of them"
+   ],
+   "correct": 3,
+   "explanation": "It is a trick question: every month has at least 28 days."
+  },
+  {
+   "id": "mat-077",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is 10% of 300?",
+   "answers": [
+    "3",
+    "10",
+    "300",
+    "30"
+   ],
+   "correct": 3,
+   "explanation": "To work out 10%, divide by 10: 300 ÷ 10 = 30."
+  },
+  {
+   "id": "mat-078",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which Roman numeral represents 50?",
+   "answers": [
+    "L",
+    "C",
+    "D",
+    "X"
+   ],
+   "correct": 0,
+   "explanation": "L is 50, C is 100, D is 500 and X is 10."
+  },
+  {
+   "id": "mat-079",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the square root of 144?",
+   "answers": [
+    "14",
+    "12",
+    "11",
+    "72"
+   ],
+   "correct": 1,
+   "explanation": "The square root of 144 is 12, because 12 × 12 = 144."
+  },
+  {
+   "id": "mat-080",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "If a cake is cut into 8 slices and you eat 2, what fraction is left?",
+   "answers": [
+    "1/4",
+    "2/8",
+    "3/4",
+    "6/10"
+   ],
+   "correct": 2,
+   "explanation": "6 of the 8 slices are left: 6/8, which simplifies to 3/4."
+  },
+  {
+   "id": "mat-081",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the greatest common divisor of 12 and 18?",
+   "answers": [
+    "3",
+    "2",
+    "36",
+    "6"
+   ],
+   "correct": 3,
+   "explanation": "The common divisors of 12 and 18 are 1, 2, 3 and 6. The greatest is 6."
+  },
+  {
+   "id": "mat-082",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is (−3) × (−4)?",
+   "answers": [
+    "−12",
+    "−7",
+    "7",
+    "12"
+   ],
+   "correct": 3,
+   "explanation": "A negative times a negative is positive: (−3) × (−4) = 12."
+  },
+  {
+   "id": "mat-083",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many degrees are there in a straight angle?",
+   "answers": [
+    "90°",
+    "360°",
+    "270°",
+    "180°"
+   ],
+   "correct": 3,
+   "explanation": "A straight angle forms a straight line: 180°. A right angle is 90° and a full turn, 360°."
+  },
+  {
+   "id": "mat-084",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "If x + 7 = 15, what is x?",
+   "answers": [
+    "8",
+    "22",
+    "7",
+    "9"
+   ],
+   "correct": 0,
+   "explanation": "Subtracting 7 from both sides: x = 15 − 7 = 8."
+  },
+  {
+   "id": "mat-085",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the perimeter of a square with 6 cm sides?",
+   "answers": [
+    "36 cm",
+    "12 cm",
+    "30 cm",
+    "24 cm"
+   ],
+   "correct": 3,
+   "explanation": "The perimeter is the sum of the four sides: 4 × 6 = 24 cm. 36 would be its area in cm²."
+  },
+  {
+   "id": "mat-086",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many minutes are 3/4 of an hour?",
+   "answers": [
+    "45",
+    "30",
+    "34",
+    "75"
+   ],
+   "correct": 0,
+   "explanation": "An hour has 60 minutes: 60 × 3 ÷ 4 = 45 minutes."
+  },
+  {
+   "id": "mat-087",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is 25 × 4 × 3?",
+   "answers": [
+    "100",
+    "75",
+    "300",
+    "400"
+   ],
+   "correct": 2,
+   "explanation": "25 × 4 = 100, and 100 × 3 = 300."
+  },
+  {
+   "id": "mat-088",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "A shirt costs €40 and goes up by 10%. How much does it cost now?",
+   "answers": [
+    "€44",
+    "€50",
+    "€41",
+    "€36"
+   ],
+   "correct": 0,
+   "explanation": "10% of 40 is 4, so the new price is 40 + 4 = €44."
+  },
+  {
+   "id": "mat-089",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which number comes next in the series 5, 10, 20, 40…?",
+   "answers": [
+    "60",
+    "45",
+    "50",
+    "80"
+   ],
+   "correct": 3,
+   "explanation": "Each number is double the previous one: 40 × 2 = 80."
+  },
+  {
+   "id": "mat-090",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many faces does a normal die have?",
+   "answers": [
+    "4",
+    "8",
+    "12",
+    "6"
+   ],
+   "correct": 3,
+   "explanation": "A normal die is a cube with 6 faces numbered 1 to 6."
+  },
+  {
+   "id": "mat-091",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is 15²?",
+   "answers": [
+    "215",
+    "250",
+    "225",
+    "30"
+   ],
+   "correct": 2,
+   "explanation": "15² = 15 × 15 = 225. A trick: 1 × 2 = 2, then add 25 → 225."
+  },
+  {
+   "id": "mat-092",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Roughly what is the area of a circle with a 10 cm radius?",
+   "answers": [
+    "31.4 cm²",
+    "314 cm²",
+    "62.8 cm²",
+    "100 cm²"
+   ],
+   "correct": 1,
+   "explanation": "The area is π × r²: 3.14 × 100 ≈ 314 cm². 62.8 would be the circumference in cm."
+  },
+  {
+   "id": "mat-093",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "There are 3 cats in a room and each cat sees 2 cats. How many cats are there?",
+   "answers": [
+    "6",
+    "3",
+    "9",
+    "5"
+   ],
+   "correct": 1,
+   "explanation": "Each of the 3 cats sees the other 2: there is no need for any more."
+  },
+  {
+   "id": "mat-094",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many two-digit numbers are there (from 10 to 99)?",
+   "answers": [
+    "90",
+    "89",
+    "99",
+    "100"
+   ],
+   "correct": 0,
+   "explanation": "From 10 to 99 there are 99 − 10 + 1 = 90 numbers."
+  },
+  {
+   "id": "mat-095",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "If one tap fills a bath in 6 minutes and another in 3, how long do they take together?",
+   "answers": [
+    "4.5 minutes",
+    "2 minutes",
+    "9 minutes",
+    "3 minutes"
+   ],
+   "correct": 1,
+   "explanation": "In one minute they fill 1/6 + 1/3 = 1/2 of the bath, so together they take 2 minutes."
+  },
+  {
+   "id": "mat-096",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the next prime number after 97?",
+   "answers": [
+    "99",
+    "101",
+    "103",
+    "107"
+   ],
+   "correct": 1,
+   "explanation": "99 = 9 × 11 and 100 is even. 101 is only divisible by 1 and itself."
+  },
+  {
+   "id": "mat-097",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What do the interior angles of a hexagon add up to?",
+   "answers": [
+    "540°",
+    "360°",
+    "1,080°",
+    "720°"
+   ],
+   "correct": 3,
+   "explanation": "An n-sided polygon's angles add up to (n − 2) × 180°: (6 − 2) × 180 = 720°."
+  },
+  {
+   "id": "mat-098",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "A snail climbs 3 metres by day and slips back 2 by night in a 10 m well. On which day does it get out?",
+   "answers": [
+    "Day 10",
+    "Day 8",
+    "Day 7",
+    "Day 5"
+   ],
+   "correct": 1,
+   "explanation": "It gains 1 m net each day. After 7 nights it is at 7 m, and on the eighth day it climbs 3 m and gets out without slipping."
+  },
+  {
+   "id": "mat-099",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which number cubed gives 64?",
+   "answers": [
+    "8",
+    "16",
+    "4",
+    "6"
+   ],
+   "correct": 2,
+   "explanation": "4³ = 4 × 4 × 4 = 64. 8² also gives 64, but that is squared."
+  },
+  {
+   "id": "mat-100",
+   "category": "math",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which fraction is the largest?",
+   "answers": [
+    "4/7",
+    "5/9",
+    "1/2",
+    "3/5"
+   ],
+   "correct": 3,
+   "explanation": "In decimals: 3/5 = 0.6; 4/7 ≈ 0.571; 5/9 ≈ 0.556; 1/2 = 0.5."
+  }
+ ]
+}

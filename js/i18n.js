@@ -4,7 +4,7 @@
 export const LANGUAGES = [
   { code: 'es', name: 'Español', ready: true },
   { code: 'ca', name: 'Català', ready: true },
-  { code: 'en', name: 'English', ready: false },
+  { code: 'en', name: 'English', ready: true },
 ];
 
 const FALLBACK = 'es';

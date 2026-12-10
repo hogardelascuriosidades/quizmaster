@@ -71,3 +71,9 @@
 ## Versión 1.5 — 785 preguntas
 
 - 315 preguntas nuevas en español y catalán repartidas por las ocho categorías (Geografía 142, Matemáticas 100, Ciencia 92, Historia 91, Deportes 91, Música 90, Cultura general 90, Cine 89).
+
+## Versión 1.6 — inglés
+
+- Interfaz completa en inglés (`i18n/en.json`) y las 785 preguntas traducidas (`data/questions/en`), con los mismos ids, orden y respuesta correcta.
+- Selector Español/Català/English; si el iPhone está en inglés, la app empieza en inglés.
+- Prueba `tests/english.test.mjs`: mismas claves que el español y misma respuesta en cada pregunta.

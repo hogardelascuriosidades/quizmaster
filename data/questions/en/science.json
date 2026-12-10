@@ -1,0 +1,1387 @@
+{
+ "category": "science",
+ "lang": "en",
+ "version": 1,
+ "questions": [
+  {
+   "id": "cie-001",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which planet is closest to the Sun?",
+   "answers": [
+    "Venus",
+    "Mercury",
+    "Mars",
+    "Earth"
+   ],
+   "correct": 1,
+   "explanation": "Mercury is the smallest planet in the solar system and the closest to the Sun."
+  },
+  {
+   "id": "cie-002",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the chemical formula of water?",
+   "answers": [
+    "H₂O",
+    "CO₂",
+    "O₂",
+    "H₂O₂"
+   ],
+   "correct": 0,
+   "explanation": "Each water molecule has two hydrogen atoms and one oxygen atom. H₂O₂ is hydrogen peroxide."
+  },
+  {
+   "id": "cie-003",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the largest planet in the solar system?",
+   "answers": [
+    "Jupiter",
+    "Saturn",
+    "Neptune",
+    "Earth"
+   ],
+   "correct": 0,
+   "explanation": "Jupiter is a gas giant with more mass than all the other planets put together."
+  },
+  {
+   "id": "cie-004",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which gas do plants take from the air to carry out photosynthesis?",
+   "answers": [
+    "Oxygen",
+    "Nitrogen",
+    "Carbon dioxide",
+    "Helium"
+   ],
+   "correct": 2,
+   "explanation": "Using sunlight, plants turn carbon dioxide and water into sugars and release oxygen."
+  },
+  {
+   "id": "cie-005",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many legs does an adult insect have?",
+   "answers": [
+    "8",
+    "4",
+    "10",
+    "6"
+   ],
+   "correct": 3,
+   "explanation": "Insects have six legs. Spiders, with eight, are not insects but arachnids."
+  },
+  {
+   "id": "cie-006",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which organ pumps blood around the whole body?",
+   "answers": [
+    "The liver",
+    "The lungs",
+    "The kidneys",
+    "The heart"
+   ],
+   "correct": 3,
+   "explanation": "The heart beats about 100,000 times a day and pumps blood through the arteries."
+  },
+  {
+   "id": "cie-007",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "At what temperature does water boil at sea level?",
+   "answers": [
+    "90 °C",
+    "100 °C",
+    "80 °C",
+    "120 °C"
+   ],
+   "correct": 1,
+   "explanation": "At sea level water boils at 100 °C. In the mountains, with lower pressure, it boils at lower temperatures."
+  },
+  {
+   "id": "cie-008",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the name of Earth's natural satellite?",
+   "answers": [
+    "Phobos",
+    "Europa",
+    "Titan",
+    "The Moon"
+   ],
+   "correct": 3,
+   "explanation": "The Moon is Earth's only natural satellite. Phobos is a moon of Mars; Europa, of Jupiter; and Titan, of Saturn."
+  },
+  {
+   "id": "cie-009",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which of these animals is a mammal?",
+   "answers": [
+    "The shark",
+    "The whale",
+    "The penguin",
+    "The crocodile"
+   ],
+   "correct": 1,
+   "explanation": "The whale breathes air with lungs and feeds its young with milk, like all mammals."
+  },
+  {
+   "id": "cie-010",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which planet is known as \"the Red Planet\"?",
+   "answers": [
+    "Venus",
+    "Jupiter",
+    "Mercury",
+    "Mars"
+   ],
+   "correct": 3,
+   "explanation": "Mars's reddish colour comes from the iron oxide covering its surface."
+  },
+  {
+   "id": "cie-011",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Roughly how many bones are there in an adult human body?",
+   "answers": [
+    "156",
+    "256",
+    "306",
+    "206"
+   ],
+   "correct": 3,
+   "explanation": "An adult has about 206 bones. Babies are born with more, but some fuse together as they grow."
+  },
+  {
+   "id": "cie-012",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What state of matter is ice?",
+   "answers": [
+    "Liquid",
+    "Solid",
+    "Gas",
+    "Plasma"
+   ],
+   "correct": 1,
+   "explanation": "Ice is water in its solid state. It forms when water cools below 0 °C."
+  },
+  {
+   "id": "cie-013",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which scientist formulated the law of universal gravitation?",
+   "answers": [
+    "Galileo Galilei",
+    "Albert Einstein",
+    "Isaac Newton",
+    "Johannes Kepler"
+   ],
+   "correct": 2,
+   "explanation": "Isaac Newton published the law of universal gravitation in 1687, in his work \"Principia\"."
+  },
+  {
+   "id": "cie-014",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which part of a plant absorbs water from the soil?",
+   "answers": [
+    "The root",
+    "The leaf",
+    "The flower",
+    "The stem"
+   ],
+   "correct": 0,
+   "explanation": "Roots absorb water and mineral salts from the soil, which then travel up the stem to the leaves."
+  },
+  {
+   "id": "cie-015",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the closest star to Earth?",
+   "answers": [
+    "Proxima Centauri",
+    "Sirius",
+    "The Sun",
+    "Betelgeuse"
+   ],
+   "correct": 2,
+   "explanation": "The Sun is a star. The next closest, Proxima Centauri, is about 4.2 light years away."
+  },
+  {
+   "id": "cie-016",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the chemical symbol for gold?",
+   "answers": [
+    "Ag",
+    "Or",
+    "Go",
+    "Au"
+   ],
+   "correct": 3,
+   "explanation": "The symbol Au comes from the Latin \"aurum\". Ag is the symbol for silver (argentum)."
+  },
+  {
+   "id": "cie-017",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the largest organ of the human body?",
+   "answers": [
+    "The skin",
+    "The liver",
+    "The brain",
+    "The intestine"
+   ],
+   "correct": 0,
+   "explanation": "The skin covers about 2 m² in an adult and protects us from the outside world. The liver is the largest internal organ."
+  },
+  {
+   "id": "cie-018",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the most abundant chemical element in the universe?",
+   "answers": [
+    "Helium",
+    "Oxygen",
+    "Hydrogen",
+    "Carbon"
+   ],
+   "correct": 2,
+   "explanation": "Hydrogen makes up about three quarters of the ordinary matter in the universe."
+  },
+  {
+   "id": "cie-019",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which gas is the most abundant in Earth's atmosphere?",
+   "answers": [
+    "Oxygen",
+    "Nitrogen",
+    "Argon",
+    "Carbon dioxide"
+   ],
+   "correct": 1,
+   "explanation": "Air is roughly 78% nitrogen and 21% oxygen."
+  },
+  {
+   "id": "cie-020",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Roughly how fast does light travel in a vacuum?",
+   "answers": [
+    "300,000 km/s",
+    "30,000 km/s",
+    "3,000,000 km/s",
+    "150,000 km/s"
+   ],
+   "correct": 0,
+   "explanation": "Light travels about 299,792 km per second in a vacuum. Nothing with mass can travel that fast."
+  },
+  {
+   "id": "cie-021",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which scientist won Nobel Prizes in two different sciences?",
+   "answers": [
+    "Rosalind Franklin",
+    "Lise Meitner",
+    "Ada Lovelace",
+    "Marie Curie"
+   ],
+   "correct": 3,
+   "explanation": "Marie Curie won the Nobel Prize in Physics in 1903 and in Chemistry in 1911."
+  },
+  {
+   "id": "cie-022",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which part of the cell produces most of its energy?",
+   "answers": [
+    "The ribosome",
+    "The nucleus",
+    "The mitochondrion",
+    "The Golgi apparatus"
+   ],
+   "correct": 2,
+   "explanation": "Mitochondria obtain energy from nutrients through cellular respiration."
+  },
+  {
+   "id": "cie-023",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the longest bone in the human body?",
+   "answers": [
+    "The tibia",
+    "The femur",
+    "The humerus",
+    "The fibula"
+   ],
+   "correct": 1,
+   "explanation": "The femur, the thigh bone, is the longest and one of the strongest bones in the body."
+  },
+  {
+   "id": "cie-024",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many chromosomes does a normal non-sex human cell have?",
+   "answers": [
+    "23",
+    "44",
+    "48",
+    "46"
+   ],
+   "correct": 3,
+   "explanation": "Human cells have 46 chromosomes arranged in 23 pairs. Eggs and sperm have 23."
+  },
+  {
+   "id": "cie-025",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who proposed the theory of evolution by natural selection in \"On the Origin of Species\"?",
+   "answers": [
+    "Charles Darwin",
+    "Jean-Baptiste Lamarck",
+    "Gregor Mendel",
+    "Louis Pasteur"
+   ],
+   "correct": 0,
+   "explanation": "Charles Darwin published \"On the Origin of Species\" in 1859. Alfred Russel Wallace reached similar ideas on his own."
+  },
+  {
+   "id": "cie-026",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the pH of pure water at 25 °C?",
+   "answers": [
+    "0",
+    "14",
+    "7",
+    "5"
+   ],
+   "correct": 2,
+   "explanation": "Pure water is neutral, with a pH of 7. Below 7 a substance is acidic and above 7, basic."
+  },
+  {
+   "id": "cie-027",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which blood type is considered the universal red blood cell donor?",
+   "answers": [
+    "O negative",
+    "AB positive",
+    "A positive",
+    "B negative"
+   ],
+   "correct": 0,
+   "explanation": "O negative red blood cells have no A, B or Rh antigens, so almost anyone can receive them."
+  },
+  {
+   "id": "cie-028",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which scientist formulated the theory of relativity?",
+   "answers": [
+    "Max Planck",
+    "Albert Einstein",
+    "Niels Bohr",
+    "Stephen Hawking"
+   ],
+   "correct": 1,
+   "explanation": "Einstein published special relativity in 1905 and general relativity in 1915."
+  },
+  {
+   "id": "cie-029",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "How many planets are there in the solar system?",
+   "answers": [
+    "8",
+    "9",
+    "7",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "Since 2006 the solar system has had eight planets: that year Pluto was reclassified as a dwarf planet."
+  },
+  {
+   "id": "cie-030",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which particle of the atom has a negative electric charge?",
+   "answers": [
+    "The proton",
+    "The electron",
+    "The neutron",
+    "The photon"
+   ],
+   "correct": 1,
+   "explanation": "Electrons are negatively charged, protons positively, and neutrons have no charge."
+  },
+  {
+   "id": "cie-031",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which vitamin does our skin produce when exposed to sunlight?",
+   "answers": [
+    "Vitamin C",
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin B12"
+   ],
+   "correct": 2,
+   "explanation": "Ultraviolet radiation lets the skin make vitamin D, which is needed to absorb calcium."
+  },
+  {
+   "id": "cie-032",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the change from liquid to gas called?",
+   "answers": [
+    "Condensation",
+    "Sublimation",
+    "Vaporisation",
+    "Melting"
+   ],
+   "correct": 2,
+   "explanation": "Vaporisation can happen by evaporation, at the surface, or by boiling, throughout the liquid."
+  },
+  {
+   "id": "cie-033",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Who discovered penicillin in 1928?",
+   "answers": [
+    "Alexander Fleming",
+    "Louis Pasteur",
+    "Robert Koch",
+    "Edward Jenner"
+   ],
+   "correct": 0,
+   "explanation": "Alexander Fleming noticed that a mould, Penicillium, stopped bacteria growing in his cultures."
+  },
+  {
+   "id": "cie-034",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the chemical symbol for iron?",
+   "answers": [
+    "Hi",
+    "Ir",
+    "Fe",
+    "F"
+   ],
+   "correct": 2,
+   "explanation": "The symbol Fe comes from the Latin \"ferrum\". Ir is iridium and F is fluorine."
+  },
+  {
+   "id": "cie-035",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which layer of the atmosphere is the ozone layer?",
+   "answers": [
+    "Troposphere",
+    "Mesosphere",
+    "Stratosphere",
+    "Thermosphere"
+   ],
+   "correct": 2,
+   "explanation": "The ozone layer is in the stratosphere, about 15 to 35 km up, and filters out much of the ultraviolet radiation."
+  },
+  {
+   "id": "cie-036",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the atomic number of carbon?",
+   "answers": [
+    "12",
+    "8",
+    "6",
+    "14"
+   ],
+   "correct": 2,
+   "explanation": "Carbon has 6 protons. 12 is the mass of its most common isotope, carbon-12."
+  },
+  {
+   "id": "cie-037",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which scientist proposed an atomic model in 1913 with electrons in fixed orbits?",
+   "answers": [
+    "Ernest Rutherford",
+    "J. J. Thomson",
+    "John Dalton",
+    "Niels Bohr"
+   ],
+   "correct": 3,
+   "explanation": "Niels Bohr improved Rutherford's model by proposing that electrons can only occupy certain orbits."
+  },
+  {
+   "id": "cie-038",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Roughly how long does sunlight take to reach Earth?",
+   "answers": [
+    "About 8 seconds",
+    "About 80 minutes",
+    "About 8 minutes",
+    "About 8 hours"
+   ],
+   "correct": 2,
+   "explanation": "Light covers the roughly 150 million km between us and the Sun in about 8 minutes and 20 seconds."
+  },
+  {
+   "id": "cie-039",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who published the double helix model of DNA in 1953?",
+   "answers": [
+    "Mendel and Morgan",
+    "Pasteur and Koch",
+    "Watson and Crick",
+    "Pierre and Marie Curie"
+   ],
+   "correct": 2,
+   "explanation": "James Watson and Francis Crick published the model based on X-ray diffraction images obtained by Rosalind Franklin."
+  },
+  {
+   "id": "cie-040",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which metal is liquid at room temperature?",
+   "answers": [
+    "Mercury",
+    "Tin",
+    "Lead",
+    "Aluminium"
+   ],
+   "correct": 0,
+   "explanation": "Mercury melts at −39 °C, so it stays liquid at room temperature."
+  },
+  {
+   "id": "cie-041",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the SI unit of electrical resistance?",
+   "answers": [
+    "Volt",
+    "Ampere",
+    "Ohm",
+    "Watt"
+   ],
+   "correct": 2,
+   "explanation": "The ohm is named after Georg Ohm. The volt measures voltage; the ampere, current; and the watt, power."
+  },
+  {
+   "id": "cie-042",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the lightest noble gas?",
+   "answers": [
+    "Neon",
+    "Helium",
+    "Argon",
+    "Krypton"
+   ],
+   "correct": 1,
+   "explanation": "Helium is the lightest noble gas and the second lightest element, after hydrogen."
+  },
+  {
+   "id": "cie-043",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the largest moon in the solar system?",
+   "answers": [
+    "Titan",
+    "Ganymede",
+    "Callisto",
+    "Io"
+   ],
+   "correct": 1,
+   "explanation": "Ganymede, a moon of Jupiter, is even bigger than the planet Mercury."
+  },
+  {
+   "id": "cie-044",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which astronomer stated the three laws of planetary motion?",
+   "answers": [
+    "Nicolaus Copernicus",
+    "Galileo Galilei",
+    "Johannes Kepler",
+    "Tycho Brahe"
+   ],
+   "correct": 2,
+   "explanation": "Kepler published his laws in the early 17th century using Tycho Brahe's observations; the first says that orbits are ellipses."
+  },
+  {
+   "id": "cie-045",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "How many hearts does an octopus have?",
+   "answers": [
+    "1",
+    "2",
+    "8",
+    "3"
+   ],
+   "correct": 3,
+   "explanation": "An octopus has one main heart and two more that pump blood to the gills."
+  },
+  {
+   "id": "cie-046",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What are cells without a defined nucleus called?",
+   "answers": [
+    "Eukaryotic",
+    "Prokaryotic",
+    "Animal",
+    "Plant"
+   ],
+   "correct": 1,
+   "explanation": "Bacteria are prokaryotic cells: their genetic material is not enclosed in a nucleus."
+  },
+  {
+   "id": "cie-047",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What temperature in degrees Celsius is absolute zero?",
+   "answers": [
+    "−100 °C",
+    "−273.15 °C",
+    "−459.67 °C",
+    "−373.15 °C"
+   ],
+   "correct": 1,
+   "explanation": "Absolute zero, 0 kelvin, equals −273.15 °C. The figure −459.67 is in degrees Fahrenheit."
+  },
+  {
+   "id": "cie-048",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Who published the periodic table of the elements in 1869, leaving gaps for elements not yet discovered?",
+   "answers": [
+    "Antoine Lavoisier",
+    "Dmitri Mendeleev",
+    "John Dalton",
+    "Niels Bohr"
+   ],
+   "correct": 1,
+   "explanation": "Mendeleev arranged the elements by mass and properties and correctly predicted elements such as gallium and germanium."
+  },
+  {
+   "id": "cie-049",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which planet in the solar system has the highest average density?",
+   "answers": [
+    "Jupiter",
+    "Earth",
+    "Mercury",
+    "Saturn"
+   ],
+   "correct": 1,
+   "explanation": "Earth has an average density of about 5.5 g/cm³, slightly higher than Mercury's. Saturn is the least dense."
+  },
+  {
+   "id": "cie-050",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the largest gland in the human body?",
+   "answers": [
+    "The liver",
+    "The pancreas",
+    "The thyroid",
+    "The pituitary gland"
+   ],
+   "correct": 0,
+   "explanation": "The liver weighs about 1.5 kg in an adult and produces bile, as well as carrying out hundreds of functions."
+  },
+  {
+   "id": "cie-051",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which planet has the most visible rings in the solar system?",
+   "answers": [
+    "Jupiter",
+    "Uranus",
+    "Neptune",
+    "Saturn"
+   ],
+   "correct": 3,
+   "explanation": "All the gas giants have rings, but Saturn's, made of ice and rock, are the largest and brightest."
+  },
+  {
+   "id": "cie-052",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which organ do we use to breathe?",
+   "answers": [
+    "The stomach",
+    "The kidneys",
+    "The lungs",
+    "The liver"
+   ],
+   "correct": 2,
+   "explanation": "In the lungs, oxygen from the air passes into the blood and carbon dioxide leaves the body."
+  },
+  {
+   "id": "cie-053",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the process by which a caterpillar turns into a butterfly called?",
+   "answers": [
+    "Photosynthesis",
+    "Mitosis",
+    "Hibernation",
+    "Metamorphosis"
+   ],
+   "correct": 3,
+   "explanation": "During metamorphosis, the caterpillar forms a chrysalis and transforms into a butterfly inside it."
+  },
+  {
+   "id": "cie-054",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which force makes objects fall to the ground?",
+   "answers": [
+    "Gravity",
+    "Magnetism",
+    "Friction",
+    "Electricity"
+   ],
+   "correct": 0,
+   "explanation": "Gravity is the attraction between masses. Earth's gravity pulls objects towards its centre."
+  },
+  {
+   "id": "cie-055",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which animal is the tallest in the world?",
+   "answers": [
+    "The giraffe",
+    "The elephant",
+    "The ostrich",
+    "The camel"
+   ],
+   "correct": 0,
+   "explanation": "An adult giraffe can be more than 5 metres tall thanks to its long neck."
+  },
+  {
+   "id": "cie-056",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What kind of animal is a frog?",
+   "answers": [
+    "A reptile",
+    "A fish",
+    "An amphibian",
+    "A mammal"
+   ],
+   "correct": 2,
+   "explanation": "Amphibians, like frogs, are usually born in water as tadpoles and as adults also live on land."
+  },
+  {
+   "id": "cie-057",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which part of the eye gives it its colour?",
+   "answers": [
+    "The pupil",
+    "The cornea",
+    "The retina",
+    "The iris"
+   ],
+   "correct": 3,
+   "explanation": "The iris is the coloured ring around the pupil and controls how much light enters the eye."
+  },
+  {
+   "id": "cie-058",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which gas do we need to breathe to live?",
+   "answers": [
+    "Nitrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Helium"
+   ],
+   "correct": 1,
+   "explanation": "Our cells use oxygen to get energy from food."
+  },
+  {
+   "id": "cie-059",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many teeth does an adult normally have?",
+   "answers": [
+    "28",
+    "32",
+    "24",
+    "36"
+   ],
+   "correct": 1,
+   "explanation": "An adult has 32 teeth counting the four wisdom teeth; children have 20 milk teeth."
+  },
+  {
+   "id": "cie-060",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "At what temperature does pure water freeze at sea level?",
+   "answers": [
+    "−10 °C",
+    "4 °C",
+    "0 °C",
+    "32 °C"
+   ],
+   "correct": 2,
+   "explanation": "Pure water freezes at 0 °C, which equals 32 °F."
+  },
+  {
+   "id": "cie-061",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which planet is the hottest in the solar system?",
+   "answers": [
+    "Mercury",
+    "Venus",
+    "Mars",
+    "Jupiter"
+   ],
+   "correct": 1,
+   "explanation": "Although Mercury is closer to the Sun, Venus's thick atmosphere traps heat and exceeds 460 °C."
+  },
+  {
+   "id": "cie-062",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which animal is known for changing colour to camouflage itself?",
+   "answers": [
+    "The tortoise",
+    "The chameleon",
+    "The crocodile",
+    "The snake"
+   ],
+   "correct": 1,
+   "explanation": "The chameleon changes colour thanks to special skin cells, mainly to communicate and regulate its temperature."
+  },
+  {
+   "id": "cie-063",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which instrument is used to look at very small objects?",
+   "answers": [
+    "The telescope",
+    "The periscope",
+    "The microscope",
+    "The stethoscope"
+   ],
+   "correct": 2,
+   "explanation": "The microscope magnifies tiny objects such as cells or bacteria. The telescope is for seeing distant objects."
+  },
+  {
+   "id": "cie-064",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What does a herbivore mainly eat?",
+   "answers": [
+    "Plants",
+    "Meat",
+    "Insects",
+    "Fish"
+   ],
+   "correct": 0,
+   "explanation": "Herbivores, such as cows or rabbits, eat plants. Carnivores eat meat and omnivores eat everything."
+  },
+  {
+   "id": "cie-065",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which scientist discovered that white light splits into colours with a prism?",
+   "answers": [
+    "Galileo Galilei",
+    "Isaac Newton",
+    "Michael Faraday",
+    "Thomas Edison"
+   ],
+   "correct": 1,
+   "explanation": "Around 1666 Newton showed that white light is a mixture of colours that a prism can separate."
+  },
+  {
+   "id": "cie-066",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the chemical symbol for silver?",
+   "answers": [
+    "Pt",
+    "Pl",
+    "Ag",
+    "Au"
+   ],
+   "correct": 2,
+   "explanation": "Ag comes from the Latin \"argentum\". Au is gold and Pt is platinum."
+  },
+  {
+   "id": "cie-067",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which organ produces insulin?",
+   "answers": [
+    "The liver",
+    "The pancreas",
+    "The kidneys",
+    "The spleen"
+   ],
+   "correct": 1,
+   "explanation": "The pancreas produces insulin, the hormone that helps sugar in the blood enter the cells."
+  },
+  {
+   "id": "cie-068",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the direct change from solid to gas called?",
+   "answers": [
+    "Evaporation",
+    "Condensation",
+    "Sublimation",
+    "Solidification"
+   ],
+   "correct": 2,
+   "explanation": "In sublimation a solid turns into gas without melting, like dry ice (solid carbon dioxide)."
+  },
+  {
+   "id": "cie-069",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which scientist is considered the father of genetics for his experiments with peas?",
+   "answers": [
+    "Charles Darwin",
+    "Louis Pasteur",
+    "Carl Linnaeus",
+    "Gregor Mendel"
+   ],
+   "correct": 3,
+   "explanation": "Mendel, an Augustinian monk, published the laws of inheritance in 1866 after crossing thousands of pea plants."
+  },
+  {
+   "id": "cie-070",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which unit measures frequency?",
+   "answers": [
+    "Joule",
+    "Newton",
+    "Hertz",
+    "Pascal"
+   ],
+   "correct": 2,
+   "explanation": "One hertz is one vibration per second. The joule measures energy; the newton, force; and the pascal, pressure."
+  },
+  {
+   "id": "cie-071",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What type of rock forms when magma cools?",
+   "answers": [
+    "Igneous",
+    "Sedimentary",
+    "Metamorphic",
+    "Limestone"
+   ],
+   "correct": 0,
+   "explanation": "Igneous rocks, such as granite or basalt, form when magma or lava solidifies."
+  },
+  {
+   "id": "cie-072",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which planet spins \"on its side\", with an almost horizontal axis?",
+   "answers": [
+    "Neptune",
+    "Saturn",
+    "Uranus",
+    "Mars"
+   ],
+   "correct": 2,
+   "explanation": "Uranus's axis is tilted about 98°, probably because of a huge impact in its past."
+  },
+  {
+   "id": "cie-073",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which vitamin is plentiful in oranges and helps prevent scurvy?",
+   "answers": [
+    "Vitamin D",
+    "Vitamin K",
+    "Vitamin C",
+    "Vitamin B1"
+   ],
+   "correct": 2,
+   "explanation": "A lack of vitamin C causes scurvy, a disease sailors suffered on long voyages."
+  },
+  {
+   "id": "cie-074",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which particle of the atom has no electric charge?",
+   "answers": [
+    "The proton",
+    "The neutron",
+    "The electron",
+    "The ion"
+   ],
+   "correct": 1,
+   "explanation": "Neutrons, together with protons, make up the nucleus of the atom."
+  },
+  {
+   "id": "cie-075",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which gas makes up most of the Sun?",
+   "answers": [
+    "Hydrogen",
+    "Helium",
+    "Oxygen",
+    "Carbon"
+   ],
+   "correct": 0,
+   "explanation": "The Sun is roughly 73% hydrogen and 25% helium. In its core, hydrogen fuses to form helium."
+  },
+  {
+   "id": "cie-076",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which sense is most closely linked to the organ called the cochlea?",
+   "answers": [
+    "Sight",
+    "Hearing",
+    "Smell",
+    "Taste"
+   ],
+   "correct": 1,
+   "explanation": "The cochlea, in the inner ear, is snail-shaped and turns sound vibrations into nerve signals."
+  },
+  {
+   "id": "cie-077",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the most abundant metal in Earth's crust?",
+   "answers": [
+    "Aluminium",
+    "Iron",
+    "Copper",
+    "Gold"
+   ],
+   "correct": 0,
+   "explanation": "Aluminium makes up about 8% of Earth's crust; iron is the second most abundant metal."
+  },
+  {
+   "id": "cie-078",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which law says that every action has an equal and opposite reaction?",
+   "answers": [
+    "Newton's first law",
+    "Newton's third law",
+    "Ohm's law",
+    "Hooke's law"
+   ],
+   "correct": 1,
+   "explanation": "It is Newton's third law: that is why a rocket moves forward by pushing gases backwards."
+  },
+  {
+   "id": "cie-079",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which scientist invented the electric battery in 1800?",
+   "answers": [
+    "Alessandro Volta",
+    "Benjamin Franklin",
+    "Nikola Tesla",
+    "André-Marie Ampère"
+   ],
+   "correct": 0,
+   "explanation": "Volta stacked zinc and copper discs separated by cardboard soaked in brine. The volt is named after him."
+  },
+  {
+   "id": "cie-080",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which planet has the most known moons?",
+   "answers": [
+    "Jupiter",
+    "Uranus",
+    "Saturn",
+    "Earth"
+   ],
+   "correct": 2,
+   "explanation": "Saturn has more than 270 confirmed moons after the 2025 discoveries, well ahead of Jupiter."
+  },
+  {
+   "id": "cie-081",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which chemical element has atomic number 1?",
+   "answers": [
+    "Hydrogen",
+    "Helium",
+    "Lithium",
+    "Carbon"
+   ],
+   "correct": 0,
+   "explanation": "Hydrogen has a single proton. It is the lightest element and the first in the periodic table."
+  },
+  {
+   "id": "cie-082",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which scientist discovered the electron in 1897?",
+   "answers": [
+    "Ernest Rutherford",
+    "J. J. Thomson",
+    "Niels Bohr",
+    "James Chadwick"
+   ],
+   "correct": 1,
+   "explanation": "Thomson discovered it while studying cathode rays. Chadwick discovered the neutron in 1932."
+  },
+  {
+   "id": "cie-083",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which physical constant is represented by the letter c?",
+   "answers": [
+    "Planck's constant",
+    "The charge of the electron",
+    "Earth's gravity",
+    "The speed of light"
+   ],
+   "correct": 3,
+   "explanation": "In E = mc², c is the speed of light in a vacuum, about 299,792 km/s."
+  },
+  {
+   "id": "cie-084",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which scientist discovered pulsars in 1967?",
+   "answers": [
+    "Jocelyn Bell Burnell",
+    "Vera Rubin",
+    "Henrietta Leavitt",
+    "Cecilia Payne"
+   ],
+   "correct": 0,
+   "explanation": "Jocelyn Bell Burnell detected the regular signals of pulsars while she was a PhD student at Cambridge."
+  },
+  {
+   "id": "cie-085",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which particle carries the electromagnetic force?",
+   "answers": [
+    "The gluon",
+    "The Higgs boson",
+    "The neutrino",
+    "The photon"
+   ],
+   "correct": 3,
+   "explanation": "The photon, the particle of light, carries the electromagnetic force. The gluon carries the strong nuclear force."
+  },
+  {
+   "id": "cie-086",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the smallest bone in the human body?",
+   "answers": [
+    "The hammer",
+    "The anvil",
+    "The stirrup",
+    "The kneecap"
+   ],
+   "correct": 2,
+   "explanation": "The stirrup (stapes), in the middle ear, is about 3 millimetres long. Together with the hammer and anvil it transmits sound."
+  },
+  {
+   "id": "cie-087",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the boundary around a black hole from which nothing can escape called?",
+   "answers": [
+    "Kuiper Belt",
+    "Heliopause",
+    "Event horizon",
+    "Roche limit"
+   ],
+   "correct": 2,
+   "explanation": "Once past the event horizon, not even light can get out of the black hole."
+  },
+  {
+   "id": "cie-088",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which noble gas is used in red glowing signs?",
+   "answers": [
+    "Argon",
+    "Neon",
+    "Xenon",
+    "Radon"
+   ],
+   "correct": 1,
+   "explanation": "Neon gives off a reddish-orange light when electric current passes through it; other colours use other gases or coatings."
+  },
+  {
+   "id": "cie-089",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is the chemical formula of common salt?",
+   "answers": [
+    "KCl",
+    "NaOH",
+    "NaCl",
+    "CaCO₃"
+   ],
+   "correct": 2,
+   "explanation": "Table salt is sodium chloride: one sodium atom for each chlorine atom. CaCO₃ is calcium carbonate."
+  },
+  {
+   "id": "cie-090",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which scientist proposed the uncertainty principle in 1927?",
+   "answers": [
+    "Werner Heisenberg",
+    "Erwin Schrödinger",
+    "Paul Dirac",
+    "Max Born"
+   ],
+   "correct": 0,
+   "explanation": "Heisenberg showed that you cannot know both the position and the speed of a particle with total precision at the same time."
+  },
+  {
+   "id": "cie-091",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What kind of blood flows through the pulmonary veins?",
+   "answers": [
+    "Oxygen-poor blood",
+    "Only plasma",
+    "Oxygen-rich blood",
+    "Lymph"
+   ],
+   "correct": 2,
+   "explanation": "It is an exception: the pulmonary veins carry oxygenated blood from the lungs to the heart."
+  },
+  {
+   "id": "cie-092",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which year were gravitational waves first detected directly?",
+   "answers": [
+    "1999",
+    "2015",
+    "2005",
+    "2019"
+   ],
+   "correct": 1,
+   "explanation": "The LIGO observatory detected them in September 2015, coming from the collision of two black holes."
+  }
+ ]
+}
