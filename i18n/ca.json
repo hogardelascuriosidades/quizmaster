@@ -117,7 +117,20 @@
       "name": "Repte per enllaç",
       "desc": "Juga 10 preguntes i envia l'enllaç: el teu rival respondrà exactament les mateixes."
     },
-    "friendsTitle": "Jugar amb amics"
+    "friendsTitle": "Jugar amb amics",
+    "moreTitle": "Més maneres de jugar",
+    "story": {
+      "name": "Mode història",
+      "desc": "Recorre vuit mons, un per categoria. Supera nivells, guanya estrelles i derrota el cap de cada món."
+    },
+    "boss": {
+      "name": "Cap",
+      "desc": "8 preguntes difícils, 12 segons i 3 vides."
+    },
+    "review": {
+      "name": "Repàs d'errades",
+      "desc": "Torna a les preguntes que vas fallar. Quan n'encertes una, surt de la llista."
+    }
   },
   "categories": {
     "title": "Categories",
@@ -497,5 +510,84 @@
     "completeShort": "Completat!",
     "progress": "{a} de {b} objectius",
     "play": "Jugar a {cat}"
+  },
+  "review": {
+    "empty": "No tens errades pendents. Bona feina!",
+    "none": "Sense errades pendents",
+    "count": {
+      "one": "{n} pregunta per repassar",
+      "other": "{n} preguntes per repassar"
+    }
+  },
+  "story": {
+    "title": "Mode història",
+    "kicker": "Mode història",
+    "stars": "{a} de {b} estrelles",
+    "intro": "Supera els nivells en ordre. Quan vences el cap d'un món s'obre el següent.",
+    "world": "Món {n}: {cat}",
+    "worldStars": "{a} de {b} estrelles",
+    "lockedWorld": "Vence el cap de {cat} per obrir aquest món",
+    "lockedLevel": "Supera primer el nivell anterior",
+    "boss": "Cap",
+    "level": "Nivell {n}",
+    "rules": "Cada nivell té {n} preguntes: n'has d'encertar {k} per passar-lo. El cap té 8 preguntes difícils i 3 vides.",
+    "passed": "Nivell superat!",
+    "failed": "Aquesta vegada no ha pogut ser",
+    "newWorld": "Nou món obert: {cat}!",
+    "next": "Nivell següent",
+    "goWorld": "Anar al nou món",
+    "retry": "Millorar estrelles",
+    "tryAgain": "Tornar-ho a provar",
+    "backMap": "Tornar al mapa",
+    "homeLine": "{a}/{b} nivells · {s}/{m} estrelles en total"
+  },
+  "missions": {
+    "kicker": "Missions d'avui",
+    "allDone": "Totes fetes! Comodí guanyat",
+    "bonusHint": "Fes les tres: comodí gratis",
+    "kinds": {
+      "games": "Acaba {n} partides",
+      "correct": "Encerta {n} preguntes",
+      "catCorrect": "Encerta {n} preguntes de {cat}",
+      "streak": "Aconsegueix una ratxa de {n}",
+      "score": "Fes {n} punts en una partida",
+      "perfect": "Fes una partida perfecta (5 preguntes o més)",
+      "timeattack": "Juga una partida de Contrarellotge",
+      "review": "Fes un repàs d'errades",
+      "story": "Juga un nivell del mode història"
+    },
+    "doneLine": "Missió complerta: {m}",
+    "bonusLine": "Totes les missions d'avui! Comodí gratis: {name}"
+  },
+  "stats": {
+    "daysTitle": "Encerts per dia",
+    "daysSub": "Respostes correctes dels últims 14 dies",
+    "scoreTitle": "Puntuació per partida",
+    "scoreSub": {
+      "one": "La teva última partida",
+      "other": "Les teves últimes {n} partides, de la més antiga a la més recent"
+    },
+    "noData": "Juga unes quantes partides i aquí veuràs la teva evolució.",
+    "tapHint": "Toca una barra o un punt per veure'n el detall.",
+    "dayTip": "{d}: {n} encerts en {g} partides",
+    "gameTip": "Partida {i} · {mode}: {s} punts, {c}/{a} encerts",
+    "catSub": "Percentatge d'encerts, de millor a pitjor",
+    "best": "La millor",
+    "worst": "A millorar"
+  },
+  "backup": {
+    "title": "Còpia de seguretat",
+    "info": "Crea un codi amb tot el teu progrés i desa'l a Notes o envia-te'l. En un altre mòbil, enganxa'l aquí per recuperar-lo. No es puja enlloc.",
+    "make": "Crear codi de còpia",
+    "placeholder": "Enganxa aquí un codi de còpia",
+    "restore": "Recuperar el progrés",
+    "shareTitle": "Còpia de QuizMaster",
+    "copied": "Codi copiat",
+    "selectIt": "Copia el codi del requadre",
+    "invalid": "Aquest codi no és vàlid",
+    "confirmTitle": "Recuperar aquest progrés?",
+    "confirmBody": "El progrés d'aquest mòbil se substituirà pel de {name}.",
+    "confirmOk": "Recuperar",
+    "done": "Progrés recuperat"
   }
 }

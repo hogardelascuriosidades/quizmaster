@@ -77,3 +77,13 @@
 - Interfaz completa en inglés (`i18n/en.json`) y las 785 preguntas traducidas (`data/questions/en`), con los mismos ids, orden y respuesta correcta.
 - Selector Español/Català/English; si el iPhone está en inglés, la app empieza en inglés.
 - Prueba `tests/english.test.mjs`: mismas claves que el español y misma respuesta en cada pregunta.
+
+## Versión 1.7 — modo historia, misiones, repaso, estadísticas y copia de seguridad
+
+- Modo historia: 8 mundos (uno por categoría) con 4 niveles y un jefe cada uno. Niveles de 6 preguntas (4 aciertos para pasar, hasta 3 estrellas); el jefe tiene 8 preguntas difíciles, 12 s y 3 vidas. Vencer al jefe abre el mundo siguiente. Monedas la primera vez que se supera cada nivel.
+- Repaso de fallos: las preguntas falladas se guardan (máx. 60) y salen de la lista al acertarlas.
+- Misiones diarias: tres al día (iguales para todos en esa fecha), con monedas y XP; completar las tres da un comodín.
+- Estadísticas con gráficos en el perfil: aciertos por día (14 días), puntuación de las últimas partidas y categorías ordenadas con la mejor y la peor marcadas.
+- Copia de seguridad: código de texto (comprimido) con todo el progreso, para compartir o pegar en otro móvil. No se sube a ningún sitio.
+- Mejoras visuales: luces de fondo animadas, brillo en los botones, entradas escalonadas y puntuación final que cuenta hacia arriba.
+- Pruebas nuevas en `tests/v17.test.mjs`.

@@ -3,7 +3,8 @@
 import { esc, onAction, $ } from '../ui/dom.js';
 import { icon } from '../ui/icons.js';
 import { t, LANGUAGES, lang } from '../i18n.js';
-import { getState, update, resetAll } from '../storage.js';
+import { getState, update, resetAll, replaceAll } from '../storage.js';
+import { makeCode, readCode } from '../progression/backup.js';
 import { go } from '../router.js';
 import { topbar } from '../ui/parts.js';
 import { confirmDialog, toast } from '../ui/feedback.js';
@@ -35,6 +36,13 @@ export default {
       <p class="small">${esc(t('settings.installSteps'))}</p>
       <h2 class="h3">${esc(t('settings.data'))}</h2>
       <p class="small">${esc(t('settings.dataInfo'))}</p>
+      <section class="card col backup" style="gap:10px">
+        <div class="row" style="gap:10px">${icon('shield')}<b class="h3" style="flex:1">${esc(t('backup.title'))}</b></div>
+        <p class="small">${esc(t('backup.info'))}</p>
+        <button class="btn" data-action="makeCode">${icon('copy')}${esc(t('backup.make'))}</button>
+        <textarea class="input code" id="code" rows="3" placeholder="${esc(t('backup.placeholder'))}" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+        <button class="btn ghost" data-action="restore">${icon('download')}${esc(t('backup.restore'))}</button>
+      </section>
       <button class="btn danger" data-action="reset">${icon('trash')}${esc(t('settings.reset'))}</button>
       <h2 class="h3">${esc(t('settings.about'))}</h2>
       <p class="small">QuizMaster · ${esc(t('settings.version', { v: APP_VERSION }))} · <span id="qcount"></span></p>`;
@@ -54,6 +62,28 @@ export default {
 
     return onAction(view, {
       back: (el) => go(el.dataset.to),
+      makeCode: async () => {
+        const code = await makeCode(getState());
+        const box = $('#code', view);
+        box.value = code;
+        try {
+          if (navigator.share) { await navigator.share({ title: t('backup.shareTitle'), text: code }); return; }
+        } catch (e) { if (e && e.name === 'AbortError') return; }
+        try { await navigator.clipboard.writeText(code); toast(t('backup.copied'), 'copy'); }
+        catch { box.select(); toast(t('backup.selectIt'), 'copy'); }
+      },
+      restore: async () => {
+        const box = $('#code', view);
+        let data;
+        try { data = await readCode(box.value); }
+        catch { toast(t('backup.invalid'), 'info'); return; }
+        const ok = await confirmDialog(t('backup.confirmTitle'), t('backup.confirmBody', { name: data.profile.name || '—' }), t('backup.confirmOk'), true);
+        if (!ok) return;
+        replaceAll(data);
+        toast(t('backup.done'), 'check');
+        setTimeout(() => location.replace(location.pathname + '#/home'), 400);
+        setTimeout(() => location.reload(), 450);
+      },
       reset: async () => {
         const ok = await confirmDialog(t('settings.resetTitle'), t('settings.resetBody'), t('settings.resetOk'), true);
         if (!ok) return;

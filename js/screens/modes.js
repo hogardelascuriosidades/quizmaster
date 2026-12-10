@@ -28,6 +28,12 @@ export default {
         </button>`;
       }).join('')}
       </div>
+      <h2 class="h3" style="margin-top:8px">${esc(t('modes.moreTitle'))}</h2>
+      <div class="col" style="gap:10px">
+        <button class="mode-tile wide" style="grid-column:auto" data-action="story">${icon('star')}<div style="flex:1"><b>${esc(t('modes.story.name'))}</b><br><span>${esc(t('modes.story.desc'))}</span></div></button>
+        <button class="mode-tile wide" style="grid-column:auto" data-action="review">${icon('target')}<div style="flex:1"><b>${esc(t('modes.review.name'))}</b><br><span>${esc(t('modes.review.desc'))}</span>
+          <br><span class="gold">${esc(st.mistakes.length ? t('review.count', { n: st.mistakes.length }) : t('review.none'))}</span></div></button>
+      </div>
       <h2 class="h3" style="margin-top:8px">${esc(t('modes.friendsTitle'))}</h2>
       <div class="col" style="gap:10px">
       ${FRIEND_MODES.map((id) => `<button class="mode-tile wide" style="grid-column:auto" data-action="friend" data-id="${id}">
@@ -36,6 +42,8 @@ export default {
 
     return onAction(view, {
       friend: (el) => go(el.dataset.id),
+      story: () => go('story'),
+      review: () => (getState().mistakes.length ? go('game', { mode: 'review' }) : toast(t('review.empty'), 'check')),
       mode: (el) => {
         const id = el.dataset.id;
         const m = MODES[id];

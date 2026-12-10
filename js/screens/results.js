@@ -6,8 +6,33 @@ import { t, lang } from '../i18n.js';
 import { go } from '../router.js';
 import { toast, play } from '../ui/feedback.js';
 import { confetti } from '../ui/confetti.js';
-import { getState } from '../storage.js';
+import { getState, today } from '../storage.js';
 import { parseChallenge, challengeLink } from './challenge.js';
+import { starRow } from './story.js';
+import { LEVELS, WORLDS } from '../progression/story.js';
+import { missionsFor } from '../progression/missions.js';
+
+function storyBlock(r) {
+  if (!r.story) return '';
+  const st = r.story;
+  return `<div class="card hero story-result ${st.stars ? 'won' : 'lost'} col center" style="gap:6px">
+    <b class="h2">${esc(st.stars ? t('story.passed') : t('story.failed'))}</b>
+    ${starRow(st.stars)}
+    ${st.first ? `<span class="pill">${coin(15)}+${fmt(st.coins)}</span>` : ''}
+    ${st.nextWorld ? `<p class="small gold">${esc(t('story.newWorld', { cat: t(`categories.${st.nextWorld}`) }))}</p>` : ''}
+  </div>`;
+}
+
+function missionLines(r) {
+  const m = r.missions;
+  if (!m || !m.done.length) return '';
+  const list = missionsFor(today());
+  return m.done.map((id) => {
+    const x = list.find((y) => y.id === id);
+    return x ? `<p class="small gold">${esc(t('missions.doneLine', { m: t(`missions.kinds.${x.kind}`, { n: fmt(x.target), cat: x.cat ? t(`categories.${x.cat}`) : '' }) }))}</p>` : '';
+  }).join('') + `<span class="pill">${coin(15)}+${fmt(m.coins)} · +${fmt(m.xp)} XP</span>`
+    + (m.bonusItem ? `<p class="small gold">${esc(t('missions.bonusLine', { name: t(`powerups.${m.bonusItem}`) }))}</p>` : '');
+}
 
 function challengeBlock(s, params) {
   if (s.mode !== 'challenge') return '';
@@ -20,6 +45,15 @@ function challengeBlock(s, params) {
       <div class="versus" style="width:100%">${side(1, t('results.challengeYou'), s.score, s.correct)}<span class="vs">VS</span>${side(2, rival.name, rival.score, rival.correct)}</div>`;
   }
   return `${head}<button class="btn gold" data-action="share">${icon('share')}${esc(rival ? t('results.challengeReturn') : t('results.challengeShare'))}</button>`;
+}
+
+function storyButtons(r, params) {
+  const lv = Number(params.lv) || 0;
+  const next = r.story.stars > 0 && lv < LEVELS.length - 1;
+  return `${next ? `<button class="btn" data-action="nextLevel">${esc(t('story.next'))}</button>` : ''}
+    ${r.story.nextWorld ? `<button class="btn" data-action="map" data-cat="${r.story.nextWorld}">${esc(t('story.goWorld'))}</button>` : ''}
+    <button class="btn ${next || r.story.nextWorld ? 'ghost' : ''}" data-action="again">${esc(r.story.stars ? t('story.retry') : t('story.tryAgain'))}</button>
+    <button class="btn ghost" data-action="map" data-cat="${esc(params.cat)}">${esc(t('story.backMap'))}</button>`;
 }
 
 function verdict(summary) {
@@ -42,6 +76,7 @@ export default {
 
     view.innerHTML = `
       <p class="small">${esc(t('results.finished', { mode: modeName }))}</p>
+      ${storyBlock(r)}
       ${medalArt(v.medal, 'medal')}
       <h1 class="h1">${esc(t(`results.titles.${v.title}`))}</h1>
       <div class="big-score">${fmt(s.score)}</div>
@@ -60,12 +95,13 @@ export default {
       ${(r.event?.goals || []).map((g) => `<p class="small gold">${esc(t('results.eventGoal', { goal: t(`event.goalsShort.${g}`) }))}</p>`).join('')}
       ${r.event?.coins ? `<span class="pill">${coin(15)}+${fmt(r.event.coins)} · ${esc(t('event.title'))}</span>` : ''}
       ${r.event?.frame ? `<div class="card hero"><b class="h3">${esc(t('results.eventFrame'))}</b></div>` : ''}
+      ${missionLines(r)}
       ${challengeBlock(s, params)}
       ${r.levelAfter > r.levelBefore ? `<div class="card hero"><b class="h3">${esc(t('results.levelUp', { n: r.levelAfter }))}</b></div>` : ''}
       ${r.dailyFirst ? `<p class="small gold">${esc(t('results.dailyBonus'))}</p>` : ''}
       ${r.rewards.fatigue && r.rewards.fatigue < 1 ? `<p class="small">${esc(t('results.fatigue'))}</p>` : ''}
       ${r.achievements.map((a) => `<div class="ach got"><span class="badge">${icon(a.icon)}</span><div style="text-align:left;flex:1"><b>${esc(t(`achievements.${a.id}.name`))}</b><span class="tiny">${esc(t(`achievements.${a.id}.desc`))}</span></div><span class="pill">${coin(13)}+${a.coins}</span></div>`).join('')}
-      <button class="btn" data-action="again">${esc(t('common.playAgain'))}</button>
+      ${r.story ? storyButtons(r, params) : `<button class="btn" data-action="again">${esc(t('common.playAgain'))}</button>`}
       <button class="btn ghost" data-action="home">${esc(t('common.home'))}</button>
       <details class="card review">
         <summary class="h3">${esc(t('results.review'))}</summary>
@@ -80,9 +116,21 @@ export default {
     // Inline icons inside review rows are too big by default.
     view.querySelectorAll('.review svg').forEach((svg) => { svg.style.cssText = 'width:15px;height:15px;display:inline;vertical-align:-2px'; });
 
+    // The big score counts up from zero.
+    const big = view.querySelector('.big-score');
+    if (big && s.score > 0 && !document.documentElement.classList.contains('reduce-motion')) {
+      const t0 = performance.now();
+      const step = (now) => {
+        const k = Math.min(1, (now - t0) / 900);
+        big.textContent = fmt(s.score * (1 - (1 - k) ** 3));
+        if (k < 1 && big.isConnected) requestAnimationFrame(step);
+      };
+      big.textContent = '0';
+      requestAnimationFrame(step);
+    }
     if (r.levelAfter > r.levelBefore) setTimeout(() => play('level'), 400);
     const rivalLost = s.mode === 'challenge' && params.from && s.score > Number(params.fs);
-    if (v.title === 'perfect' || v.title === 'great' || r.event?.frame || r.levelAfter > r.levelBefore || r.newRecord || rivalLost) setTimeout(() => confetti(), 300);
+    if (r.story?.stars === 3 || r.story?.nextWorld || v.title === 'perfect' || v.title === 'great' || r.event?.frame || r.levelAfter > r.levelBefore || r.newRecord || rivalLost) setTimeout(() => confetti(), 300);
     r.achievements.forEach((a, i) => setTimeout(() => { play('achievement'); toast(t('results.achievement', { name: t(`achievements.${a.id}.name`) }), a.icon); }, 900 + i * 900));
     if (r.rewards.coins > 0) setTimeout(() => play('coin'), 650);
 
@@ -90,8 +138,14 @@ export default {
       again: () => {
         if (s.mode === 'daily') return go('daily');
         if (s.mode === 'challenge') return go('challenge');
-        go('game', { mode: s.mode, cat: params.cat, diff: params.diff }, { replace: true });
+        go('game', { mode: s.mode, cat: params.cat, diff: params.diff, lv: params.lv }, { replace: true });
       },
+      nextLevel: () => {
+        const lv = (Number(params.lv) || 0) + 1;
+        const L = LEVELS[lv];
+        go('game', L.boss ? { mode: 'boss', cat: params.cat, lv } : { mode: 'story', cat: params.cat, lv, diff: L.diff }, { replace: true });
+      },
+      map: (el) => go('story', { cat: WORLDS.includes(el.dataset.cat) ? el.dataset.cat : undefined }),
       home: () => go('home'),
       share: async () => {
         const name = getState().profile.name || t('results.challengeYou');

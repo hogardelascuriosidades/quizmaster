@@ -117,7 +117,20 @@
       "name": "Challenge by link",
       "desc": "Play 10 questions and send the link: your rival will answer exactly the same ones."
     },
-    "friendsTitle": "Play with friends"
+    "friendsTitle": "Play with friends",
+    "moreTitle": "More ways to play",
+    "story": {
+      "name": "Story mode",
+      "desc": "Travel through eight worlds, one per category. Clear levels, earn stars and defeat each world's boss."
+    },
+    "boss": {
+      "name": "Boss",
+      "desc": "8 hard questions, 12 seconds and 3 lives."
+    },
+    "review": {
+      "name": "Review mistakes",
+      "desc": "Go back to the questions you got wrong. Once you get one right, it leaves the list."
+    }
   },
   "categories": {
     "title": "Categories",
@@ -497,5 +510,84 @@
     "completeShort": "Completed!",
     "progress": "{a} of {b} goals",
     "play": "Play {cat}"
+  },
+  "review": {
+    "empty": "No mistakes to review. Well done!",
+    "none": "No mistakes to review",
+    "count": {
+      "one": "{n} question to review",
+      "other": "{n} questions to review"
+    }
+  },
+  "story": {
+    "title": "Story mode",
+    "kicker": "Story mode",
+    "stars": "{a} of {b} stars",
+    "intro": "Clear the levels in order. Beating a world's boss opens the next one.",
+    "world": "World {n}: {cat}",
+    "worldStars": "{a} of {b} stars",
+    "lockedWorld": "Beat the {cat} boss to open this world",
+    "lockedLevel": "Clear the previous level first",
+    "boss": "Boss",
+    "level": "Level {n}",
+    "rules": "Each level has {n} questions: get {k} right to pass. The boss has 8 hard questions and 3 lives.",
+    "passed": "Level cleared!",
+    "failed": "Not this time",
+    "newWorld": "New world open: {cat}!",
+    "next": "Next level",
+    "goWorld": "Go to the new world",
+    "retry": "Improve stars",
+    "tryAgain": "Try again",
+    "backMap": "Back to the map",
+    "homeLine": "{a}/{b} levels · {s}/{m} stars in total"
+  },
+  "missions": {
+    "kicker": "Today's missions",
+    "allDone": "All done! Power-up earned",
+    "bonusHint": "Do all three: free power-up",
+    "kinds": {
+      "games": "Finish {n} games",
+      "correct": "Get {n} questions right",
+      "catCorrect": "Get {n} {cat} questions right",
+      "streak": "Get a streak of {n}",
+      "score": "Score {n} points in one game",
+      "perfect": "Play a perfect game (5 or more questions)",
+      "timeattack": "Play a Time Attack game",
+      "review": "Do a mistakes review",
+      "story": "Play a story mode level"
+    },
+    "doneLine": "Mission complete: {m}",
+    "bonusLine": "All of today's missions! Free power-up: {name}"
+  },
+  "stats": {
+    "daysTitle": "Right answers per day",
+    "daysSub": "Correct answers over the last 14 days",
+    "scoreTitle": "Score per game",
+    "scoreSub": {
+      "one": "Your last game",
+      "other": "Your last {n} games, oldest to newest"
+    },
+    "noData": "Play a few games and you will see your progress here.",
+    "tapHint": "Tap a bar or a dot to see the details.",
+    "dayTip": "{d}: {n} right in {g} games",
+    "gameTip": "Game {i} · {mode}: {s} points, {c}/{a} right",
+    "catSub": "Percentage of right answers, best to worst",
+    "best": "Your best",
+    "worst": "To improve"
+  },
+  "backup": {
+    "title": "Backup",
+    "info": "Create a code with all your progress and keep it in Notes or send it to yourself. On another phone, paste it here to get it back. Nothing is uploaded.",
+    "make": "Create backup code",
+    "placeholder": "Paste a backup code here",
+    "restore": "Restore progress",
+    "shareTitle": "QuizMaster backup",
+    "copied": "Code copied",
+    "selectIt": "Copy the code from the box",
+    "invalid": "That code is not valid",
+    "confirmTitle": "Restore this progress?",
+    "confirmBody": "The progress on this phone will be replaced with {name}'s.",
+    "confirmOk": "Restore",
+    "done": "Progress restored"
   }
 }

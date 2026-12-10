@@ -8,7 +8,7 @@ import { go } from '../router.js';
 import { getPool } from '../engine/bank.js';
 import { GameSession, buildQuestionList } from '../engine/game.js';
 import { CATEGORIES, selectQuestions } from '../engine/questions.js';
-import { seeded, hashString } from '../engine/rng.js';
+import { seeded, hashString, shuffle } from '../engine/rng.js';
 import { getMode } from '../modes/index.js';
 import { recordGame, seenSet } from '../progression/record.js';
 import { confirmDialog, play, toast, buzz } from '../ui/feedback.js';
@@ -36,15 +36,22 @@ export default {
     const day = today();
     const rand = params.seed ? seeded(hashString(`seed:${params.seed}`))
       : mode.seeded ? seeded(hashString(`daily:${day}`)) : Math.random;
-    const list = buildQuestionList(mode.id, pool, {
-      category: params.cat || null,
-      difficulty: params.diff || 'any',
-      seen: mode.seeded || params.seed ? new Set() : seenSet(),
-      rand,
-    });
-    const minNeeded = mode.count ? Math.min(mode.count, 5) : 5;
+    let list;
+    if (mode.review) {
+      // Review: only questions answered wrong before (ids are the same in every language).
+      const wrong = new Set(getState().mistakes);
+      list = shuffle(pool.filter((q) => wrong.has(q.id)), rand).slice(0, mode.count);
+    } else {
+      list = buildQuestionList(mode.id, pool, {
+        category: params.cat || null,
+        difficulty: params.diff || 'any',
+        seen: mode.seeded || params.seed ? new Set() : seenSet(),
+        rand,
+      });
+    }
+    const minNeeded = mode.review ? 1 : mode.count ? Math.min(mode.count, 5) : 5;
     if (list.length < minNeeded) {
-      view.innerHTML = `<p class="empty">${esc(t('game.notEnough'))}</p><button class="btn ghost" data-action="home">${esc(t('common.home'))}</button>`;
+      view.innerHTML = `<p class="empty">${esc(t(mode.review ? 'review.empty' : 'game.notEnough'))}</p><button class="btn ghost" data-action="home">${esc(t('common.home'))}</button>`;
       return onAction(view, { home: () => go('home') });
     }
 
@@ -225,9 +232,10 @@ export default {
         if (params.turn === '1') return go('duel', { ...base, step: 'handoff' }, { replace: true, state: { s1: summary } });
         return go('duel', { ...base, step: 'result' }, { replace: true, state: { s1: carried?.s1, s2: summary } });
       }
-      const record = recordGame(summary);
+      const story = (mode.id === 'story' || mode.id === 'boss') && params.cat ? { cat: params.cat, lv: Number(params.lv) || 0 } : null;
+      const record = recordGame(summary, { story });
       play(summary.correct / Math.max(1, summary.answered) >= 0.5 ? 'win' : 'tap');
-      go('results', { mode: mode.id, cat: params.cat, diff: params.diff, seed: params.seed, from: params.from, fs: params.fs, fc: params.fc }, { replace: true, state: { summary, record } });
+      go('results', { mode: mode.id, cat: params.cat, diff: params.diff, lv: params.lv, seed: params.seed, from: params.from, fs: params.fs, fc: params.fc }, { replace: true, state: { summary, record } });
     }
 
     function begin() {

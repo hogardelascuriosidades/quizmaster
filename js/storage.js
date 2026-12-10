@@ -40,6 +40,11 @@ export function defaultState() {
     leaderboard: {},
     seen: {},
     events: null,
+    missions: null,
+    story: {},
+    mistakes: [],
+    history: {},
+    recent: [],
   };
 }
 
@@ -83,6 +88,13 @@ export function save() {
 /** Change the state with a function, then save. */
 export function update(fn) {
   fn(getState());
+  save();
+  return state;
+}
+
+/** Replace the whole save with restored data (from a backup code). */
+export function replaceAll(saved) {
+  state = migrate(saved);
   save();
   return state;
 }

@@ -21,6 +21,11 @@ export const MODES = {
   random: { id: 'random', icon: 'shuffle', count: 10, questionTime: 15, spread: true, explanation: true, scoreMult: 1, rewardMult: 1 },
   // Play with friends: both players get exactly the same questions (from a shared seed).
   duel: { id: 'duel', icon: 'users', count: 10, questionTime: 15, mix: [3, 4, 3], spread: true, explanation: true, noPowerups: true, noRecord: true, scoreMult: 1, rewardMult: 1 },
+  // Story mode: a level (6 questions of one category) or a boss (8 hard questions, 3 lives).
+  story: { id: 'story', icon: 'star', count: 6, questionTime: 15, needsCategory: true, explanation: true, scoreMult: 1, rewardMult: 1 },
+  boss: { id: 'boss', icon: 'crown', count: 8, questionTime: 12, lives: 3, mix: [0, 3, 5], needsCategory: true, explanation: true, scoreMult: 1.2, rewardMult: 1.2 },
+  // Review: questions you got wrong before, until you answer them right.
+  review: { id: 'review', icon: 'target', count: 10, questionTime: 20, review: true, explanation: true, scoreMult: 1, rewardMult: 1 },
   challenge: { id: 'challenge', icon: 'send', count: 10, questionTime: 15, mix: [3, 4, 3], spread: true, explanation: true, noPowerups: true, scoreMult: 1, rewardMult: 1 },
 };
 

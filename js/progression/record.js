@@ -7,17 +7,22 @@ import { computeRewards } from './rewards.js';
 import { levelInfo } from './levels.js';
 import { findNewAchievements } from './achievements.js';
 import { trackEvent } from './events.js';
+import { trackMissions } from './missions.js';
+import { recordStory } from './story.js';
 
 const SEEN_KEEP = 25;
+const MISTAKES_KEEP = 60;
+const HISTORY_DAYS = 30;
+const RECENT_KEEP = 30;
 const BOARD_KEEP = 10;
 
 export const boardKey = (summary) => (summary.mode === 'category' && summary.category ? `category:${summary.category}` : summary.mode);
 
 /** Record a finished game. Returns what the results screen needs to show. */
-export function recordGame(summary, { now = new Date() } = {}) {
+export function recordGame(summary, { now = new Date(), story = null } = {}) {
   const day = today(now);
   const mode = getMode(summary.mode);
-  const out = { event: { goals: [], frame: null, coins: 0 }, rewards: { xp: 0, coins: 0, parts: [] }, levelBefore: 0, levelAfter: 0, achievements: [], newRecord: false, dailyFirst: false, rank: null };
+  const out = { missions: { done: [], coins: 0, xp: 0, bonusItem: null }, story: null, event: { goals: [], frame: null, coins: 0 }, rewards: { xp: 0, coins: 0, parts: [] }, levelBefore: 0, levelAfter: 0, achievements: [], newRecord: false, dailyFirst: false, rank: null };
 
   update((st) => {
     out.levelBefore = levelInfo(st.progress.xp).level;
@@ -30,7 +35,21 @@ export function recordGame(summary, { now = new Date() } = {}) {
       if (list.length > SEEN_KEEP) list.splice(0, list.length - SEEN_KEEP);
     }
 
+    // Story levels count even when lost (so you see your stars), but not when abandoned.
+    if (story && (summary.mode === 'story' || summary.mode === 'boss') && !summary.abandoned && summary.answered > 0) {
+      out.story = recordStory(st, story.cat, story.lv, summary);
+    }
+
     if (summary.abandoned || summary.answered === 0 || mode.noRecord) return;
+
+    // Mistakes to review: wrong answers go in, right answers come out.
+    const mist = st.mistakes;
+    for (const e of summary.log) {
+      const at = mist.indexOf(e.id);
+      if (e.correct) { if (at >= 0) mist.splice(at, 1); }
+      else if (at < 0) mist.push(e.id);
+    }
+    if (mist.length > MISTAKES_KEEP) mist.splice(0, mist.length - MISTAKES_KEEP);
 
     // Statistics
     const s = st.stats;
@@ -56,6 +75,14 @@ export function recordGame(summary, { now = new Date() } = {}) {
       m.best = summary.score;
       m.bestDate = day;
     }
+
+    // Day-by-day history and recent games, for the charts in the profile.
+    const h = (st.history[day] ||= { games: 0, answered: 0, correct: 0, score: 0 });
+    h.games += 1; h.answered += summary.answered; h.correct += summary.correct; h.score += summary.score;
+    const days = Object.keys(st.history).sort();
+    for (const old of days.slice(0, Math.max(0, days.length - HISTORY_DAYS))) delete st.history[old];
+    st.recent.push({ t: now.getTime(), mode: summary.mode, score: summary.score, correct: summary.correct, answered: summary.answered });
+    if (st.recent.length > RECENT_KEEP) st.recent.splice(0, st.recent.length - RECENT_KEEP);
 
     // Daily play streak (any finished game counts for the day)
     const d = st.daily;
@@ -90,8 +117,9 @@ export function recordGame(summary, { now = new Date() } = {}) {
     st.progress.xp += out.rewards.xp;
     st.progress.coins += out.rewards.coins;
 
-    // Weekly event
+    // Weekly event and daily missions
     out.event = trackEvent(st, summary, now);
+    out.missions = trackMissions(st, summary, day);
 
     // Local leaderboard
     const board = (st.leaderboard[mk] ||= []);

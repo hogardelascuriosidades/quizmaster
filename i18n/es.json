@@ -117,7 +117,20 @@
       "name": "Reto por enlace",
       "desc": "Juega 10 preguntas y envía el enlace: tu rival responderá exactamente las mismas."
     },
-    "friendsTitle": "Jugar con amigos"
+    "friendsTitle": "Jugar con amigos",
+    "moreTitle": "Más formas de jugar",
+    "story": {
+      "name": "Modo historia",
+      "desc": "Recorre ocho mundos, uno por categoría. Supera niveles, gana estrellas y derrota al jefe de cada mundo."
+    },
+    "boss": {
+      "name": "Jefe",
+      "desc": "8 preguntas difíciles, 12 segundos y 3 vidas."
+    },
+    "review": {
+      "name": "Repaso de fallos",
+      "desc": "Vuelve a las preguntas que fallaste. Cuando aciertas una, sale de la lista."
+    }
   },
   "categories": {
     "title": "Categorías",
@@ -497,5 +510,84 @@
     "completeShort": "¡Completado!",
     "progress": "{a} de {b} objetivos",
     "play": "Jugar a {cat}"
+  },
+  "review": {
+    "empty": "No tienes fallos pendientes. ¡Buen trabajo!",
+    "none": "Sin fallos pendientes",
+    "count": {
+      "one": "{n} pregunta por repasar",
+      "other": "{n} preguntas por repasar"
+    }
+  },
+  "story": {
+    "title": "Modo historia",
+    "kicker": "Modo historia",
+    "stars": "{a} de {b} estrellas",
+    "intro": "Supera los niveles en orden. Al vencer al jefe de un mundo se abre el siguiente.",
+    "world": "Mundo {n}: {cat}",
+    "worldStars": "{a} de {b} estrellas",
+    "lockedWorld": "Vence al jefe de {cat} para abrir este mundo",
+    "lockedLevel": "Supera primero el nivel anterior",
+    "boss": "Jefe",
+    "level": "Nivel {n}",
+    "rules": "Cada nivel tiene {n} preguntas: acierta {k} para pasarlo. El jefe tiene 8 preguntas difíciles y 3 vidas.",
+    "passed": "¡Nivel superado!",
+    "failed": "Esta vez no ha podido ser",
+    "newWorld": "¡Nuevo mundo abierto: {cat}!",
+    "next": "Siguiente nivel",
+    "goWorld": "Ir al nuevo mundo",
+    "retry": "Mejorar estrellas",
+    "tryAgain": "Volver a intentarlo",
+    "backMap": "Volver al mapa",
+    "homeLine": "{a}/{b} niveles · {s}/{m} estrellas en total"
+  },
+  "missions": {
+    "kicker": "Misiones de hoy",
+    "allDone": "¡Todas hechas! Comodín ganado",
+    "bonusHint": "Haz las tres: comodín gratis",
+    "kinds": {
+      "games": "Termina {n} partidas",
+      "correct": "Acierta {n} preguntas",
+      "catCorrect": "Acierta {n} preguntas de {cat}",
+      "streak": "Consigue una racha de {n}",
+      "score": "Haz {n} puntos en una partida",
+      "perfect": "Haz una partida perfecta (5 o más preguntas)",
+      "timeattack": "Juega una partida de Contrarreloj",
+      "review": "Haz un repaso de fallos",
+      "story": "Juega un nivel del modo historia"
+    },
+    "doneLine": "Misión cumplida: {m}",
+    "bonusLine": "¡Todas las misiones de hoy! Comodín gratis: {name}"
+  },
+  "stats": {
+    "daysTitle": "Aciertos por día",
+    "daysSub": "Respuestas correctas en los últimos 14 días",
+    "scoreTitle": "Puntuación por partida",
+    "scoreSub": {
+      "one": "Tu última partida",
+      "other": "Tus últimas {n} partidas, de la más antigua a la más reciente"
+    },
+    "noData": "Juega unas partidas y aquí verás tu evolución.",
+    "tapHint": "Toca una barra o un punto para ver el detalle.",
+    "dayTip": "{d}: {n} aciertos en {g} partidas",
+    "gameTip": "Partida {i} · {mode}: {s} puntos, {c}/{a} aciertos",
+    "catSub": "Porcentaje de aciertos, de mejor a peor",
+    "best": "Tu mejor",
+    "worst": "A mejorar"
+  },
+  "backup": {
+    "title": "Copia de seguridad",
+    "info": "Crea un código con todo tu progreso y guárdalo en Notas o envíatelo. En otro móvil, pégalo aquí para recuperarlo. No se sube a ningún sitio.",
+    "make": "Crear código de copia",
+    "placeholder": "Pega aquí un código de copia",
+    "restore": "Recuperar progreso",
+    "shareTitle": "Copia de QuizMaster",
+    "copied": "Código copiado",
+    "selectIt": "Copia el código del recuadro",
+    "invalid": "Ese código no es válido",
+    "confirmTitle": "¿Recuperar este progreso?",
+    "confirmBody": "Se sustituirá el progreso de este móvil por el de {name}.",
+    "confirmOk": "Recuperar",
+    "done": "Progreso recuperado"
   }
 }
