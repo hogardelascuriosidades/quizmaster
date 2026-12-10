@@ -130,6 +130,10 @@
     "review": {
       "name": "Review mistakes",
       "desc": "Go back to the questions you got wrong. Once you get one right, it leaves the list."
+    },
+    "online": {
+      "name": "Online",
+      "desc": "Against another phone, in real time."
     }
   },
   "categories": {
@@ -589,5 +593,41 @@
     "confirmBody": "The progress on this phone will be replaced with {name}'s.",
     "confirmOk": "Restore",
     "done": "Progress restored"
+  },
+  "online": {
+    "title": "Online",
+    "homeButton": "Play online in real time",
+    "intro": "Play against someone on their own phone: the same 10 questions at the same time. Create a room and send them the link, or type the code you were given.",
+    "create": "Create room",
+    "joinTitle": "Join with a code",
+    "join": "Enter the room",
+    "badCode": "The code has 5 letters or numbers",
+    "notFound": "There is no room with that code",
+    "full": "That room already has two players",
+    "netError": "Can't reach the server. Check your internet and try again.",
+    "notReadyTitle": "Coming soon",
+    "notReady": "Online play is not switched on yet.",
+    "roomCode": "Room code",
+    "shareHint": "Send the link to your rival. When they join, tap Start.",
+    "waitHost": "Waiting for {name} to start the game…",
+    "share": "Send link",
+    "waiting": "Waiting…",
+    "start": "Start",
+    "leave": "Leave the room",
+    "rival": "Rival",
+    "rivalAnswered": "{name} has answered",
+    "waitRival": "Waiting for {name}…",
+    "rivalGone": "{name} is not answering. They may have disconnected.",
+    "you": "You",
+    "gotIt": "{name}: right",
+    "missed": "{name}: wrong",
+    "waitEnd": "Waiting for {name} to finish…",
+    "tie": "It's a tie!",
+    "youWin": "You win!",
+    "theyWin": "{name} wins",
+    "rematch": "Rematch",
+    "closed": "The room has been closed.",
+    "rivalLeft": "{name} has left the room",
+    "shareText": "Fancy a game of QuizMaster? Room {code}:"
   }
 }

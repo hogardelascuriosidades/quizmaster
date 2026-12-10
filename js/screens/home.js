@@ -12,6 +12,7 @@ import { levelInfo } from '../progression/levels.js';
 import { CATEGORIES } from '../engine/questions.js';
 import { currentEvent, eventProgress, EVENT_GOALS } from '../progression/events.js';
 import { missionsFor, missionProgress } from '../progression/missions.js';
+import { onlineReady } from '../online/config.js';
 import { totalStars, MAX_STARS, WORLDS, storyStars, worldUnlocked } from '../progression/story.js';
 
 function missionsCard(st) {
@@ -94,6 +95,7 @@ export default {
         <h2 class="h3">${icon('users')}${esc(t('home.friendsTitle'))}</h2>
         <button data-action="go" data-to="duel">${icon('swords')}${esc(t('home.friendsDuel'))}</button>
         <button data-action="go" data-to="challenge">${icon('send')}${esc(t('home.friendsChallenge'))}</button>
+        ${onlineReady() ? `<button class="online-btn" data-action="go" data-to="online">${icon('globe')}${esc(t('online.homeButton'))}</button>` : ''}
       </section>
       <div class="row" style="margin-top:4px"><h2 class="h3" style="flex:1">${esc(t('home.modesTitle'))}</h2>
         <button class="btn ghost small" data-action="modes">${esc(t('home.allModes'))}</button></div>

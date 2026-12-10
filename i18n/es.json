@@ -130,6 +130,10 @@
     "review": {
       "name": "Repaso de fallos",
       "desc": "Vuelve a las preguntas que fallaste. Cuando aciertas una, sale de la lista."
+    },
+    "online": {
+      "name": "En línea",
+      "desc": "Contra otro móvil, en tiempo real."
     }
   },
   "categories": {
@@ -589,5 +593,41 @@
     "confirmBody": "Se sustituirá el progreso de este móvil por el de {name}.",
     "confirmOk": "Recuperar",
     "done": "Progreso recuperado"
+  },
+  "online": {
+    "title": "En línea",
+    "homeButton": "Jugar en línea en tiempo real",
+    "intro": "Juega contra otra persona desde su propio móvil: las mismas 10 preguntas a la vez. Crea una sala y envíale el enlace, o escribe el código que te hayan pasado.",
+    "create": "Crear sala",
+    "joinTitle": "Unirse con un código",
+    "join": "Entrar en la sala",
+    "badCode": "El código tiene 5 letras o números",
+    "notFound": "No existe ninguna sala con ese código",
+    "full": "Esa sala ya tiene dos jugadores",
+    "netError": "No hay conexión con el servidor. Revisa internet e inténtalo de nuevo.",
+    "notReadyTitle": "Muy pronto",
+    "notReady": "El juego en línea todavía no está activado.",
+    "roomCode": "Código de la sala",
+    "shareHint": "Envía el enlace a tu rival. Cuando entre, pulsa Empezar.",
+    "waitHost": "Esperando a que {name} empiece la partida…",
+    "share": "Enviar enlace",
+    "waiting": "Esperando…",
+    "start": "Empezar",
+    "leave": "Salir de la sala",
+    "rival": "Rival",
+    "rivalAnswered": "{name} ya ha respondido",
+    "waitRival": "Esperando a {name}…",
+    "rivalGone": "{name} no responde. Puede que se haya desconectado.",
+    "you": "Tú",
+    "gotIt": "{name}: acierto",
+    "missed": "{name}: fallo",
+    "waitEnd": "Esperando a que {name} termine…",
+    "tie": "¡Empate!",
+    "youWin": "¡Has ganado!",
+    "theyWin": "Gana {name}",
+    "rematch": "Revancha",
+    "closed": "La sala se ha cerrado.",
+    "rivalLeft": "{name} ha salido de la sala",
+    "shareText": "¿Echamos una partida a QuizMaster? Sala {code}:"
   }
 }

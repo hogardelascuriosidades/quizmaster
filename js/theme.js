@@ -2,7 +2,7 @@
 
 import { getState } from './storage.js';
 
-export const APP_VERSION = '1.7.0';
+export const APP_VERSION = '1.8.0';
 
 export function applyTheme() {
   const st = getState();

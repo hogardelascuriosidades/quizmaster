@@ -130,6 +130,10 @@
     "review": {
       "name": "Repàs d'errades",
       "desc": "Torna a les preguntes que vas fallar. Quan n'encertes una, surt de la llista."
+    },
+    "online": {
+      "name": "En línia",
+      "desc": "Contra un altre mòbil, en temps real."
     }
   },
   "categories": {
@@ -589,5 +593,41 @@
     "confirmBody": "El progrés d'aquest mòbil se substituirà pel de {name}.",
     "confirmOk": "Recuperar",
     "done": "Progrés recuperat"
+  },
+  "online": {
+    "title": "En línia",
+    "homeButton": "Jugar en línia en temps real",
+    "intro": "Juga contra una altra persona des del seu propi mòbil: les mateixes 10 preguntes alhora. Crea una sala i envia-li l'enllaç, o escriu el codi que t'hagin passat.",
+    "create": "Crear sala",
+    "joinTitle": "Entrar amb un codi",
+    "join": "Entrar a la sala",
+    "badCode": "El codi té 5 lletres o números",
+    "notFound": "No hi ha cap sala amb aquest codi",
+    "full": "Aquesta sala ja té dos jugadors",
+    "netError": "No hi ha connexió amb el servidor. Revisa internet i torna-ho a provar.",
+    "notReadyTitle": "Molt aviat",
+    "notReady": "El joc en línia encara no està activat.",
+    "roomCode": "Codi de la sala",
+    "shareHint": "Envia l'enllaç al teu rival. Quan entri, prem Començar.",
+    "waitHost": "Esperant que {name} comenci la partida…",
+    "share": "Enviar l'enllaç",
+    "waiting": "Esperant…",
+    "start": "Començar",
+    "leave": "Sortir de la sala",
+    "rival": "Rival",
+    "rivalAnswered": "{name} ja ha respost",
+    "waitRival": "Esperant {name}…",
+    "rivalGone": "{name} no respon. Potser s'ha desconnectat.",
+    "you": "Tu",
+    "gotIt": "{name}: encert",
+    "missed": "{name}: errada",
+    "waitEnd": "Esperant que {name} acabi…",
+    "tie": "Empat!",
+    "youWin": "Has guanyat!",
+    "theyWin": "Guanya {name}",
+    "rematch": "Revenja",
+    "closed": "La sala s'ha tancat.",
+    "rivalLeft": "{name} ha sortit de la sala",
+    "shareText": "Fem una partida a QuizMaster? Sala {code}:"
   }
 }

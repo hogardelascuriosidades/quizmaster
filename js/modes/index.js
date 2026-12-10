@@ -26,6 +26,8 @@ export const MODES = {
   boss: { id: 'boss', icon: 'crown', count: 8, questionTime: 12, lives: 3, mix: [0, 3, 5], needsCategory: true, explanation: true, scoreMult: 1.2, rewardMult: 1.2 },
   // Review: questions you got wrong before, until you answer them right.
   review: { id: 'review', icon: 'target', count: 10, questionTime: 20, review: true, explanation: true, scoreMult: 1, rewardMult: 1 },
+  // Online: two phones, the same questions at the same time (needs the online database configured).
+  online: { id: 'online', icon: 'globe', count: 10, questionTime: 15, mix: [3, 4, 3], spread: true, explanation: false, noPowerups: true, scoreMult: 1, rewardMult: 1 },
   challenge: { id: 'challenge', icon: 'send', count: 10, questionTime: 15, mix: [3, 4, 3], spread: true, explanation: true, noPowerups: true, scoreMult: 1, rewardMult: 1 },
 };
 

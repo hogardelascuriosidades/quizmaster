@@ -87,3 +87,9 @@
 - Copia de seguridad: código de texto (comprimido) con todo el progreso, para compartir o pegar en otro móvil. No se sube a ningún sitio.
 - Mejoras visuales: luces de fondo animadas, brillo en los botones, entradas escalonadas y puntuación final que cuenta hacia arriba.
 - Pruebas nuevas en `tests/v17.test.mjs`.
+
+## Versión 1.8 — juego en línea preparado
+
+- Modo en línea en tiempo real (salas con código y enlace, mismas preguntas a la vez, se ve quién ha respondido, revancha). Usa Firebase Realtime Database (plan gratuito, sin tarjeta) por REST, sin librerías.
+- Oculto hasta que se configure la dirección de la base de datos en `js/online/config.js`. Pasos en `docs/ONLINE.md`.
+- Arreglado el tamaño de los avatares en las tarjetas de enfrentamiento.
