@@ -1,0 +1,407 @@
+{
+  "app": {
+    "name": "QuizMaster",
+    "tagline": "Cultura general con estilo",
+    "loading": "Cargando…",
+    "loadError": "No se han podido cargar las preguntas. Comprueba la conexión y vuelve a abrir la app."
+  },
+  "common": {
+    "back": "Volver",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "cancel": "Cancelar",
+    "continue": "Continuar",
+    "play": "Jugar",
+    "playAgain": "Jugar otra vez",
+    "home": "Volver al inicio",
+    "level": "Nivel {n}",
+    "coins": "Monedas",
+    "xp": "XP",
+    "seconds": "{n} s",
+    "questions": {
+      "one": "{n} pregunta",
+      "other": "{n} preguntas"
+    },
+    "days": {
+      "one": "{n} día",
+      "other": "{n} días"
+    },
+    "soon": "Próximamente",
+    "locked": "Bloqueado",
+    "unlockAtLevel": "Nivel {n}",
+    "buy": "Comprar",
+    "use": "Usar",
+    "inUse": "En uso",
+    "of": "{a} de {b}"
+  },
+  "nav": {
+    "home": "Inicio",
+    "play": "Jugar",
+    "achievements": "Logros",
+    "profile": "Perfil"
+  },
+  "welcome": {
+    "title": "Bienvenido a QuizMaster",
+    "subtitle": "Ocho categorías, ocho modos de juego y cientos de preguntas para poner a prueba lo que sabes.",
+    "nameLabel": "¿Cómo te llamas?",
+    "namePlaceholder": "Tu nombre de jugador",
+    "avatarLabel": "Elige tu avatar",
+    "start": "Empezar a jugar",
+    "nameMissing": "Escribe un nombre para continuar",
+    "installTip": "Consejo: en Safari pulsa Compartir y luego «Añadir a pantalla de inicio» para instalar QuizMaster como una app."
+  },
+  "home": {
+    "greeting": "Hola, {name}",
+    "dailyKicker": "Desafío diario",
+    "dailyTitle": "10 preguntas de todas las categorías",
+    "dailyReward": "Recompensa de hoy: {coins} monedas y {xp} XP",
+    "dailyDone": "Completado hoy con {score} puntos. Vuelve mañana para un reto nuevo.",
+    "dailyCta": "Jugar el reto",
+    "dailyView": "Ver el reto",
+    "streak": {
+      "one": "{n} día",
+      "other": "{n} días"
+    },
+    "modesTitle": "Modos de juego",
+    "allModes": "Ver todos",
+    "quickRanking": "Clasificación",
+    "quickCustomize": "Personalizar",
+    "quickSettings": "Ajustes"
+  },
+  "modes": {
+    "title": "Elige un modo",
+    "classic": {
+      "name": "Clásico",
+      "desc": "10 preguntas, 15 segundos cada una. Puntos por acierto, rapidez y rachas."
+    },
+    "timeattack": {
+      "name": "Contrarreloj",
+      "desc": "60 segundos para acertar todas las que puedas. Cada fallo resta 3 segundos."
+    },
+    "survival": {
+      "name": "Supervivencia",
+      "desc": "Tres vidas. Cada error cuesta una. Las preguntas se ponen cada vez más difíciles."
+    },
+    "daily": {
+      "name": "Desafío diario",
+      "desc": "Un reto nuevo cada día, igual para todos. Recompensa especial una vez al día."
+    },
+    "expert": {
+      "name": "Experto",
+      "desc": "Solo preguntas difíciles y 12 segundos. Puntos y recompensas x1,5."
+    },
+    "marathon": {
+      "name": "Maratón",
+      "desc": "50 preguntas seguidas. Demuestra tu resistencia."
+    },
+    "category": {
+      "name": "Por categorías",
+      "desc": "Elige categoría y dificultad."
+    },
+    "random": {
+      "name": "Aleatorio",
+      "desc": "10 preguntas al azar de todas las categorías y dificultades."
+    },
+    "best": "Récord: {n}",
+    "noBest": "Sin récord todavía",
+    "expertLocked": "Se desbloquea en el nivel {n}"
+  },
+  "categories": {
+    "title": "Categorías",
+    "difficulty": "Dificultad",
+    "geography": "Geografía",
+    "sports": "Deportes",
+    "film": "Cine y televisión",
+    "science": "Ciencia",
+    "history": "Historia",
+    "music": "Música",
+    "math": "Matemáticas y lógica",
+    "general": "Cultura general",
+    "accuracy": "{n} % de aciertos",
+    "notPlayed": "Sin jugar"
+  },
+  "difficulty": {
+    "any": "Todas",
+    "easy": "Fácil",
+    "medium": "Media",
+    "hard": "Difícil"
+  },
+  "game": {
+    "question": "Pregunta {n} de {total}",
+    "questionN": "Pregunta {n}",
+    "points": "Puntos",
+    "streak": "Racha x{n}",
+    "correct": "¡Correcto!",
+    "wrong": "Incorrecto",
+    "timeout": "Se acabó el tiempo",
+    "theAnswerWas": "La respuesta correcta era: {a}",
+    "didYouKnow": "Sabías que",
+    "next": "Siguiente",
+    "finish": "Ver resultados",
+    "quit": "Salir de la partida",
+    "quitTitle": "¿Salir de la partida?",
+    "quitBody": "Perderás el progreso de esta partida y no recibirás recompensas.",
+    "quitOk": "Salir",
+    "lives": "Vidas",
+    "timeLeft": "Tiempo",
+    "penalty": "−{n} s",
+    "gain": "+{n}",
+    "notEnough": "No hay suficientes preguntas para este modo todavía."
+  },
+  "results": {
+    "finished": "Partida terminada: {mode}",
+    "newRecord": "Nuevo récord personal",
+    "rank": "Puesto {n} en tu clasificación",
+    "correct": "Aciertos",
+    "bestStreak": "Mejor racha",
+    "avgTime": "Tiempo medio",
+    "rewards": "Recompensas",
+    "levelUp": "¡Has subido al nivel {n}!",
+    "fatigue": "Has jugado mucho hoy: las recompensas se reducen hasta mañana.",
+    "dailyBonus": "Bonificación del desafío diario incluida",
+    "achievement": "Logro desbloqueado: {name}",
+    "review": "Repasar respuestas",
+    "yourAnswer": "Tu respuesta: {a}",
+    "noAnswer": "Sin responder",
+    "titles": {
+      "perfect": "¡Perfecto!",
+      "great": "¡Gran partida!",
+      "good": "Bien jugado",
+      "keep": "Sigue practicando"
+    }
+  },
+  "daily": {
+    "title": "Desafío diario",
+    "subtitle": "Un reto distinto cada día con preguntas de todas las categorías. La recompensa se cobra una vez al día.",
+    "reward": "Recompensa: {coins} monedas y {xp} XP",
+    "done": "Ya has completado el reto de hoy",
+    "doneScore": "Tu resultado: {score} puntos ({correct}/10 aciertos)",
+    "replay": "Volver a jugar (sin recompensa)",
+    "start": "Empezar el reto",
+    "streak": "Retos seguidos: {n}",
+    "nextIn": "Nuevo reto en {h} h {m} min",
+    "week": "Últimos 7 días",
+    "weekdays": "D,L,M,X,J,V,S"
+  },
+  "leaderboard": {
+    "title": "Clasificación local",
+    "subtitle": "Tus mejores partidas en este dispositivo.",
+    "empty": "Todavía no hay partidas en este modo. ¡Juega una para aparecer aquí!",
+    "pts": "{n} pts"
+  },
+  "achievementsScreen": {
+    "title": "Logros",
+    "progress": "{a} de {b} desbloqueados",
+    "medals": "Medallas por categoría",
+    "medalNext": "{n} aciertos para la siguiente",
+    "medalMax": "Medalla de oro",
+    "list": "Todos los logros",
+    "reward": "+{n} monedas"
+  },
+  "medal": {
+    "none": "Sin medalla",
+    "bronze": "Bronce",
+    "silver": "Plata",
+    "gold": "Oro"
+  },
+  "achievements": {
+    "first_game": {
+      "name": "Primer paso",
+      "desc": "Termina tu primera partida."
+    },
+    "games_10": {
+      "name": "Aficionado",
+      "desc": "Termina 10 partidas."
+    },
+    "games_50": {
+      "name": "Habitual",
+      "desc": "Termina 50 partidas."
+    },
+    "games_200": {
+      "name": "Incansable",
+      "desc": "Termina 200 partidas."
+    },
+    "correct_100": {
+      "name": "Cien aciertos",
+      "desc": "Acierta 100 preguntas en total."
+    },
+    "correct_500": {
+      "name": "Erudito",
+      "desc": "Acierta 500 preguntas en total."
+    },
+    "correct_1000": {
+      "name": "Enciclopedia",
+      "desc": "Acierta 1.000 preguntas en total."
+    },
+    "perfect_classic": {
+      "name": "Pleno",
+      "desc": "Acierta las 10 preguntas de una partida clásica."
+    },
+    "streak_5": {
+      "name": "En racha",
+      "desc": "Consigue 5 aciertos seguidos."
+    },
+    "streak_10": {
+      "name": "Imparable",
+      "desc": "Consigue 10 aciertos seguidos."
+    },
+    "streak_20": {
+      "name": "Leyenda",
+      "desc": "Consigue 20 aciertos seguidos."
+    },
+    "speed": {
+      "name": "Rayo",
+      "desc": "Acierta una pregunta en menos de 2 segundos."
+    },
+    "timeattack_15": {
+      "name": "Contra el reloj",
+      "desc": "Acierta 15 preguntas en una partida de Contrarreloj."
+    },
+    "survival_15": {
+      "name": "Superviviente",
+      "desc": "Acierta 15 preguntas en Supervivencia."
+    },
+    "survival_30": {
+      "name": "Indestructible",
+      "desc": "Acierta 30 preguntas en Supervivencia."
+    },
+    "expert_7": {
+      "name": "Experto de verdad",
+      "desc": "Acierta 7 preguntas en modo Experto."
+    },
+    "marathon_done": {
+      "name": "Maratoniano",
+      "desc": "Termina un Maratón de 50 preguntas."
+    },
+    "marathon_40": {
+      "name": "Fondista de élite",
+      "desc": "Acierta 40 preguntas en un Maratón."
+    },
+    "daily_first": {
+      "name": "Cita diaria",
+      "desc": "Completa tu primer desafío diario."
+    },
+    "daily_7": {
+      "name": "Semana perfecta",
+      "desc": "Completa el desafío diario 7 días seguidos."
+    },
+    "days_7": {
+      "name": "Constancia",
+      "desc": "Juega 7 días seguidos."
+    },
+    "days_30": {
+      "name": "Disciplina",
+      "desc": "Juega 30 días seguidos."
+    },
+    "all_categories": {
+      "name": "Todoterreno",
+      "desc": "Responde preguntas de las 8 categorías."
+    },
+    "first_medal": {
+      "name": "Primera medalla",
+      "desc": "Consigue una medalla de bronce en cualquier categoría."
+    },
+    "gold_medal": {
+      "name": "Maestro",
+      "desc": "Consigue una medalla de oro en una categoría."
+    },
+    "level_5": {
+      "name": "Nivel 5",
+      "desc": "Alcanza el nivel 5."
+    },
+    "level_10": {
+      "name": "Nivel 10",
+      "desc": "Alcanza el nivel 10."
+    },
+    "level_25": {
+      "name": "Nivel 25",
+      "desc": "Alcanza el nivel 25."
+    }
+  },
+  "profile": {
+    "title": "Perfil",
+    "edit": "Editar perfil",
+    "xpToNext": "{a} / {b} XP para el nivel {n}",
+    "summary": "Resumen",
+    "games": "Partidas",
+    "accuracy": "Aciertos",
+    "bestScore": "Mejor puntuación",
+    "bestStreak": "Mejor racha",
+    "dayStreak": "Días seguidos",
+    "answered": "Respondidas",
+    "timePlayed": "Tiempo jugado",
+    "byCategory": "Por categoría",
+    "byMode": "Récords por modo",
+    "customize": "Personalización",
+    "leaderboard": "Clasificación local",
+    "settings": "Ajustes",
+    "minutes": "{n} min",
+    "hours": "{h} h {m} min"
+  },
+  "customize": {
+    "title": "Personalización",
+    "avatars": "Avatares",
+    "frames": "Marcos",
+    "themes": "Temas de color",
+    "badges": "Insignias",
+    "badgesHint": "Cada logro desbloquea una insignia para mostrar junto a tu nombre.",
+    "noBadge": "Ninguna",
+    "buyTitle": "¿Desbloquear {name}?",
+    "buyBody": "Cuesta {n} monedas. Tienes {have}.",
+    "notEnough": "Te faltan {n} monedas",
+    "needLevel": "Disponible en el nivel {n}",
+    "unlocked": "{name} desbloqueado"
+  },
+  "avatar": {
+    "planet": "Planeta",
+    "moon": "Luna",
+    "wave": "Ola",
+    "leaf": "Hoja",
+    "flame": "Llama",
+    "bolt": "Rayo",
+    "mountain": "Montaña",
+    "atom": "Átomo",
+    "eye": "Mirada",
+    "diamond": "Diamante",
+    "star": "Estrella",
+    "crown": "Corona"
+  },
+  "frame": {
+    "basic": "Básico",
+    "silver": "Plata",
+    "gold": "Oro",
+    "aurora": "Aurora",
+    "ember": "Brasa"
+  },
+  "theme": {
+    "violet": "Violeta",
+    "ocean": "Océano",
+    "emerald": "Esmeralda",
+    "ruby": "Rubí",
+    "aurora": "Aurora",
+    "gold": "Oro"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "player": "Jugador",
+    "name": "Nombre",
+    "save": "Guardar",
+    "saved": "Guardado",
+    "game": "Juego",
+    "sound": "Sonido",
+    "reduceMotion": "Reducir animaciones",
+    "language": "Idioma",
+    "data": "Datos",
+    "dataInfo": "Tu progreso se guarda solo en este iPhone. Si borras los datos de Safari o desinstalas la app, se perderá.",
+    "reset": "Borrar todo el progreso",
+    "resetTitle": "¿Borrar todo el progreso?",
+    "resetBody": "Se perderán tu nivel, monedas, logros, estadísticas y desbloqueos. No se puede deshacer.",
+    "resetOk": "Borrar todo",
+    "resetDone": "Progreso borrado",
+    "about": "Acerca de",
+    "version": "Versión {v}",
+    "questionsCount": "{n} preguntas en el banco",
+    "install": "Instalar en el iPhone",
+    "installSteps": "En Safari pulsa el botón Compartir y elige «Añadir a pantalla de inicio». QuizMaster se abrirá a pantalla completa y funcionará sin conexión."
+  }
+}

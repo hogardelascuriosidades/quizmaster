@@ -1,0 +1,43 @@
+// Screen 3 — Mode selection.
+
+import { esc, fmt, onAction } from '../ui/dom.js';
+import { icon } from '../ui/icons.js';
+import { t } from '../i18n.js';
+import { getState } from '../storage.js';
+import { go } from '../router.js';
+import { MODES, MODE_ORDER } from '../modes/index.js';
+import { levelInfo } from '../progression/levels.js';
+import { toast } from '../ui/feedback.js';
+
+export default {
+  tab: 'play',
+  render(view) {
+    const st = getState();
+    const lv = levelInfo(st.progress.xp).level;
+    view.innerHTML = `
+      <h1 class="h1">${esc(t('modes.title'))}</h1>
+      <div class="col" style="gap:10px">
+      ${MODE_ORDER.map((id) => {
+        const m = MODES[id];
+        const locked = m.minLevel && lv < m.minLevel;
+        const best = st.stats.byMode[id]?.best;
+        return `<button class="mode-tile wide ${id === 'expert' ? 'expert' : ''}" style="grid-column:auto" data-action="mode" data-id="${id}" ${locked ? 'aria-disabled="true"' : ''}>
+          ${icon(locked ? 'lock' : m.icon)}
+          <div style="flex:1"><b>${esc(t(`modes.${id}.name`))}</b><br><span>${esc(t(`modes.${id}.desc`))}</span>
+          ${locked ? `<br><span class="gold">${esc(t('modes.expertLocked', { n: m.minLevel }))}</span>` : best ? `<br><span class="gold">${esc(t('modes.best', { n: fmt(best) }))}</span>` : ''}</div>
+        </button>`;
+      }).join('')}
+      </div>`;
+
+    return onAction(view, {
+      mode: (el) => {
+        const id = el.dataset.id;
+        const m = MODES[id];
+        if (m.minLevel && lv < m.minLevel) return toast(t('modes.expertLocked', { n: m.minLevel }), 'lock');
+        if (id === 'category') return go('categories');
+        if (id === 'daily') return go('daily');
+        go('game', { mode: id });
+      },
+    });
+  },
+};
