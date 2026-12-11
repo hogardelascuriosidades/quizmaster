@@ -497,3 +497,39 @@ button.ach:active { transform: scale(.98); }
 .share-preview img { width: 100%; max-height: 60vh; object-fit: contain; border-radius: 18px; }
 [data-mode="light"] .tabbar { background: rgba(255, 255, 255, .88); }
 [data-mode="light"] .tabbar a.on { color: var(--acc-deep); }
+
+/* ---------- v1.10.2: celebration details ---------- */
+.answer { position: relative; }
+.burst { position: absolute; right: 26px; top: 50%; width: 0; height: 0; pointer-events: none; }
+.burst i { position: absolute; width: 7px; height: 7px; border-radius: 50%; background: var(--ok); opacity: 0;
+  animation: burst .62s cubic-bezier(.2,.7,.3,1) forwards; }
+.burst i:nth-child(3n) { background: var(--gold); width: 6px; height: 6px; }
+.burst i:nth-child(3n+1) { background: var(--acc-2); }
+.burst i:nth-child(1) { --a: 0deg; } .burst i:nth-child(2) { --a: 36deg; } .burst i:nth-child(3) { --a: 72deg; }
+.burst i:nth-child(4) { --a: 108deg; } .burst i:nth-child(5) { --a: 144deg; } .burst i:nth-child(6) { --a: 180deg; }
+.burst i:nth-child(7) { --a: 216deg; } .burst i:nth-child(8) { --a: 252deg; } .burst i:nth-child(9) { --a: 288deg; } .burst i:nth-child(10) { --a: 324deg; }
+@keyframes burst {
+  0% { opacity: 1; transform: rotate(var(--a)) translateX(0) scale(1); }
+  100% { opacity: 0; transform: rotate(var(--a)) translateX(34px) scale(.3); }
+}
+.bump { animation: bump .38s var(--ease); display: inline-block; }
+@keyframes bump { 40% { transform: scale(1.22); } }
+.streak.pop { animation: streak-pop .6s var(--ease); }
+@keyframes streak-pop { 30% { transform: scale(1.35) rotate(-4deg); color: var(--gold); } }
+
+/* About screen */
+.about-hero { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 0 4px; }
+.about-logo { width: 104px; height: 104px; margin-bottom: 8px; }
+.about-by { font-weight: 700; color: var(--acc-2); margin-top: 6px; }
+.about-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.about-stats > div { background: var(--s1); border: 1px solid var(--line); border-radius: 16px; padding: 14px 8px; text-align: center; display: flex; flex-direction: column; gap: 2px; }
+.about-stats b { font-family: var(--font-display, inherit); font-size: 22px; }
+.about-stats span { font-size: 12px; color: var(--mut); }
+.about-list { list-style: none; margin: 0; padding: 0; }
+.about-list li { display: flex; align-items: center; gap: 12px; }
+.about-list li svg { width: 20px; height: 20px; color: var(--acc-2); flex: none; }
+.about-credits { text-align: center; color: var(--dim); line-height: 1.5; }
+
+/* Icons placed straight inside a row or a centred card (intro texts of Online, Duel, Challenge, Backup) */
+.row > svg:first-child:not([class]), .card.center > svg:first-child:not([class]) { width: 24px; height: 24px; flex: none; color: var(--acc-2); }
+.card.center > svg:first-child:not([class]) { width: 34px; height: 34px; }

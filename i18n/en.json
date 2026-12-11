@@ -42,7 +42,7 @@
   },
   "welcome": {
     "title": "Welcome to QuizMaster",
-    "subtitle": "Eight categories, eight game modes and hundreds of questions to put your knowledge to the test.",
+    "subtitle": "Nine categories, over 1,400 questions and online games with your friends. How much do you know?",
     "nameLabel": "What's your name?",
     "namePlaceholder": "Your player name",
     "avatarLabel": "Choose your avatar",
@@ -642,7 +642,8 @@
     "rematch": "Rematch",
     "closed": "The room has been closed.",
     "rivalLeft": "{name} has left the room",
-    "shareText": "Fancy a game of QuizMaster? Room {code}:"
+    "shareText": "Fancy a game of QuizMaster? Room {code}:",
+    "reconnecting": "Connection lost. Reconnecting…"
   },
   "share": {
     "result": "Share result",
@@ -687,5 +688,18 @@
   "update": {
     "available": "A new version of QuizMaster is ready",
     "reload": "Update"
+  },
+  "about": {
+    "title": "About",
+    "createdBy": "Created by {name}",
+    "questions": "questions",
+    "categories": "categories",
+    "languages": "languages",
+    "noAds": "No ads, no purchases. Your progress is saved only on your phone.",
+    "offline": "Works offline once installed.",
+    "online": "Play online with friends using a room code.",
+    "share": "Share QuizMaster",
+    "shareText": "How much do you know? Play QuizMaster with me:",
+    "credits": "Maps from Natural Earth (public domain). Sora and Manrope fonts (SIL OFL licence). All questions are original."
   }
 }

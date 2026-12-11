@@ -115,3 +115,13 @@
 ## Versión 1.10.1 — juego en línea activado
 
 - `js/online/config.js` apunta a la base de datos de Firebase del proyecto (plan gratuito Spark, región europe-west1). El botón «Jugar en línea» aparece en Inicio.
+
+## Versión 1.11 — lista para presentar
+
+- Icono nuevo: una «Q» blanca con un rayo dorado como cola, sobre degradado violeta (`assets/icons/icon.svg` y PNG de 32, 180, 192 y 512 px, más versión «maskable»). El logo de la app y de las imágenes compartidas usa el mismo diseño.
+- Pantalla de carga al abrir la app instalada en el iPhone (`assets/splash/`, 8 tamaños de iPhone).
+- Vista previa al compartir el enlace (WhatsApp, Telegram, iMessage): imagen `assets/og-image.jpg` de 1200 × 630 y textos Open Graph.
+- Pantalla «Acerca de» (Ajustes › Acerca de): creado por Joan, versión, número de preguntas, categorías e idiomas, botón para compartir la app y créditos.
+- Animaciones: chispas al acertar, la puntuación da un pequeño salto y la racha «salta» cada 3 aciertos.
+- Juego en línea más robusto: se reconecta solo si se pierde la conexión (con aviso «Reconectando…»), vuelve a la misma pregunta si se recarga la página, el asiento queda libre si el invitado sale de la sala antes de empezar, las salas de más de 12 horas se borran al intentar entrar y al crear una sala se borra la anterior del mismo móvil.
+- Repaso de errores: se jugaron los 10 modos en los 3 idiomas y se revisaron todas las pantallas. Corregido: iconos enormes en las pantallas En línea, Duelo, Reto y Copia de seguridad, y el texto de bienvenida (decía «ocho categorías»).

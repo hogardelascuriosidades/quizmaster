@@ -2,7 +2,7 @@
 
 import { getState } from './storage.js';
 
-export const APP_VERSION = '1.10.1';
+export const APP_VERSION = '1.11.0';
 
 const lightQuery = typeof matchMedia === 'function' ? matchMedia('(prefers-color-scheme: light)') : null;
 let listening = false;

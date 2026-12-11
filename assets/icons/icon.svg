@@ -1,22 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
   <defs>
-    <radialGradient id="bg" cx="0.7" cy="0.15" r="1.1">
-      <stop offset="0" stop-color="#2a1d5c"/>
-      <stop offset="0.55" stop-color="#0e1022"/>
-      <stop offset="1" stop-color="#07080f"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9b6bff"/>
+      <stop offset="0.5" stop-color="#6d3bef"/>
+      <stop offset="1" stop-color="#3a1a9e"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0.25" cy="0.12" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#c4b5fd"/>
-      <stop offset="0.5" stop-color="#8b5cf6"/>
-      <stop offset="1" stop-color="#5b2fd6"/>
-    </linearGradient>
     <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#f6e3b0"/>
-      <stop offset="1" stop-color="#c9a052"/>
+      <stop offset="0" stop-color="#ffe79a"/>
+      <stop offset="1" stop-color="#ffb627"/>
     </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#1c0a5c" flood-opacity=".45"/>
+    </filter>
   </defs>
   <rect width="1024" height="1024" fill="url(#bg)"/>
-  <circle cx="480" cy="470" r="232" fill="none" stroke="url(#ring)" stroke-width="92"/>
-  <path d="M640 630l170 170" stroke="url(#ring)" stroke-width="96" stroke-linecap="round"/>
-  <path d="M480 330l39 79 87 12.7-63 61.4 14.9 86.6L480 528.8l-77.9 40.9 14.9-86.6-63-61.4 87-12.7z" fill="url(#gold)"/>
+  <rect width="1024" height="1024" fill="url(#shine)"/>
+  <g filter="url(#sh)">
+    <circle cx="486" cy="476" r="250" fill="none" stroke="#ffffff" stroke-width="118"/>
+    <path d="M628 540 L540 752 L662 726 L598 912 L868 636 L742 660 L812 540 Z" fill="url(#gold)" stroke="#6236e6" stroke-width="26" stroke-linejoin="round" paint-order="stroke"/>
+  </g>
 </svg>

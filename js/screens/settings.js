@@ -60,8 +60,9 @@ export default {
         <button class="btn ghost" data-action="restore">${icon('download')}${esc(t('backup.restore'))}</button>
       </section>
       <button class="btn danger" data-action="reset">${icon('trash')}${esc(t('settings.reset'))}</button>
-      <h2 class="h3">${esc(t('settings.about'))}</h2>
-      <p class="small">QuizMaster · ${esc(t('settings.version', { v: APP_VERSION }))} · <span id="qcount"></span></p>`;
+      <div class="list">
+        <button class="list-btn" data-action="about">${icon('info')}<span style="flex:1">${esc(t('about.title'))}<span class="tiny" style="display:block">QuizMaster · ${esc(t('settings.version', { v: APP_VERSION }))} · <span id="qcount"></span></span></span>${icon('chevron')}</button>
+      </div>`;
 
     getPool().then((p) => { const el = $('#qcount', view); if (el) el.textContent = t('settings.questionsCount', { n: p.length }); }).catch(() => {});
 
@@ -83,6 +84,7 @@ export default {
       appearance: (el) => { update((s) => { s.settings.appearance = el.dataset.v; }); applyTheme(); pick(el); },
       textSize: (el) => { update((s) => { s.settings.textSize = el.dataset.v; }); applyTheme(); pick(el); },
       tutorial: () => showTutorial(),
+      about: () => go('about'),
       makeCode: async () => {
         const code = await makeCode(getState());
         const box = $('#code', view);

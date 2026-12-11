@@ -1,7 +1,7 @@
 {
   "name": "QuizMaster",
   "short_name": "QuizMaster",
-  "description": "Juego de preguntas de cultura general: ocho categorías, ocho modos de juego, logros y progresión.",
+  "description": "¿Cuánto sabes? 1.450 preguntas, 9 categorías y partidas en línea con tus amigos.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",

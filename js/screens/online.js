@@ -23,6 +23,7 @@ const RING = 2 * Math.PI * 30;
 const CODE_CHARS = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const REVEAL_MS = 2200;
 const RIVAL_WAIT_MS = 35000;
+const ROOM_TTL_MS = 12 * 3600 * 1000; // rooms older than this are treated as closed and removed
 
 const newCode = () => Array.from({ length: 5 }, () => CODE_CHARS[Math.floor(Math.random() * CODE_CHARS.length)]).join('');
 const newSeed = () => Math.random().toString(36).slice(2, 10);
@@ -64,9 +65,12 @@ function menu(view) {
     create: async (el) => {
       el.disabled = true;
       try {
+        // Tidy up: the previous room this phone created is no longer needed.
+        try { const old = localStorage.getItem('quizmaster:lastRoom'); if (old && validCode(old)) await db.remove(`rooms/${old}`); } catch { /* not important */ }
         let code = newCode();
         for (let i = 0; i < 3 && (await db.get(`rooms/${code}`)); i++) code = newCode();
-        await db.put(`rooms/${code}`, { t: Date.now(), host: me(), round: { n: 0, state: 'lobby' } });
+        await db.retrying(() => db.put(`rooms/${code}`, { t: Date.now(), host: me(), round: { n: 0, state: 'lobby' } }));
+        try { localStorage.setItem('quizmaster:lastRoom', code); } catch { /* private mode */ }
         go('online', { room: code, role: 'host' }, { replace: true });
       } catch { toast(t('online.netError'), 'info'); el.disabled = false; }
     },
@@ -90,10 +94,14 @@ export default {
     const self = me();
     let role = params.role === 'host' ? 'host' : null;
     try {
-      const room = await db.get(`rooms/${code}`);
+      const room = await db.retrying(() => db.get(`rooms/${code}`), 3);
+      if (room && Date.now() - (room.t || 0) > ROOM_TTL_MS) { db.remove(`rooms/${code}`).catch(() => {}); toast(t('online.notFound'), 'info'); return menu(view); }
       if (!room) { toast(t('online.notFound'), 'info'); return menu(view); }
       if (room.host?.id === self.id) role = 'host';
-      else if (!room.guest || room.guest.id === self.id) { role = 'guest'; await db.put(`rooms/${code}/guest`, self); }
+      else if (!room.guest || room.guest.id === self.id || room.left?.guest) {
+        role = 'guest';
+        await db.retrying(() => db.patch(`rooms/${code}`, { guest: self, left: null }));
+      }
       else { toast(t('online.full'), 'info'); return menu(view); }
     } catch { view.innerHTML = ''; toast(t('online.netError'), 'info'); return menu(view); }
     const other = role === 'host' ? 'guest' : 'host';
@@ -108,6 +116,7 @@ export default {
     let lastScreen = '';
 
     const rival = () => data?.[other] || null;
+    const rivalHere = () => !!rival() && !data?.left?.[other];
     const rivalName = () => rival()?.name || t('online.rival');
     const ans = (n, who) => data?.ans?.[`r${n}`]?.[who] || {};
     const rivalScore = (n) => Object.values(ans(n, other)).reduce((a, x) => a + (x?.p || 0), 0);
@@ -115,7 +124,7 @@ export default {
 
     /* ---------- Lobby ---------- */
     function lobby() {
-      const g = rival();
+      const g = rivalHere() ? rival() : null;
       const isHost = role === 'host';
       view.innerHTML = `${topbar(t('online.title'), { backTo: 'home' })}
         <section class="card hero col center" style="gap:8px">
@@ -140,6 +149,23 @@ export default {
       const list = buildQuestionList('online', pool, { seen: new Set(), rand });
       const session = new GameSession('online', list, { rand });
       game = { n, session, phase: 'question', waitSince: 0, revealTimer: 0, raf: 0, sent: new Set() };
+      // Coming back to a game already under way (the page was reloaded): skip the questions already answered.
+      const done = ans(n, role);
+      while (done[`q${session.index}`] && session.index < session.total - 1) {
+        const a = done[`q${session.index}`].a;
+        if (a >= 0) session.answer(a); else session.timeout();
+        session.next();
+      }
+      if (done[`q${session.index}`]) {
+        const a = done[`q${session.index}`].a;
+        game.mine = a >= 0 ? session.answer(a) : session.timeout();
+        game.phase = 'wait'; game.waitSince = Date.now();
+        drawQuestion();
+        $('#answers', view)?.classList.add('locked');
+        checkReveal();
+        game.raf = requestAnimationFrame(loop);
+        return;
+      }
       play('go');
       drawQuestion();
       game.raf = requestAnimationFrame(loop);
@@ -210,7 +236,7 @@ export default {
       [...box.children].forEach((b, idx) => b.classList.toggle('pick', idx === r.picked));
       play('tap');
       const idx = game.session.index;
-      db.put(`rooms/${code}/ans/r${game.n}/${role}/q${idx}`, { a: r.picked, p: r.points, c: r.correct ? 1 : 0 }).catch(() => toast(t('online.netError'), 'info'));
+      db.retrying(() => db.put(`rooms/${code}/ans/r${game.n}/${role}/q${idx}`, { a: r.picked, p: r.points, c: r.correct ? 1 : 0 }), 6).catch(() => toast(t('online.netError'), 'info'));
       const st = $('#status', view);
       if (st) st.textContent = t('online.waitRival', { name: rivalName() });
       checkReveal();
@@ -279,6 +305,7 @@ export default {
       data = v;
       if (!v) { stopGame(); view.innerHTML = `<p class="empty">${esc(t('online.closed'))}</p><button class="btn ghost" data-action="home">${esc(t('common.home'))}</button>`; return; }
       if (v.left?.[other] && lastScreen !== 'left') { lastScreen = 'left'; toast(t('online.rivalLeft', { name: rivalName() }), 'info'); }
+      if (!v.left?.[other] && lastScreen === 'left') lastScreen = '';
       const round = v.round || {};
       if (round.state === 'playing' && (!game || game.n !== round.n)) return startRound(round.n, round.seed);
       if (game) {
@@ -292,15 +319,26 @@ export default {
       lobby();
     }
 
-    const stop = db.listen(`rooms/${code}`, onRoom, () => { if (!stopped) toast(t('online.netError'), 'info'); });
+    const banner = document.createElement('div');
+    banner.className = 'net-banner';
+    banner.setAttribute('role', 'status');
+    banner.innerHTML = `<span class="spin-dot"></span>${esc(t('online.reconnecting'))}`;
+    const stop = db.listen(`rooms/${code}`, onRoom, (status) => {
+      if (stopped) return;
+      if (status === 'lost') { if (!banner.isConnected) document.body.append(banner); }
+      else banner.remove();
+    });
 
     async function leave() {
+      const inGame = !!game && game.phase !== 'done';
       stopped = true;
       stop();
+      banner.remove();
       stopGame();
       try {
-        if (role === 'host') await db.remove(`rooms/${code}`);
-        else await db.put(`rooms/${code}/left/${role}`, true);
+        if (role === 'host') { await db.remove(`rooms/${code}`); try { localStorage.removeItem('quizmaster:lastRoom'); } catch { /* private mode */ } }
+        else if (inGame) await db.put(`rooms/${code}/left/${role}`, true);
+        else await db.patch(`rooms/${code}`, { guest: null, left: { guest: true } });
       } catch { /* offline: nothing to clean */ }
       go('home');
     }
@@ -322,6 +360,6 @@ export default {
       },
     });
 
-    return () => { stopped = true; stop(); stopGame(); off(); };
+    return () => { stopped = true; stop(); banner.remove(); stopGame(); off(); };
   },
 };

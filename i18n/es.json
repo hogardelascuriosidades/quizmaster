@@ -42,7 +42,7 @@
   },
   "welcome": {
     "title": "Bienvenido a QuizMaster",
-    "subtitle": "Ocho categorías, ocho modos de juego y cientos de preguntas para poner a prueba lo que sabes.",
+    "subtitle": "Nueve categorías, más de 1.400 preguntas y partidas en línea con tus amigos. ¿Cuánto sabes?",
     "nameLabel": "¿Cómo te llamas?",
     "namePlaceholder": "Tu nombre de jugador",
     "avatarLabel": "Elige tu avatar",
@@ -642,7 +642,8 @@
     "rematch": "Revancha",
     "closed": "La sala se ha cerrado.",
     "rivalLeft": "{name} ha salido de la sala",
-    "shareText": "¿Echamos una partida a QuizMaster? Sala {code}:"
+    "shareText": "¿Echamos una partida a QuizMaster? Sala {code}:",
+    "reconnecting": "Conexión perdida. Reconectando…"
   },
   "share": {
     "result": "Compartir resultado",
@@ -687,5 +688,18 @@
   "update": {
     "available": "Hay una versión nueva de QuizMaster",
     "reload": "Actualizar"
+  },
+  "about": {
+    "title": "Acerca de",
+    "createdBy": "Creado por {name}",
+    "questions": "preguntas",
+    "categories": "categorías",
+    "languages": "idiomas",
+    "noAds": "Sin anuncios ni compras. Tu progreso se guarda solo en tu móvil.",
+    "offline": "Funciona sin conexión una vez instalado.",
+    "online": "Juega en línea con amigos con un código de sala.",
+    "share": "Compartir QuizMaster",
+    "shareText": "¿Cuánto sabes? Juega conmigo a QuizMaster:",
+    "credits": "Mapas de Natural Earth (dominio público). Tipografías Sora y Manrope (licencia SIL OFL). Todas las preguntas son originales."
   }
 }

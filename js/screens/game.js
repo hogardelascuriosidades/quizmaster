@@ -169,6 +169,11 @@ export default {
       raf = requestAnimationFrame(loop);
     }
 
+    function bump(el, cls = 'bump') {
+      if (!el) return;
+      el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls);
+    }
+
     function onAnswer(i, timedOut = false) {
       const r = timedOut ? session.timeout() : session.answer(i);
       if (!r) return;
@@ -186,6 +191,12 @@ export default {
       if (r.correct && session.streak >= 3 && session.streak % 3 === 0) setTimeout(() => play('streak', session.streak), 220);
       $('#score', view).textContent = fmt(session.score);
       $('#streak', view).textContent = session.streak >= 2 ? t('game.streak', { n: session.streak }) : '';
+      if (r.correct) {
+        const picked = box.children[r.picked];
+        if (picked) picked.insertAdjacentHTML('beforeend', `<span class="burst" aria-hidden="true">${'<i></i>'.repeat(10)}</span>`);
+        bump($('#score', view));
+        if (session.streak >= 3 && session.streak % 3 === 0) bump($('#streak', view), 'pop');
+      }
       const lives = view.querySelector('.lives');
       if (lives) lives.outerHTML = livesMarkup();
       const steps = view.querySelector('.steps, .bar.thin');

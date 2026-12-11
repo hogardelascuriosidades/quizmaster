@@ -42,7 +42,7 @@
   },
   "welcome": {
     "title": "Benvingut a QuizMaster",
-    "subtitle": "Vuit categories, vuit modes de joc i centenars de preguntes per posar a prova el que saps.",
+    "subtitle": "Nou categories, més de 1.400 preguntes i partides en línia amb els teus amics. Quant en saps?",
     "nameLabel": "Com et dius?",
     "namePlaceholder": "El teu nom de jugador",
     "avatarLabel": "Tria el teu avatar",
@@ -642,7 +642,8 @@
     "rematch": "Revenja",
     "closed": "La sala s'ha tancat.",
     "rivalLeft": "{name} ha sortit de la sala",
-    "shareText": "Fem una partida a QuizMaster? Sala {code}:"
+    "shareText": "Fem una partida a QuizMaster? Sala {code}:",
+    "reconnecting": "Connexió perduda. Reconnectant…"
   },
   "share": {
     "result": "Compartir el resultat",
@@ -687,5 +688,18 @@
   "update": {
     "available": "Hi ha una versió nova de QuizMaster",
     "reload": "Actualitzar"
+  },
+  "about": {
+    "title": "Quant a",
+    "createdBy": "Creat per {name}",
+    "questions": "preguntes",
+    "categories": "categories",
+    "languages": "idiomes",
+    "noAds": "Sense anuncis ni compres. El teu progrés només es desa al teu mòbil.",
+    "offline": "Funciona sense connexió un cop instal·lat.",
+    "online": "Juga en línia amb amics amb un codi de sala.",
+    "share": "Compartir QuizMaster",
+    "shareText": "Quant en saps? Juga amb mi a QuizMaster:",
+    "credits": "Mapes de Natural Earth (domini públic). Tipografies Sora i Manrope (llicència SIL OFL). Totes les preguntes són originals."
   }
 }
