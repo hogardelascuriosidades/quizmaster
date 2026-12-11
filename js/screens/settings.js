@@ -10,6 +10,7 @@ import { topbar } from '../ui/parts.js';
 import { confirmDialog, toast } from '../ui/feedback.js';
 import { applyTheme, APP_VERSION } from '../theme.js';
 import { getPool } from '../engine/bank.js';
+import { showTutorial } from '../ui/tutorial.js';
 
 export default {
   tab: 'profile',
@@ -31,6 +32,21 @@ export default {
           <select class="input" id="lng" style="width:auto;min-height:40px;padding:6px 10px">
             ${LANGUAGES.map((l) => `<option value="${l.code}" ${l.code === lang() ? 'selected' : ''} ${l.ready ? '' : 'disabled'}>${esc(l.name)}${l.ready ? '' : ` (${esc(t('common.soon'))})`}</option>`).join('')}
           </select></div>
+      </div>
+      <h2 class="h3">${esc(t('settings.look'))}</h2>
+      <div class="col" style="gap:10px">
+        <span class="small">${esc(t('settings.appearance'))}</span>
+        <div class="seg" role="radiogroup" aria-label="${esc(t('settings.appearance'))}">
+          ${['dark', 'light', 'auto'].map((m) => `<button role="radio" aria-checked="${(st.settings.appearance || 'dark') === m}" class="${(st.settings.appearance || 'dark') === m ? 'on' : ''}" data-action="appearance" data-v="${m}">${esc(t(`settings.appearance_${m}`))}</button>`).join('')}
+        </div>
+        <span class="small">${esc(t('settings.textSize'))}</span>
+        <div class="seg" role="radiogroup" aria-label="${esc(t('settings.textSize'))}">
+          ${['m', 'l', 'xl'].map((m) => `<button role="radio" aria-checked="${(st.settings.textSize || 'm') === m}" class="${(st.settings.textSize || 'm') === m ? 'on' : ''}" data-action="textSize" data-v="${m}">${esc(t(`settings.textSize_${m}`))}</button>`).join('')}
+        </div>
+      </div>
+      <div class="list">
+        <label>${icon('hourglass')}<span style="flex:1"><span style="display:block">${esc(t('settings.relaxed'))}</span><span class="tiny">${esc(t('settings.relaxedInfo'))}</span></span><span class="switch"><input type="checkbox" id="rlx" ${st.settings.relaxed ? 'checked' : ''}><span></span></span></label>
+        <button class="list-btn" data-action="tutorial">${icon('info')}<span style="flex:1">${esc(t('settings.tutorial'))}</span>${icon('chevron')}</button>
       </div>
       <h2 class="h3">${esc(t('settings.install'))}</h2>
       <p class="small">${esc(t('settings.installSteps'))}</p>
@@ -58,10 +74,15 @@ export default {
     });
     $('#snd', view).addEventListener('change', (e) => update((s) => { s.settings.sound = e.target.checked; }));
     $('#rm', view).addEventListener('change', (e) => { update((s) => { s.settings.reduceMotion = e.target.checked; }); applyTheme(); });
+    $('#rlx', view).addEventListener('change', (e) => update((s) => { s.settings.relaxed = e.target.checked; }));
     $('#lng', view).addEventListener('change', (e) => { update((s) => { s.settings.lang = e.target.value; s.settings.langChosen = true; }); location.reload(); });
 
+    const pick = (el) => el.parentElement.querySelectorAll('button').forEach((b) => { b.classList.toggle('on', b === el); b.setAttribute('aria-checked', String(b === el)); });
     return onAction(view, {
       back: (el) => go(el.dataset.to),
+      appearance: (el) => { update((s) => { s.settings.appearance = el.dataset.v; }); applyTheme(); pick(el); },
+      textSize: (el) => { update((s) => { s.settings.textSize = el.dataset.v; }); applyTheme(); pick(el); },
+      tutorial: () => showTutorial(),
       makeCode: async () => {
         const code = await makeCode(getState());
         const box = $('#code', view);

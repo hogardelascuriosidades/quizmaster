@@ -2162,6 +2162,131 @@
    ],
    "correct": 0,
    "explanation": "Argentina beat Colombia 1-0 in extra time in the final in Miami."
+  },
+  {
+   "id": "dep-145",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which sport is played on this court or pitch?",
+   "answers": [
+    "Badminton",
+    "Volleyball",
+    "Tennis",
+    "Padel"
+   ],
+   "correct": 2,
+   "explanation": "A tennis court has doubles alleys along the sides and service boxes on each side of the net.",
+   "image": "assets/q/sports/court-tennis.svg"
+  },
+  {
+   "id": "dep-146",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which sport is played on this court or pitch?",
+   "answers": [
+    "Handball",
+    "Futsal",
+    "Volleyball",
+    "Basketball"
+   ],
+   "correct": 3,
+   "explanation": "You can tell by the three-point line, the key and the baskets at each end.",
+   "image": "assets/q/sports/court-basket.svg"
+  },
+  {
+   "id": "dep-147",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which sport is played on this court or pitch?",
+   "answers": [
+    "Rugby",
+    "Football (soccer)",
+    "Hockey",
+    "Handball"
+   ],
+   "correct": 1,
+   "explanation": "A football pitch has a centre circle, penalty and goal areas and the arc at the edge of the box.",
+   "image": "assets/q/sports/pitch-soccer.svg"
+  },
+  {
+   "id": "dep-148",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which sport is played on this court or pitch?",
+   "answers": [
+    "Tennis",
+    "Badminton",
+    "Volleyball",
+    "Padel"
+   ],
+   "correct": 2,
+   "explanation": "A volleyball court is 18 × 9 m with an attack line 3 m from the net on each side.",
+   "image": "assets/q/sports/court-volley.svg"
+  },
+  {
+   "id": "dep-149",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which sport is played on this court or pitch?",
+   "answers": [
+    "Handball",
+    "Futsal",
+    "Basketball",
+    "Hockey"
+   ],
+   "correct": 0,
+   "explanation": "In handball the solid line marks the 6-metre goal area and the dashed one the 9-metre free-throw line.",
+   "image": "assets/q/sports/court-handball.svg"
+  },
+  {
+   "id": "dep-150",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "In which sport is a rubber disc called a puck used?",
+   "answers": [
+    "Ice hockey",
+    "Curling",
+    "Water polo",
+    "Lacrosse"
+   ],
+   "correct": 0,
+   "explanation": "The puck is a vulcanised rubber disc weighing about 170 grams."
+  },
+  {
+   "id": "dep-151",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which part of the body can't touch the ball in football, except for the goalkeeper?",
+   "answers": [
+    "The head",
+    "The hands",
+    "The chest",
+    "The knees"
+   ],
+   "correct": 1,
+   "explanation": "Only the goalkeeper may use their hands, and only inside their own penalty area."
+  },
+  {
+   "id": "dep-152",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which swimming stroke is the fastest?",
+   "answers": [
+    "Butterfly",
+    "Backstroke",
+    "Breaststroke",
+    "Front crawl"
+   ],
+   "correct": 3,
+   "explanation": "In freestyle races nearly everyone swims front crawl, the fastest stroke. Breaststroke is the slowest."
   }
  ]
 }

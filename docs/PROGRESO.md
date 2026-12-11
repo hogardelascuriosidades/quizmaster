@@ -101,3 +101,13 @@
 - Antes de añadirlas se comprobó que no repiten preguntas existentes de ninguna categoría.
 - `tools/add-questions3.py` acepta `--prefix` (categoría nueva) y `--also` (buscar duplicados en otras categorías).
 - La última tarjeta de la pantalla de categorías ocupa todo el ancho cuando queda sola.
+
+## Versión 1.10 — accesibilidad, tutorial, compartir y más imágenes
+
+- Revisión de calidad de las 1.348 preguntas: se corrigieron 6 (pistas en el enunciado o datos dudosos). Herramienta nueva `tools/replace-questions3.py`.
+- Ajustes › Apariencia y accesibilidad: modo oscuro, claro o automático (sigue al iPhone), letra normal, grande o muy grande, y «modo sin reloj» (sin tiempo límite; no da bonus de rapidez; Contrarreloj, Duelo, Desafío y En línea siguen con reloj).
+- Tutorial de bienvenida de 5 pasos la primera vez; se puede volver a ver desde Ajustes.
+- Compartir resultados y logros como imagen (tarjeta de 1080 × 1350 con avatar, puntuación y enlace al juego). En el iPhone abre el menú Compartir; si no se puede, muestra la imagen para guardarla.
+- Sin conexión y velocidad: la app abre al instante desde la caché, busca actualizaciones en segundo plano y avisa con «Hay una versión nueva · Actualizar» (nunca en mitad de una partida).
+- +70 preguntas con imagen (de 70 a 140): 24 banderas y 16 siluetas de países nuevas, 7 de lógica (relojes, dados, series, fracciones), 8 casillas de la tabla periódica y 3 planetas, 7 de música (figuras y teclado) y 5 campos de deporte. Generadas con `tools/new-questions/v110_svgs.py`, `tools/silhouettes.py --extra` y `tools/add-image-questions.py`.
+- +32 preguntas de texto nuevas tras descartar las que repetían temas ya incluidos. Total: 1.450 preguntas en cada idioma.

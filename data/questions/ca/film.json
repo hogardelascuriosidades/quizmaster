@@ -2132,6 +2132,66 @@
    ],
    "correct": 0,
    "explanation": "Tim Burton va dirigir la meitat dels episodis de la primera temporada, protagonitzada per Jenna Ortega."
+  },
+  {
+   "id": "cin-143",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin director espanyol va guanyar l'Oscar a la millor pel·lícula de parla no anglesa amb Belle Époque?",
+   "answers": [
+    "Pedro Almodóvar",
+    "Fernando Trueba",
+    "Alejandro Amenábar",
+    "José Luis Garci"
+   ],
+   "correct": 1,
+   "explanation": "Belle Époque va guanyar l'Oscar el 1994. Va ser el segon per a Espanya, després de Volver a empezar de Garci."
+  },
+  {
+   "id": "cin-144",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com es diu el peix pallasso que es perd a Buscant en Nemo?",
+   "answers": [
+    "Nemo",
+    "Marlin",
+    "Dory",
+    "Gill"
+   ],
+   "correct": 0,
+   "explanation": "En Nemo és capturat per un submarinista i el seu pare Marlin creua l'oceà amb la Dory per trobar-lo."
+  },
+  {
+   "id": "cin-145",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "En quina pel·lícula del 1982 un nen amaga un extraterrestre a casa seva?",
+   "answers": [
+    "Encontres a la tercera fase",
+    "Alien",
+    "Mac i jo",
+    "E.T., l'extraterrestre"
+   ],
+   "correct": 3,
+   "explanation": "Steven Spielberg va dirigir E.T., que va ser la pel·lícula més taquillera de la història durant més d'una dècada."
+  },
+  {
+   "id": "cin-146",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina sèrie de televisió passa a la ciutat fictícia de Springfield amb una família groga?",
+   "answers": [
+    "Padre de familia",
+    "Futurama",
+    "Els Simpson",
+    "South Park"
+   ],
+   "correct": 2,
+   "explanation": "Els Simpson, creats per Matt Groening, s'emeten des del 1989 i són la sèrie d'animació més longeva dels EUA."
   }
  ]
 }

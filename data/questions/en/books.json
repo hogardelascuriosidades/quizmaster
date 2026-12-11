@@ -2177,6 +2177,186 @@
    ],
    "correct": 1,
    "explanation": "Audiobooks let you \"read\" while walking, driving or cooking."
+  },
+  {
+   "id": "lib-146",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "In which book do the White Rabbit, the Mad Hatter and the Queen of Hearts appear?",
+   "answers": [
+    "Peter Pan",
+    "The Wonderful Wizard of Oz",
+    "Alice's Adventures in Wonderland",
+    "Pinocchio"
+   ],
+   "correct": 2,
+   "explanation": "Lewis Carroll published Alice's Adventures in Wonderland in 1865."
+  },
+  {
+   "id": "lib-147",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What kind of animal is Aslan in The Chronicles of Narnia?",
+   "answers": [
+    "A lion",
+    "An eagle",
+    "A bear",
+    "A wolf"
+   ],
+   "correct": 0,
+   "explanation": "Aslan, the great lion, is the wise king and protector of Narnia in C. S. Lewis's series."
+  },
+  {
+   "id": "lib-148",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Michael Ende book tells the story of Bastian and the realm of Fantastica?",
+   "answers": [
+    "The Neverending Story",
+    "Momo",
+    "The Hobbit",
+    "The Witches"
+   ],
+   "correct": 0,
+   "explanation": "In The Neverending Story (1979), Bastian reads a book and ends up entering the world of Fantastica."
+  },
+  {
+   "id": "lib-149",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is a \"bestseller\"?",
+   "answers": [
+    "A very old book",
+    "A book that sells extremely well",
+    "A pocket-sized book",
+    "An unfinished book"
+   ],
+   "correct": 1,
+   "explanation": "A bestseller is a book that sells in very large numbers."
+  },
+  {
+   "id": "lib-150",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "On what date is World Book Day celebrated by UNESCO?",
+   "answers": [
+    "14 February",
+    "1 May",
+    "12 October",
+    "23 April"
+   ],
+   "correct": 3,
+   "explanation": "UNESCO chose 23 April because Cervantes and Shakespeare both died around that date in 1616."
+  },
+  {
+   "id": "lib-151",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the outer protective part of a book called?",
+   "answers": [
+    "The index",
+    "The foreword",
+    "The colophon",
+    "The cover"
+   ],
+   "correct": 3,
+   "explanation": "The cover protects the book. The spine is where the title usually shows on the shelf."
+  },
+  {
+   "id": "lib-152",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is the place where you can borrow books for free called?",
+   "answers": [
+    "Bookshop",
+    "Printing house",
+    "Library",
+    "Publisher"
+   ],
+   "correct": 2,
+   "explanation": "At a public library books are lent for free; at a bookshop you buy them."
+  },
+  {
+   "id": "lib-153",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is a \"book club\"?",
+   "answers": [
+    "A second-hand bookshop",
+    "A writing contest",
+    "A library membership card",
+    "A group that reads the same book and then discusses it"
+   ],
+   "correct": 3,
+   "explanation": "In a book club, members read the same book and meet to talk about it."
+  },
+  {
+   "id": "lib-154",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What do you call the person who renders a book from one language into another?",
+   "answers": [
+    "Translator",
+    "Editor",
+    "Proofreader",
+    "Illustrator"
+   ],
+   "correct": 0,
+   "explanation": "The translator adapts the text into another language; the proofreader checks errors and the editor decides what gets published."
+  },
+  {
+   "id": "lib-155",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Isabel Allende novel tells the story of the Trueba family?",
+   "answers": [
+    "Paula",
+    "The House of the Spirits",
+    "Eva Luna",
+    "Portrait in Sepia"
+   ],
+   "correct": 1,
+   "explanation": "The House of the Spirits (1982) was Isabel Allende's first novel and made her famous worldwide."
+  },
+  {
+   "id": "lib-156",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which Roald Dahl children's book stars a girl with special powers who loves reading?",
+   "answers": [
+    "The Witches",
+    "Matilda",
+    "Charlie and the Chocolate Factory",
+    "James and the Giant Peach"
+   ],
+   "correct": 1,
+   "explanation": "Matilda (1988) reads every book in the village library before she turns five."
+  },
+  {
+   "id": "lib-157",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What do people usually use to keep their place in a book?",
+   "answers": [
+    "A bookmark",
+    "A coaster",
+    "A paperweight",
+    "A pencil sharpener"
+   ],
+   "correct": 0,
+   "explanation": "A bookmark lets you pick up where you left off without folding the corners of the pages."
   }
  ]
 }

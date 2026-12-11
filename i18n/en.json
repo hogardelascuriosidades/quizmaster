@@ -180,7 +180,8 @@
     "notEnough": "There aren't enough questions for this mode yet.",
     "ready": "Ready?",
     "go": "Go!",
-    "turnOf": "{name}'s turn"
+    "turnOf": "{name}'s turn",
+    "relaxed": "No timer"
   },
   "results": {
     "finished": "Game over: {mode}",
@@ -448,7 +449,19 @@
     "version": "Version {v}",
     "questionsCount": "{n} questions in the bank",
     "install": "Install on iPhone",
-    "installSteps": "In Safari tap the Share button and choose “Add to Home Screen”. QuizMaster will open full screen and work offline."
+    "installSteps": "In Safari tap the Share button and choose “Add to Home Screen”. QuizMaster will open full screen and work offline.",
+    "look": "Appearance and accessibility",
+    "appearance": "Theme",
+    "appearance_dark": "Dark",
+    "appearance_light": "Light",
+    "appearance_auto": "Automatic",
+    "textSize": "Text size",
+    "textSize_m": "Normal",
+    "textSize_l": "Large",
+    "textSize_xl": "Extra large",
+    "relaxed": "Play without a timer",
+    "relaxedInfo": "No countdown on questions (no extra points for speed). Time Attack and games against friends keep the clock.",
+    "tutorial": "Show the welcome tutorial"
   },
   "powerups": {
     "title": "Power-ups",
@@ -630,5 +643,49 @@
     "closed": "The room has been closed.",
     "rivalLeft": "{name} has left the room",
     "shareText": "Fancy a game of QuizMaster? Room {code}:"
+  },
+  "share": {
+    "result": "Share result",
+    "points": "points",
+    "resultText": "I scored {score} points in QuizMaster ({mode})! Can you beat me?",
+    "achievementText": "I unlocked the \"{name}\" achievement in QuizMaster!",
+    "achievementLabel": "Share the {name} achievement",
+    "unlocked": "Achievement unlocked",
+    "achievementsStat": "achievements",
+    "challenge": "Dare to beat me?",
+    "imageAlt": "Result picture",
+    "saveHint": "Press and hold the picture to save or share it.",
+    "download": "Download picture",
+    "close": "Close"
+  },
+  "tutorial": {
+    "step": "Step {n} of {total}",
+    "next": "Next",
+    "skip": "Skip",
+    "start": "Let's play!",
+    "s1": {
+      "title": "Welcome to QuizMaster!",
+      "text": "Answer questions from 9 categories, from geography to books. Each classic game has 10 questions and 15 seconds for each one."
+    },
+    "s2": {
+      "title": "Quick and in a row",
+      "text": "The sooner you answer correctly, the more points you get. Chain correct answers and your streak multiplies your score."
+    },
+    "s3": {
+      "title": "Power-ups",
+      "text": "50/50 removes two wrong answers, +10 s gives you more time and Skip swaps the question. You earn more by playing."
+    },
+    "s4": {
+      "title": "Lots to discover",
+      "text": "Story mode with 9 worlds, daily challenge, missions, achievements, weekly events and duels with friends."
+    },
+    "s5": {
+      "title": "Your way",
+      "text": "In Settings you can pick the light theme, bigger text or play without a timer."
+    }
+  },
+  "update": {
+    "available": "A new version of QuizMaster is ready",
+    "reload": "Update"
   }
 }

@@ -180,7 +180,8 @@
     "notEnough": "No hay suficientes preguntas para este modo todavía.",
     "ready": "¿Preparado?",
     "go": "¡Ya!",
-    "turnOf": "Turno de {name}"
+    "turnOf": "Turno de {name}",
+    "relaxed": "Sin tiempo"
   },
   "results": {
     "finished": "Partida terminada: {mode}",
@@ -448,7 +449,19 @@
     "version": "Versión {v}",
     "questionsCount": "{n} preguntas en el banco",
     "install": "Instalar en el iPhone",
-    "installSteps": "En Safari pulsa el botón Compartir y elige «Añadir a pantalla de inicio». QuizMaster se abrirá a pantalla completa y funcionará sin conexión."
+    "installSteps": "En Safari pulsa el botón Compartir y elige «Añadir a pantalla de inicio». QuizMaster se abrirá a pantalla completa y funcionará sin conexión.",
+    "look": "Apariencia y accesibilidad",
+    "appearance": "Tema",
+    "appearance_dark": "Oscuro",
+    "appearance_light": "Claro",
+    "appearance_auto": "Automático",
+    "textSize": "Tamaño de letra",
+    "textSize_m": "Normal",
+    "textSize_l": "Grande",
+    "textSize_xl": "Muy grande",
+    "relaxed": "Jugar sin temporizador",
+    "relaxedInfo": "Sin cuenta atrás en las preguntas (no hay puntos extra por rapidez). La contrarreloj y las partidas contra amigos mantienen el tiempo.",
+    "tutorial": "Ver el tutorial de bienvenida"
   },
   "powerups": {
     "title": "Comodines",
@@ -630,5 +643,49 @@
     "closed": "La sala se ha cerrado.",
     "rivalLeft": "{name} ha salido de la sala",
     "shareText": "¿Echamos una partida a QuizMaster? Sala {code}:"
+  },
+  "share": {
+    "result": "Compartir resultado",
+    "points": "puntos",
+    "resultText": "¡He hecho {score} puntos en QuizMaster ({mode})! ¿Me superas?",
+    "achievementText": "¡He conseguido el logro «{name}» en QuizMaster!",
+    "achievementLabel": "Compartir el logro {name}",
+    "unlocked": "Logro conseguido",
+    "achievementsStat": "logros",
+    "challenge": "¿Te atreves a superarme?",
+    "imageAlt": "Imagen del resultado",
+    "saveHint": "Mantén pulsada la imagen para guardarla o compartirla.",
+    "download": "Descargar imagen",
+    "close": "Cerrar"
+  },
+  "tutorial": {
+    "step": "Paso {n} de {total}",
+    "next": "Siguiente",
+    "skip": "Saltar",
+    "start": "¡A jugar!",
+    "s1": {
+      "title": "¡Bienvenido a QuizMaster!",
+      "text": "Responde preguntas de 9 categorías, desde geografía hasta libros. Cada partida clásica tiene 10 preguntas y 15 segundos para cada una."
+    },
+    "s2": {
+      "title": "Rápido y seguido",
+      "text": "Cuanto antes aciertes, más puntos ganas. Si encadenas aciertos, la racha multiplica tu puntuación."
+    },
+    "s3": {
+      "title": "Comodines",
+      "text": "50/50 quita dos respuestas falsas, +10 s te da más tiempo y Saltar cambia la pregunta. Ganas más jugando."
+    },
+    "s4": {
+      "title": "Mucho por descubrir",
+      "text": "Modo historia con 9 mundos, desafío diario, misiones, logros, eventos semanales y duelos con amigos."
+    },
+    "s5": {
+      "title": "A tu manera",
+      "text": "En Ajustes puedes elegir el tema claro, letra más grande o jugar sin temporizador."
+    }
+  },
+  "update": {
+    "available": "Hay una versión nueva de QuizMaster",
+    "reload": "Actualizar"
   }
 }

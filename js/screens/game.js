@@ -9,7 +9,7 @@ import { getPool } from '../engine/bank.js';
 import { GameSession, buildQuestionList } from '../engine/game.js';
 import { CATEGORIES, selectQuestions } from '../engine/questions.js';
 import { seeded, hashString, shuffle } from '../engine/rng.js';
-import { getMode } from '../modes/index.js';
+import { getMode, isRelaxed } from '../modes/index.js';
 import { recordGame, seenSet } from '../progression/record.js';
 import { confirmDialog, play, toast, buzz } from '../ui/feedback.js';
 import { POWERUPS, stock, consume } from '../progression/powerups.js';
@@ -24,7 +24,8 @@ export default {
     view.classList.add('no-tabs', 'game');
     view.innerHTML = `<p class="mut center" style="margin-top:40vh">${esc(t('app.loading'))}</p>`;
 
-    const mode = getMode(params.mode);
+    const relaxed = isRelaxed(getMode(params.mode).id, getState().settings);
+    const mode = relaxed ? { ...getMode(params.mode), questionTime: null, relaxed: true } : getMode(params.mode);
     let pool;
     try {
       pool = await getPool();
@@ -87,6 +88,7 @@ export default {
       if (mode.questionTime) {
         return `<div class="timer" id="clock"><svg viewBox="0 0 68 68"><circle class="track" cx="34" cy="34" r="30"/><circle class="arc" cx="34" cy="34" r="30" stroke-dasharray="${RING}" stroke-dashoffset="0"/></svg><b id="clock-n">${Math.ceil(session.timeLeft())}</b></div>`;
       }
+      if (mode.relaxed) return `<span class="pill relaxed-pill" title="${esc(t('settings.relaxed'))}">${icon('hourglass')}<span>${esc(t('game.relaxed'))}</span></span>`;
       return '';
     }
 
@@ -240,7 +242,7 @@ export default {
 
     function begin() {
       if (finished) return;
-      session = new GameSession(mode.id, list, { rand, category: params.cat || null, difficulty: params.diff || 'any', spares });
+      session = new GameSession(mode.id, list, { rand, category: params.cat || null, difficulty: params.diff || 'any', spares, relaxed });
       draw();
       raf = requestAnimationFrame(loop);
     }

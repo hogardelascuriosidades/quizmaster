@@ -4,7 +4,8 @@ Juego de preguntas y respuestas de cultura general, hecho como aplicación web p
 
 - 9 categorías: Geografía, Deportes, Cine y televisión, Ciencia, Historia, Música, Matemáticas y lógica, Cultura general, y Lectura y libros.
 - 8 modos de juego: Clásico, Contrarreloj, Supervivencia, Desafío diario, Experto, Maratón, Por categorías y Aleatorio.
-- 1.348 preguntas originales con explicación, en tres dificultades y en español, catalán e inglés.
+- 1.450 preguntas originales con explicación (140 con imagen: banderas, mapas, relojes, elementos, planetas, notas musicales y campos de juego), en tres dificultades y en español, catalán e inglés.
+- Accesibilidad: modo claro, oscuro o automático, tres tamaños de letra y modo sin reloj para jugar con calma.
 - Progresión: XP, niveles, monedas virtuales, 28 logros, medallas por categoría, rachas diarias, récords y clasificación local.
 - Personalización: avatares, marcos, temas de color e insignias que se desbloquean jugando.
 - Sin anuncios, sin compras, sin servidores: el progreso se guarda solo en el dispositivo.

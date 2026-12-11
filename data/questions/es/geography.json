@@ -3025,6 +3025,646 @@
    ],
    "correct": 0,
    "explanation": "Capadocia, en el centro de Turquía, tiene chimeneas de hada y ciudades excavadas en la roca."
+  },
+  {
+   "id": "geo-199",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "España",
+    "Colombia",
+    "Alemania",
+    "Bulgaria"
+   ],
+   "correct": 0,
+   "explanation": "La bandera española, roja y gualda, tiene la franja amarilla el doble de ancha que las rojas. Aquí aparece sin el escudo.",
+   "image": "assets/q/flags/es.svg"
+  },
+  {
+   "id": "geo-200",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Argentina",
+    "Uruguay",
+    "Guatemala",
+    "Irlanda"
+   ],
+   "correct": 0,
+   "explanation": "La bandera argentina tiene franjas celestes y blanca, y en el centro el Sol de Mayo.",
+   "image": "assets/q/flags/ar.svg"
+  },
+  {
+   "id": "geo-201",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Portugal",
+    "Brasil",
+    "Colombia",
+    "México"
+   ],
+   "correct": 1,
+   "explanation": "El rombo amarillo sobre fondo verde y el globo azul con el lema «Ordem e Progresso» identifican la bandera de Brasil.",
+   "image": "assets/q/flags/br.svg"
+  },
+  {
+   "id": "geo-202",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Vietnam",
+    "Corea del Norte",
+    "China",
+    "Turquía"
+   ],
+   "correct": 2,
+   "explanation": "La bandera china es roja con cinco estrellas amarillas: una grande y cuatro pequeñas que la rodean.",
+   "image": "assets/q/flags/cn.svg"
+  },
+  {
+   "id": "geo-203",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "India",
+    "Irlanda",
+    "Níger",
+    "Italia"
+   ],
+   "correct": 0,
+   "explanation": "La bandera de la India lleva en el centro la rueda de Ashoka, con 24 radios.",
+   "image": "assets/q/flags/in.svg"
+  },
+  {
+   "id": "geo-204",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Estados Unidos",
+    "Reino Unido",
+    "Australia",
+    "Filipinas"
+   ],
+   "correct": 0,
+   "explanation": "La bandera de Estados Unidos tiene 13 franjas, por las 13 colonias originales, y 50 estrellas, una por cada estado.",
+   "image": "assets/q/flags/us.svg"
+  },
+  {
+   "id": "geo-205",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Reino Unido",
+    "Australia",
+    "Nueva Zelanda",
+    "Estados Unidos"
+   ],
+   "correct": 0,
+   "explanation": "La Union Jack combina las cruces de San Jorge (Inglaterra), San Andrés (Escocia) y San Patricio (Irlanda).",
+   "image": "assets/q/flags/gb.svg"
+  },
+  {
+   "id": "geo-206",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Sudáfrica",
+    "Jamaica",
+    "Trinidad y Tobago",
+    "Ghana"
+   ],
+   "correct": 1,
+   "explanation": "La bandera de Jamaica, con su aspa amarilla, es la única del mundo que no lleva ni rojo, ni blanco, ni azul.",
+   "image": "assets/q/flags/jm.svg"
+  },
+  {
+   "id": "geo-207",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Cuba",
+    "Puerto Rico",
+    "Filipinas",
+    "Chile"
+   ],
+   "correct": 0,
+   "explanation": "La bandera cubana tiene cinco franjas azules y blancas y un triángulo rojo con una estrella. Es casi igual a la de Puerto Rico, pero con los colores invertidos.",
+   "image": "assets/q/flags/cu.svg"
+  },
+  {
+   "id": "geo-208",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Eslovaquia",
+    "Filipinas",
+    "Chequia",
+    "Polonia"
+   ],
+   "correct": 2,
+   "explanation": "La bandera checa tiene dos franjas, blanca y roja, y un triángulo azul junto al mástil.",
+   "image": "assets/q/flags/cz.svg"
+  },
+  {
+   "id": "geo-209",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Bélgica",
+    "Francia",
+    "Rumanía",
+    "Andorra"
+   ],
+   "correct": 2,
+   "explanation": "Rumanía tiene una bandera tricolor vertical azul, amarilla y roja.",
+   "image": "assets/q/flags/ro.svg"
+  },
+  {
+   "id": "geo-210",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Hungría",
+    "Italia",
+    "Bulgaria",
+    "Rusia"
+   ],
+   "correct": 2,
+   "explanation": "Bulgaria tiene una bandera de tres franjas horizontales: blanca, verde y roja.",
+   "image": "assets/q/flags/bg.svg"
+  },
+  {
+   "id": "geo-211",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Mónaco",
+    "Indonesia",
+    "Polonia",
+    "Singapur"
+   ],
+   "correct": 1,
+   "explanation": "La bandera de Indonesia es roja y blanca. La de Mónaco es casi igual y la de Polonia lleva los colores al revés.",
+   "image": "assets/q/flags/id.svg"
+  },
+  {
+   "id": "geo-212",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Canadá",
+    "Perú",
+    "Austria",
+    "Dinamarca"
+   ],
+   "correct": 1,
+   "explanation": "Perú tiene una bandera de tres franjas verticales: roja, blanca y roja.",
+   "image": "assets/q/flags/pe.svg"
+  },
+  {
+   "id": "geo-213",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Irlanda",
+    "Nigeria",
+    "Italia",
+    "México"
+   ],
+   "correct": 1,
+   "explanation": "Nigeria tiene una bandera verde y blanca: el verde representa la agricultura y el blanco, la paz.",
+   "image": "assets/q/flags/ng.svg"
+  },
+  {
+   "id": "geo-214",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Grecia",
+    "Israel",
+    "Finlandia",
+    "Argentina"
+   ],
+   "correct": 1,
+   "explanation": "La bandera de Israel muestra la estrella de David entre dos franjas azules.",
+   "image": "assets/q/flags/il.svg"
+  },
+  {
+   "id": "geo-215",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Etiopía",
+    "Ghana",
+    "Camerún",
+    "Senegal"
+   ],
+   "correct": 1,
+   "explanation": "Ghana fue en 1957 el primer país del África subsahariana en independizarse. Su estrella negra simboliza la libertad africana.",
+   "image": "assets/q/flags/gh.svg"
+  },
+  {
+   "id": "geo-216",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Costa Rica",
+    "Camboya",
+    "Países Bajos",
+    "Tailandia"
+   ],
+   "correct": 3,
+   "explanation": "La bandera de Tailandia tiene cinco franjas rojas, blancas y una azul más ancha en el centro.",
+   "image": "assets/q/flags/th.svg"
+  },
+  {
+   "id": "geo-217",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Turquía",
+    "Túnez",
+    "Vietnam",
+    "Marruecos"
+   ],
+   "correct": 3,
+   "explanation": "Marruecos tiene una bandera roja con un pentagrama verde, el sello de Salomón.",
+   "image": "assets/q/flags/ma.svg"
+  },
+  {
+   "id": "geo-218",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Bulgaria",
+    "Lituania",
+    "Ghana",
+    "Estonia"
+   ],
+   "correct": 1,
+   "explanation": "Lituania tiene una bandera amarilla, verde y roja. Es uno de los tres países bálticos.",
+   "image": "assets/q/flags/lt.svg"
+  },
+  {
+   "id": "geo-219",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Austria",
+    "Perú",
+    "Letonia",
+    "Canadá"
+   ],
+   "correct": 2,
+   "explanation": "La bandera de Letonia es de un rojo oscuro, llamado «rojo letón», con una franja blanca estrecha. Se parece a la de Austria, que es más clara.",
+   "image": "assets/q/flags/lv.svg"
+  },
+  {
+   "id": "geo-220",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Emiratos Árabes Unidos",
+    "Jordania",
+    "Kuwait",
+    "Sudán"
+   ],
+   "correct": 2,
+   "explanation": "La bandera de Kuwait tiene franjas verde, blanca y roja y un trapecio negro junto al mástil.",
+   "image": "assets/q/flags/kw.svg"
+  },
+  {
+   "id": "geo-221",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Jamaica",
+    "Trinidad y Tobago",
+    "Kiribati",
+    "Bahamas"
+   ],
+   "correct": 3,
+   "explanation": "La bandera de las Bahamas tiene franjas aguamarina y dorada, por el mar y la arena, y un triángulo negro.",
+   "image": "assets/q/flags/bs.svg"
+  },
+  {
+   "id": "geo-222",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿De qué país es esta bandera?",
+   "answers": [
+    "Mauricio",
+    "Kiribati",
+    "Seychelles",
+    "Trinidad y Tobago"
+   ],
+   "correct": 2,
+   "explanation": "Las Seychelles tienen una bandera con cinco franjas oblicuas que se abren como rayos desde la esquina inferior.",
+   "image": "assets/q/flags/sc.svg"
+  },
+  {
+   "id": "geo-223",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Canadá",
+    "Rusia",
+    "China",
+    "Kazajistán"
+   ],
+   "correct": 1,
+   "explanation": "Rusia es el país más extenso del mundo: ocupa el este de Europa y todo el norte de Asia.",
+   "image": "assets/q/maps/ru.svg"
+  },
+  {
+   "id": "geo-224",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Rusia",
+    "Estados Unidos",
+    "Canadá",
+    "Groenlandia"
+   ],
+   "correct": 2,
+   "explanation": "Canadá es el segundo país más grande del mundo y tiene miles de islas en el Ártico.",
+   "image": "assets/q/maps/ca.svg"
+  },
+  {
+   "id": "geo-225",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Noruega",
+    "Finlandia",
+    "Chile",
+    "Suecia"
+   ],
+   "correct": 3,
+   "explanation": "Suecia ocupa la parte oriental de la península escandinava, junto al mar Báltico.",
+   "image": "assets/q/maps/se.svg"
+  },
+  {
+   "id": "geo-226",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Finlandia",
+    "Suecia",
+    "Noruega",
+    "Estonia"
+   ],
+   "correct": 0,
+   "explanation": "Finlandia tiene unos 188.000 lagos; por eso la llaman «el país de los mil lagos».",
+   "image": "assets/q/maps/fi.svg"
+  },
+  {
+   "id": "geo-227",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Vietnam",
+    "Laos",
+    "Tailandia",
+    "Chile"
+   ],
+   "correct": 0,
+   "explanation": "Vietnam tiene forma de «S» alargada a lo largo de la costa del mar de la China Meridional.",
+   "image": "assets/q/maps/vn.svg"
+  },
+  {
+   "id": "geo-228",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Birmania",
+    "Vietnam",
+    "Malasia",
+    "Tailandia"
+   ],
+   "correct": 3,
+   "explanation": "Se dice que el mapa de Tailandia recuerda a la cabeza de un elefante, con la trompa hacia el sur.",
+   "image": "assets/q/maps/th.svg"
+  },
+  {
+   "id": "geo-229",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Indonesia",
+    "Filipinas",
+    "Japón",
+    "Malasia"
+   ],
+   "correct": 1,
+   "explanation": "Filipinas es un archipiélago de más de 7.000 islas en el océano Pacífico.",
+   "image": "assets/q/maps/ph.svg"
+  },
+  {
+   "id": "geo-230",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Polonia",
+    "Alemania",
+    "Bielorrusia",
+    "Chequia"
+   ],
+   "correct": 0,
+   "explanation": "Polonia tiene una forma bastante compacta, con costa en el mar Báltico al norte.",
+   "image": "assets/q/maps/pl.svg"
+  },
+  {
+   "id": "geo-231",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Yemen",
+    "Arabia Saudí",
+    "Omán",
+    "Irak"
+   ],
+   "correct": 1,
+   "explanation": "Arabia Saudí ocupa la mayor parte de la península arábiga, entre el mar Rojo y el golfo Pérsico.",
+   "image": "assets/q/maps/sa.svg"
+  },
+  {
+   "id": "geo-232",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Argelia",
+    "Portugal",
+    "Marruecos",
+    "Mauritania"
+   ],
+   "correct": 2,
+   "explanation": "Marruecos tiene costa en el Atlántico y en el Mediterráneo, separado de España por el estrecho de Gibraltar.",
+   "image": "assets/q/maps/ma.svg"
+  },
+  {
+   "id": "geo-233",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Venezuela",
+    "Perú",
+    "Ecuador",
+    "Colombia"
+   ],
+   "correct": 3,
+   "explanation": "Colombia es el único país de América del Sur con costa en el Pacífico y en el Caribe.",
+   "image": "assets/q/maps/co.svg"
+  },
+  {
+   "id": "geo-234",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Croacia",
+    "Eslovenia",
+    "Bosnia y Herzegovina",
+    "Serbia"
+   ],
+   "correct": 0,
+   "explanation": "Croacia tiene una curiosa forma de media luna que rodea a Bosnia y Herzegovina, con más de mil islas en el Adriático.",
+   "image": "assets/q/maps/hr.svg"
+  },
+  {
+   "id": "geo-235",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Venezuela",
+    "Colombia",
+    "Bolivia",
+    "Ecuador"
+   ],
+   "correct": 0,
+   "explanation": "Venezuela está en el norte de América del Sur, con una larga costa en el Caribe.",
+   "image": "assets/q/maps/ve.svg"
+  },
+  {
+   "id": "geo-236",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Afganistán",
+    "Irán",
+    "Pakistán",
+    "Irak"
+   ],
+   "correct": 1,
+   "explanation": "Irán está entre el mar Caspio, al norte, y el golfo Pérsico, al sur.",
+   "image": "assets/q/maps/ir.svg"
+  },
+  {
+   "id": "geo-237",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Austria",
+    "Liechtenstein",
+    "Luxemburgo",
+    "Suiza"
+   ],
+   "correct": 3,
+   "explanation": "Suiza es un país sin salida al mar, rodeado por Francia, Alemania, Austria, Liechtenstein e Italia.",
+   "image": "assets/q/maps/ch.svg"
+  },
+  {
+   "id": "geo-238",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué país tiene esta forma?",
+   "answers": [
+    "Bélgica",
+    "Países Bajos",
+    "Dinamarca",
+    "Luxemburgo"
+   ],
+   "correct": 1,
+   "explanation": "Una cuarta parte de los Países Bajos está por debajo del nivel del mar, protegida por diques.",
+   "image": "assets/q/maps/nl.svg"
   }
  ]
 }

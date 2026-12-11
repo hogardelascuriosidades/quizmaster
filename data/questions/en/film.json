@@ -2132,6 +2132,66 @@
    ],
    "correct": 0,
    "explanation": "Tim Burton directed half of the first season's episodes, starring Jenna Ortega."
+  },
+  {
+   "id": "cin-143",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Spanish director won the Oscar for best foreign-language film with Belle Époque?",
+   "answers": [
+    "Pedro Almodóvar",
+    "Fernando Trueba",
+    "Alejandro Amenábar",
+    "José Luis Garci"
+   ],
+   "correct": 1,
+   "explanation": "Belle Époque won the Oscar in 1994, Spain's second after Garci's Begin the Beguine."
+  },
+  {
+   "id": "cin-144",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is the name of the clownfish who gets lost in Finding Nemo?",
+   "answers": [
+    "Nemo",
+    "Marlin",
+    "Dory",
+    "Gill"
+   ],
+   "correct": 0,
+   "explanation": "Nemo is caught by a diver, and his father Marlin crosses the ocean with Dory to find him."
+  },
+  {
+   "id": "cin-145",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "In which 1982 film does a boy hide an alien in his house?",
+   "answers": [
+    "Close Encounters of the Third Kind",
+    "Alien",
+    "Mac and Me",
+    "E.T. the Extra-Terrestrial"
+   ],
+   "correct": 3,
+   "explanation": "Steven Spielberg directed E.T., which was the highest-grossing film ever for more than a decade."
+  },
+  {
+   "id": "cin-146",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which TV series is set in the fictional town of Springfield with a yellow family?",
+   "answers": [
+    "Family Guy",
+    "Futurama",
+    "The Simpsons",
+    "South Park"
+   ],
+   "correct": 2,
+   "explanation": "The Simpsons, created by Matt Groening, has aired since 1989 and is the longest-running US animated series."
   }
  ]
 }

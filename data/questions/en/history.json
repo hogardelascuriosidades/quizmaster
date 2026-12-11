@@ -2132,6 +2132,81 @@
    ],
    "correct": 3,
    "explanation": "Her arrest in Montgomery sparked a bus boycott lasting over a year, a key moment in the civil rights movement."
+  },
+  {
+   "id": "his-143",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which English queen gave her name to a whole 19th-century era?",
+   "answers": [
+    "Elizabeth I",
+    "Mary Tudor",
+    "Anne",
+    "Victoria"
+   ],
+   "correct": 3,
+   "explanation": "The Victorian era spans Victoria's reign from 1837 to 1901, at the height of the British Empire."
+  },
+  {
+   "id": "his-144",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which city was the capital of the Inca Empire?",
+   "answers": [
+    "Lima",
+    "Quito",
+    "Cusco",
+    "Machu Picchu"
+   ],
+   "correct": 2,
+   "explanation": "Cusco, in the Peruvian Andes, was the political and religious centre of the Incas."
+  },
+  {
+   "id": "his-145",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which Castilian king commissioned the Siete Partidas, one of the great medieval law codes?",
+   "answers": [
+    "Ferdinand III the Saint",
+    "Alfonso X the Wise",
+    "Peter I the Cruel",
+    "Sancho IV"
+   ],
+   "correct": 1,
+   "explanation": "Alfonso X also promoted the Toledo School of Translators and wrote the Cantigas de Santa María."
+  },
+  {
+   "id": "his-146",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which French emperor was defeated at the Battle of Waterloo?",
+   "answers": [
+    "Louis XIV",
+    "Charlemagne",
+    "Napoleon III",
+    "Napoleon Bonaparte"
+   ],
+   "correct": 3,
+   "explanation": "Napoleon was beaten in 1815 by British and Prussian forces and exiled to Saint Helena."
+  },
+  {
+   "id": "his-147",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which nomadic people did Genghis Khan lead?",
+   "answers": [
+    "The Huns",
+    "The Mongols",
+    "The Turks",
+    "The Vikings"
+   ],
+   "correct": 1,
+   "explanation": "Genghis Khan united the Mongol tribes in 1206 and founded the largest contiguous empire in history."
   }
  ]
 }

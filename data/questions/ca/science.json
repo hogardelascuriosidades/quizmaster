@@ -2177,6 +2177,302 @@
    ],
    "correct": 2,
    "explanation": "Cap al 21 de juny el Sol arriba al punt més alt a l'hemisferi nord: és el dia més llarg de l'any allà."
+  },
+  {
+   "id": "cie-146",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin element químic és aquest?",
+   "answers": [
+    "Mercuri",
+    "Plom",
+    "Platí",
+    "Hafni"
+   ],
+   "correct": 0,
+   "explanation": "Hg ve del llatí hydrargyrum, «plata líquida». El mercuri és l'únic metall líquid a temperatura ambient.",
+   "image": "assets/q/science/el-hg.svg"
+  },
+  {
+   "id": "cie-147",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin element químic és aquest?",
+   "answers": [
+    "Poloni",
+    "Fòsfor",
+    "Pal·ladi",
+    "Plom"
+   ],
+   "correct": 3,
+   "explanation": "Pb ve del llatí plumbum. D'aquí ve la paraula anglesa plumber, «lampista».",
+   "image": "assets/q/science/el-pb.svg"
+  },
+  {
+   "id": "cie-148",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin element químic és aquest?",
+   "answers": [
+    "Estany",
+    "Antimoni",
+    "Sofre",
+    "Níquel"
+   ],
+   "correct": 0,
+   "explanation": "Sn ve del llatí stannum. L'estany barrejat amb coure forma el bronze.",
+   "image": "assets/q/science/el-sn.svg"
+  },
+  {
+   "id": "cie-149",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin element químic és aquest?",
+   "answers": [
+    "Or",
+    "Plata",
+    "Plutoni",
+    "Tungstè"
+   ],
+   "correct": 3,
+   "explanation": "W ve de wolfram. El tungstè és el metall amb el punt de fusió més alt, uns 3.422 °C; per això s'usava als filaments de les bombetes.",
+   "image": "assets/q/science/el-w.svg"
+  },
+  {
+   "id": "cie-150",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin element químic és aquest?",
+   "answers": [
+    "Coure",
+    "Cobalt",
+    "Calci",
+    "Ferro"
+   ],
+   "correct": 0,
+   "explanation": "Cu ve del llatí cuprum, per l'illa de Xipre, d'on els romans treien el coure.",
+   "image": "assets/q/science/el-cu.svg"
+  },
+  {
+   "id": "cie-151",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin element químic és aquest?",
+   "answers": [
+    "Zinc",
+    "Níquel",
+    "Estany",
+    "Argó"
+   ],
+   "correct": 0,
+   "explanation": "El zinc s'usa per galvanitzar el ferro i protegir-lo de la corrosió.",
+   "image": "assets/q/science/el-zn.svg"
+  },
+  {
+   "id": "cie-152",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin element químic és aquest?",
+   "answers": [
+    "Plom",
+    "Plutoni",
+    "Platí",
+    "Pal·ladi"
+   ],
+   "correct": 2,
+   "explanation": "Pt és el platí, un metall preciós molt resistent a la corrosió que s'usa en joieria i en catalitzadors.",
+   "image": "assets/q/science/el-pt.svg"
+  },
+  {
+   "id": "cie-153",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin element químic és aquest?",
+   "answers": [
+    "Hidrogen",
+    "Heli",
+    "Hafni",
+    "Neó"
+   ],
+   "correct": 1,
+   "explanation": "L'heli, amb nombre atòmic 2, és el segon element més abundant de l'univers i fa surar els globus.",
+   "image": "assets/q/science/el-he.svg"
+  },
+  {
+   "id": "cie-154",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin planeta és aquest?",
+   "answers": [
+    "Urà",
+    "Júpiter",
+    "Saturn",
+    "Neptú"
+   ],
+   "correct": 2,
+   "explanation": "Saturn és famós pels seus anells, formats per trossos de gel i roca.",
+   "image": "assets/q/science/planet-saturn.svg"
+  },
+  {
+   "id": "cie-155",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin planeta és aquest?",
+   "answers": [
+    "Saturn",
+    "Júpiter",
+    "Venus",
+    "Neptú"
+   ],
+   "correct": 1,
+   "explanation": "Júpiter, el planeta més gran, té bandes de núvols i la Gran Taca Vermella, una tempesta més gran que la Terra.",
+   "image": "assets/q/science/planet-jupiter.svg"
+  },
+  {
+   "id": "cie-156",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin planeta és aquest?",
+   "answers": [
+    "Venus",
+    "Mart",
+    "Mercuri",
+    "Júpiter"
+   ],
+   "correct": 1,
+   "explanation": "Mart és vermell per l'òxid de ferro de la seva superfície. Té casquets polars de gel.",
+   "image": "assets/q/science/planet-mars.svg"
+  },
+  {
+   "id": "cie-157",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Com s'anomena el procés pel qual un líquid passa a gas només a la superfície, sense bullir?",
+   "answers": [
+    "Sublimació",
+    "Condensació",
+    "Fusió",
+    "Evaporació"
+   ],
+   "correct": 3,
+   "explanation": "L'evaporació passa a qualsevol temperatura, com quan s'asseca la roba estesa."
+  },
+  {
+   "id": "cie-158",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin animal té tres cors i sang blava?",
+   "answers": [
+    "El tauró",
+    "El pop",
+    "El dofí",
+    "La medusa"
+   ],
+   "correct": 1,
+   "explanation": "El pop té dos cors per a les brànquies i un per a la resta del cos. La seva sang és blava per l'hemocianina, que conté coure."
+  },
+  {
+   "id": "cie-159",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quantes potes té una aranya?",
+   "answers": [
+    "6",
+    "10",
+    "12",
+    "8"
+   ],
+   "correct": 3,
+   "explanation": "Les aranyes són aràcnids i tenen vuit potes; els insectes, en canvi, en tenen sis."
+  },
+  {
+   "id": "cie-160",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina científica va ajudar a descobrir l'estructura en doble hèlix de l'ADN gràcies a la seva «Fotografia 51»?",
+   "answers": [
+    "Marie Curie",
+    "Rosalind Franklin",
+    "Barbara McClintock",
+    "Lise Meitner"
+   ],
+   "correct": 1,
+   "explanation": "La imatge de difracció de raigs X de Rosalind Franklin va ser clau perquè Watson i Crick proposessin el model el 1953."
+  },
+  {
+   "id": "cie-161",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina part de la cèl·lula conté la major part de l'ADN?",
+   "answers": [
+    "El nucli",
+    "La membrana",
+    "El citoplasma",
+    "El ribosoma"
+   ],
+   "correct": 0,
+   "explanation": "A les cèl·lules eucariotes, l'ADN es guarda al nucli, organitzat en cromosomes."
+  },
+  {
+   "id": "cie-162",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina unitat mesura la intensitat del corrent elèctric?",
+   "answers": [
+    "Volt",
+    "Ampere",
+    "Watt",
+    "Ohm"
+   ],
+   "correct": 1,
+   "explanation": "L'ampere deu el nom al físic francès André-Marie Ampère."
+  },
+  {
+   "id": "cie-163",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin insecte fabrica la mel?",
+   "answers": [
+    "L'abella",
+    "La vespa",
+    "La formiga",
+    "La papallona"
+   ],
+   "correct": 0,
+   "explanation": "Les abelles transformen el nèctar de les flors en mel i la guarden en bresques de cera."
+  },
+  {
+   "id": "cie-164",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina capa de l'atmosfera ens protegeix dels raigs ultraviolats?",
+   "answers": [
+    "La ionosfera",
+    "La troposfera",
+    "La capa d'ozó",
+    "L'exosfera"
+   ],
+   "correct": 2,
+   "explanation": "La capa d'ozó, a l'estratosfera, absorbeix la major part de la radiació ultraviolada del Sol."
   }
  ]
 }

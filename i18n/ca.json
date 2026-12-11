@@ -180,7 +180,8 @@
     "notEnough": "Encara no hi ha prou preguntes per a aquest mode.",
     "ready": "Preparat?",
     "go": "Som-hi!",
-    "turnOf": "Torn de {name}"
+    "turnOf": "Torn de {name}",
+    "relaxed": "Sense temps"
   },
   "results": {
     "finished": "Partida acabada: {mode}",
@@ -448,7 +449,19 @@
     "version": "Versió {v}",
     "questionsCount": "{n} preguntes al banc",
     "install": "Instal·lar a l'iPhone",
-    "installSteps": "A Safari prem el botó Comparteix i tria «Afegeix a la pantalla d'inici». QuizMaster s'obrirà a pantalla completa i funcionarà sense connexió."
+    "installSteps": "A Safari prem el botó Comparteix i tria «Afegeix a la pantalla d'inici». QuizMaster s'obrirà a pantalla completa i funcionarà sense connexió.",
+    "look": "Aparença i accessibilitat",
+    "appearance": "Tema",
+    "appearance_dark": "Fosc",
+    "appearance_light": "Clar",
+    "appearance_auto": "Automàtic",
+    "textSize": "Mida de la lletra",
+    "textSize_m": "Normal",
+    "textSize_l": "Gran",
+    "textSize_xl": "Molt gran",
+    "relaxed": "Jugar sense temporitzador",
+    "relaxedInfo": "Sense compte enrere a les preguntes (no hi ha punts extra per rapidesa). La contrarellotge i les partides contra amics mantenen el temps.",
+    "tutorial": "Veure el tutorial de benvinguda"
   },
   "powerups": {
     "title": "Comodins",
@@ -630,5 +643,49 @@
     "closed": "La sala s'ha tancat.",
     "rivalLeft": "{name} ha sortit de la sala",
     "shareText": "Fem una partida a QuizMaster? Sala {code}:"
+  },
+  "share": {
+    "result": "Compartir el resultat",
+    "points": "punts",
+    "resultText": "He fet {score} punts a QuizMaster ({mode})! Em superes?",
+    "achievementText": "He aconseguit l'assoliment «{name}» a QuizMaster!",
+    "achievementLabel": "Compartir l'assoliment {name}",
+    "unlocked": "Assoliment aconseguit",
+    "achievementsStat": "assoliments",
+    "challenge": "T'atreveixes a superar-me?",
+    "imageAlt": "Imatge del resultat",
+    "saveHint": "Mantén premuda la imatge per desar-la o compartir-la.",
+    "download": "Descarregar la imatge",
+    "close": "Tancar"
+  },
+  "tutorial": {
+    "step": "Pas {n} de {total}",
+    "next": "Següent",
+    "skip": "Saltar",
+    "start": "A jugar!",
+    "s1": {
+      "title": "Benvingut a QuizMaster!",
+      "text": "Respon preguntes de 9 categories, des de geografia fins a llibres. Cada partida clàssica té 10 preguntes i 15 segons per a cadascuna."
+    },
+    "s2": {
+      "title": "Ràpid i seguit",
+      "text": "Com més aviat encertis, més punts guanyes. Si encadenes encerts, la ratxa multiplica la teva puntuació."
+    },
+    "s3": {
+      "title": "Comodins",
+      "text": "50/50 treu dues respostes falses, +10 s et dona més temps i Saltar canvia la pregunta. En guanyes més jugant."
+    },
+    "s4": {
+      "title": "Molt per descobrir",
+      "text": "Mode història amb 9 mons, repte diari, missions, assoliments, esdeveniments setmanals i duels amb amics."
+    },
+    "s5": {
+      "title": "A la teva manera",
+      "text": "A Ajustos pots triar el tema clar, lletra més gran o jugar sense temporitzador."
+    }
+  },
+  "update": {
+    "available": "Hi ha una versió nova de QuizMaster",
+    "reload": "Actualitzar"
   }
 }

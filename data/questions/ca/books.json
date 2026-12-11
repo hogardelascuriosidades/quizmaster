@@ -2177,6 +2177,186 @@
    ],
    "correct": 1,
    "explanation": "Els audiollibres permeten «llegir» mentre camines, condueixes o cuines."
+  },
+  {
+   "id": "lib-146",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin llibre apareixen el Conill Blanc, el Barretaire Boig i la Reina de Cors?",
+   "answers": [
+    "Peter Pan",
+    "El màgic d'Oz",
+    "Alícia al país de les meravelles",
+    "Pinotxo"
+   ],
+   "correct": 2,
+   "explanation": "Lewis Carroll va publicar Alícia al país de les meravelles el 1865."
+  },
+  {
+   "id": "lib-147",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin animal és Aslan a Les cròniques de Nàrnia?",
+   "answers": [
+    "Un lleó",
+    "Una àliga",
+    "Un ós",
+    "Un llop"
+   ],
+   "correct": 0,
+   "explanation": "Aslan, el gran lleó, és el rei savi i protector de Nàrnia a la saga de C. S. Lewis."
+  },
+  {
+   "id": "lib-148",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin llibre de Michael Ende explica la història de Bastian i el regne de Fantasia?",
+   "answers": [
+    "La història interminable",
+    "Momo",
+    "El hòbbit",
+    "Les bruixes"
+   ],
+   "correct": 0,
+   "explanation": "A La història interminable (1979), Bastian llegeix un llibre i acaba entrant al món de Fantasia."
+  },
+  {
+   "id": "lib-149",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Què és un «best seller»?",
+   "answers": [
+    "Un llibre molt antic",
+    "Un llibre que es ven moltíssim",
+    "Un llibre de butxaca",
+    "Un llibre sense acabar"
+   ],
+   "correct": 1,
+   "explanation": "Best seller vol dir en anglès «el que més es ven» i s'usa per als llibres de més èxit de vendes."
+  },
+  {
+   "id": "lib-150",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin dia se celebra el Dia Internacional del Llibre?",
+   "answers": [
+    "14 de febrer",
+    "1 de maig",
+    "12 d'octubre",
+    "23 d'abril"
+   ],
+   "correct": 3,
+   "explanation": "La UNESCO va triar el 23 d'abril perquè en aquestes dates del 1616 van morir Cervantes i Shakespeare. A Catalunya coincideix amb Sant Jordi."
+  },
+  {
+   "id": "lib-151",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com s'anomena la part d'un llibre que el protegeix per fora?",
+   "answers": [
+    "Índex",
+    "Pròleg",
+    "Colofó",
+    "Coberta"
+   ],
+   "correct": 3,
+   "explanation": "La coberta, o tapa, protegeix el llibre. El llom és la part on sol aparèixer el títol quan és a la prestatgeria."
+  },
+  {
+   "id": "lib-152",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena el lloc on es deixen llibres gratis per llegir a casa?",
+   "answers": [
+    "Llibreria",
+    "Impremta",
+    "Biblioteca",
+    "Editorial"
+   ],
+   "correct": 2,
+   "explanation": "En una biblioteca pública els llibres es deixen gratis; en una llibreria es compren."
+  },
+  {
+   "id": "lib-153",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Què és un «club de lectura»?",
+   "answers": [
+    "Una botiga de llibres de segona mà",
+    "Un concurs d'escriptura",
+    "Un carnet per entrar a les biblioteques",
+    "Un grup que llegeix el mateix llibre i després el comenta"
+   ],
+   "correct": 3,
+   "explanation": "Als clubs de lectura, els participants llegeixen un llibre alhora i es reuneixen per parlar-ne."
+  },
+  {
+   "id": "lib-154",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com s'anomena la persona que passa un llibre d'una llengua a una altra?",
+   "answers": [
+    "Traductor",
+    "Editor",
+    "Corrector",
+    "Il·lustrador"
+   ],
+   "correct": 0,
+   "explanation": "El traductor adapta el text a una altra llengua; el corrector revisa errors i l'editor decideix què es publica."
+  },
+  {
+   "id": "lib-155",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina novel·la d'Isabel Allende narra la història de la família Trueba?",
+   "answers": [
+    "Paula",
+    "La casa dels esperits",
+    "Eva Luna",
+    "Retrat en sèpia"
+   ],
+   "correct": 1,
+   "explanation": "La casa dels esperits (1982) va ser la primera novel·la d'Isabel Allende i la va fer famosa a tot el món."
+  },
+  {
+   "id": "lib-156",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin famós llibre infantil de Roald Dahl té com a protagonista una nena amb poders que adora llegir?",
+   "answers": [
+    "Les bruixes",
+    "Matilda",
+    "Charlie i la fàbrica de xocolata",
+    "James i el préssec gegant"
+   ],
+   "correct": 1,
+   "explanation": "Matilda (1988) llegeix tots els llibres de la biblioteca del poble abans de fer cinc anys."
+  },
+  {
+   "id": "lib-157",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Què se sol fer servir per marcar la pàgina per on vas en un llibre?",
+   "answers": [
+    "Un punt de llibre",
+    "Un sotagot",
+    "Un petjapapers",
+    "Una maquineta"
+   ],
+   "correct": 0,
+   "explanation": "El punt de llibre permet reprendre la lectura sense doblegar les cantonades dels fulls."
   }
  ]
 }

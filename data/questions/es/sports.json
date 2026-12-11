@@ -2162,6 +2162,131 @@
    ],
    "correct": 0,
    "explanation": "Argentina venció 1-0 a Colombia en la prórroga de la final en Miami."
+  },
+  {
+   "id": "dep-145",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué deporte se usa este campo?",
+   "answers": [
+    "Bádminton",
+    "Voleibol",
+    "Tenis",
+    "Pádel"
+   ],
+   "correct": 2,
+   "explanation": "Una pista de tenis tiene pasillos laterales para dobles y cuadros de saque a cada lado de la red.",
+   "image": "assets/q/sports/court-tennis.svg"
+  },
+  {
+   "id": "dep-146",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué deporte se usa este campo?",
+   "answers": [
+    "Balonmano",
+    "Fútbol sala",
+    "Voleibol",
+    "Baloncesto"
+   ],
+   "correct": 3,
+   "explanation": "Se reconoce por la línea de triple, la zona y las canastas en cada extremo.",
+   "image": "assets/q/sports/court-basket.svg"
+  },
+  {
+   "id": "dep-147",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué deporte se usa este campo?",
+   "answers": [
+    "Rugby",
+    "Fútbol",
+    "Hockey",
+    "Balonmano"
+   ],
+   "correct": 1,
+   "explanation": "El campo de fútbol tiene círculo central, áreas grandes y pequeñas y la media luna del área.",
+   "image": "assets/q/sports/pitch-soccer.svg"
+  },
+  {
+   "id": "dep-148",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué deporte se usa este campo?",
+   "answers": [
+    "Tenis",
+    "Bádminton",
+    "Voleibol",
+    "Pádel"
+   ],
+   "correct": 2,
+   "explanation": "La pista de voleibol mide 18 × 9 m y tiene una línea de ataque a 3 m de la red en cada campo.",
+   "image": "assets/q/sports/court-volley.svg"
+  },
+  {
+   "id": "dep-149",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué deporte se usa este campo?",
+   "answers": [
+    "Balonmano",
+    "Fútbol sala",
+    "Baloncesto",
+    "Hockey"
+   ],
+   "correct": 0,
+   "explanation": "En balonmano, la línea continua marca el área de 6 metros y la discontinua, la línea de golpe franco de 9 metros.",
+   "image": "assets/q/sports/court-handball.svg"
+  },
+  {
+   "id": "dep-150",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿En qué deporte se usa una pastilla de goma llamada «puck»?",
+   "answers": [
+    "Hockey sobre hielo",
+    "Curling",
+    "Waterpolo",
+    "Lacrosse"
+   ],
+   "correct": 0,
+   "explanation": "El puck es un disco de caucho vulcanizado de unos 170 gramos."
+  },
+  {
+   "id": "dep-151",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Con qué parte del cuerpo no se puede tocar el balón en fútbol, salvo el portero?",
+   "answers": [
+    "La cabeza",
+    "Las manos",
+    "El pecho",
+    "Las rodillas"
+   ],
+   "correct": 1,
+   "explanation": "Solo el portero puede usar las manos, y únicamente dentro de su área."
+  },
+  {
+   "id": "dep-152",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué estilo de natación es el más rápido?",
+   "answers": [
+    "Mariposa",
+    "Espalda",
+    "Braza",
+    "Crol"
+   ],
+   "correct": 3,
+   "explanation": "En las pruebas de estilo libre casi todos nadan crol, el estilo más rápido. La braza es el más lento."
   }
  ]
 }

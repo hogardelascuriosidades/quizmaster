@@ -14,6 +14,7 @@ import { currentEvent, eventProgress, EVENT_GOALS } from '../progression/events.
 import { missionsFor, missionProgress } from '../progression/missions.js';
 import { onlineReady } from '../online/config.js';
 import { totalStars, MAX_STARS, WORLDS, storyStars, worldUnlocked } from '../progression/story.js';
+import { showTutorial } from '../ui/tutorial.js';
 
 function missionsCard(st) {
   const day = today();
@@ -79,6 +80,7 @@ export default {
   tab: 'home',
   render(view) {
     const st = getState();
+    if (!st.settings.tutorialSeen && !st.stats.games) setTimeout(() => showTutorial(), 450);
     const done = st.daily.challenge.day === today();
     view.innerHTML = `
       ${playerRow(st)}

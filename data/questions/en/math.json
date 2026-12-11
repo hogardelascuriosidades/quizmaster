@@ -2269,6 +2269,118 @@
    ],
    "correct": 1,
    "explanation": "Multiply first: 4 × 3 = 12; then 20 − 12 = 8."
+  },
+  {
+   "id": "mat-153",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What time does the clock show?",
+   "answers": [
+    "9:15",
+    "3:45",
+    "9:10",
+    "2:45"
+   ],
+   "correct": 3,
+   "explanation": "The minute hand points at 9 (45 minutes) and the hour hand is almost at 3: it is a quarter to three.",
+   "image": "assets/q/logic/clock-0245.svg"
+  },
+  {
+   "id": "mat-154",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What time does the clock show?",
+   "answers": [
+    "4:35",
+    "8:20",
+    "7:20",
+    "4:07"
+   ],
+   "correct": 2,
+   "explanation": "The minute hand points at 4 (20 minutes) and the hour hand is just past 7.",
+   "image": "assets/q/logic/clock-0720.svg"
+  },
+  {
+   "id": "mat-155",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What time does the clock show?",
+   "answers": [
+    "1:30",
+    "12:30",
+    "6:05",
+    "6:01"
+   ],
+   "correct": 2,
+   "explanation": "The minute hand points at 1, which means 5 minutes, and the hour hand is just past 6.",
+   "image": "assets/q/logic/clock-0605.svg"
+  },
+  {
+   "id": "mat-156",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "If you multiply the dots on the three dice, what do you get?",
+   "answers": [
+    "11",
+    "20",
+    "45",
+    "40"
+   ],
+   "correct": 3,
+   "explanation": "The dice show 4, 2 and 5: 4 × 2 × 5 = 40.",
+   "image": "assets/q/logic/dice-product.svg"
+  },
+  {
+   "id": "mat-157",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which number comes next in the sequence?",
+   "answers": [
+    "13",
+    "11",
+    "12",
+    "16"
+   ],
+   "correct": 0,
+   "explanation": "Each number is the sum of the two before it (the Fibonacci sequence): 5 + 8 = 13.",
+   "image": "assets/q/logic/seq-fib.svg"
+  },
+  {
+   "id": "mat-158",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which number comes next in the sequence?",
+   "answers": [
+    "30",
+    "35",
+    "36",
+    "49"
+   ],
+   "correct": 2,
+   "explanation": "They are the squares of 1, 2, 3, 4 and 5. Next comes 6 × 6 = 36.",
+   "image": "assets/q/logic/seq-squares.svg"
+  },
+  {
+   "id": "mat-159",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What fraction of the circle is shaded?",
+   "answers": [
+    "1/6",
+    "5/8",
+    "5/6",
+    "4/5"
+   ],
+   "correct": 2,
+   "explanation": "The circle has 6 equal parts and 5 are shaded: 5/6.",
+   "image": "assets/q/logic/fraction-pie-56.svg"
   }
  ]
 }

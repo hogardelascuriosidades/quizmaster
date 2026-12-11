@@ -2132,6 +2132,81 @@
    ],
    "correct": 3,
    "explanation": "Su detención en Montgomery provocó un boicot a los autobuses de más de un año, clave en el movimiento por los derechos civiles."
+  },
+  {
+   "id": "his-143",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué reina inglesa dio nombre a toda una época del siglo XIX?",
+   "answers": [
+    "Isabel I",
+    "María Tudor",
+    "Ana",
+    "Victoria"
+   ],
+   "correct": 3,
+   "explanation": "La época victoriana abarca el reinado de Victoria, de 1837 a 1901, en pleno auge del Imperio británico."
+  },
+  {
+   "id": "his-144",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué ciudad fue la capital del Imperio inca?",
+   "answers": [
+    "Lima",
+    "Quito",
+    "Cuzco",
+    "Machu Picchu"
+   ],
+   "correct": 2,
+   "explanation": "Cuzco, en los Andes peruanos, fue el centro político y religioso de los incas."
+  },
+  {
+   "id": "his-145",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué rey castellano encargó las Siete Partidas, uno de los grandes códigos legales medievales?",
+   "answers": [
+    "Fernando III el Santo",
+    "Alfonso X el Sabio",
+    "Pedro I el Cruel",
+    "Sancho IV"
+   ],
+   "correct": 1,
+   "explanation": "Alfonso X impulsó también la Escuela de Traductores de Toledo y escribió las Cantigas de Santa María."
+  },
+  {
+   "id": "his-146",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué emperador francés fue derrotado en la batalla de Waterloo?",
+   "answers": [
+    "Luis XIV",
+    "Carlomagno",
+    "Napoleón III",
+    "Napoleón Bonaparte"
+   ],
+   "correct": 3,
+   "explanation": "Napoleón fue derrotado en 1815 por británicos y prusianos y desterrado a la isla de Santa Elena."
+  },
+  {
+   "id": "his-147",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué pueblo nómada lideró Gengis Kan?",
+   "answers": [
+    "Los hunos",
+    "Los mongoles",
+    "Los turcos",
+    "Los vikingos"
+   ],
+   "correct": 1,
+   "explanation": "Gengis Kan unificó a las tribus mongolas en 1206 y fundó el imperio contiguo más grande de la historia."
   }
  ]
 }

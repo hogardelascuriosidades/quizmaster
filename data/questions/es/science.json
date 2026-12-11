@@ -2177,6 +2177,302 @@
    ],
    "correct": 2,
    "explanation": "Hacia el 21 de junio el Sol alcanza su punto más alto en el hemisferio norte: es el día más largo del año allí."
+  },
+  {
+   "id": "cie-146",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué elemento químico es este?",
+   "answers": [
+    "Mercurio",
+    "Plomo",
+    "Platino",
+    "Hafnio"
+   ],
+   "correct": 0,
+   "explanation": "Hg viene del latín hydrargyrum, «plata líquida». El mercurio es el único metal líquido a temperatura ambiente.",
+   "image": "assets/q/science/el-hg.svg"
+  },
+  {
+   "id": "cie-147",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué elemento químico es este?",
+   "answers": [
+    "Polonio",
+    "Fósforo",
+    "Paladio",
+    "Plomo"
+   ],
+   "correct": 3,
+   "explanation": "Pb viene del latín plumbum. De ahí vienen «plomero» y la palabra inglesa plumber, que significa fontanero.",
+   "image": "assets/q/science/el-pb.svg"
+  },
+  {
+   "id": "cie-148",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué elemento químico es este?",
+   "answers": [
+    "Estaño",
+    "Antimonio",
+    "Azufre",
+    "Níquel"
+   ],
+   "correct": 0,
+   "explanation": "Sn viene del latín stannum. El estaño mezclado con cobre forma el bronce.",
+   "image": "assets/q/science/el-sn.svg"
+  },
+  {
+   "id": "cie-149",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué elemento químico es este?",
+   "answers": [
+    "Oro",
+    "Plata",
+    "Plutonio",
+    "Wolframio"
+   ],
+   "correct": 3,
+   "explanation": "W viene de wolfram. El wolframio es el metal con el punto de fusión más alto, unos 3.422 °C; por eso se usaba en los filamentos de las bombillas.",
+   "image": "assets/q/science/el-w.svg"
+  },
+  {
+   "id": "cie-150",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué elemento químico es este?",
+   "answers": [
+    "Cobre",
+    "Cobalto",
+    "Calcio",
+    "Hierro"
+   ],
+   "correct": 0,
+   "explanation": "Cu viene del latín cuprum, por la isla de Chipre, de donde los romanos sacaban el cobre.",
+   "image": "assets/q/science/el-cu.svg"
+  },
+  {
+   "id": "cie-151",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué elemento químico es este?",
+   "answers": [
+    "Zinc",
+    "Níquel",
+    "Estaño",
+    "Argón"
+   ],
+   "correct": 0,
+   "explanation": "El zinc se usa para galvanizar el hierro y protegerlo de la corrosión.",
+   "image": "assets/q/science/el-zn.svg"
+  },
+  {
+   "id": "cie-152",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué elemento químico es este?",
+   "answers": [
+    "Plomo",
+    "Plutonio",
+    "Platino",
+    "Paladio"
+   ],
+   "correct": 2,
+   "explanation": "Pt es el platino, un metal precioso muy resistente a la corrosión que se usa en joyería y en catalizadores.",
+   "image": "assets/q/science/el-pt.svg"
+  },
+  {
+   "id": "cie-153",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué elemento químico es este?",
+   "answers": [
+    "Hidrógeno",
+    "Helio",
+    "Hafnio",
+    "Neón"
+   ],
+   "correct": 1,
+   "explanation": "El helio, con número atómico 2, es el segundo elemento más abundante del universo y hace flotar los globos.",
+   "image": "assets/q/science/el-he.svg"
+  },
+  {
+   "id": "cie-154",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué planeta es este?",
+   "answers": [
+    "Urano",
+    "Júpiter",
+    "Saturno",
+    "Neptuno"
+   ],
+   "correct": 2,
+   "explanation": "Saturno es famoso por sus anillos, formados por trozos de hielo y roca.",
+   "image": "assets/q/science/planet-saturn.svg"
+  },
+  {
+   "id": "cie-155",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué planeta es este?",
+   "answers": [
+    "Saturno",
+    "Júpiter",
+    "Venus",
+    "Neptuno"
+   ],
+   "correct": 1,
+   "explanation": "Júpiter, el planeta más grande, tiene bandas de nubes y la Gran Mancha Roja, una tormenta más grande que la Tierra.",
+   "image": "assets/q/science/planet-jupiter.svg"
+  },
+  {
+   "id": "cie-156",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué planeta es este?",
+   "answers": [
+    "Venus",
+    "Marte",
+    "Mercurio",
+    "Júpiter"
+   ],
+   "correct": 1,
+   "explanation": "Marte es rojo por el óxido de hierro de su superficie. Tiene casquetes polares de hielo.",
+   "image": "assets/q/science/planet-mars.svg"
+  },
+  {
+   "id": "cie-157",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Cómo se llama el proceso por el que un líquido pasa a gas solo en su superficie, sin hervir?",
+   "answers": [
+    "Sublimación",
+    "Condensación",
+    "Fusión",
+    "Evaporación"
+   ],
+   "correct": 3,
+   "explanation": "La evaporación ocurre a cualquier temperatura, como cuando se seca la ropa tendida."
+  },
+  {
+   "id": "cie-158",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué animal tiene tres corazones y sangre azul?",
+   "answers": [
+    "El tiburón",
+    "El pulpo",
+    "El delfín",
+    "La medusa"
+   ],
+   "correct": 1,
+   "explanation": "El pulpo tiene dos corazones para las branquias y uno para el resto del cuerpo. Su sangre es azul por la hemocianina, que contiene cobre."
+  },
+  {
+   "id": "cie-159",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cuántas patas tiene una araña?",
+   "answers": [
+    "6",
+    "10",
+    "12",
+    "8"
+   ],
+   "correct": 3,
+   "explanation": "Las arañas son arácnidos y tienen ocho patas; los insectos, en cambio, tienen seis."
+  },
+  {
+   "id": "cie-160",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué científica descubrió la estructura en doble hélice del ADN gracias a su «Fotografía 51»?",
+   "answers": [
+    "Marie Curie",
+    "Rosalind Franklin",
+    "Barbara McClintock",
+    "Lise Meitner"
+   ],
+   "correct": 1,
+   "explanation": "La imagen de difracción de rayos X de Rosalind Franklin fue clave para que Watson y Crick propusieran el modelo en 1953."
+  },
+  {
+   "id": "cie-161",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué parte de la célula contiene la mayor parte del ADN?",
+   "answers": [
+    "El núcleo",
+    "La membrana",
+    "El citoplasma",
+    "El ribosoma"
+   ],
+   "correct": 0,
+   "explanation": "En las células eucariotas, el ADN se guarda en el núcleo, organizado en cromosomas."
+  },
+  {
+   "id": "cie-162",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué unidad mide la intensidad de la corriente eléctrica?",
+   "answers": [
+    "Voltio",
+    "Amperio",
+    "Vatio",
+    "Ohmio"
+   ],
+   "correct": 1,
+   "explanation": "El amperio debe su nombre al físico francés André-Marie Ampère."
+  },
+  {
+   "id": "cie-163",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué insecto fabrica la miel?",
+   "answers": [
+    "La abeja",
+    "La avispa",
+    "La hormiga",
+    "La mariposa"
+   ],
+   "correct": 0,
+   "explanation": "Las abejas transforman el néctar de las flores en miel y la guardan en panales de cera."
+  },
+  {
+   "id": "cie-164",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué capa de la atmósfera nos protege de los rayos ultravioleta?",
+   "answers": [
+    "La ionosfera",
+    "La troposfera",
+    "La capa de ozono",
+    "La exosfera"
+   ],
+   "correct": 2,
+   "explanation": "La capa de ozono, en la estratosfera, absorbe la mayor parte de la radiación ultravioleta del Sol."
   }
  ]
 }

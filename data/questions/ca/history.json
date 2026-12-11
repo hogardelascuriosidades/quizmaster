@@ -2132,6 +2132,81 @@
    ],
    "correct": 3,
    "explanation": "La seva detenció a Montgomery va provocar un boicot als autobusos de més d'un any, clau en el moviment pels drets civils."
+  },
+  {
+   "id": "his-143",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina reina anglesa va donar nom a tota una època del segle XIX?",
+   "answers": [
+    "Isabel I",
+    "Maria Tudor",
+    "Anna",
+    "Victòria"
+   ],
+   "correct": 3,
+   "explanation": "L'època victoriana abasta el regnat de Victòria, del 1837 al 1901, en ple auge de l'Imperi britànic."
+  },
+  {
+   "id": "his-144",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina ciutat va ser la capital de l'Imperi inca?",
+   "answers": [
+    "Lima",
+    "Quito",
+    "Cuzco",
+    "Machu Picchu"
+   ],
+   "correct": 2,
+   "explanation": "Cuzco, als Andes peruans, va ser el centre polític i religiós dels inques."
+  },
+  {
+   "id": "his-145",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin rei castellà va encarregar les Set Partides, un dels grans codis legals medievals?",
+   "answers": [
+    "Ferran III el Sant",
+    "Alfons X el Savi",
+    "Pere I el Cruel",
+    "Sanç IV"
+   ],
+   "correct": 1,
+   "explanation": "Alfons X també va impulsar l'Escola de Traductors de Toledo i va escriure les Cantigues de Santa Maria."
+  },
+  {
+   "id": "his-146",
+   "category": "history",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin emperador francès va ser derrotat a la batalla de Waterloo?",
+   "answers": [
+    "Lluís XIV",
+    "Carlemany",
+    "Napoleó III",
+    "Napoleó Bonaparte"
+   ],
+   "correct": 3,
+   "explanation": "Napoleó va ser derrotat el 1815 per britànics i prussians i desterrat a l'illa de Santa Helena."
+  },
+  {
+   "id": "his-147",
+   "category": "history",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin poble nòmada va liderar Genguis Khan?",
+   "answers": [
+    "Els huns",
+    "Els mongols",
+    "Els turcs",
+    "Els víkings"
+   ],
+   "correct": 1,
+   "explanation": "Genguis Khan va unificar les tribus mongoles el 1206 i va fundar l'imperi contigu més gran de la història."
   }
  ]
 }

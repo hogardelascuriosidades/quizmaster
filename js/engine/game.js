@@ -37,8 +37,9 @@ export function buildQuestionList(modeId, pool, { category = null, difficulty = 
 }
 
 export class GameSession {
-  constructor(modeId, questions, { rand = Math.random, clock = () => performance.now(), category = null, difficulty = 'any', spares = [] } = {}) {
-    this.mode = getMode(modeId);
+  constructor(modeId, questions, { rand = Math.random, clock = () => performance.now(), category = null, difficulty = 'any', spares = [], relaxed = false } = {}) {
+    // Relaxed: no per-question clock (and so no speed bonus).
+    this.mode = relaxed ? { ...getMode(modeId), questionTime: null, relaxed: true } : getMode(modeId);
     this.rand = rand;
     this.clock = clock;
     this.category = category;

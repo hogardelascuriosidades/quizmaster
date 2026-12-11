@@ -2269,6 +2269,118 @@
    ],
    "correct": 1,
    "explanation": "Primero se multiplica: 4 × 3 = 12; después 20 − 12 = 8."
+  },
+  {
+   "id": "mat-153",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué hora marca el reloj?",
+   "answers": [
+    "9:15",
+    "3:45",
+    "9:10",
+    "2:45"
+   ],
+   "correct": 3,
+   "explanation": "El minutero apunta al 9 (45 minutos) y la aguja corta está casi en el 3: faltan 15 minutos para las tres.",
+   "image": "assets/q/logic/clock-0245.svg"
+  },
+  {
+   "id": "mat-154",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué hora marca el reloj?",
+   "answers": [
+    "4:35",
+    "8:20",
+    "7:20",
+    "4:07"
+   ],
+   "correct": 2,
+   "explanation": "El minutero apunta al 4 (20 minutos) y la aguja de las horas ha pasado un poco el 7.",
+   "image": "assets/q/logic/clock-0720.svg"
+  },
+  {
+   "id": "mat-155",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué hora marca el reloj?",
+   "answers": [
+    "1:30",
+    "12:30",
+    "6:05",
+    "6:01"
+   ],
+   "correct": 2,
+   "explanation": "El minutero apunta al 1, que son 5 minutos, y la aguja corta está justo pasado el 6.",
+   "image": "assets/q/logic/clock-0605.svg"
+  },
+  {
+   "id": "mat-156",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "Si multiplicas los puntos de los tres dados, ¿qué resultado obtienes?",
+   "answers": [
+    "11",
+    "20",
+    "45",
+    "40"
+   ],
+   "correct": 3,
+   "explanation": "Los dados muestran 4, 2 y 5: 4 × 2 × 5 = 40.",
+   "image": "assets/q/logic/dice-product.svg"
+  },
+  {
+   "id": "mat-157",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué número sigue en la serie?",
+   "answers": [
+    "13",
+    "11",
+    "12",
+    "16"
+   ],
+   "correct": 0,
+   "explanation": "Cada número es la suma de los dos anteriores (sucesión de Fibonacci): 5 + 8 = 13.",
+   "image": "assets/q/logic/seq-fib.svg"
+  },
+  {
+   "id": "mat-158",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué número sigue en la serie?",
+   "answers": [
+    "30",
+    "35",
+    "36",
+    "49"
+   ],
+   "correct": 2,
+   "explanation": "Son los cuadrados de 1, 2, 3, 4 y 5. El siguiente es 6 × 6 = 36.",
+   "image": "assets/q/logic/seq-squares.svg"
+  },
+  {
+   "id": "mat-159",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué fracción del círculo está coloreada?",
+   "answers": [
+    "1/6",
+    "5/8",
+    "5/6",
+    "4/5"
+   ],
+   "correct": 2,
+   "explanation": "El círculo tiene 6 partes iguales y 5 están coloreadas: 5/6.",
+   "image": "assets/q/logic/fraction-pie-56.svg"
   }
  ]
 }

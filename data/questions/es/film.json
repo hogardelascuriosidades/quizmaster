@@ -2132,6 +2132,66 @@
    ],
    "correct": 0,
    "explanation": "Tim Burton dirigió la mitad de los episodios de la primera temporada, protagonizada por Jenna Ortega."
+  },
+  {
+   "id": "cin-143",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué director español ganó el Óscar a la mejor película de habla no inglesa con Belle Époque?",
+   "answers": [
+    "Pedro Almodóvar",
+    "Fernando Trueba",
+    "Alejandro Amenábar",
+    "José Luis Garci"
+   ],
+   "correct": 1,
+   "explanation": "Belle Époque ganó el Óscar en 1994. Fue el segundo para España, tras Volver a empezar de Garci."
+  },
+  {
+   "id": "cin-144",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama el pez payaso que se pierde en Buscando a Nemo?",
+   "answers": [
+    "Nemo",
+    "Marlin",
+    "Dory",
+    "Gill"
+   ],
+   "correct": 0,
+   "explanation": "Nemo es capturado por un buceador y su padre Marlin cruza el océano con Dory para encontrarlo."
+  },
+  {
+   "id": "cin-145",
+   "category": "film",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿En qué película de 1982 un niño esconde a un extraterrestre en su casa?",
+   "answers": [
+    "Encuentros en la tercera fase",
+    "Alien",
+    "Mac y yo",
+    "E.T., el extraterrestre"
+   ],
+   "correct": 3,
+   "explanation": "Steven Spielberg dirigió E.T., que fue la película más taquillera de la historia durante más de una década."
+  },
+  {
+   "id": "cin-146",
+   "category": "film",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué serie de televisión transcurre en la ciudad ficticia de Springfield con una familia amarilla?",
+   "answers": [
+    "Padre de familia",
+    "Futurama",
+    "Los Simpson",
+    "South Park"
+   ],
+   "correct": 2,
+   "explanation": "Los Simpson, creados por Matt Groening, se emiten desde 1989 y son la serie de animación más longeva de EE. UU."
   }
  ]
 }

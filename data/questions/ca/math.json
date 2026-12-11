@@ -2269,6 +2269,118 @@
    ],
    "correct": 1,
    "explanation": "Primer es multiplica: 4 × 3 = 12; després 20 − 12 = 8."
+  },
+  {
+   "id": "mat-153",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina hora marca el rellotge?",
+   "answers": [
+    "9:15",
+    "3:45",
+    "9:10",
+    "2:45"
+   ],
+   "correct": 3,
+   "explanation": "L'agulla dels minuts apunta al 9 (45 minuts) i la curta és gairebé al 3: falten 15 minuts per a les tres.",
+   "image": "assets/q/logic/clock-0245.svg"
+  },
+  {
+   "id": "mat-154",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina hora marca el rellotge?",
+   "answers": [
+    "4:35",
+    "8:20",
+    "7:20",
+    "4:07"
+   ],
+   "correct": 2,
+   "explanation": "L'agulla dels minuts apunta al 4 (20 minuts) i la de les hores ha passat una mica el 7.",
+   "image": "assets/q/logic/clock-0720.svg"
+  },
+  {
+   "id": "mat-155",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina hora marca el rellotge?",
+   "answers": [
+    "1:30",
+    "12:30",
+    "6:05",
+    "6:01"
+   ],
+   "correct": 2,
+   "explanation": "L'agulla dels minuts apunta a l'1, que són 5 minuts, i la curta és just passat el 6.",
+   "image": "assets/q/logic/clock-0605.svg"
+  },
+  {
+   "id": "mat-156",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Si multipliques els punts dels tres daus, quin resultat obtens?",
+   "answers": [
+    "11",
+    "20",
+    "45",
+    "40"
+   ],
+   "correct": 3,
+   "explanation": "Els daus mostren 4, 2 i 5: 4 × 2 × 5 = 40.",
+   "image": "assets/q/logic/dice-product.svg"
+  },
+  {
+   "id": "mat-157",
+   "category": "math",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin nombre segueix a la sèrie?",
+   "answers": [
+    "13",
+    "11",
+    "12",
+    "16"
+   ],
+   "correct": 0,
+   "explanation": "Cada nombre és la suma dels dos anteriors (successió de Fibonacci): 5 + 8 = 13.",
+   "image": "assets/q/logic/seq-fib.svg"
+  },
+  {
+   "id": "mat-158",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin nombre segueix a la sèrie?",
+   "answers": [
+    "30",
+    "35",
+    "36",
+    "49"
+   ],
+   "correct": 2,
+   "explanation": "Són els quadrats d'1, 2, 3, 4 i 5. El següent és 6 × 6 = 36.",
+   "image": "assets/q/logic/seq-squares.svg"
+  },
+  {
+   "id": "mat-159",
+   "category": "math",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quina fracció del cercle està pintada?",
+   "answers": [
+    "1/6",
+    "5/8",
+    "5/6",
+    "4/5"
+   ],
+   "correct": 2,
+   "explanation": "El cercle té 6 parts iguals i 5 estan pintades: 5/6.",
+   "image": "assets/q/logic/fraction-pie-56.svg"
   }
  ]
 }

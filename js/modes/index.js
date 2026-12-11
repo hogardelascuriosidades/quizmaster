@@ -35,3 +35,9 @@ export const MODE_ORDER = ['classic', 'timeattack', 'survival', 'daily', 'expert
 export const FRIEND_MODES = ['duel', 'challenge'];
 
 export const getMode = (id) => MODES[id] || MODES.classic;
+
+// Modes that keep their clock even with the relaxed (no timer) setting on: the clock is the game, or players are compared.
+export const ALWAYS_TIMED = new Set(['timeattack', 'duel', 'challenge', 'online']);
+
+/** True when the relaxed setting removes the clock from this mode. */
+export const isRelaxed = (id, settings) => !!(settings && settings.relaxed) && !ALWAYS_TIMED.has(id);

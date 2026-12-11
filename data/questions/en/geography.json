@@ -3025,6 +3025,646 @@
    ],
    "correct": 0,
    "explanation": "Cappadocia, in central Turkey, has fairy chimneys and cities carved into the rock."
+  },
+  {
+   "id": "geo-199",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Spain",
+    "Colombia",
+    "Germany",
+    "Bulgaria"
+   ],
+   "correct": 0,
+   "explanation": "The Spanish flag is red and yellow, with the yellow stripe twice as wide as the red ones. It is shown here without the coat of arms.",
+   "image": "assets/q/flags/es.svg"
+  },
+  {
+   "id": "geo-200",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Argentina",
+    "Uruguay",
+    "Guatemala",
+    "Ireland"
+   ],
+   "correct": 0,
+   "explanation": "The Argentine flag has light blue and white stripes, with the Sun of May in the centre.",
+   "image": "assets/q/flags/ar.svg"
+  },
+  {
+   "id": "geo-201",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Portugal",
+    "Brazil",
+    "Colombia",
+    "Mexico"
+   ],
+   "correct": 1,
+   "explanation": "The yellow diamond on a green field and the blue globe with the motto \"Ordem e Progresso\" make up the flag of Brazil.",
+   "image": "assets/q/flags/br.svg"
+  },
+  {
+   "id": "geo-202",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Vietnam",
+    "North Korea",
+    "China",
+    "Turkey"
+   ],
+   "correct": 2,
+   "explanation": "The Chinese flag is red with five yellow stars: one large one and four smaller ones around it.",
+   "image": "assets/q/flags/cn.svg"
+  },
+  {
+   "id": "geo-203",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "India",
+    "Ireland",
+    "Niger",
+    "Italy"
+   ],
+   "correct": 0,
+   "explanation": "The flag of India has the Ashoka wheel, with 24 spokes, in its centre.",
+   "image": "assets/q/flags/in.svg"
+  },
+  {
+   "id": "geo-204",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "United States",
+    "United Kingdom",
+    "Australia",
+    "Philippines"
+   ],
+   "correct": 0,
+   "explanation": "The US flag has 13 stripes for the original 13 colonies and 50 stars, one for each state.",
+   "image": "assets/q/flags/us.svg"
+  },
+  {
+   "id": "geo-205",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "United Kingdom",
+    "Australia",
+    "New Zealand",
+    "United States"
+   ],
+   "correct": 0,
+   "explanation": "The Union Jack combines the crosses of St George (England), St Andrew (Scotland) and St Patrick (Ireland).",
+   "image": "assets/q/flags/gb.svg"
+  },
+  {
+   "id": "geo-206",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "South Africa",
+    "Jamaica",
+    "Trinidad and Tobago",
+    "Ghana"
+   ],
+   "correct": 1,
+   "explanation": "Jamaica's flag, with its yellow saltire, is the only national flag with no red, white or blue.",
+   "image": "assets/q/flags/jm.svg"
+  },
+  {
+   "id": "geo-207",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Cuba",
+    "Puerto Rico",
+    "Philippines",
+    "Chile"
+   ],
+   "correct": 0,
+   "explanation": "The Cuban flag has five blue and white stripes and a red triangle with a star. Puerto Rico's is almost the same, but with the colours swapped.",
+   "image": "assets/q/flags/cu.svg"
+  },
+  {
+   "id": "geo-208",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Slovakia",
+    "Philippines",
+    "Czechia",
+    "Poland"
+   ],
+   "correct": 2,
+   "explanation": "The Czech flag has white and red stripes and a blue triangle next to the flagpole.",
+   "image": "assets/q/flags/cz.svg"
+  },
+  {
+   "id": "geo-209",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Belgium",
+    "France",
+    "Romania",
+    "Andorra"
+   ],
+   "correct": 2,
+   "explanation": "Romania has a vertical tricolour of blue, yellow and red.",
+   "image": "assets/q/flags/ro.svg"
+  },
+  {
+   "id": "geo-210",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Hungary",
+    "Italy",
+    "Bulgaria",
+    "Russia"
+   ],
+   "correct": 2,
+   "explanation": "Bulgaria's flag has three horizontal stripes: white, green and red.",
+   "image": "assets/q/flags/bg.svg"
+  },
+  {
+   "id": "geo-211",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Monaco",
+    "Indonesia",
+    "Poland",
+    "Singapore"
+   ],
+   "correct": 1,
+   "explanation": "Indonesia's flag is red over white. Monaco's is almost identical, and Poland's has the colours the other way round.",
+   "image": "assets/q/flags/id.svg"
+  },
+  {
+   "id": "geo-212",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Canada",
+    "Peru",
+    "Austria",
+    "Denmark"
+   ],
+   "correct": 1,
+   "explanation": "Peru's flag has three vertical stripes: red, white and red.",
+   "image": "assets/q/flags/pe.svg"
+  },
+  {
+   "id": "geo-213",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Ireland",
+    "Nigeria",
+    "Italy",
+    "Mexico"
+   ],
+   "correct": 1,
+   "explanation": "Nigeria's flag is green and white: green for agriculture and white for peace.",
+   "image": "assets/q/flags/ng.svg"
+  },
+  {
+   "id": "geo-214",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Greece",
+    "Israel",
+    "Finland",
+    "Argentina"
+   ],
+   "correct": 1,
+   "explanation": "The flag of Israel shows the Star of David between two blue stripes.",
+   "image": "assets/q/flags/il.svg"
+  },
+  {
+   "id": "geo-215",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Ethiopia",
+    "Ghana",
+    "Cameroon",
+    "Senegal"
+   ],
+   "correct": 1,
+   "explanation": "In 1957 Ghana became the first country in sub-Saharan Africa to gain independence. Its black star stands for African freedom.",
+   "image": "assets/q/flags/gh.svg"
+  },
+  {
+   "id": "geo-216",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Costa Rica",
+    "Cambodia",
+    "Netherlands",
+    "Thailand"
+   ],
+   "correct": 3,
+   "explanation": "Thailand's flag has five stripes of red, white and a wider blue one in the middle.",
+   "image": "assets/q/flags/th.svg"
+  },
+  {
+   "id": "geo-217",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Turkey",
+    "Tunisia",
+    "Vietnam",
+    "Morocco"
+   ],
+   "correct": 3,
+   "explanation": "Morocco's flag is red with a green pentagram, the Seal of Solomon.",
+   "image": "assets/q/flags/ma.svg"
+  },
+  {
+   "id": "geo-218",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Bulgaria",
+    "Lithuania",
+    "Ghana",
+    "Estonia"
+   ],
+   "correct": 1,
+   "explanation": "Lithuania's flag is yellow, green and red. It is one of the three Baltic states.",
+   "image": "assets/q/flags/lt.svg"
+  },
+  {
+   "id": "geo-219",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Austria",
+    "Peru",
+    "Latvia",
+    "Canada"
+   ],
+   "correct": 2,
+   "explanation": "Latvia's flag is a dark \"Latvian red\" with a narrow white stripe. It looks like Austria's, which is brighter.",
+   "image": "assets/q/flags/lv.svg"
+  },
+  {
+   "id": "geo-220",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "United Arab Emirates",
+    "Jordan",
+    "Kuwait",
+    "Sudan"
+   ],
+   "correct": 2,
+   "explanation": "Kuwait's flag has green, white and red stripes and a black trapezoid by the flagpole.",
+   "image": "assets/q/flags/kw.svg"
+  },
+  {
+   "id": "geo-221",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Jamaica",
+    "Trinidad and Tobago",
+    "Kiribati",
+    "The Bahamas"
+   ],
+   "correct": 3,
+   "explanation": "The flag of the Bahamas has aquamarine and gold stripes, for the sea and the sand, and a black triangle.",
+   "image": "assets/q/flags/bs.svg"
+  },
+  {
+   "id": "geo-222",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which country does this flag belong to?",
+   "answers": [
+    "Mauritius",
+    "Kiribati",
+    "Seychelles",
+    "Trinidad and Tobago"
+   ],
+   "correct": 2,
+   "explanation": "The Seychelles flag has five oblique bands that fan out like rays from the bottom corner.",
+   "image": "assets/q/flags/sc.svg"
+  },
+  {
+   "id": "geo-223",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Canada",
+    "Russia",
+    "China",
+    "Kazakhstan"
+   ],
+   "correct": 1,
+   "explanation": "Russia is the largest country in the world, covering eastern Europe and all of northern Asia.",
+   "image": "assets/q/maps/ru.svg"
+  },
+  {
+   "id": "geo-224",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Russia",
+    "United States",
+    "Canada",
+    "Greenland"
+   ],
+   "correct": 2,
+   "explanation": "Canada is the second-largest country in the world and has thousands of Arctic islands.",
+   "image": "assets/q/maps/ca.svg"
+  },
+  {
+   "id": "geo-225",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Norway",
+    "Finland",
+    "Chile",
+    "Sweden"
+   ],
+   "correct": 3,
+   "explanation": "Sweden occupies the eastern side of the Scandinavian peninsula, along the Baltic Sea.",
+   "image": "assets/q/maps/se.svg"
+  },
+  {
+   "id": "geo-226",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Finland",
+    "Sweden",
+    "Norway",
+    "Estonia"
+   ],
+   "correct": 0,
+   "explanation": "Finland has about 188,000 lakes, which is why it is called \"the land of a thousand lakes\".",
+   "image": "assets/q/maps/fi.svg"
+  },
+  {
+   "id": "geo-227",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Vietnam",
+    "Laos",
+    "Thailand",
+    "Chile"
+   ],
+   "correct": 0,
+   "explanation": "Vietnam has a long S shape running along the coast of the South China Sea.",
+   "image": "assets/q/maps/vn.svg"
+  },
+  {
+   "id": "geo-228",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Myanmar",
+    "Vietnam",
+    "Malaysia",
+    "Thailand"
+   ],
+   "correct": 3,
+   "explanation": "Thailand's map is often said to look like an elephant's head, with its trunk pointing south.",
+   "image": "assets/q/maps/th.svg"
+  },
+  {
+   "id": "geo-229",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Indonesia",
+    "Philippines",
+    "Japan",
+    "Malaysia"
+   ],
+   "correct": 1,
+   "explanation": "The Philippines is an archipelago of more than 7,000 islands in the Pacific Ocean.",
+   "image": "assets/q/maps/ph.svg"
+  },
+  {
+   "id": "geo-230",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Poland",
+    "Germany",
+    "Belarus",
+    "Czechia"
+   ],
+   "correct": 0,
+   "explanation": "Poland has a fairly compact shape, with a coastline on the Baltic Sea to the north.",
+   "image": "assets/q/maps/pl.svg"
+  },
+  {
+   "id": "geo-231",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Yemen",
+    "Saudi Arabia",
+    "Oman",
+    "Iraq"
+   ],
+   "correct": 1,
+   "explanation": "Saudi Arabia covers most of the Arabian Peninsula, between the Red Sea and the Persian Gulf.",
+   "image": "assets/q/maps/sa.svg"
+  },
+  {
+   "id": "geo-232",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Algeria",
+    "Portugal",
+    "Morocco",
+    "Mauritania"
+   ],
+   "correct": 2,
+   "explanation": "Morocco has coasts on both the Atlantic and the Mediterranean, separated from Spain by the Strait of Gibraltar.",
+   "image": "assets/q/maps/ma.svg"
+  },
+  {
+   "id": "geo-233",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Venezuela",
+    "Peru",
+    "Ecuador",
+    "Colombia"
+   ],
+   "correct": 3,
+   "explanation": "Colombia is the only South American country with coastlines on both the Pacific and the Caribbean.",
+   "image": "assets/q/maps/co.svg"
+  },
+  {
+   "id": "geo-234",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Croatia",
+    "Slovenia",
+    "Bosnia and Herzegovina",
+    "Serbia"
+   ],
+   "correct": 0,
+   "explanation": "Croatia has an unusual crescent shape wrapped around Bosnia and Herzegovina, with over a thousand islands in the Adriatic.",
+   "image": "assets/q/maps/hr.svg"
+  },
+  {
+   "id": "geo-235",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Venezuela",
+    "Colombia",
+    "Bolivia",
+    "Ecuador"
+   ],
+   "correct": 0,
+   "explanation": "Venezuela lies in the north of South America, with a long Caribbean coastline.",
+   "image": "assets/q/maps/ve.svg"
+  },
+  {
+   "id": "geo-236",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Afghanistan",
+    "Iran",
+    "Pakistan",
+    "Iraq"
+   ],
+   "correct": 1,
+   "explanation": "Iran lies between the Caspian Sea to the north and the Persian Gulf to the south.",
+   "image": "assets/q/maps/ir.svg"
+  },
+  {
+   "id": "geo-237",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Austria",
+    "Liechtenstein",
+    "Luxembourg",
+    "Switzerland"
+   ],
+   "correct": 3,
+   "explanation": "Switzerland is landlocked, surrounded by France, Germany, Austria, Liechtenstein and Italy.",
+   "image": "assets/q/maps/ch.svg"
+  },
+  {
+   "id": "geo-238",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which country has this shape?",
+   "answers": [
+    "Belgium",
+    "Netherlands",
+    "Denmark",
+    "Luxembourg"
+   ],
+   "correct": 1,
+   "explanation": "About a quarter of the Netherlands lies below sea level, protected by dykes.",
+   "image": "assets/q/maps/nl.svg"
   }
  ]
 }

@@ -2102,6 +2102,118 @@
    ],
    "correct": 0,
    "explanation": "Raphael, born in Linares, sang it in 1967 and it is still one of his greatest hits."
+  },
+  {
+   "id": "mus-141",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is this note value called?",
+   "answers": [
+    "Half note (minim)",
+    "Whole note (semibreve)",
+    "Quarter note (crotchet)",
+    "Eighth note (quaver)"
+   ],
+   "correct": 1,
+   "explanation": "The whole note is a hollow note head with no stem. It lasts four beats in 4/4 time.",
+   "image": "assets/q/music/note-whole.svg"
+  },
+  {
+   "id": "mus-142",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is this note value called?",
+   "answers": [
+    "Whole note (semibreve)",
+    "Half note (minim)",
+    "Quarter note (crotchet)",
+    "Eighth note (quaver)"
+   ],
+   "correct": 1,
+   "explanation": "The half note is hollow with a stem. It lasts two beats, half a whole note.",
+   "image": "assets/q/music/note-half.svg"
+  },
+  {
+   "id": "mus-143",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "What is this note value called?",
+   "answers": [
+    "Half note (minim)",
+    "Quarter note (crotchet)",
+    "Eighth note (quaver)",
+    "Sixteenth note (semiquaver)"
+   ],
+   "correct": 1,
+   "explanation": "The quarter note is filled in with a stem. It lasts one beat in 4/4 time.",
+   "image": "assets/q/music/note-quarter.svg"
+  },
+  {
+   "id": "mus-144",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "What is this note value called?",
+   "answers": [
+    "Eighth note (quaver)",
+    "Quarter note (crotchet)",
+    "Sixteenth note (semiquaver)",
+    "Half note (minim)"
+   ],
+   "correct": 0,
+   "explanation": "The eighth note is like a quarter note with a flag on its stem. It lasts half a beat.",
+   "image": "assets/q/music/note-eighth.svg"
+  },
+  {
+   "id": "mus-145",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which note is the coloured key?",
+   "answers": [
+    "D",
+    "B",
+    "C",
+    "F"
+   ],
+   "correct": 2,
+   "explanation": "C is the white key just to the left of each group of two black keys.",
+   "image": "assets/q/music/keys-do.svg"
+  },
+  {
+   "id": "mus-146",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which note is the coloured key?",
+   "answers": [
+    "E",
+    "G",
+    "F",
+    "C"
+   ],
+   "correct": 2,
+   "explanation": "F is the white key just to the left of each group of three black keys.",
+   "image": "assets/q/music/keys-fa.svg"
+  },
+  {
+   "id": "mus-147",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which note is the coloured key?",
+   "answers": [
+    "G",
+    "B",
+    "E",
+    "A"
+   ],
+   "correct": 3,
+   "explanation": "Counting from C: C, D, E, F, G, A. A sits between the second and third black keys of the group of three.",
+   "image": "assets/q/music/keys-la.svg"
   }
  ]
 }

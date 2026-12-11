@@ -80,8 +80,27 @@ async function boot() {
   getPool().catch(() => {}); // start loading questions in the background
 
   if ('serviceWorker' in navigator && window.isSecureContext) {
-    navigator.serviceWorker.register('sw.js').catch(() => {});
+    const hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((reg) => {
+      // Look for a new version whenever the app comes back to the screen.
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+    }).catch(() => {});
+    // A new version has taken over: offer to reload (never in the middle of a game).
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController) updateBanner(); });
   }
+}
+
+function updateBanner() {
+  if (document.querySelector('.update-bar')) return;
+  const bar = document.createElement('div');
+  bar.className = 'update-bar';
+  bar.innerHTML = `<span>${esc(t('update.available'))}</span><button class="btn small">${esc(t('update.reload'))}</button>`;
+  bar.querySelector('button').addEventListener('click', () => location.reload());
+  const show = () => {
+    if (location.hash.startsWith('#/game') || location.hash.startsWith('#/online')) { setTimeout(show, 4000); return; }
+    document.body.appendChild(bar);
+  };
+  show();
 }
 
 boot().catch((err) => {

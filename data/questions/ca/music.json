@@ -2102,6 +2102,118 @@
    ],
    "correct": 0,
    "explanation": "Raphael, nascut a Linares, la va cantar el 1967 i encara és un dels seus grans èxits."
+  },
+  {
+   "id": "mus-141",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena aquesta figura musical?",
+   "answers": [
+    "Blanca",
+    "Rodona",
+    "Negra",
+    "Corxera"
+   ],
+   "correct": 1,
+   "explanation": "La rodona és una nota buida sense plica. Val quatre temps en un compàs de 4/4.",
+   "image": "assets/q/music/note-whole.svg"
+  },
+  {
+   "id": "mus-142",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena aquesta figura musical?",
+   "answers": [
+    "Rodona",
+    "Blanca",
+    "Negra",
+    "Corxera"
+   ],
+   "correct": 1,
+   "explanation": "La blanca és buida i té plica. Val dos temps, la meitat que una rodona.",
+   "image": "assets/q/music/note-half.svg"
+  },
+  {
+   "id": "mus-143",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Com s'anomena aquesta figura musical?",
+   "answers": [
+    "Blanca",
+    "Negra",
+    "Corxera",
+    "Semicorxera"
+   ],
+   "correct": 1,
+   "explanation": "La negra és plena i amb plica. Val un temps en un compàs de 4/4.",
+   "image": "assets/q/music/note-quarter.svg"
+  },
+  {
+   "id": "mus-144",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Com s'anomena aquesta figura musical?",
+   "answers": [
+    "Corxera",
+    "Negra",
+    "Semicorxera",
+    "Blanca"
+   ],
+   "correct": 0,
+   "explanation": "La corxera és com una negra amb un ganxo a la plica. Val mig temps.",
+   "image": "assets/q/music/note-eighth.svg"
+  },
+  {
+   "id": "mus-145",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina nota és la tecla pintada?",
+   "answers": [
+    "Re",
+    "Si",
+    "Do",
+    "Fa"
+   ],
+   "correct": 2,
+   "explanation": "El Do és la tecla blanca just a l'esquerra del grup de dues tecles negres.",
+   "image": "assets/q/music/keys-do.svg"
+  },
+  {
+   "id": "mus-146",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quina nota és la tecla pintada?",
+   "answers": [
+    "Mi",
+    "Sol",
+    "Fa",
+    "Do"
+   ],
+   "correct": 2,
+   "explanation": "El Fa és la tecla blanca just a l'esquerra del grup de tres tecles negres.",
+   "image": "assets/q/music/keys-fa.svg"
+  },
+  {
+   "id": "mus-147",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quina nota és la tecla pintada?",
+   "answers": [
+    "Sol",
+    "Si",
+    "Mi",
+    "La"
+   ],
+   "correct": 3,
+   "explanation": "Comptant des del Do: Do, Re, Mi, Fa, Sol, La. El La és el sisè, entre la segona i la tercera tecla negra del grup de tres.",
+   "image": "assets/q/music/keys-la.svg"
   }
  ]
 }

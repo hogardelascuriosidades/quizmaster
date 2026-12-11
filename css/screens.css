@@ -132,7 +132,7 @@
 .ach b { display: block; font: 600 14.5px var(--f-display); }
 .ach.locked b { color: var(--mut); }
 
-.medal-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.medal-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .medal-cell { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 14px; background: var(--s1); border: 1px solid var(--line); font-size: 11px; color: var(--mut); text-align: center; }
 .medal-cell svg { width: 34px; height: 34px; }
 
@@ -453,3 +453,47 @@ button.card:active, .story-card:active, .event-card:active { transform: scale(.9
 }
 .versus .side > .avatar, .versus .side > .wait-dot { display: block; width: 64px; height: 64px; margin: 0 auto 6px; }
 .online-head .op .avatar { display: block; }
+
+/* ---------- v1.10: light mode, text size, tutorial, sharing ---------- */
+
+/* Light mode fixes for the few places that used fixed dark colours. */
+[data-mode="light"] .big-score, [data-mode="light"] .countdown b { background-image: linear-gradient(180deg, var(--acc-deep), var(--acc)); }
+[data-mode="light"] .toast { background: var(--s1); box-shadow: 0 16px 40px -16px rgba(30, 20, 80, .35); }
+[data-mode="light"] .card, [data-mode="light"] .mode-tile, [data-mode="light"] .world, [data-mode="light"] .story-card, [data-mode="light"] .event-card { box-shadow: 0 10px 28px -20px rgba(40, 30, 100, .45); }
+[data-mode="light"] .modal-backdrop { background: rgba(30, 24, 70, .35); }
+[data-mode="light"] .node-l { text-shadow: none; }
+[data-mode="light"] .ach.got .badge { background: linear-gradient(135deg, #fbefd2, #f3dca6); color: #8a6526; }
+[data-mode="light"] .btn.danger { background: #fde8ea; border-color: #f5b5bd; color: #b4232f; }
+[data-mode="light"] body { background: radial-gradient(900px 520px at 75% -8%, var(--acc-glow) 0%, transparent 62%), linear-gradient(180deg, var(--bg-2) 0%, var(--bg) 55%); }
+
+/* Text size (Ajustes → Tamaño de letra): the whole app scales, so nothing gets cut. */
+[data-text="l"] #app { zoom: 1.12; }
+[data-text="xl"] #app { zoom: 1.25; }
+
+/* Relaxed mode pill where the clock usually is. */
+.relaxed-pill { gap: 6px; color: var(--mut); }
+.relaxed-pill svg { width: 16px; height: 16px; }
+
+/* Settings rows that are buttons. */
+.list-btn { width: 100%; background: none; border: 0; color: var(--ink); text-align: left; font: inherit; }
+.list-btn > svg:last-child { width: 18px; height: 18px; color: var(--dim); }
+.list .tiny { display: block; color: var(--mut); }
+
+/* Welcome tutorial. */
+.tutorial { place-items: center; padding: var(--pad); }
+.tut-card { border-radius: 26px; align-items: center; text-align: center; padding: 28px 22px 22px; border: 1px solid var(--line); max-width: 420px; }
+.tut-ico { width: 84px; height: 84px; border-radius: 26px; display: grid; place-items: center; color: var(--c); background: color-mix(in srgb, var(--c) 18%, transparent); border: 1px solid color-mix(in srgb, var(--c) 40%, transparent); margin-bottom: 4px; }
+.tut-ico svg { width: 44px; height: 44px; }
+.tut-dots { display: flex; gap: 6px; margin: 4px 0 6px; }
+.tut-dots i { width: 8px; height: 8px; border-radius: 4px; background: var(--s3); transition: width .2s var(--ease), background .2s; }
+.tut-dots i.on { width: 22px; background: var(--acc); }
+
+/* Sharing. */
+button.ach { width: 100%; text-align: left; font: inherit; color: inherit; }
+button.ach:active { transform: scale(.98); }
+.ach-share { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--s2); color: var(--gold); flex: none; }
+.ach-share svg { width: 17px; height: 17px; }
+.share-preview { align-items: stretch; }
+.share-preview img { width: 100%; max-height: 60vh; object-fit: contain; border-radius: 18px; }
+[data-mode="light"] .tabbar { background: rgba(255, 255, 255, .88); }
+[data-mode="light"] .tabbar a.on { color: var(--acc-deep); }

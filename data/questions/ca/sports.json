@@ -2162,6 +2162,131 @@
    ],
    "correct": 0,
    "explanation": "L'Argentina va vèncer 1-0 Colòmbia a la pròrroga de la final a Miami."
+  },
+  {
+   "id": "dep-145",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin esport es fa servir aquest camp?",
+   "answers": [
+    "Bàdminton",
+    "Voleibol",
+    "Tennis",
+    "Pàdel"
+   ],
+   "correct": 2,
+   "explanation": "Una pista de tennis té passadissos laterals per a dobles i quadres de servei a cada costat de la xarxa.",
+   "image": "assets/q/sports/court-tennis.svg"
+  },
+  {
+   "id": "dep-146",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin esport es fa servir aquest camp?",
+   "answers": [
+    "Handbol",
+    "Futbol sala",
+    "Voleibol",
+    "Bàsquet"
+   ],
+   "correct": 3,
+   "explanation": "Es reconeix per la línia de triple, la zona i les cistelles a cada extrem.",
+   "image": "assets/q/sports/court-basket.svg"
+  },
+  {
+   "id": "dep-147",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "En quin esport es fa servir aquest camp?",
+   "answers": [
+    "Rugbi",
+    "Futbol",
+    "Hoquei",
+    "Handbol"
+   ],
+   "correct": 1,
+   "explanation": "El camp de futbol té cercle central, àrees grans i petites i la mitja lluna de l'àrea.",
+   "image": "assets/q/sports/pitch-soccer.svg"
+  },
+  {
+   "id": "dep-148",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin esport es fa servir aquest camp?",
+   "answers": [
+    "Tennis",
+    "Bàdminton",
+    "Voleibol",
+    "Pàdel"
+   ],
+   "correct": 2,
+   "explanation": "La pista de voleibol fa 18 × 9 m i té una línia d'atac a 3 m de la xarxa a cada camp.",
+   "image": "assets/q/sports/court-volley.svg"
+  },
+  {
+   "id": "dep-149",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin esport es fa servir aquest camp?",
+   "answers": [
+    "Handbol",
+    "Futbol sala",
+    "Bàsquet",
+    "Hoquei"
+   ],
+   "correct": 0,
+   "explanation": "A l'handbol, la línia contínua marca l'àrea de 6 metres i la discontínua, la línia de cop franc de 9 metres.",
+   "image": "assets/q/sports/court-handball.svg"
+  },
+  {
+   "id": "dep-150",
+   "category": "sports",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "En quin esport es fa servir un disc de goma anomenat «puck»?",
+   "answers": [
+    "Hoquei sobre gel",
+    "Cúrling",
+    "Waterpolo",
+    "Lacrosse"
+   ],
+   "correct": 0,
+   "explanation": "El puck és un disc de cautxú vulcanitzat d'uns 170 grams."
+  },
+  {
+   "id": "dep-151",
+   "category": "sports",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Amb quina part del cos no es pot tocar la pilota a futbol, excepte el porter?",
+   "answers": [
+    "El cap",
+    "Les mans",
+    "El pit",
+    "Els genolls"
+   ],
+   "correct": 1,
+   "explanation": "Només el porter pot fer servir les mans, i únicament dins de la seva àrea."
+  },
+  {
+   "id": "dep-152",
+   "category": "sports",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin estil de natació és el més ràpid?",
+   "answers": [
+    "Papallona",
+    "Esquena",
+    "Braça",
+    "Crol"
+   ],
+   "correct": 3,
+   "explanation": "A les proves d'estil lliure gairebé tothom neda crol, l'estil més ràpid. La braça és el més lent."
   }
  ]
 }

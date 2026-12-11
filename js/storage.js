@@ -9,7 +9,7 @@ export function defaultState() {
     v: SAVE_VERSION,
     onboarded: false,
     profile: { name: '', avatar: 'planet', frame: 'basic', badge: null, accent: 'violet', createdAt: Date.now() },
-    settings: { sound: true, reduceMotion: false, lang: 'es', langChosen: false },
+    settings: { sound: true, reduceMotion: false, lang: 'es', langChosen: false, appearance: 'dark', textSize: 'm', relaxed: false, tutorialSeen: false },
     progress: {
       xp: 0,
       coins: 0,

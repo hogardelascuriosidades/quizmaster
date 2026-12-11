@@ -61,3 +61,25 @@
 :root[data-accent="ruby"]    { --acc: #e11d48; --acc-2: #fb7185; --acc-deep: #b0133a; --acc-glow: #3d0f1e; }
 :root[data-accent="ocean"]   { --acc: #3b82f6; --acc-2: #60a5fa; --acc-deep: #2563eb; --acc-glow: #10224a; }
 :root[data-accent="aurora"]  { --acc: #06b6d4; --acc-2: #67e8f9; --acc-deep: #0891b2; --acc-glow: #0b2f3a; }
+
+/* Light mode (Ajustes → Tema → Claro). Same accents, light surfaces. */
+:root[data-mode="light"] {
+  color-scheme: light;
+  --bg: #f3f2fa;
+  --bg-2: #e8e4fb;
+  --s1: #ffffff;
+  --s2: #f0eef9;
+  --s3: #e2ddf5;
+  --line: #dcd7ee;
+  --ink: #16172b;
+  --mut: #575b78;
+  --dim: #8a8ea8;
+  --acc-glow: #d8ccff;
+  --gold: #b8893a;
+  --gold-deep: #8a6526;
+}
+:root[data-mode="light"][data-accent="gold"]    { --acc-glow: #f3e3bd; }
+:root[data-mode="light"][data-accent="emerald"] { --acc-glow: #c9f1e1; }
+:root[data-mode="light"][data-accent="ruby"]    { --acc-glow: #fbd0dc; }
+:root[data-mode="light"][data-accent="ocean"]   { --acc-glow: #cfe0fd; }
+:root[data-mode="light"][data-accent="aurora"]  { --acc-glow: #c6f1f8; }

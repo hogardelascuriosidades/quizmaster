@@ -1,6 +1,7 @@
 // Screen 9 — Achievements and category medals.
 
-import { esc } from '../ui/dom.js';
+import { esc, onAction } from '../ui/dom.js';
+import { shareCard, badgeArt } from '../ui/share.js';
 import { icon, coin, medalArt } from '../ui/icons.js';
 import { t } from '../i18n.js';
 import { getState } from '../storage.js';
@@ -31,10 +32,28 @@ export default {
       <div class="col" style="gap:8px">
         ${sorted.map((a) => {
           const has = !!st.achievements[a.id];
-          return `<div class="ach ${has ? 'got' : 'locked'}"><span class="badge">${icon(has ? a.icon : 'lock')}</span>
+          const inner = `<span class="badge">${icon(has ? a.icon : 'lock')}</span>
             <div style="flex:1"><b>${esc(t(`achievements.${a.id}.name`))}</b><span class="tiny">${esc(t(`achievements.${a.id}.desc`))}</span></div>
-            <span class="pill" style="font-size:12px">${coin(13)}${a.coins}</span></div>`;
+            ${has ? `<span class="ach-share" aria-hidden="true">${icon('share')}</span>` : `<span class="pill" style="font-size:12px">${coin(13)}${a.coins}</span>`}`;
+          return has
+            ? `<button class="ach got" data-action="shareAch" data-id="${a.id}" aria-label="${esc(t('share.achievementLabel', { name: t(`achievements.${a.id}.name`) }))}">${inner}</button>`
+            : `<div class="ach locked">${inner}</div>`;
         }).join('')}
       </div>`;
+    return onAction(view, {
+      shareAch: (el) => {
+        const a = ACHIEVEMENTS.find((x) => x.id === el.dataset.id);
+        if (!a) return;
+        const name = t(`achievements.${a.id}.name`);
+        shareCard({
+          kicker: t('share.unlocked'),
+          art: badgeArt(icon(a.icon)),
+          title: name,
+          sub: t(`achievements.${a.id}.desc`),
+          stats: [[`${got}/${ACHIEVEMENTS.length}`, t('share.achievementsStat')]],
+          color: '#e6c27a',
+        }, t('share.achievementText', { name }), 'quizmaster-logro.png');
+      },
+    });
   },
 };

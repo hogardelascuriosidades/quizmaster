@@ -3025,6 +3025,646 @@
    ],
    "correct": 0,
    "explanation": "Capadòcia, al centre de Turquia, té xemeneies de fades i ciutats excavades a la roca."
+  },
+  {
+   "id": "geo-199",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Espanya",
+    "Colòmbia",
+    "Alemanya",
+    "Bulgària"
+   ],
+   "correct": 0,
+   "explanation": "La bandera espanyola, vermella i groga, té la franja groga el doble d'ampla que les vermelles. Aquí surt sense l'escut.",
+   "image": "assets/q/flags/es.svg"
+  },
+  {
+   "id": "geo-200",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Argentina",
+    "Uruguai",
+    "Guatemala",
+    "Irlanda"
+   ],
+   "correct": 0,
+   "explanation": "La bandera argentina té franges blau cel i blanca, i al centre el Sol de Maig.",
+   "image": "assets/q/flags/ar.svg"
+  },
+  {
+   "id": "geo-201",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Portugal",
+    "Brasil",
+    "Colòmbia",
+    "Mèxic"
+   ],
+   "correct": 1,
+   "explanation": "El rombe groc sobre fons verd i el globus blau amb el lema «Ordem e Progresso» identifiquen la bandera del Brasil.",
+   "image": "assets/q/flags/br.svg"
+  },
+  {
+   "id": "geo-202",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Vietnam",
+    "Corea del Nord",
+    "Xina",
+    "Turquia"
+   ],
+   "correct": 2,
+   "explanation": "La bandera xinesa és vermella amb cinc estrelles grogues: una de gran i quatre de petites que l'envolten.",
+   "image": "assets/q/flags/cn.svg"
+  },
+  {
+   "id": "geo-203",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Índia",
+    "Irlanda",
+    "Níger",
+    "Itàlia"
+   ],
+   "correct": 0,
+   "explanation": "La bandera de l'Índia porta al centre la roda d'Ashoka, amb 24 radis.",
+   "image": "assets/q/flags/in.svg"
+  },
+  {
+   "id": "geo-204",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Estats Units",
+    "Regne Unit",
+    "Austràlia",
+    "Filipines"
+   ],
+   "correct": 0,
+   "explanation": "La bandera dels Estats Units té 13 franges, per les 13 colònies originals, i 50 estrelles, una per cada estat.",
+   "image": "assets/q/flags/us.svg"
+  },
+  {
+   "id": "geo-205",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Regne Unit",
+    "Austràlia",
+    "Nova Zelanda",
+    "Estats Units"
+   ],
+   "correct": 0,
+   "explanation": "La Union Jack combina les creus de Sant Jordi (Anglaterra), Sant Andreu (Escòcia) i Sant Patrici (Irlanda).",
+   "image": "assets/q/flags/gb.svg"
+  },
+  {
+   "id": "geo-206",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Sud-àfrica",
+    "Jamaica",
+    "Trinitat i Tobago",
+    "Ghana"
+   ],
+   "correct": 1,
+   "explanation": "La bandera de Jamaica, amb el seu sautor groc, és l'única del món que no porta ni vermell, ni blanc, ni blau.",
+   "image": "assets/q/flags/jm.svg"
+  },
+  {
+   "id": "geo-207",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Cuba",
+    "Puerto Rico",
+    "Filipines",
+    "Xile"
+   ],
+   "correct": 0,
+   "explanation": "La bandera cubana té cinc franges blaves i blanques i un triangle vermell amb una estrella. És gairebé igual que la de Puerto Rico, però amb els colors invertits.",
+   "image": "assets/q/flags/cu.svg"
+  },
+  {
+   "id": "geo-208",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Eslovàquia",
+    "Filipines",
+    "Txèquia",
+    "Polònia"
+   ],
+   "correct": 2,
+   "explanation": "La bandera txeca té dues franges, blanca i vermella, i un triangle blau al costat del pal.",
+   "image": "assets/q/flags/cz.svg"
+  },
+  {
+   "id": "geo-209",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Bèlgica",
+    "França",
+    "Romania",
+    "Andorra"
+   ],
+   "correct": 2,
+   "explanation": "Romania té una bandera tricolor vertical blava, groga i vermella.",
+   "image": "assets/q/flags/ro.svg"
+  },
+  {
+   "id": "geo-210",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Hongria",
+    "Itàlia",
+    "Bulgària",
+    "Rússia"
+   ],
+   "correct": 2,
+   "explanation": "Bulgària té una bandera de tres franges horitzontals: blanca, verda i vermella.",
+   "image": "assets/q/flags/bg.svg"
+  },
+  {
+   "id": "geo-211",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Mònaco",
+    "Indonèsia",
+    "Polònia",
+    "Singapur"
+   ],
+   "correct": 1,
+   "explanation": "La bandera d'Indonèsia és vermella i blanca. La de Mònaco és gairebé igual i la de Polònia porta els colors al revés.",
+   "image": "assets/q/flags/id.svg"
+  },
+  {
+   "id": "geo-212",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Canadà",
+    "Perú",
+    "Àustria",
+    "Dinamarca"
+   ],
+   "correct": 1,
+   "explanation": "El Perú té una bandera de tres franges verticals: vermella, blanca i vermella.",
+   "image": "assets/q/flags/pe.svg"
+  },
+  {
+   "id": "geo-213",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Irlanda",
+    "Nigèria",
+    "Itàlia",
+    "Mèxic"
+   ],
+   "correct": 1,
+   "explanation": "Nigèria té una bandera verda i blanca: el verd representa l'agricultura i el blanc, la pau.",
+   "image": "assets/q/flags/ng.svg"
+  },
+  {
+   "id": "geo-214",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Grècia",
+    "Israel",
+    "Finlàndia",
+    "Argentina"
+   ],
+   "correct": 1,
+   "explanation": "La bandera d'Israel mostra l'estrella de David entre dues franges blaves.",
+   "image": "assets/q/flags/il.svg"
+  },
+  {
+   "id": "geo-215",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Etiòpia",
+    "Ghana",
+    "Camerun",
+    "Senegal"
+   ],
+   "correct": 1,
+   "explanation": "Ghana va ser el 1957 el primer país de l'Àfrica subsahariana a independitzar-se. La seva estrella negra simbolitza la llibertat africana.",
+   "image": "assets/q/flags/gh.svg"
+  },
+  {
+   "id": "geo-216",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Costa Rica",
+    "Cambodja",
+    "Països Baixos",
+    "Tailàndia"
+   ],
+   "correct": 3,
+   "explanation": "La bandera de Tailàndia té cinc franges vermelles, blanques i una de blava més ampla al centre.",
+   "image": "assets/q/flags/th.svg"
+  },
+  {
+   "id": "geo-217",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Turquia",
+    "Tunísia",
+    "Vietnam",
+    "Marroc"
+   ],
+   "correct": 3,
+   "explanation": "El Marroc té una bandera vermella amb un pentagrama verd, el segell de Salomó.",
+   "image": "assets/q/flags/ma.svg"
+  },
+  {
+   "id": "geo-218",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Bulgària",
+    "Lituània",
+    "Ghana",
+    "Estònia"
+   ],
+   "correct": 1,
+   "explanation": "Lituània té una bandera groga, verda i vermella. És un dels tres països bàltics.",
+   "image": "assets/q/flags/lt.svg"
+  },
+  {
+   "id": "geo-219",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Àustria",
+    "Perú",
+    "Letònia",
+    "Canadà"
+   ],
+   "correct": 2,
+   "explanation": "La bandera de Letònia és d'un vermell fosc, anomenat «vermell letó», amb una franja blanca estreta. S'assembla a la d'Àustria, que és més clara.",
+   "image": "assets/q/flags/lv.svg"
+  },
+  {
+   "id": "geo-220",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Emirats Àrabs Units",
+    "Jordània",
+    "Kuwait",
+    "Sudan"
+   ],
+   "correct": 2,
+   "explanation": "La bandera de Kuwait té franges verda, blanca i vermella i un trapezi negre al costat del pal.",
+   "image": "assets/q/flags/kw.svg"
+  },
+  {
+   "id": "geo-221",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Jamaica",
+    "Trinitat i Tobago",
+    "Kiribati",
+    "Bahames"
+   ],
+   "correct": 3,
+   "explanation": "La bandera de les Bahames té franges aiguamarina i daurada, pel mar i la sorra, i un triangle negre.",
+   "image": "assets/q/flags/bs.svg"
+  },
+  {
+   "id": "geo-222",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "De quin país és aquesta bandera?",
+   "answers": [
+    "Maurici",
+    "Kiribati",
+    "Seychelles",
+    "Trinitat i Tobago"
+   ],
+   "correct": 2,
+   "explanation": "Les Seychelles tenen una bandera amb cinc franges obliqües que s'obren com raigs des de la cantonada inferior.",
+   "image": "assets/q/flags/sc.svg"
+  },
+  {
+   "id": "geo-223",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Canadà",
+    "Rússia",
+    "Xina",
+    "Kazakhstan"
+   ],
+   "correct": 1,
+   "explanation": "Rússia és el país més extens del món: ocupa l'est d'Europa i tot el nord de l'Àsia.",
+   "image": "assets/q/maps/ru.svg"
+  },
+  {
+   "id": "geo-224",
+   "category": "geography",
+   "difficulty": "easy",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Rússia",
+    "Estats Units",
+    "Canadà",
+    "Groenlàndia"
+   ],
+   "correct": 2,
+   "explanation": "El Canadà és el segon país més gran del món i té milers d'illes a l'Àrtic.",
+   "image": "assets/q/maps/ca.svg"
+  },
+  {
+   "id": "geo-225",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Noruega",
+    "Finlàndia",
+    "Xile",
+    "Suècia"
+   ],
+   "correct": 3,
+   "explanation": "Suècia ocupa la part oriental de la península escandinava, al costat del mar Bàltic.",
+   "image": "assets/q/maps/se.svg"
+  },
+  {
+   "id": "geo-226",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Finlàndia",
+    "Suècia",
+    "Noruega",
+    "Estònia"
+   ],
+   "correct": 0,
+   "explanation": "Finlàndia té uns 188.000 llacs; per això l'anomenen «el país dels mil llacs».",
+   "image": "assets/q/maps/fi.svg"
+  },
+  {
+   "id": "geo-227",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Vietnam",
+    "Laos",
+    "Tailàndia",
+    "Xile"
+   ],
+   "correct": 0,
+   "explanation": "El Vietnam té forma de «S» allargada al llarg de la costa del mar de la Xina Meridional.",
+   "image": "assets/q/maps/vn.svg"
+  },
+  {
+   "id": "geo-228",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Birmània",
+    "Vietnam",
+    "Malàisia",
+    "Tailàndia"
+   ],
+   "correct": 3,
+   "explanation": "Es diu que el mapa de Tailàndia recorda el cap d'un elefant, amb la trompa cap al sud.",
+   "image": "assets/q/maps/th.svg"
+  },
+  {
+   "id": "geo-229",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Indonèsia",
+    "Filipines",
+    "Japó",
+    "Malàisia"
+   ],
+   "correct": 1,
+   "explanation": "Les Filipines són un arxipèlag de més de 7.000 illes a l'oceà Pacífic.",
+   "image": "assets/q/maps/ph.svg"
+  },
+  {
+   "id": "geo-230",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Polònia",
+    "Alemanya",
+    "Bielorússia",
+    "Txèquia"
+   ],
+   "correct": 0,
+   "explanation": "Polònia té una forma força compacta, amb costa al mar Bàltic al nord.",
+   "image": "assets/q/maps/pl.svg"
+  },
+  {
+   "id": "geo-231",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Iemen",
+    "Aràbia Saudita",
+    "Oman",
+    "Iraq"
+   ],
+   "correct": 1,
+   "explanation": "L'Aràbia Saudita ocupa la major part de la península aràbiga, entre el mar Roig i el golf Pèrsic.",
+   "image": "assets/q/maps/sa.svg"
+  },
+  {
+   "id": "geo-232",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Algèria",
+    "Portugal",
+    "Marroc",
+    "Mauritània"
+   ],
+   "correct": 2,
+   "explanation": "El Marroc té costa a l'Atlàntic i al Mediterrani, separat d'Espanya per l'estret de Gibraltar.",
+   "image": "assets/q/maps/ma.svg"
+  },
+  {
+   "id": "geo-233",
+   "category": "geography",
+   "difficulty": "medium",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Veneçuela",
+    "Perú",
+    "Equador",
+    "Colòmbia"
+   ],
+   "correct": 3,
+   "explanation": "Colòmbia és l'únic país d'Amèrica del Sud amb costa al Pacífic i al Carib.",
+   "image": "assets/q/maps/co.svg"
+  },
+  {
+   "id": "geo-234",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Croàcia",
+    "Eslovènia",
+    "Bòsnia i Hercegovina",
+    "Sèrbia"
+   ],
+   "correct": 0,
+   "explanation": "Croàcia té una curiosa forma de mitja lluna que envolta Bòsnia i Hercegovina, amb més de mil illes a l'Adriàtic.",
+   "image": "assets/q/maps/hr.svg"
+  },
+  {
+   "id": "geo-235",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Veneçuela",
+    "Colòmbia",
+    "Bolívia",
+    "Equador"
+   ],
+   "correct": 0,
+   "explanation": "Veneçuela és al nord d'Amèrica del Sud, amb una llarga costa al Carib.",
+   "image": "assets/q/maps/ve.svg"
+  },
+  {
+   "id": "geo-236",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Afganistan",
+    "Iran",
+    "Pakistan",
+    "Iraq"
+   ],
+   "correct": 1,
+   "explanation": "L'Iran és entre el mar Caspi, al nord, i el golf Pèrsic, al sud.",
+   "image": "assets/q/maps/ir.svg"
+  },
+  {
+   "id": "geo-237",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Àustria",
+    "Liechtenstein",
+    "Luxemburg",
+    "Suïssa"
+   ],
+   "correct": 3,
+   "explanation": "Suïssa és un país sense sortida al mar, envoltat per França, Alemanya, Àustria, Liechtenstein i Itàlia.",
+   "image": "assets/q/maps/ch.svg"
+  },
+  {
+   "id": "geo-238",
+   "category": "geography",
+   "difficulty": "hard",
+   "lang": "ca",
+   "question": "Quin país té aquesta forma?",
+   "answers": [
+    "Bèlgica",
+    "Països Baixos",
+    "Dinamarca",
+    "Luxemburg"
+   ],
+   "correct": 1,
+   "explanation": "Una quarta part dels Països Baixos és per sota del nivell del mar, protegida per dics.",
+   "image": "assets/q/maps/nl.svg"
   }
  ]
 }

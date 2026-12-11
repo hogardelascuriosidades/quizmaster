@@ -2102,6 +2102,118 @@
    ],
    "correct": 0,
    "explanation": "Raphael, nacido en Linares, la cantó en 1967 y sigue siendo uno de sus grandes éxitos."
+  },
+  {
+   "id": "mus-141",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama esta figura musical?",
+   "answers": [
+    "Blanca",
+    "Redonda",
+    "Negra",
+    "Corchea"
+   ],
+   "correct": 1,
+   "explanation": "La redonda es una nota hueca sin plica. Vale cuatro tiempos en un compás de 4/4.",
+   "image": "assets/q/music/note-whole.svg"
+  },
+  {
+   "id": "mus-142",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama esta figura musical?",
+   "answers": [
+    "Redonda",
+    "Blanca",
+    "Negra",
+    "Corchea"
+   ],
+   "correct": 1,
+   "explanation": "La blanca es hueca y tiene plica. Vale dos tiempos, la mitad que una redonda.",
+   "image": "assets/q/music/note-half.svg"
+  },
+  {
+   "id": "mus-143",
+   "category": "music",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama esta figura musical?",
+   "answers": [
+    "Blanca",
+    "Negra",
+    "Corchea",
+    "Semicorchea"
+   ],
+   "correct": 1,
+   "explanation": "La negra es rellena y con plica. Vale un tiempo en un compás de 4/4.",
+   "image": "assets/q/music/note-quarter.svg"
+  },
+  {
+   "id": "mus-144",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama esta figura musical?",
+   "answers": [
+    "Corchea",
+    "Negra",
+    "Semicorchea",
+    "Blanca"
+   ],
+   "correct": 0,
+   "explanation": "La corchea es como una negra con un corchete en la plica. Vale medio tiempo.",
+   "image": "assets/q/music/note-eighth.svg"
+  },
+  {
+   "id": "mus-145",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué nota es la tecla coloreada?",
+   "answers": [
+    "Re",
+    "Si",
+    "Do",
+    "Fa"
+   ],
+   "correct": 2,
+   "explanation": "El Do es la tecla blanca justo a la izquierda del grupo de dos teclas negras.",
+   "image": "assets/q/music/keys-do.svg"
+  },
+  {
+   "id": "mus-146",
+   "category": "music",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué nota es la tecla coloreada?",
+   "answers": [
+    "Mi",
+    "Sol",
+    "Fa",
+    "Do"
+   ],
+   "correct": 2,
+   "explanation": "El Fa es la tecla blanca justo a la izquierda del grupo de tres teclas negras.",
+   "image": "assets/q/music/keys-fa.svg"
+  },
+  {
+   "id": "mus-147",
+   "category": "music",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué nota es la tecla coloreada?",
+   "answers": [
+    "Sol",
+    "Si",
+    "Mi",
+    "La"
+   ],
+   "correct": 3,
+   "explanation": "Contando desde el Do: Do, Re, Mi, Fa, Sol, La. El La es el sexto, entre la segunda y la tercera tecla negra del grupo de tres.",
+   "image": "assets/q/music/keys-la.svg"
   }
  ]
 }

@@ -2177,6 +2177,302 @@
    ],
    "correct": 2,
    "explanation": "Around 21 June the Sun reaches its highest point in the Northern Hemisphere: it is the longest day of the year there."
+  },
+  {
+   "id": "cie-146",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which chemical element is this?",
+   "answers": [
+    "Mercury",
+    "Lead",
+    "Platinum",
+    "Hafnium"
+   ],
+   "correct": 0,
+   "explanation": "Hg comes from the Latin hydrargyrum, \"liquid silver\". Mercury is the only metal that is liquid at room temperature.",
+   "image": "assets/q/science/el-hg.svg"
+  },
+  {
+   "id": "cie-147",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which chemical element is this?",
+   "answers": [
+    "Polonium",
+    "Phosphorus",
+    "Palladium",
+    "Lead"
+   ],
+   "correct": 3,
+   "explanation": "Pb comes from the Latin plumbum, which also gave English the word \"plumber\".",
+   "image": "assets/q/science/el-pb.svg"
+  },
+  {
+   "id": "cie-148",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which chemical element is this?",
+   "answers": [
+    "Tin",
+    "Antimony",
+    "Sulfur",
+    "Nickel"
+   ],
+   "correct": 0,
+   "explanation": "Sn comes from the Latin stannum. Tin mixed with copper makes bronze.",
+   "image": "assets/q/science/el-sn.svg"
+  },
+  {
+   "id": "cie-149",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which chemical element is this?",
+   "answers": [
+    "Gold",
+    "Silver",
+    "Plutonium",
+    "Tungsten"
+   ],
+   "correct": 3,
+   "explanation": "W comes from wolfram. Tungsten has the highest melting point of any metal, about 3,422 °C, which is why it was used in light-bulb filaments.",
+   "image": "assets/q/science/el-w.svg"
+  },
+  {
+   "id": "cie-150",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which chemical element is this?",
+   "answers": [
+    "Copper",
+    "Cobalt",
+    "Calcium",
+    "Iron"
+   ],
+   "correct": 0,
+   "explanation": "Cu comes from the Latin cuprum, after Cyprus, where the Romans mined copper.",
+   "image": "assets/q/science/el-cu.svg"
+  },
+  {
+   "id": "cie-151",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which chemical element is this?",
+   "answers": [
+    "Zinc",
+    "Nickel",
+    "Tin",
+    "Argon"
+   ],
+   "correct": 0,
+   "explanation": "Zinc is used to galvanise iron and protect it from rusting.",
+   "image": "assets/q/science/el-zn.svg"
+  },
+  {
+   "id": "cie-152",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which chemical element is this?",
+   "answers": [
+    "Lead",
+    "Plutonium",
+    "Platinum",
+    "Palladium"
+   ],
+   "correct": 2,
+   "explanation": "Pt is platinum, a precious metal that resists corrosion and is used in jewellery and catalytic converters.",
+   "image": "assets/q/science/el-pt.svg"
+  },
+  {
+   "id": "cie-153",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which chemical element is this?",
+   "answers": [
+    "Hydrogen",
+    "Helium",
+    "Hafnium",
+    "Neon"
+   ],
+   "correct": 1,
+   "explanation": "Helium, atomic number 2, is the second most abundant element in the universe and makes balloons float.",
+   "image": "assets/q/science/el-he.svg"
+  },
+  {
+   "id": "cie-154",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which planet is this?",
+   "answers": [
+    "Uranus",
+    "Jupiter",
+    "Saturn",
+    "Neptune"
+   ],
+   "correct": 2,
+   "explanation": "Saturn is famous for its rings, made of chunks of ice and rock.",
+   "image": "assets/q/science/planet-saturn.svg"
+  },
+  {
+   "id": "cie-155",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which planet is this?",
+   "answers": [
+    "Saturn",
+    "Jupiter",
+    "Venus",
+    "Neptune"
+   ],
+   "correct": 1,
+   "explanation": "Jupiter, the largest planet, has cloud bands and the Great Red Spot, a storm bigger than Earth.",
+   "image": "assets/q/science/planet-jupiter.svg"
+  },
+  {
+   "id": "cie-156",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which planet is this?",
+   "answers": [
+    "Venus",
+    "Mars",
+    "Mercury",
+    "Jupiter"
+   ],
+   "correct": 1,
+   "explanation": "Mars is red because of iron oxide on its surface. It has icy polar caps.",
+   "image": "assets/q/science/planet-mars.svg"
+  },
+  {
+   "id": "cie-157",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "What is it called when a liquid turns into gas only at its surface, without boiling?",
+   "answers": [
+    "Sublimation",
+    "Condensation",
+    "Melting",
+    "Evaporation"
+   ],
+   "correct": 3,
+   "explanation": "Evaporation happens at any temperature, as when washing dries on the line."
+  },
+  {
+   "id": "cie-158",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which animal has three hearts and blue blood?",
+   "answers": [
+    "The shark",
+    "The octopus",
+    "The dolphin",
+    "The jellyfish"
+   ],
+   "correct": 1,
+   "explanation": "An octopus has two hearts for its gills and one for the rest of its body. Its blood is blue because of copper-based haemocyanin."
+  },
+  {
+   "id": "cie-159",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "How many legs does a spider have?",
+   "answers": [
+    "6",
+    "10",
+    "12",
+    "8"
+   ],
+   "correct": 3,
+   "explanation": "Spiders are arachnids with eight legs; insects have six."
+  },
+  {
+   "id": "cie-160",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which scientist's \"Photo 51\" was key to discovering DNA's double helix?",
+   "answers": [
+    "Marie Curie",
+    "Rosalind Franklin",
+    "Barbara McClintock",
+    "Lise Meitner"
+   ],
+   "correct": 1,
+   "explanation": "Rosalind Franklin's X-ray diffraction image was key to Watson and Crick's 1953 model."
+  },
+  {
+   "id": "cie-161",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which part of the cell holds most of its DNA?",
+   "answers": [
+    "The nucleus",
+    "The membrane",
+    "The cytoplasm",
+    "The ribosome"
+   ],
+   "correct": 0,
+   "explanation": "In eukaryotic cells, DNA is kept in the nucleus, organised into chromosomes."
+  },
+  {
+   "id": "cie-162",
+   "category": "science",
+   "difficulty": "hard",
+   "lang": "en",
+   "question": "Which unit measures electric current?",
+   "answers": [
+    "The volt",
+    "The ampere",
+    "The watt",
+    "The ohm"
+   ],
+   "correct": 1,
+   "explanation": "The ampere is named after the French physicist André-Marie Ampère."
+  },
+  {
+   "id": "cie-163",
+   "category": "science",
+   "difficulty": "easy",
+   "lang": "en",
+   "question": "Which insect makes honey?",
+   "answers": [
+    "The bee",
+    "The wasp",
+    "The ant",
+    "The butterfly"
+   ],
+   "correct": 0,
+   "explanation": "Bees turn flower nectar into honey and store it in wax combs."
+  },
+  {
+   "id": "cie-164",
+   "category": "science",
+   "difficulty": "medium",
+   "lang": "en",
+   "question": "Which layer of the atmosphere protects us from ultraviolet rays?",
+   "answers": [
+    "The ionosphere",
+    "The troposphere",
+    "The ozone layer",
+    "The exosphere"
+   ],
+   "correct": 2,
+   "explanation": "The ozone layer, in the stratosphere, absorbs most of the Sun's ultraviolet radiation."
   }
  ]
 }

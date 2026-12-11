@@ -2177,6 +2177,186 @@
    ],
    "correct": 1,
    "explanation": "Los audiolibros permiten «leer» mientras se camina, se conduce o se cocina."
+  },
+  {
+   "id": "lib-146",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿En qué libro aparecen el Conejo Blanco, el Sombrerero Loco y la Reina de Corazones?",
+   "answers": [
+    "Peter Pan",
+    "El mago de Oz",
+    "Alicia en el país de las maravillas",
+    "Pinocho"
+   ],
+   "correct": 2,
+   "explanation": "Lewis Carroll publicó Alicia en el país de las maravillas en 1865."
+  },
+  {
+   "id": "lib-147",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué animal es Aslan en Las crónicas de Narnia?",
+   "answers": [
+    "Un león",
+    "Un águila",
+    "Un oso",
+    "Un lobo"
+   ],
+   "correct": 0,
+   "explanation": "Aslan, el gran león, es el rey sabio y protector de Narnia en la saga de C. S. Lewis."
+  },
+  {
+   "id": "lib-148",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué libro de Michael Ende cuenta la historia de Bastian y el reino de Fantasía?",
+   "answers": [
+    "La historia interminable",
+    "Momo",
+    "El hobbit",
+    "Las brujas"
+   ],
+   "correct": 0,
+   "explanation": "En La historia interminable (1979), Bastian lee un libro y acaba entrando en el mundo de Fantasía."
+  },
+  {
+   "id": "lib-149",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué es un «best seller»?",
+   "answers": [
+    "Un libro muy antiguo",
+    "Un libro que se vende muchísimo",
+    "Un libro de bolsillo",
+    "Un libro sin terminar"
+   ],
+   "correct": 1,
+   "explanation": "Best seller significa en inglés «el que más se vende» y se usa para los libros de mayor éxito de ventas."
+  },
+  {
+   "id": "lib-150",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué día se celebra el Día Internacional del Libro?",
+   "answers": [
+    "14 de febrero",
+    "1 de mayo",
+    "12 de octubre",
+    "23 de abril"
+   ],
+   "correct": 3,
+   "explanation": "La UNESCO eligió el 23 de abril porque en esas fechas de 1616 murieron Cervantes y Shakespeare."
+  },
+  {
+   "id": "lib-151",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama la parte de un libro que lo protege por fuera?",
+   "answers": [
+    "Índice",
+    "Prólogo",
+    "Colofón",
+    "Cubierta"
+   ],
+   "correct": 3,
+   "explanation": "La cubierta, o tapa, protege el libro. El lomo es la parte donde suele aparecer el título cuando está en la estantería."
+  },
+  {
+   "id": "lib-152",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Cómo se llama el lugar donde se prestan libros gratis para leer en casa?",
+   "answers": [
+    "Librería",
+    "Imprenta",
+    "Biblioteca",
+    "Editorial"
+   ],
+   "correct": 2,
+   "explanation": "En una biblioteca pública los libros se prestan gratis; en una librería se compran."
+  },
+  {
+   "id": "lib-153",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué es un «club de lectura»?",
+   "answers": [
+    "Una tienda de libros usados",
+    "Un concurso de escritura",
+    "Un carné para entrar en bibliotecas",
+    "Un grupo que lee el mismo libro y luego lo comenta"
+   ],
+   "correct": 3,
+   "explanation": "En los clubes de lectura, los participantes leen un libro a la vez y se reúnen para hablar de él."
+  },
+  {
+   "id": "lib-154",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Cómo se llama la persona que traslada un libro de un idioma a otro?",
+   "answers": [
+    "Traductor",
+    "Editor",
+    "Corrector",
+    "Ilustrador"
+   ],
+   "correct": 0,
+   "explanation": "El traductor adapta el texto a otro idioma; el corrector revisa errores y el editor decide qué se publica."
+  },
+  {
+   "id": "lib-155",
+   "category": "books",
+   "difficulty": "hard",
+   "lang": "es",
+   "question": "¿Qué novela de Isabel Allende narra la historia de la familia Trueba?",
+   "answers": [
+    "Paula",
+    "La casa de los espíritus",
+    "Eva Luna",
+    "Retrato en sepia"
+   ],
+   "correct": 1,
+   "explanation": "La casa de los espíritus (1982) fue la primera novela de Isabel Allende y la hizo famosa en todo el mundo."
+  },
+  {
+   "id": "lib-156",
+   "category": "books",
+   "difficulty": "medium",
+   "lang": "es",
+   "question": "¿Qué famoso libro infantil de Roald Dahl tiene como protagonista a una niña con poderes que adora leer?",
+   "answers": [
+    "Las brujas",
+    "Matilda",
+    "Charlie y la fábrica de chocolate",
+    "James y el melocotón gigante"
+   ],
+   "correct": 1,
+   "explanation": "Matilda (1988) lee todos los libros de la biblioteca del pueblo antes de cumplir cinco años."
+  },
+  {
+   "id": "lib-157",
+   "category": "books",
+   "difficulty": "easy",
+   "lang": "es",
+   "question": "¿Qué se suele usar para marcar la página por la que vas en un libro?",
+   "answers": [
+    "Un marcapáginas",
+    "Un posavasos",
+    "Un pisapapeles",
+    "Un sacapuntas"
+   ],
+   "correct": 0,
+   "explanation": "El marcapáginas permite retomar la lectura sin doblar las esquinas de las hojas."
   }
  ]
 }

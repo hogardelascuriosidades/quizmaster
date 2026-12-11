@@ -11,6 +11,8 @@ import { parseChallenge, challengeLink } from './challenge.js';
 import { starRow } from './story.js';
 import { LEVELS, WORLDS } from '../progression/story.js';
 import { missionsFor } from '../progression/missions.js';
+import { shareCard } from '../ui/share.js';
+import { CATEGORIES } from '../engine/questions.js';
 
 function storyBlock(r) {
   if (!r.story) return '';
@@ -102,6 +104,7 @@ export default {
       ${r.rewards.fatigue && r.rewards.fatigue < 1 ? `<p class="small">${esc(t('results.fatigue'))}</p>` : ''}
       ${r.achievements.map((a) => `<div class="ach got"><span class="badge">${icon(a.icon)}</span><div style="text-align:left;flex:1"><b>${esc(t(`achievements.${a.id}.name`))}</b><span class="tiny">${esc(t(`achievements.${a.id}.desc`))}</span></div><span class="pill">${coin(13)}+${a.coins}</span></div>`).join('')}
       ${r.story ? storyButtons(r, params) : `<button class="btn" data-action="again">${esc(t('common.playAgain'))}</button>`}
+      ${s.mode !== 'challenge' && s.answered ? `<button class="btn ghost" data-action="shareResult">${icon('share')}${esc(t('share.result'))}</button>` : ''}
       <button class="btn ghost" data-action="home">${esc(t('common.home'))}</button>
       <details class="card review">
         <summary class="h3">${esc(t('results.review'))}</summary>
@@ -135,6 +138,21 @@ export default {
     if (r.rewards.coins > 0) setTimeout(() => play('coin'), 650);
 
     return onAction(view, {
+      shareResult: async (el) => {
+        el.disabled = true;
+        try {
+          const cat = s.category ? CATEGORIES.find((c) => c.id === s.category) : null;
+          await shareCard({
+            kicker: modeName,
+            art: medalArt(v.medal === 'none' ? 'bronze' : v.medal),
+            title: t(`results.titles.${v.title}`),
+            big: fmt(s.score),
+            sub: t('share.points'),
+            stats: [[`${s.correct}/${s.answered}`, t('results.correct')], [s.bestStreak, t('results.bestStreak')], [`${avg} s`, t('results.avgTime')]],
+            color: cat ? cat.color : '#a78bfa',
+          }, t('share.resultText', { score: fmt(s.score), mode: modeName }), 'quizmaster-resultado.png');
+        } finally { el.disabled = false; }
+      },
       again: () => {
         if (s.mode === 'daily') return go('daily');
         if (s.mode === 'challenge') return go('challenge');
