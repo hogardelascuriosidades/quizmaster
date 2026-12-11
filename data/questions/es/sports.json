@@ -771,17 +771,17 @@
   {
    "id": "dep-052",
    "category": "sports",
-   "difficulty": "easy",
+   "difficulty": "medium",
    "lang": "es",
-   "question": "¿En qué deporte se usa un tablero con forma de diana y dardos?",
+   "question": "¿En qué deporte la puntuación máxima con tres lanzamientos es 180?",
    "answers": [
     "Tiro con arco",
+    "Bolos",
     "Billar",
-    "Petanca",
     "Dardos"
    ],
    "correct": 3,
-   "explanation": "En los dardos, el centro de la diana, la «bullseye», vale 50 puntos."
+   "explanation": "En los dardos, tres tiros al triple 20 suman 180, la jugada perfecta; el centro de la diana vale 50."
   },
   {
    "id": "dep-053",

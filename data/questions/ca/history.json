@@ -1103,7 +1103,7 @@
    "category": "history",
    "difficulty": "medium",
    "lang": "ca",
-   "question": "Quin emperador romà va fundar Constantinoble?",
+   "question": "Quin emperador romà va traslladar la capital a l'antiga Bizanci l'any 330?",
    "answers": [
     "Trajà",
     "Adrià",
@@ -1111,7 +1111,7 @@
     "Dioclecià"
    ],
    "correct": 2,
-   "explanation": "Constantí va refundar Bizanci com a Constantinoble l'any 330. També va ser el primer emperador cristià."
+   "explanation": "Constantí va refundar Bizanci amb el nom de Constantinoble; també va ser el primer emperador cristià."
   },
   {
    "id": "his-075",

@@ -846,17 +846,17 @@
   {
    "id": "cin-057",
    "category": "film",
-   "difficulty": "easy",
+   "difficulty": "medium",
    "lang": "en",
-   "question": "In which animated series does SpongeBob appear?",
+   "question": "What is the underwater town where SpongeBob lives called?",
    "answers": [
-    "SpongeBob SquarePants",
-    "Adventure Time",
-    "Pokémon",
-    "Doraemon"
+    "Bikini Bottom",
+    "Atlantis",
+    "Coral Reef",
+    "Bubble Town"
    ],
    "correct": 0,
-   "explanation": "SpongeBob lives in a pineapple under the sea, in Bikini Bottom, with his snail Gary."
+   "explanation": "SpongeBob lives in a pineapple under the sea with his snail Gary, next to Patrick and Squidward."
   },
   {
    "id": "cin-058",

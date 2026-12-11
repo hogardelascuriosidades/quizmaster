@@ -788,15 +788,15 @@
    "category": "general",
    "difficulty": "easy",
    "lang": "es",
-   "question": "¿Cuántos continentes se suelen contar tradicionalmente en España?",
+   "question": "¿Cuál es el continente más pequeño?",
    "answers": [
-    "5",
-    "6",
-    "7",
-    "4"
+    "Oceanía",
+    "Europa",
+    "Antártida",
+    "América"
    ],
    "correct": 0,
-   "explanation": "Tradicionalmente se enseñan cinco: Europa, Asia, África, América y Oceanía. Otros modelos cuentan seis o siete."
+   "explanation": "Oceanía, con Australia como gran masa de tierra, es el continente de menor superficie; Europa es el segundo más pequeño."
   },
   {
    "id": "cul-054",
@@ -1116,17 +1116,17 @@
   {
    "id": "cul-075",
    "category": "general",
-   "difficulty": "medium",
+   "difficulty": "easy",
    "lang": "es",
-   "question": "¿Cuál es la capital de la Comunidad Valenciana?",
+   "question": "¿Cuál es la capital de Asturias?",
    "answers": [
-    "Alicante",
-    "Castellón de la Plana",
-    "Elche",
-    "Valencia"
+    "Gijón",
+    "Avilés",
+    "León",
+    "Oviedo"
    ],
    "correct": 3,
-   "explanation": "Valencia es la tercera ciudad más poblada de España, tras Madrid y Barcelona."
+   "explanation": "Oviedo es la capital del Principado de Asturias, aunque Gijón es la ciudad más poblada."
   },
   {
    "id": "cul-076",

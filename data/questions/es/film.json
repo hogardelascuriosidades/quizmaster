@@ -846,17 +846,17 @@
   {
    "id": "cin-057",
    "category": "film",
-   "difficulty": "easy",
+   "difficulty": "medium",
    "lang": "es",
-   "question": "¿En qué serie de animación aparece Bob Esponja?",
+   "question": "¿Cómo se llama el lugar submarino donde vive Bob Esponja?",
    "answers": [
-    "Bob Esponja",
-    "Hora de aventuras",
-    "Pokémon",
-    "Doraemon"
+    "Fondo de Bikini",
+    "Atlantis",
+    "Arrecife Coral",
+    "Villa Burbuja"
    ],
    "correct": 0,
-   "explanation": "Bob Esponja vive en una piña bajo el mar, en Fondo de Bikini, con su caracol Gary."
+   "explanation": "Bob Esponja vive en una piña bajo el mar con su caracol Gary, junto a Patricio y Calamardo."
   },
   {
    "id": "cin-058",

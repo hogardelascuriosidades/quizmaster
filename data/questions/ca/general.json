@@ -788,15 +788,15 @@
    "category": "general",
    "difficulty": "easy",
    "lang": "ca",
-   "question": "Quants continents se solen comptar tradicionalment a Espanya?",
+   "question": "Quin és el continent més petit?",
    "answers": [
-    "5",
-    "6",
-    "7",
-    "4"
+    "Oceania",
+    "Europa",
+    "Antàrtida",
+    "Amèrica"
    ],
    "correct": 0,
-   "explanation": "Tradicionalment se n'ensenyen cinc: Europa, Àsia, Àfrica, Amèrica i Oceania. Altres models en compten sis o set."
+   "explanation": "Oceania, amb Austràlia com a gran massa de terra, és el continent amb menys superfície; Europa és el segon més petit."
   },
   {
    "id": "cul-054",
@@ -1116,17 +1116,17 @@
   {
    "id": "cul-075",
    "category": "general",
-   "difficulty": "medium",
+   "difficulty": "easy",
    "lang": "ca",
-   "question": "Quina és la capital del País Valencià?",
+   "question": "Quina és la capital d'Astúries?",
    "answers": [
-    "Alacant",
-    "Castelló de la Plana",
-    "Elx",
-    "València"
+    "Gijón",
+    "Avilés",
+    "Lleó",
+    "Oviedo"
    ],
    "correct": 3,
-   "explanation": "València és la tercera ciutat més poblada d'Espanya, després de Madrid i Barcelona."
+   "explanation": "Oviedo és la capital del Principat d'Astúries, tot i que Gijón és la ciutat més poblada."
   },
   {
    "id": "cul-076",

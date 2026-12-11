@@ -1103,7 +1103,7 @@
    "category": "history",
    "difficulty": "medium",
    "lang": "es",
-   "question": "¿Qué emperador romano dividió el imperio y fundó Constantinopla?",
+   "question": "¿Qué emperador romano trasladó la capital a la antigua Bizancio en el año 330?",
    "answers": [
     "Trajano",
     "Adriano",
@@ -1111,7 +1111,7 @@
     "Diocleciano"
    ],
    "correct": 2,
-   "explanation": "Constantino refundó Bizancio como Constantinopla en el año 330. Fue también el primer emperador cristiano."
+   "explanation": "Constantino refundó Bizancio con el nombre de Constantinopla; fue también el primer emperador cristiano."
   },
   {
    "id": "his-075",

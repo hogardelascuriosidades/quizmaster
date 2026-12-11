@@ -1103,7 +1103,7 @@
    "category": "history",
    "difficulty": "medium",
    "lang": "en",
-   "question": "Which Roman emperor divided the empire and founded Constantinople?",
+   "question": "Which Roman emperor moved the capital to ancient Byzantium in the year 330?",
    "answers": [
     "Trajan",
     "Hadrian",
@@ -1111,7 +1111,7 @@
     "Diocletian"
    ],
    "correct": 2,
-   "explanation": "Constantine refounded Byzantium as Constantinople in the year 330. He was also the first Christian emperor."
+   "explanation": "Constantine refounded Byzantium as Constantinople; he was also the first Christian emperor."
   },
   {
    "id": "his-075",

@@ -846,17 +846,17 @@
   {
    "id": "cin-057",
    "category": "film",
-   "difficulty": "easy",
+   "difficulty": "medium",
    "lang": "ca",
-   "question": "En quina sèrie d'animació apareix Bob Esponja?",
+   "question": "Com es diu el lloc submarí on viu Bob Esponja?",
    "answers": [
-    "Bob Esponja",
-    "Hora d'aventures",
-    "Pokémon",
-    "Doraemon"
+    "Fons de Bikini",
+    "Atlàntida",
+    "Escull de Corall",
+    "Vila Bombolla"
    ],
    "correct": 0,
-   "explanation": "Bob Esponja viu en una pinya sota el mar, a Fons de Bikini, amb el seu cargol Gary."
+   "explanation": "Bob Esponja viu en una pinya sota el mar amb el seu cargol Gary, al costat d'en Patrici i en Calamard."
   },
   {
    "id": "cin-058",

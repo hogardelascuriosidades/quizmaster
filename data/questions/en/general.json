@@ -788,15 +788,15 @@
    "category": "general",
    "difficulty": "easy",
    "lang": "en",
-   "question": "How many continents are traditionally taught in Spain?",
+   "question": "What is the smallest continent?",
    "answers": [
-    "5",
-    "6",
-    "7",
-    "4"
+    "Oceania",
+    "Europe",
+    "Antarctica",
+    "America"
    ],
    "correct": 0,
-   "explanation": "Traditionally five are taught: Europe, Asia, Africa, America and Oceania. Other models count six or seven."
+   "explanation": "Oceania, with Australia as its main landmass, is the smallest continent by area; Europe is the second smallest."
   },
   {
    "id": "cul-054",
@@ -1116,17 +1116,17 @@
   {
    "id": "cul-075",
    "category": "general",
-   "difficulty": "medium",
+   "difficulty": "easy",
    "lang": "en",
-   "question": "What is the capital of the Valencian Community?",
+   "question": "What is the capital of Asturias?",
    "answers": [
-    "Alicante",
-    "Castellón de la Plana",
-    "Elche",
-    "Valencia"
+    "Gijón",
+    "Avilés",
+    "León",
+    "Oviedo"
    ],
    "correct": 3,
-   "explanation": "Valencia is Spain's third most populous city, after Madrid and Barcelona."
+   "explanation": "Oviedo is the capital of the Principality of Asturias, although Gijón is the largest city."
   },
   {
    "id": "cul-076",

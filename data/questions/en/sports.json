@@ -771,17 +771,17 @@
   {
    "id": "dep-052",
    "category": "sports",
-   "difficulty": "easy",
+   "difficulty": "medium",
    "lang": "en",
-   "question": "Which sport uses a round target board and darts?",
+   "question": "In which sport is the maximum score with three throws 180?",
    "answers": [
     "Archery",
+    "Bowling",
     "Billiards",
-    "Pétanque",
     "Darts"
    ],
    "correct": 3,
-   "explanation": "In darts, the centre of the board, the \"bullseye\", is worth 50 points."
+   "explanation": "In darts, three throws into the treble 20 make 180, the perfect visit; the bullseye is worth 50."
   },
   {
    "id": "dep-053",
