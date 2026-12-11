@@ -111,3 +111,7 @@
 - Sin conexión y velocidad: la app abre al instante desde la caché, busca actualizaciones en segundo plano y avisa con «Hay una versión nueva · Actualizar» (nunca en mitad de una partida).
 - +70 preguntas con imagen (de 70 a 140): 24 banderas y 16 siluetas de países nuevas, 7 de lógica (relojes, dados, series, fracciones), 8 casillas de la tabla periódica y 3 planetas, 7 de música (figuras y teclado) y 5 campos de deporte. Generadas con `tools/new-questions/v110_svgs.py`, `tools/silhouettes.py --extra` y `tools/add-image-questions.py`.
 - +32 preguntas de texto nuevas tras descartar las que repetían temas ya incluidos. Total: 1.450 preguntas en cada idioma.
+
+## Versión 1.10.1 — juego en línea activado
+
+- `js/online/config.js` apunta a la base de datos de Firebase del proyecto (plan gratuito Spark, región europe-west1). El botón «Jugar en línea» aparece en Inicio.
